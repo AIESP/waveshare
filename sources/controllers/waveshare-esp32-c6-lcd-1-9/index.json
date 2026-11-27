@@ -1,0 +1,57 @@
+{
+  "id": "waveshare-esp32-c6-lcd-1-9",
+  "name": "Waveshare ESP32-C6-LCD-1.9",
+  "sku": "30937",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-c6-lcd-1-9"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-c6-lcd-1-9.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-c6-lcd19",
+    "flashMb": 8,
+    "psramMb": 0,
+    "touch": false,
+    "status": "partial"
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "overview.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C6-LCD-1.9",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C6-LCD-1.9/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "product",
+      "title": "Exact official SKU/options",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-c6-lcd-1.9.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "firmware",
+      "title": "firmware/ESP32-C6-LCD-1.9_FactoryOnly_20260312.bin",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-1.9/8456bf0c4ee7f55d9589f7ea30be9ded2ed4d855/firmware/ESP32-C6-LCD-1.9_FactoryOnly_20260312.bin",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-c6-lcd-1-9/model.json",
+    "status": "partial",
+    "provenance": "official-cad"
+  },
+  "defaultFirmwareId": "waveshare-c6-lcd-19-factory"
+}

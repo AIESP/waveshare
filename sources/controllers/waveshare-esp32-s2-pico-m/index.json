@@ -1,0 +1,63 @@
+{
+  "id": "waveshare-esp32-s2-pico-m",
+  "name": "Waveshare ESP32-S2-Pico-M",
+  "sku": "21178",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-s2-pico-headers"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s2-pico-m.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s2-pico",
+    "flashMb": 4,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "storefront",
+      "title": "Official storefront exact SKU options",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s2.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "overview",
+      "title": "overview.html",
+      "url": "https://www.waveshare.com/wiki/ESP32-S2-Pico",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "manufacturer-source",
+      "title": "ESP32-S2-Pico_Code.zip",
+      "url": "https://files.waveshare.com/upload/6/69/ESP32-S2-Pico_Code.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic",
+      "title": "ESP32-S2-Pico_Sch.pdf",
+      "url": "https://files.waveshare.com/upload/3/35/ESP32-S2-Pico_Sch.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic-lcd",
+      "title": "ESP32-S2-LCD-096_Sch.pdf",
+      "url": "https://files.waveshare.com/upload/b/be/ESP32-S2-LCD-096_Sch.pdf",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-s2-pico-headers/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s2-official-source"
+}

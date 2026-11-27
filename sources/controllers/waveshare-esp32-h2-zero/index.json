@@ -1,0 +1,56 @@
+{
+  "id": "waveshare-esp32-h2-zero",
+  "name": "Waveshare ESP32-H2-Zero",
+  "sku": "32261",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-h2-zero"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-h2-zero.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-h2-zero",
+    "flashMb": 4,
+    "psramMb": 0,
+    "touch": false,
+    "status": "partial"
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "overview.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-H2-Zero",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-H2-Zero/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "product",
+      "title": "Exact official SKU/options",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-h2-zero.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "firmware",
+      "title": "firmware/ESP-IDF/02_blink_rgb_merged.bin",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-H2-Zero/7ca9339cde5ac0fa6a2040f0d303b4d92e268d30/firmware/ESP-IDF/02_blink_rgb_merged.bin",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-h2-zero/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "id": "waveshare-esp32-s3-touch-lcd-1-47",
+  "name": "Waveshare ESP32-S3-Touch-LCD-1.47",
+  "sku": "31202",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-touch-lcd-1-47"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-touch-lcd-1-47.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-touch-lcd147",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": true
+  },
+  "sources": [
+    {
+      "id": "official-store",
+      "title": "官方商品页与精确SKU选项",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-touch-lcd-1.47.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "official-overview",
+      "title": "官方型号、容量、接口与屏幕规格",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.47",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-0",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/CMakeLists.txt",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-1",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/README.md",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-2",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/components/esp_bsp/CMakeLists.txt",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-3",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/components/esp_bsp/bsp_battery.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-4",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/components/esp_bsp/bsp_battery.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-5",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/components/esp_bsp/bsp_display.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-6",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/components/esp_bsp/bsp_display.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-7",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/components/esp_bsp/bsp_i2c.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-8",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/components/esp_bsp/bsp_i2c.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-9",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/components/esp_bsp/bsp_qmi8658.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-10",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/components/esp_bsp/bsp_qmi8658.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-11",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/components/esp_bsp/bsp_sdcard.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-12",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/components/esp_bsp/bsp_sdcard.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-13",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/components/esp_bsp/bsp_touch.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-14",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/components/esp_bsp/bsp_touch.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-15",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/components/esp_bsp/bsp_wifi.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-16",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/components/esp_bsp/bsp_wifi.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-17",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/components/esp_lcd_jd9853/CMakeLists.txt",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-18",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/components/esp_lcd_jd9853/esp_lcd_jd9853.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-19",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/components/esp_lcd_jd9853/include/esp_lcd_jd9853.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-20",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/components/esp_lcd_touch_axs5106/CMakeLists.txt",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-21",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/components/esp_lcd_touch_axs5106/esp_lcd_touch_axs5106.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-22",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/components/esp_lcd_touch_axs5106/include/esp_lcd_touch_axs5106.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-23",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/main/CMakeLists.txt",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-24",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/main/idf_component.yml",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-25",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/main/lv_fs_port.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-26",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/main/main.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-27",
+      "title": "固定原始来源：ESP32-S3-Touch-LCD-1.47-Demo/ESP-IDF/01_factory/partitions.csv",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-28",
+      "title": "固定原始来源：official-schematics/ESP32-S3-Touch-LCD-1.47-Schematic.pdf",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-1.47/ESP32-S3-Touch-LCD-1.47-Schematic.pdf",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-touch-lcd-1-47/model.json",
+    "status": "partial",
+    "provenance": "official-cad"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-touch-lcd-1-47-factory"
+}

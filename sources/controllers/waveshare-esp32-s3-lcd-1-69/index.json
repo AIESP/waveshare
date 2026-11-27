@@ -1,0 +1,63 @@
+{
+  "id": "waveshare-esp32-s3-lcd-1-69",
+  "name": "Waveshare ESP32-S3-LCD-1.69 · V1",
+  "sku": "27932",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-lcd-1-69"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-lcd-1-69.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-lcd169-v1",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "product",
+      "title": "esp32-s3-lcd-1.69.html",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-lcd-1.69.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "overview",
+      "title": "overview.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-LCD-1.69",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic-v1",
+      "title": "ESP32-S3-LCD-1.69(2).pdf",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-LCD-1.69/ESP32-S3-LCD-1.69(2).pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic-v2",
+      "title": "ESP32-S3-LCD-1.69_V2.pdf",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-LCD-1.69/ESP32-S3-LCD-1.69_V2.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "demo-archive",
+      "title": "ESP32-S3-LCD-1.69_DemoCode.zip",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-LCD-1.69/ESP32-S3-LCD-1.69_DemoCode.zip",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-lcd-1-69/model.json",
+    "status": "partial",
+    "provenance": "official-cad"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-lcd-1-69-factory"
+}

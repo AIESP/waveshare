@@ -1,0 +1,57 @@
+{
+  "id": "waveshare-esp32-p4-knob-touch-amoled-1-75s",
+  "name": "Waveshare ESP32-P4-Knob-Touch-AMOLED-1.75S",
+  "sku": "35888",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-p4-knob-175-silver"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-p4-knob-touch-amoled-1-75s.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-p4-knob-amoled175",
+    "flashMb": 32,
+    "psramMb": 32,
+    "status": "partial",
+    "touch": true
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "ESP32-P4-Knob-Touch-AMOLED-1.75X-overview.html",
+      "url": "https://docs.waveshare.com/ESP32-P4-Knob-Touch-AMOLED-1.75X",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "ESP32-P4-Knob-Touch-AMOLED-1.75X-Resources-And-Documents.html",
+      "url": "https://docs.waveshare.com/ESP32-P4-Knob-Touch-AMOLED-1.75X/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "readme",
+      "title": "README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-P4-Knob-Touch-AMOLED-1.75/7671170de4f5fe04ae9c9a9273f6b6119eb7fb0b/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "factory-readme",
+      "title": "README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-P4-Knob-Touch-AMOLED-1.75/7671170de4f5fe04ae9c9a9273f6b6119eb7fb0b/firmware/README.md",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-p4-knob-175-silver/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-esp32-p4-knob-touch-amoled-1-75-20261103-factory"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "waveshare-esp32-s3-rgb-matrix-px",
+  "name": "Waveshare ESP32-S3-RGB-MATRIX-PX · RGB-Matrix-P2-64x64",
+  "sku": "36212",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-rgb-matrix"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-rgb-matrix-px.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-rgb-matrix-p2-64x64",
+    "flashMb": 32,
+    "psramMb": 16,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "official-store",
+      "title": "官方商品页与精确SKU选项",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-rgb-matrix-px.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "official-overview",
+      "title": "官方型号、容量、接口与屏幕规格",
+      "url": "https://docs.waveshare.com/ESP32-S3-RGB-Matrix",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-0",
+      "title": "固定提交：README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-RGB-Matrix/6e92fbe4f982d078150fa901fcc48e3f19b59313/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-1",
+      "title": "固定提交：example/arduino_v3.3.7/01_SimpleTestShapes/01_SimpleTestShapes.ino",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-RGB-Matrix/6e92fbe4f982d078150fa901fcc48e3f19b59313/example/arduino_v3.3.7/01_SimpleTestShapes/01_SimpleTestShapes.ino",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-2",
+      "title": "固定提交：example/arduino_v3.3.7/01_SimpleTestShapes/ESP32-HUB75-MatrixPanel-I2S-DMA.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-RGB-Matrix/6e92fbe4f982d078150fa901fcc48e3f19b59313/example/arduino_v3.3.7/01_SimpleTestShapes/ESP32-HUB75-MatrixPanel-I2S-DMA.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-3",
+      "title": "固定提交：example/idf_v5.5.2/components/bsp/esp32_s3_matrix/Kconfig",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-RGB-Matrix/6e92fbe4f982d078150fa901fcc48e3f19b59313/example/idf_v5.5.2/components/bsp/esp32_s3_matrix/Kconfig",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-4",
+      "title": "固定提交：example/idf_v5.5.2/components/bsp/esp32_s3_matrix/hub75_bridge.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-RGB-Matrix/6e92fbe4f982d078150fa901fcc48e3f19b59313/example/idf_v5.5.2/components/bsp/esp32_s3_matrix/hub75_bridge.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-5",
+      "title": "固定提交：example/idf_v5.5.2/components/bsp/esp32_s3_matrix/include/bsp/config.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-RGB-Matrix/6e92fbe4f982d078150fa901fcc48e3f19b59313/example/idf_v5.5.2/components/bsp/esp32_s3_matrix/include/bsp/config.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-6",
+      "title": "固定提交：example/idf_v5.5.2/components/bsp/esp32_s3_matrix/include/bsp/display.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-RGB-Matrix/6e92fbe4f982d078150fa901fcc48e3f19b59313/example/idf_v5.5.2/components/bsp/esp32_s3_matrix/include/bsp/display.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-7",
+      "title": "固定提交：example/idf_v5.5.2/components/bsp/esp32_s3_matrix/include/bsp/esp32_s3_matrix.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-RGB-Matrix/6e92fbe4f982d078150fa901fcc48e3f19b59313/example/idf_v5.5.2/components/bsp/esp32_s3_matrix/include/bsp/esp32_s3_matrix.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-8",
+      "title": "固定提交：example/idf_v5.5.2/sdkconfig.defaults",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-RGB-Matrix/6e92fbe4f982d078150fa901fcc48e3f19b59313/example/idf_v5.5.2/sdkconfig.defaults",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-rgb-matrix/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  }
+}

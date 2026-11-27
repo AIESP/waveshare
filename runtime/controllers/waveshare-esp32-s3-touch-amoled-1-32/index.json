@@ -1,0 +1,135 @@
+{
+  "id": "waveshare-esp32-s3-touch-amoled-1-32",
+  "name": "Waveshare ESP32-S3-Touch-AMOLED-1.32",
+  "sku": "32767",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-touch-amoled-1-32"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-touch-amoled-1-32.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-touch-amoled132",
+    "flashMb": 8,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": true
+  },
+  "sources": [
+    {
+      "id": "official-store",
+      "title": "官方商品页与精确SKU选项",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-touch-amoled-1.32.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "official-overview",
+      "title": "官方型号、容量、接口与屏幕规格",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-1.32",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-0",
+      "title": "固定提交：README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.32/6a61e11d24bfab5686181e34ca7dee3e55e774d2/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-1",
+      "title": "固定提交：firmware/README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.32/6a61e11d24bfab5686181e34ca7dee3e55e774d2/firmware/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-2",
+      "title": "固定提交：firmware/README_ZH.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.32/6a61e11d24bfab5686181e34ca7dee3e55e774d2/firmware/README_ZH.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-3",
+      "title": "固定提交：Example/ESP-IDF/08_FactoryProgram/main/idf_component.yml",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.32/6a61e11d24bfab5686181e34ca7dee3e55e774d2/Example/ESP-IDF/08_FactoryProgram/main/idf_component.yml",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-4",
+      "title": "固定提交：Example/ESP-IDF/08_FactoryProgram/main/user_config.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.32/6a61e11d24bfab5686181e34ca7dee3e55e774d2/Example/ESP-IDF/08_FactoryProgram/main/user_config.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-5",
+      "title": "固定提交：Example/ESP-IDF/08_FactoryProgram/main/main.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.32/6a61e11d24bfab5686181e34ca7dee3e55e774d2/Example/ESP-IDF/08_FactoryProgram/main/main.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-6",
+      "title": "固定提交：Example/ESP-IDF/08_FactoryProgram/components/lcd_touch_bsp/lcd_touch_bsp.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.32/6a61e11d24bfab5686181e34ca7dee3e55e774d2/Example/ESP-IDF/08_FactoryProgram/components/lcd_touch_bsp/lcd_touch_bsp.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-7",
+      "title": "固定提交：Example/ESP-IDF/08_FactoryProgram/components/lcd_touch_bsp/lcd_touch_bsp.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.32/6a61e11d24bfab5686181e34ca7dee3e55e774d2/Example/ESP-IDF/08_FactoryProgram/components/lcd_touch_bsp/lcd_touch_bsp.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-8",
+      "title": "固定提交：Example/ESP-IDF/08_FactoryProgram/components/user_app/user_app.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.32/6a61e11d24bfab5686181e34ca7dee3e55e774d2/Example/ESP-IDF/08_FactoryProgram/components/user_app/user_app.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-9",
+      "title": "固定提交：Example/ESP-IDF/08_FactoryProgram/components/lvgl_port_bsp/lvgl_port_bsp.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.32/6a61e11d24bfab5686181e34ca7dee3e55e774d2/Example/ESP-IDF/08_FactoryProgram/components/lvgl_port_bsp/lvgl_port_bsp.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-10",
+      "title": "固定提交：Example/ESP-IDF/08_FactoryProgram/components/lvgl_port_bsp/lvgl_port_bsp.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.32/6a61e11d24bfab5686181e34ca7dee3e55e774d2/Example/ESP-IDF/08_FactoryProgram/components/lvgl_port_bsp/lvgl_port_bsp.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-11",
+      "title": "固定提交：Example/ESP-IDF/08_FactoryProgram/components/scan_bsp/scan_bsp.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.32/6a61e11d24bfab5686181e34ca7dee3e55e774d2/Example/ESP-IDF/08_FactoryProgram/components/scan_bsp/scan_bsp.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-12",
+      "title": "固定提交：Example/ESP-IDF/08_FactoryProgram/components/scan_bsp/scan_bsp.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.32/6a61e11d24bfab5686181e34ca7dee3e55e774d2/Example/ESP-IDF/08_FactoryProgram/components/scan_bsp/scan_bsp.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-13",
+      "title": "固定提交：Example/ESP-IDF/08_FactoryProgram/components/vbat_bsp/vbat_bsp.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.32/6a61e11d24bfab5686181e34ca7dee3e55e774d2/Example/ESP-IDF/08_FactoryProgram/components/vbat_bsp/vbat_bsp.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-14",
+      "title": "固定提交：Example/ESP-IDF/08_FactoryProgram/components/vbat_bsp/vbat_bsp.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.32/6a61e11d24bfab5686181e34ca7dee3e55e774d2/Example/ESP-IDF/08_FactoryProgram/components/vbat_bsp/vbat_bsp.h",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-touch-amoled-1-32/model.json",
+    "status": "partial",
+    "provenance": "official-cad"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-touch-amoled-1-32-factory"
+}

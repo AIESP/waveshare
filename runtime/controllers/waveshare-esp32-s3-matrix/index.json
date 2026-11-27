@@ -1,0 +1,50 @@
+{
+  "id": "waveshare-esp32-s3-matrix",
+  "name": "Waveshare ESP32-S3-Matrix",
+  "sku": "27119",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-matrix"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-matrix.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-matrix8",
+    "flashMb": 4,
+    "psramMb": 2,
+    "touch": false,
+    "status": "partial"
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "overview.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-S3-Matrix",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-S3-Matrix/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "product",
+      "title": "Exact officialSKU/options",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-matrix.htm",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-matrix/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "waveshare-thermal-45-camera-esp32-module",
+  "name": "Waveshare Thermal-45 Camera ESP32 Module",
+  "sku": "30136",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-thermal-45-camera-esp32-module"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-thermal-45-camera-esp32-module.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-thermal-camera",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "product",
+      "title": "thermal-45-camera-esp32-module.html",
+      "url": "https://www.waveshare.com/product/esp32-related/thermal-45-camera-esp32-module.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "overview",
+      "title": "overview.html",
+      "url": "https://www.waveshare.com/wiki/Thermal-Camera-ESP32-Module",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "desktop-factory",
+      "title": "Thermal-ESP32-Demo.zip",
+      "url": "https://files.waveshare.com/wiki/Thermal-Camera-ESP32-Module/Thermal-ESP32-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "web-factory",
+      "title": "Thermal-ESP32-Web-Demo.zip",
+      "url": "https://files.waveshare.com/wiki/Thermal-Camera-ESP32-Module/Thermal-ESP32-Web-Demo.zip",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-thermal-45-camera-esp32-module/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-thermal-web-factory"
+}

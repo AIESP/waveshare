@@ -1,0 +1,50 @@
+{
+  "id": "waveshare-esp32-h2-dev-kit-n4-m",
+  "name": "Waveshare ESP32-H2-DEV-KIT-N4-M",
+  "sku": "26508",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-h2-dev-kit-n4-m"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-h2-dev-kit-n4-m.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-h2-dev-kit-n4",
+    "flashMb": 4,
+    "psramMb": 0,
+    "touch": false,
+    "status": "partial"
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "overview.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-H2-DEV-KIT-N4",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-H2-DEV-KIT-N4/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "product",
+      "title": "Exact official SKU/options",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-h2-dev-kit-n4.htm",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-h2-dev-kit-n4-m/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  }
+}

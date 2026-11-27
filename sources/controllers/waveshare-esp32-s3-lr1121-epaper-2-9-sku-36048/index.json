@@ -1,0 +1,104 @@
+{
+  "id": "waveshare-esp32-s3-lr1121-epaper-2-9-sku-36048",
+  "name": "Waveshare ESP32-S3-LR1121-ePaper-2.9-LF",
+  "sku": "36048",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-lr1121-epaper-2-9"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-lr1121-epaper-2-9-sku-36048.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-lr1121-epaper29",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "official-store",
+      "title": "官方商品页与精确SKU选项",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-lr1121-epaper-2.9.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "official-overview",
+      "title": "官方型号、容量、接口与屏幕规格",
+      "url": "https://docs.waveshare.com/ESP32-S3-LR1121-ePaper-2.9",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-0",
+      "title": "固定提交：HARDWARE_REFERENCE.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-LR1121-ePaper-2.9/9e8ce96f332d49f63adfca2fa2273aa7cda0c073/HARDWARE_REFERENCE.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-1",
+      "title": "固定提交：README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-LR1121-ePaper-2.9/9e8ce96f332d49f63adfca2fa2273aa7cda0c073/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-2",
+      "title": "固定提交：docs/hardware-facts.zh-CN.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-LR1121-ePaper-2.9/9e8ce96f332d49f63adfca2fa2273aa7cda0c073/docs/hardware-facts.zh-CN.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-3",
+      "title": "固定提交：examples/arduino/libraries/Waveshare_LR1121_EPaper/src/WaveshareBoard.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-LR1121-ePaper-2.9/9e8ce96f332d49f63adfca2fa2273aa7cda0c073/examples/arduino/libraries/Waveshare_LR1121_EPaper/src/WaveshareBoard.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-4",
+      "title": "固定提交：examples/arduino/libraries/Waveshare_LR1121_EPaper/src/WaveshareBoard.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-LR1121-ePaper-2.9/9e8ce96f332d49f63adfca2fa2273aa7cda0c073/examples/arduino/libraries/Waveshare_LR1121_EPaper/src/WaveshareBoard.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-5",
+      "title": "固定提交：examples/arduino/libraries/Waveshare_LR1121_EPaper/src/WaveshareEPaper.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-LR1121-ePaper-2.9/9e8ce96f332d49f63adfca2fa2273aa7cda0c073/examples/arduino/libraries/Waveshare_LR1121_EPaper/src/WaveshareEPaper.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-6",
+      "title": "固定提交：examples/arduino/libraries/Waveshare_LR1121_EPaper/src/WaveshareEPaper.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-LR1121-ePaper-2.9/9e8ce96f332d49f63adfca2fa2273aa7cda0c073/examples/arduino/libraries/Waveshare_LR1121_EPaper/src/WaveshareEPaper.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-7",
+      "title": "固定提交：examples/esp-idf/03_epaper_2_9/components/esp_epaper/include/epaper_config.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-LR1121-ePaper-2.9/9e8ce96f332d49f63adfca2fa2273aa7cda0c073/examples/esp-idf/03_epaper_2_9/components/esp_epaper/include/epaper_config.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-8",
+      "title": "固定提交：examples/esp-idf/03_epaper_2_9/components/esp_epaper/src/controllers/ssd16xx.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-LR1121-ePaper-2.9/9e8ce96f332d49f63adfca2fa2273aa7cda0c073/examples/esp-idf/03_epaper_2_9/components/esp_epaper/src/controllers/ssd16xx.c",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-9",
+      "title": "固定提交：firmware/README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-LR1121-ePaper-2.9/9e8ce96f332d49f63adfca2fa2273aa7cda0c073/firmware/README.md",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-lr1121-epaper-2-9/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  }
+}

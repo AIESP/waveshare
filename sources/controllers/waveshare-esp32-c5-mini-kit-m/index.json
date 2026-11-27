@@ -1,0 +1,57 @@
+{
+  "id": "waveshare-esp32-c5-mini-kit-m",
+  "name": "Waveshare ESP32-C5-MINI-KIT-M",
+  "sku": "35447",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-c5-mini-kit"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-c5-mini-kit-m.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-c5-mini-kit",
+    "flashMb": 4,
+    "psramMb": 0,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "Exact official overview and SKU table",
+      "url": "https://docs.waveshare.com/ESP32-C5-MINI-KIT",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "rgb-example",
+      "title": "examples__Arduino__examples__01_WS2812_RGB__01_WS2812_RGB.ino",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C5-MINI-KIT/9eb18f4282e2e464b34b911ed6ba63cf28f22c9f/examples/Arduino/examples/01_WS2812_RGB/01_WS2812_RGB.ino",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html",
+      "url": "https://docs.waveshare.com/ESP32-C5-MINI-KIT/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "reference-11",
+      "title": "schematic__ESP32-C5-MINI-KIT.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C5-MINI-KIT/9eb18f4282e2e464b34b911ed6ba63cf28f22c9f/schematic/ESP32-C5-MINI-KIT.pdf",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-c5-mini-kit/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-esp32-c5-mini-kit-official-reference"
+}

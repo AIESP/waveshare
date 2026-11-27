@@ -1,0 +1,2565 @@
+{
+  "waveshare-epaper-esp32-driver-v3-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-e-paper-esp32-driver-board-v3"
+    }
+  ],
+  "waveshare-esp32-c3-lcd-0-71": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c3-lcd-0-71"
+    }
+  ],
+  "waveshare-esp32-c3-lcd-0-71-case": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c3-lcd-0-71-case"
+    }
+  ],
+  "waveshare-esp32-c3-lcd-1-47": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c3-lcd-1-47"
+    }
+  ],
+  "waveshare-esp32-c3-lcd-1-47-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c3-lcd-1-47-m"
+    }
+  ],
+  "waveshare-esp32-c3-zero": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c3-zero"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c3-zero-basic-kit"
+    }
+  ],
+  "waveshare-esp32-c3-zero-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c3-zero-m"
+    }
+  ],
+  "waveshare-esp32-c5-lcd-1-47": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-lcd-1-47"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-lcd-1-47-m"
+    }
+  ],
+  "waveshare-esp32-c5-lcd-2-73": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-lcd-2-73"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-lcd-2-73-en"
+    }
+  ],
+  "waveshare-esp32-c5-mini-kit": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-mini-kit"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-mini-kit-m"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-mini-kit-u"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-mini-kit-um"
+    }
+  ],
+  "waveshare-esp32-c5-pico": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-pico"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-pico-m"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-pico-u"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-pico-um"
+    }
+  ],
+  "waveshare-esp32-c5-touch-lcd-1-69": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-touch-lcd-1-69"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-touch-lcd-1-69-en"
+    }
+  ],
+  "waveshare-esp32-c5-touch-lcd-2-8": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-touch-lcd-2-8"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-touch-lcd-2-8-en"
+    }
+  ],
+  "waveshare-esp32-c5-touch-lcd-3-5": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-touch-lcd-3-5"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-touch-lcd-3-5-en"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-touch-lcd-3-5-c"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-touch-lcd-3-5-c-en"
+    }
+  ],
+  "waveshare-esp32-c5-wifi6-kit": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-wifi6-kit-n16r8"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-wifi6-kit-n16r8-m"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-wifi6-kit-n32r8"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-wifi6-kit-n32r8-m"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-wifi6-kit-n32r8-u"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-wifi6-kit-n32r8-um"
+    }
+  ],
+  "waveshare-esp32-c5-zero": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-zero"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c5-zero-m"
+    }
+  ],
+  "waveshare-esp32-c6-dev-kit-n8": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-dev-kit-n8"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-dev-kit-n16"
+    }
+  ],
+  "waveshare-esp32-c6-dev-kit-n8-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-dev-kit-n8-m"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-dev-kit-n16-m"
+    }
+  ],
+  "waveshare-esp32-c6-epaper-1-54": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-epaper-1-54"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-epaper-1-54-en"
+    }
+  ],
+  "waveshare-esp32-c6-geek": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-geek"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-geek-v1"
+    }
+  ],
+  "waveshare-esp32-c6-lcd-0-85": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-lcd-0-85"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-lcd-0-85-en"
+    }
+  ],
+  "waveshare-esp32-c6-lcd-1-28": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-lcd-1-28"
+    }
+  ],
+  "waveshare-esp32-c6-lcd-1-28-b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-lcd-1-28-b"
+    }
+  ],
+  "waveshare-esp32-c6-lcd-1-3": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-lcd-1-3"
+    }
+  ],
+  "waveshare-esp32-c6-lcd-1-3-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-lcd-1-3-m"
+    }
+  ],
+  "waveshare-esp32-c6-lcd-1-47": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-lcd-1-47"
+    }
+  ],
+  "waveshare-esp32-c6-lcd-1-47-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-lcd-1-47-m"
+    }
+  ],
+  "waveshare-esp32-c6-lcd-1-54": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-lcd-1-54"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-lcd-1-54-en"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-lcd-1-54"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-lcd-1-54-en"
+    }
+  ],
+  "waveshare-esp32-c6-lcd-1-69": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-lcd-1-69"
+    }
+  ],
+  "waveshare-esp32-c6-lcd-1-9": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-lcd-1-9"
+    }
+  ],
+  "waveshare-esp32-c6-lcd-2-73": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-lcd-2-73"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-lcd-2-73-en"
+    }
+  ],
+  "waveshare-esp32-c6-pico": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-pico"
+    }
+  ],
+  "waveshare-esp32-c6-pico-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-pico-m"
+    }
+  ],
+  "waveshare-esp32-c6-touch-amoled-1-32": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-amoled-1-32"
+    }
+  ],
+  "waveshare-esp32-c6-touch-amoled-1-43": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-amoled-1-43"
+    }
+  ],
+  "waveshare-esp32-c6-touch-amoled-1-43-b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-amoled-1-43-b"
+    }
+  ],
+  "waveshare-esp32-c6-touch-amoled-1-64": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-amoled-1-64"
+    }
+  ],
+  "waveshare-esp32-c6-touch-amoled-1-64-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-amoled-1-64-m"
+    }
+  ],
+  "waveshare-esp32-c6-touch-amoled-1-8": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-amoled-1-8"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-amoled-1-8-en"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-amoled-1-8-v1"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-amoled-1-8-en-v1"
+    }
+  ],
+  "waveshare-esp32-c6-touch-amoled-2-06": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-amoled-2-06"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-amoled-2-06-en"
+    }
+  ],
+  "waveshare-esp32-c6-touch-amoled-2-16": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-amoled-2-16"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-amoled-2-16-en"
+    }
+  ],
+  "waveshare-esp32-c6-touch-lcd-1-28": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-lcd-1-28"
+    }
+  ],
+  "waveshare-esp32-c6-touch-lcd-1-28-b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-lcd-1-28-b"
+    }
+  ],
+  "waveshare-esp32-c6-touch-lcd-1-47": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-lcd-1-47"
+    }
+  ],
+  "waveshare-esp32-c6-touch-lcd-1-47-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-lcd-1-47-m"
+    }
+  ],
+  "waveshare-esp32-c6-touch-lcd-1-69": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-lcd-1-69"
+    }
+  ],
+  "waveshare-esp32-c6-touch-lcd-1-83": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-lcd-1-83"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-lcd-1-83-en"
+    }
+  ],
+  "waveshare-esp32-c6-touch-lcd-1-9": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-lcd-1-9"
+    }
+  ],
+  "waveshare-esp32-c6-touch-lcd-2-8": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-lcd-2-8"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-touch-lcd-2-8-en"
+    }
+  ],
+  "waveshare-esp32-c6-zero": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-zero"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-zero-fh4"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-zero-basic-kit"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-zero-basic-kit-fh4"
+    }
+  ],
+  "waveshare-esp32-c6-zero-b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-zero-b"
+    }
+  ],
+  "waveshare-esp32-c6-zero-b-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-zero-b-m"
+    }
+  ],
+  "waveshare-esp32-c6-zero-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-zero-m"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-c6-zero-m-fh4"
+    }
+  ],
+  "waveshare-esp32-devkit-wroom-32e-n4-bare": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-dev-kit-wroom-32e-n4"
+    }
+  ],
+  "waveshare-esp32-devkit-wroom-32e-n4-headers": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-dev-kit-wroom-32e-n4-m"
+    }
+  ],
+  "waveshare-esp32-devkit-wroom-32ue-n16-bare": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-dev-kit-wroom-32ue-n16"
+    }
+  ],
+  "waveshare-esp32-devkit-wroom-32ue-n16-headers": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-dev-kit-wroom-32ue-n16-m"
+    }
+  ],
+  "waveshare-esp32-devkit-wrover-e-n16r8-bare": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-dev-kit-wrover-e-n16r8"
+    }
+  ],
+  "waveshare-esp32-devkit-wrover-e-n16r8-headers": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-dev-kit-wrover-e-n16r8-m"
+    }
+  ],
+  "waveshare-esp32-devkit-wrover-ie-n16r8-bare": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-dev-kit-wrover-ie-n16r8"
+    }
+  ],
+  "waveshare-esp32-devkit-wrover-ie-n16r8-headers": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-dev-kit-wrover-ie-n16r8-m"
+    }
+  ],
+  "waveshare-esp32-h2-dev-kit-n4": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-h2-dev-kit-n4"
+    }
+  ],
+  "waveshare-esp32-h2-dev-kit-n4-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-h2-dev-kit-n4-m"
+    }
+  ],
+  "waveshare-esp32-h2-zero": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-h2-zero"
+    }
+  ],
+  "waveshare-esp32-h2-zero-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-h2-zero-m"
+    }
+  ],
+  "waveshare-esp32-s3-a7670e-4g": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-a7670e-4g"
+    }
+  ],
+  "waveshare-esp32-s3-amoled-1-91": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-amoled-1-91-v2"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-amoled-1-91-v1"
+    }
+  ],
+  "waveshare-esp32-s3-amoled-1-91-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-amoled-1-91-sku-28873-v2"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-amoled-1-91-sku-28873-v1"
+    }
+  ],
+  "waveshare-esp32-s3-dev-kit-n16r8": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-dev-kit-n16r8"
+    }
+  ],
+  "waveshare-esp32-s3-dev-kit-n16r8-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-dev-kit-n16r8-m"
+    }
+  ],
+  "waveshare-esp32-s3-dev-kit-n16r8-u": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-dev-kit-n16r8-u"
+    }
+  ],
+  "waveshare-esp32-s3-dev-kit-n16r8-um": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-dev-kit-n16r8-um"
+    }
+  ],
+  "waveshare-esp32-s3-dev-kit-n32r16v": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-dev-kit-n32r16v"
+    }
+  ],
+  "waveshare-esp32-s3-dev-kit-n32r16v-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-dev-kit-n32r16v-m"
+    }
+  ],
+  "waveshare-esp32-s3-dev-kit-n8r8": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-dev-kit-n8r8"
+    }
+  ],
+  "waveshare-esp32-s3-dev-kit-n8r8-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-dev-kit-n8r8-m"
+    }
+  ],
+  "waveshare-esp32-s3-dualeye-lcd-1-28": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-dualeye-touch-lcd-1-28"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-dualeye-touch-lcd-1-28-sku-32265"
+    }
+  ],
+  "waveshare-esp32-s3-epaper-1-54-v2": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-epaper-1-54"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-epaper-1-54-sku-32299"
+    }
+  ],
+  "waveshare-esp32-s3-epaper-1-54g": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-epaper-1-54g"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-epaper-1-54g-sku-34585"
+    }
+  ],
+  "waveshare-esp32-s3-epaper-13-3e6": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-epaper-13-3e6"
+    }
+  ],
+  "waveshare-esp32-s3-epaper-3-97": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-epaper-3-97"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-epaper-3-97-sku-33810"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-epaper-3-97-sku-33811"
+    }
+  ],
+  "waveshare-esp32-s3-geek": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-geek"
+    }
+  ],
+  "waveshare-esp32-s3-knob-touch-lcd-1-8-black": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-knob-touch-lcd-1-8-sku-34875"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-knob-touch-lcd-1-8-sku-34876"
+    }
+  ],
+  "waveshare-esp32-s3-knob-touch-lcd-1-8-blue": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-knob-touch-lcd-1-8"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-knob-touch-lcd-1-8-sku-31624"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-0-85": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-0-85"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-0-85-sku-33877"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-1-28": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-1-28"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-1-28-b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-1-28-b"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-1-3": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-1-3"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-1-3-b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-1-3-sku-29962"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-1-3-c": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-1-3-sku-30559"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-1-47": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-1-47"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-1-47b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-1-47b"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-1-47b-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-1-47b-sku-31031"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-1-54": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-1-54"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-1-54-sku-33866"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-1-54-sku-33868"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-1-54-sku-33869"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-1-69": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-1-69"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-1-69-v2"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-1-85": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-1-85-sku-28511"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-1-9": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-1-9"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-2": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-2"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-2-8": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-2-8"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-2-8b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-2-8b"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-2-8c": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-2-8c"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-2-c": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-2-sku-30308"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-3-16": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-3-16"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-4": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-4"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-4-3": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-4-3"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-5": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-5"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-5b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-5b"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-7": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-7"
+    }
+  ],
+  "waveshare-esp32-s3-lcd-7b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-7b"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-7b-sku-31727"
+    }
+  ],
+  "waveshare-esp32-s3-lr1121-epaper-2-9": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lr1121-epaper-2-9"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lr1121-epaper-2-9-sku-36048"
+    }
+  ],
+  "waveshare-esp32-s3-lr1121-oled-1-54": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lr1121-oled-1-54"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lr1121-oled-1-54-sku-35898"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lr1121-oled-1-54-sku-35901"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lr1121-oled-1-54-sku-35900"
+    }
+  ],
+  "waveshare-esp32-s3-matrix": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-matrix"
+    }
+  ],
+  "waveshare-esp32-s3-nano": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-nano"
+    }
+  ],
+  "waveshare-esp32-s3-nano-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-nano-m"
+    }
+  ],
+  "waveshare-esp32-s3-pico": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-pico"
+    }
+  ],
+  "waveshare-esp32-s3-pico-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-pico-m"
+    }
+  ],
+  "waveshare-esp32-s3-rgb-matrix": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-rgb-matrix-px"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-rgb-matrix-px-sku-36213"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-rgb-matrix-px-sku-36214"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-rgb-matrix-px-sku-36215"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-rgb-matrix-px-sku-36216"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-rgb-matrix-px-sku-36217"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-rgb-matrix-px-sku-36218"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-rgb-matrix-px-sku-36219"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-rgb-matrix"
+    }
+  ],
+  "waveshare-esp32-s3-rlcd-4-2": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-rlcd-4-2"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-rlcd-4-2-sku-33507"
+    }
+  ],
+  "waveshare-esp32-s3-sim7670g-4g": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-sim7670g-4g"
+    }
+  ],
+  "waveshare-esp32-s3-touch-amoled-1-32": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-1-32"
+    }
+  ],
+  "waveshare-esp32-s3-touch-amoled-1-43": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-1-43-co5300"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-1-43-sh8601"
+    }
+  ],
+  "waveshare-esp32-s3-touch-amoled-1-43-b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-1-43-sku-30203-co5300"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-1-43-sku-30203-sh8601"
+    }
+  ],
+  "waveshare-esp32-s3-touch-amoled-1-43c": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-1-43c"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-1-43c-en"
+    }
+  ],
+  "waveshare-esp32-s3-touch-amoled-1-64-rev11": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-1-64"
+    }
+  ],
+  "waveshare-esp32-s3-touch-amoled-1-75": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-1-75"
+    }
+  ],
+  "waveshare-esp32-s3-touch-amoled-1-75-b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-1-75-sku-31262"
+    }
+  ],
+  "waveshare-esp32-s3-touch-amoled-1-75-g": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-1-75-sku-31264"
+    }
+  ],
+  "waveshare-esp32-s3-touch-amoled-1-75c": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-1-75c"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-1-75c-sku-33692"
+    }
+  ],
+  "waveshare-esp32-s3-touch-amoled-1-8": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-1-8-v2"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-1-8-v1"
+    }
+  ],
+  "waveshare-esp32-s3-touch-amoled-1-8-en": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-1-8-sku-29958-v2"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-1-8-sku-29958-v1"
+    }
+  ],
+  "waveshare-esp32-s3-touch-amoled-1-91": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-amoled-1-91-sku-28596-v2"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-amoled-1-91-sku-28596-v1"
+    }
+  ],
+  "waveshare-esp32-s3-touch-amoled-1-91-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-amoled-1-91-sku-28871-v2"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-amoled-1-91-sku-28871-v1"
+    }
+  ],
+  "waveshare-esp32-s3-touch-amoled-2-06": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-2-06"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-2-06-sku-31958"
+    }
+  ],
+  "waveshare-esp32-s3-touch-amoled-2-16": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-2-16"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-2-16-sku-33970"
+    }
+  ],
+  "waveshare-esp32-s3-touch-amoled-2-41-v2": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-2-41"
+    }
+  ],
+  "waveshare-esp32-s3-touch-amoled-2-41-v2-b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-amoled-2-41-sku-30589"
+    }
+  ],
+  "waveshare-esp32-s3-touch-epaper-1-54-v2": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-epaper-1-54-sku-34212"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-epaper-1-54-sku-34211"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-1-28": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-1-28"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-1-28-b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-1-28-b"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-1-46": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-1-46b-sku-29565"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-1-46b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-1-46b"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-1-46c": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-1-46b-sku-33837"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-1-47": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-1-47"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-1-47-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-1-47-sku-31199"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-1-69": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-1-69"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-1-83": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-1-83"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-1-83-sku-32791"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-1-85": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-1-85"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-1-85b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-1-85b"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-1-85b-sku-34556"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-1-85c": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-1-85c"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-1-85c-box": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-1-85c-sku-30684"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-1-85c-box-en": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-1-85c-sku-30685"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-1-9": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-1-9-sku-30939"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-2": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-2"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-2-1": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-2-1"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-2-1b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-2-1b"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-2-8-v1": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-2-8-v1"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-2-8-v2": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-2-8-v2"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-2-8b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-2-8b"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-2-8c": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-2-8c"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-2-c": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-2-sku-29668"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-3-49-case-a": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-3-49"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-3-49-sku-32374"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-3-49-case-b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-3-49-sku-32375"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-3-49-sku-32376"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-3-5": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-3-5"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-3-5-c": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-3-5-sku-30934"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-3-5b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-3-5b"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-3-5b-c": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-3-5b-sku-31334"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-4": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-4"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-4-3": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-4-3"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-4-3b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-4-3b"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-4-3b-box"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-4-3c": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-4-3c"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-4-3c-sku-33630"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-4-3c-sku-34350"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-4b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-4b"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-5": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-5"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-5b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-5b"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-7": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-7"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-7-external-antenna": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-7-external-antenna"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-7b": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-7b"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-7b-sku-35876"
+    }
+  ],
+  "waveshare-esp32-s3-touch-lcd-7c-box": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-touch-lcd-7c-box"
+    }
+  ],
+  "waveshare-esp32-s3-zero": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-zero-basic-kit"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-zero"
+    }
+  ],
+  "waveshare-esp32-s3-zero-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-zero-m"
+    }
+  ],
+  "waveshare-esp32-s3-zero-n8r8": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-zero-n8r8"
+    }
+  ],
+  "waveshare-esp32-s3-zero-n8r8-m": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-zero-n8r8-m"
+    }
+  ],
+  "waveshare-esp32-touch-lcd-3-5": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-touch-lcd-3-5"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-touch-lcd-3-5-no-battery"
+    }
+  ],
+  "waveshare-general-driver-robots-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-general-driver-for-robots"
+    }
+  ],
+  "waveshare-p4-core-dev-bare": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-core-dev-kit"
+    }
+  ],
+  "waveshare-p4-core-dev-headers": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-core-dev-kit-m"
+    }
+  ],
+  "waveshare-p4-core-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-core"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-core-32mb"
+    }
+  ],
+  "waveshare-p4-eth-bare-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-eth"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-poe-eth-nh"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-poe-eth-nh-kit-a"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-poe-eth-nh-kit-b"
+    }
+  ],
+  "waveshare-p4-eth-headers-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-poe-eth"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-eth-m"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-poe-eth-kit-a"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-poe-eth-kit-b"
+    }
+  ],
+  "waveshare-p4-knob-175-black": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-knob-touch-amoled-1-75b"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-knob-touch-amoled-1-75b-en"
+    }
+  ],
+  "waveshare-p4-knob-175-silver": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-knob-touch-amoled-1-75s"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-knob-touch-amoled-1-75s-en"
+    }
+  ],
+  "waveshare-p4-lcd101-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-10-1"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-10-1-en"
+    }
+  ],
+  "waveshare-p4-lcd34c-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-3-4c"
+    }
+  ],
+  "waveshare-p4-lcd35-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-3-5-v13"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-3-5-v32"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-3-5-en-v13"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-3-5-en-v32"
+    }
+  ],
+  "waveshare-p4-lcd43-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-4-3-v13"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-4-3-v32"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-4-3-c-v13"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-4-3-c-v32"
+    }
+  ],
+  "waveshare-p4-lcd4b-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-4b-v32"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-4b-v13"
+    }
+  ],
+  "waveshare-p4-lcd4c-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-4c"
+    }
+  ],
+  "waveshare-p4-lcd5-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-5-v32"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-5-v13"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-5-c-v32"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-5-c-v13"
+    }
+  ],
+  "waveshare-p4-lcd7-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-7"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-7-en"
+    }
+  ],
+  "waveshare-p4-lcd7b-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-7b"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-7b-c"
+    }
+  ],
+  "waveshare-p4-lcd8-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-8"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-8-en"
+    }
+  ],
+  "waveshare-p4-module-devkit-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-module-dev-kit"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-module-dev-kit-a"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-module-dev-kit-b"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-module-dev-kit-c"
+    }
+  ],
+  "waveshare-p4-module-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-module-16mb-ipex"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-module-32mb-ipex"
+    }
+  ],
+  "waveshare-p4-module-no-ipex-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-module-16mb"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-module-32mb"
+    }
+  ],
+  "waveshare-p4-nano-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-nano"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-nano-kit-a"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-nano-kit-b"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-nano-kit-c"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-nano-kit-d"
+    }
+  ],
+  "waveshare-p4-nano-wifi6-db-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-nano-wifi6-db"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-nano-wifi6-db-kit-a"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-nano-wifi6-db-kit-b"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-nano-wifi6-db-kit-c"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-nano-wifi6-db-kit-d"
+    }
+  ],
+  "waveshare-p4-panel-eth2ro-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-86-panel-eth-2ro-v32"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-86-panel-eth-2ro-v13"
+    }
+  ],
+  "waveshare-p4-wifi6-bare-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6"
+    }
+  ],
+  "waveshare-p4-wifi6-db-m-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-db-m"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-db-m-kit-a"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-db-m-kit-b"
+    }
+  ],
+  "waveshare-p4-wifi6-db-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-db"
+    }
+  ],
+  "waveshare-p4-wifi6-db-u-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-db-u"
+    }
+  ],
+  "waveshare-p4-wifi6-db-um-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-db-um"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-db-um-kit-a"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-db-um-kit-b"
+    }
+  ],
+  "waveshare-p4-wifi6-devkit-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-dev-kit"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-dev-kit-a"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-dev-kit-b"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-dev-kit-c"
+    }
+  ],
+  "waveshare-p4-wifi6-headers-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-m"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-kit-a"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-kit-b"
+    }
+  ],
+  "waveshare-p4-wifi6-poe-eth-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-poe-eth"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-poe-eth-c"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-wifi6-poe-eth-d"
+    }
+  ],
+  "waveshare-s2-lcd096-bare": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s2-lcd-0-96"
+    }
+  ],
+  "waveshare-s2-lcd096-headers": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s2-lcd-0-96-m"
+    }
+  ],
+  "waveshare-s2-pico-bare": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s2-pico"
+    }
+  ],
+  "waveshare-s2-pico-headers": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s2-pico-m"
+    }
+  ],
+  "waveshare-s3-audio-board-en-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-audio-board-en"
+    }
+  ],
+  "waveshare-s3-audio-board-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-audio-board"
+    }
+  ],
+  "waveshare-s3-camera-controller-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-cam-ov5640"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-cam-ov3660"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-cam-gc2145"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-cam-gc0308"
+    }
+  ],
+  "waveshare-s3-can-2ch-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-can-2ch"
+    }
+  ],
+  "waveshare-s3-can-2ch-u-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-can-2ch-u"
+    }
+  ],
+  "waveshare-s3-eth-8di-8ro-c-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-eth-8di-8ro-c"
+    }
+  ],
+  "waveshare-s3-eth-8di-8ro-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-eth-8di-8ro"
+    }
+  ],
+  "waveshare-s3-eth-cam-kit-m-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-eth-m-cam-kit"
+    }
+  ],
+  "waveshare-s3-eth-cam-kit-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-eth-cam-kit"
+    }
+  ],
+  "waveshare-s3-eth-m-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-eth-m"
+    }
+  ],
+  "waveshare-s3-eth-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-eth"
+    }
+  ],
+  "waveshare-s3-eth-poe-cam-kit-m-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-poe-eth-m-cam-kit"
+    }
+  ],
+  "waveshare-s3-eth-poe-cam-kit-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-poe-eth-cam-kit"
+    }
+  ],
+  "waveshare-s3-eth-poe-m-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-poe-eth-m"
+    }
+  ],
+  "waveshare-s3-eth-poe-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-poe-eth"
+    }
+  ],
+  "waveshare-s3-lcd-driver-21-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-driver-board-2-1-rgb-kit"
+    }
+  ],
+  "waveshare-s3-lcd-driver-28-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-driver-board-2-8-rgb-kit"
+    }
+  ],
+  "waveshare-s3-lcd-driver-4-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-driver-board-4-rgb-kit"
+    }
+  ],
+  "waveshare-s3-lcd-driver-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lcd-driver-board"
+    }
+  ],
+  "waveshare-s3-lr1121-controller-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lr1121-hf"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lr1121-lf"
+    }
+  ],
+  "waveshare-s3-lr1121-kit-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lr1121-hf-kit"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-lr1121-lf-kit"
+    }
+  ],
+  "waveshare-s3-poe-eth-8di-8do-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-poe-eth-8di-8do"
+    }
+  ],
+  "waveshare-s3-poe-eth-8di-8ro-c-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-poe-eth-8di-8ro-c"
+    }
+  ],
+  "waveshare-s3-poe-eth-8di-8ro-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-poe-eth-8di-8ro"
+    }
+  ],
+  "waveshare-s3-relay-1ch-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-relay-1ch"
+    }
+  ],
+  "waveshare-s3-relay-1ch-u-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-relay-1ch-u"
+    }
+  ],
+  "waveshare-s3-relay-6ch-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-relay-6ch"
+    }
+  ],
+  "waveshare-s3-rgb-matrix-controller-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-rgb-matrix"
+    }
+  ],
+  "waveshare-s3-rs485-can-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-rs485-can"
+    }
+  ],
+  "waveshare-s3-rs485-can-u-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-rs485-can-u"
+    }
+  ],
+  "waveshare-s3-rs485-wled-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-rs485-wled"
+    }
+  ],
+  "waveshare-s3-tiny-kit-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-tiny-kit"
+    }
+  ],
+  "waveshare-s3-tiny-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-tiny"
+    }
+  ],
+  "waveshare-s3-tiny-n8r8-kit-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-tiny-n8r8-kit"
+    }
+  ],
+  "waveshare-s3-tiny-n8r8-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s3-tiny-n8r8"
+    }
+  ],
+  "waveshare-s31-touch43c-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s31-touch-lcd-4-3c"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s31-touch-lcd-4-3c-box-en"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s31-touch-lcd-4-3c-box"
+    }
+  ],
+  "waveshare-s31-zero-bare": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s31-zero-n16r16"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s31-zero-n16r32"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s31-zero-n32r16"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s31-zero-n32r32"
+    }
+  ],
+  "waveshare-s31-zero-headers": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s31-zero-n16r16-m"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s31-zero-n16r32-m"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s31-zero-n32r16-m"
+    },
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-s31-zero-n32r32-m"
+    }
+  ],
+  "waveshare-servo-driver-esp32-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-servo-driver-with-esp32"
+    }
+  ],
+  "waveshare-thermal-45-camera-esp32-module": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-thermal-45-camera-esp32-module"
+    }
+  ],
+  "waveshare-thermal-90-camera-esp32-module": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-thermal-90-camera-esp32-module"
+    }
+  ]
+}

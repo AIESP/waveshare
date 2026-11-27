@@ -1,0 +1,147 @@
+{
+  "id": "waveshare-esp32-s3-touch-lcd-1-83",
+  "name": "Waveshare ESP32-S3-Touch-LCD-1.83",
+  "sku": "32790",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-touch-lcd-1-83"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-touch-lcd-1-83.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-touch-lcd183",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": true
+  },
+  "sources": [
+    {
+      "id": "official-store",
+      "title": "官方商品页与精确SKU选项",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-touch-lcd-1.83.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "official-overview",
+      "title": "官方型号、容量、接口与屏幕规格",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.83",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-0",
+      "title": "固定提交：README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.83/011c734bdab6c77f27e7b1c7bb1c37408f3f4478/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-1",
+      "title": "固定提交：examples/arduino/libraries/Mylibrary/pin_config.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.83/011c734bdab6c77f27e7b1c7bb1c37408f3f4478/examples/arduino/libraries/Mylibrary/pin_config.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-2",
+      "title": "固定提交：firmware/README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.83/011c734bdab6c77f27e7b1c7bb1c37408f3f4478/firmware/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-3",
+      "title": "固定提交：firmware/README_ZH.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.83/011c734bdab6c77f27e7b1c7bb1c37408f3f4478/firmware/README_ZH.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-4",
+      "title": "固定提交：examples/arduino/04_GFX_ESPWiFiAnalyzer/04_GFX_ESPWiFiAnalyzer.ino",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.83/011c734bdab6c77f27e7b1c7bb1c37408f3f4478/examples/arduino/04_GFX_ESPWiFiAnalyzer/04_GFX_ESPWiFiAnalyzer.ino",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-5",
+      "title": "固定提交：examples/arduino/09_LVGL_Arduino/09_LVGL_Arduino.ino",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.83/011c734bdab6c77f27e7b1c7bb1c37408f3f4478/examples/arduino/09_LVGL_Arduino/09_LVGL_Arduino.ino",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-6",
+      "title": "固定提交：examples/arduino/07_LVGL_PCF85063_simpleTime/07_LVGL_PCF85063_simpleTime.ino",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.83/011c734bdab6c77f27e7b1c7bb1c37408f3f4478/examples/arduino/07_LVGL_PCF85063_simpleTime/07_LVGL_PCF85063_simpleTime.ino",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-7",
+      "title": "固定提交：examples/arduino/06_GFX_PCF85063_simpleTime/06_GFX_PCF85063_simpleTime.ino",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.83/011c734bdab6c77f27e7b1c7bb1c37408f3f4478/examples/arduino/06_GFX_PCF85063_simpleTime/06_GFX_PCF85063_simpleTime.ino",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-8",
+      "title": "固定提交：examples/arduino/02_Drawing_board/02_Drawing_board.ino",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.83/011c734bdab6c77f27e7b1c7bb1c37408f3f4478/examples/arduino/02_Drawing_board/02_Drawing_board.ino",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-9",
+      "title": "固定提交：examples/arduino/05_GFX_Clock/05_GFX_Clock.ino",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.83/011c734bdab6c77f27e7b1c7bb1c37408f3f4478/examples/arduino/05_GFX_Clock/05_GFX_Clock.ino",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-10",
+      "title": "固定提交：examples/arduino/01_HelloWorld/01_HelloWorld.ino",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.83/011c734bdab6c77f27e7b1c7bb1c37408f3f4478/examples/arduino/01_HelloWorld/01_HelloWorld.ino",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-11",
+      "title": "固定提交：examples/arduino/03_GFX_AsciiTable/03_GFX_AsciiTable.ino",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.83/011c734bdab6c77f27e7b1c7bb1c37408f3f4478/examples/arduino/03_GFX_AsciiTable/03_GFX_AsciiTable.ino",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-12",
+      "title": "固定提交：examples/arduino/libraries/GFX_Library_for_Arduino/src/display/Arduino_ST7789.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.83/011c734bdab6c77f27e7b1c7bb1c37408f3f4478/examples/arduino/libraries/GFX_Library_for_Arduino/src/display/Arduino_ST7789.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-13",
+      "title": "固定提交：examples/arduino/libraries/GFX_Library_for_Arduino/src/display/Arduino_ST7789.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.83/011c734bdab6c77f27e7b1c7bb1c37408f3f4478/examples/arduino/libraries/GFX_Library_for_Arduino/src/display/Arduino_ST7789.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-14",
+      "title": "固定提交：examples/arduino/libraries/Arduino_DriveBus/src/touch_chip/Arduino_CST816x.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.83/011c734bdab6c77f27e7b1c7bb1c37408f3f4478/examples/arduino/libraries/Arduino_DriveBus/src/touch_chip/Arduino_CST816x.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-15",
+      "title": "固定提交：examples/arduino/libraries/Arduino_DriveBus/src/touch_chip/Arduino_CST816x.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.83/011c734bdab6c77f27e7b1c7bb1c37408f3f4478/examples/arduino/libraries/Arduino_DriveBus/src/touch_chip/Arduino_CST816x.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-16",
+      "title": "固定提交：examples/arduino/08_LVGL_QMI8658_ui/08_LVGL_QMI8658_ui/08_LVGL_QMI8658_ui.ino",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.83/011c734bdab6c77f27e7b1c7bb1c37408f3f4478/examples/arduino/08_LVGL_QMI8658_ui/08_LVGL_QMI8658_ui/08_LVGL_QMI8658_ui.ino",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-touch-lcd-1-83/model.json",
+    "status": "partial",
+    "provenance": "official-cad"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-touch-lcd-1-83-factory"
+}

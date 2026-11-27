@@ -1,0 +1,94 @@
+{
+  "id": "waveshare-esp32-s3-lcd-0-85",
+  "modelSha256": "1733f5d90f0ccd544e13b3106aee6339c6958e326b6a27ca59ce191bdab3e773",
+  "geometry": {
+    "rawBytes": 67680,
+    "rawSha256": "d0d22b3d4b188b850da88d96d0876dad229f05b69e86e24af5be6e8d9de011bc",
+    "gzipBytes": 6174,
+    "gzipSha256": "13c98f5816537c1b4ee86bbffce9dfbca75e033b13dab4f1f29ffc2b7f578ae6"
+  },
+  "generatorSha256": "4dba59d4dc1973226dce3184d3e9c26c9322b606df8f309ebc2c142ac3a4e780",
+  "engine": {
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5"
+  },
+  "checks": [
+    {
+      "name": "case-side-ring",
+      "maxFloat32ErrorMm": 9.087001657803739e-07,
+      "triangles": 456
+    },
+    {
+      "name": "case-front-annulus",
+      "maxFloat32ErrorMm": 9.087001657803739e-07,
+      "triangles": 224
+    },
+    {
+      "name": "case-rear-cap",
+      "maxFloat32ErrorMm": 9.087001657803739e-07,
+      "triangles": 204
+    },
+    {
+      "name": "official-front-photo",
+      "maxFloat32ErrorMm": 9.087001657803739e-07,
+      "triangles": 56
+    }
+  ],
+  "dimensionTargets": [
+    {
+      "part": "case-front-annulus",
+      "sizeMm": [
+        46,
+        46,
+        1.5
+      ],
+      "toleranceMm": 0.001
+    },
+    {
+      "part": "case-rear-cap",
+      "sizeMm": [
+        46,
+        46,
+        1.5
+      ],
+      "toleranceMm": 0.001
+    },
+    {
+      "part": "case-front-annulus",
+      "sizeMm": [
+        46,
+        46,
+        1.5
+      ],
+      "toleranceMm": 0.001
+    },
+    {
+      "part": "case-rear-cap",
+      "sizeMm": [
+        46,
+        46,
+        1.5
+      ],
+      "toleranceMm": 0.001
+    },
+    {
+      "part": "case-front-annulus",
+      "sizeMm": [
+        46,
+        46,
+        1.5
+      ],
+      "toleranceMm": 0.001
+    },
+    {
+      "part": "case-rear-cap",
+      "sizeMm": [
+        46,
+        46,
+        1.5
+      ],
+      "toleranceMm": 0.001
+    }
+  ],
+  "scope": "Hash-pinned source export and finite/range/bounds checks. Photo, browser, hardware fit and firmware acceptance are separate."
+}

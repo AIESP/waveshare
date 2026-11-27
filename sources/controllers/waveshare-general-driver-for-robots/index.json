@@ -1,0 +1,57 @@
+{
+  "id": "waveshare-general-driver-for-robots",
+  "name": "Waveshare General Driver for Robots",
+  "sku": "23730",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-general-driver-robots-mechanical"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-general-driver-for-robots.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-general-driver-robots",
+    "flashMb": 4,
+    "psramMb": 0,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "storefront",
+      "title": "Official storefront exact SKU options",
+      "url": "https://www.waveshare.com/product/esp32-related/general-driver-for-robots.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "overview",
+      "title": "overview.html",
+      "url": "https://www.waveshare.com/wiki/General_Driver_for_Robots",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "manufacturer-source",
+      "title": "UGV01_BASE.zip",
+      "url": "https://files.waveshare.com/upload/0/0c/UGV01_BASE.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic",
+      "title": "General_Driver_for_Robots.pdf",
+      "url": "https://files.waveshare.com/upload/3/37/General_Driver_for_Robots.pdf",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-general-driver-robots-mechanical/model.json",
+    "status": "partial",
+    "provenance": "official-cad"
+  },
+  "defaultFirmwareId": "waveshare-general-driver-for-robots-official-source"
+}

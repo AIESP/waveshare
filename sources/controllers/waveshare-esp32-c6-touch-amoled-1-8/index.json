@@ -1,0 +1,56 @@
+{
+  "id": "waveshare-esp32-c6-touch-amoled-1-8",
+  "name": "Waveshare ESP32-C6-Touch-AMOLED-1.8 · V2",
+  "sku": "33305",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-c6-touch-amoled-1-8"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-c6-touch-amoled-1-8.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-c6-touch-amoled18",
+    "flashMb": 16,
+    "psramMb": 0,
+    "touch": true,
+    "status": "partial"
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "overview.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C6-Touch-AMOLED-1.8",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C6-Touch-AMOLED-1.8/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "product",
+      "title": "Official exact-SKU selection",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-c6-touch-amoled-1.8.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "factory",
+      "title": "Firmware/ESP32-C6-Touch-AMOLED-1.8-FactoryOnly-251222.bin",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-AMOLED-1.8/4617895114cfef835b56c22bd4535979990e7669/Firmware/ESP32-C6-Touch-AMOLED-1.8-FactoryOnly-251222.bin",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-c6-touch-amoled-1-8/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  }
+}

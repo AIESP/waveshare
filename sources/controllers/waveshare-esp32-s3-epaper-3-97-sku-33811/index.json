@@ -1,0 +1,123 @@
+{
+  "id": "waveshare-esp32-s3-epaper-3-97-sku-33811",
+  "name": "Waveshare ESP32-S3-ePaper-3.97-Kit",
+  "sku": "33811",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-epaper-3-97"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-epaper-3-97-sku-33811.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-epaper397",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "official-store",
+      "title": "官方商品页与精确SKU选项",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-epaper-3.97.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "official-overview",
+      "title": "官方型号、容量、接口与屏幕规格",
+      "url": "https://docs.waveshare.com/ESP32-S3-ePaper-3.97",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-0",
+      "title": "固定提交：Arduino/examples/04_I2C_SHTC3/DEV_Config.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-3.97/1ce1c42421c4690aa3a7eef7354599ce00163f59/Arduino/examples/04_I2C_SHTC3/DEV_Config.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-1",
+      "title": "固定提交：Arduino/examples/05_SD_Test/DEV_Config.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-3.97/1ce1c42421c4690aa3a7eef7354599ce00163f59/Arduino/examples/05_SD_Test/DEV_Config.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-2",
+      "title": "固定提交：Arduino/examples/05_SD_Test/DEV_Config.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-3.97/1ce1c42421c4690aa3a7eef7354599ce00163f59/Arduino/examples/05_SD_Test/DEV_Config.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-3",
+      "title": "固定提交：Arduino/examples/06_QMI8658A/DEV_Config.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-3.97/1ce1c42421c4690aa3a7eef7354599ce00163f59/Arduino/examples/06_QMI8658A/DEV_Config.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-4",
+      "title": "固定提交：README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-3.97/1ce1c42421c4690aa3a7eef7354599ce00163f59/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-5",
+      "title": "固定提交：firmware/README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-3.97/1ce1c42421c4690aa3a7eef7354599ce00163f59/firmware/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-6",
+      "title": "固定提交：firmware/README_ZH.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-3.97/1ce1c42421c4690aa3a7eef7354599ce00163f59/firmware/README_ZH.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-7",
+      "title": "固定提交：Arduino/examples/03_I2C_PCF85063/i2c_bsp.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-3.97/1ce1c42421c4690aa3a7eef7354599ce00163f59/Arduino/examples/03_I2C_PCF85063/i2c_bsp.c",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-8",
+      "title": "固定提交：Arduino/examples/03_I2C_PCF85063/i2c_bsp.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-3.97/1ce1c42421c4690aa3a7eef7354599ce00163f59/Arduino/examples/03_I2C_PCF85063/i2c_bsp.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-9",
+      "title": "固定提交：Arduino/examples/03_I2C_PCF85063/user_config.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-3.97/1ce1c42421c4690aa3a7eef7354599ce00163f59/Arduino/examples/03_I2C_PCF85063/user_config.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-10",
+      "title": "固定提交：Arduino/examples/05_SD_Test/EPD_3in97.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-3.97/1ce1c42421c4690aa3a7eef7354599ce00163f59/Arduino/examples/05_SD_Test/EPD_3in97.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-11",
+      "title": "固定提交：Arduino/examples/05_SD_Test/EPD_3in97.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-3.97/1ce1c42421c4690aa3a7eef7354599ce00163f59/Arduino/examples/05_SD_Test/EPD_3in97.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-12",
+      "title": "固定提交：Arduino/examples/05_SD_Test/05_SD_Test.ino",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-3.97/1ce1c42421c4690aa3a7eef7354599ce00163f59/Arduino/examples/05_SD_Test/05_SD_Test.ino",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-epaper-3-97/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-epaper-3-97-factory"
+}

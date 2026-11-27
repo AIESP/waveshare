@@ -1,0 +1,57 @@
+{
+  "id": "waveshare-esp32-c6-touch-lcd-1-28-b",
+  "name": "Waveshare ESP32-C6-Touch-LCD-1.28-B",
+  "sku": "35443",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-c6-touch-lcd-1-28-b"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-c6-touch-lcd-1-28-b.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-c6-touch-lcd128",
+    "flashMb": 16,
+    "psramMb": 0,
+    "touch": true,
+    "status": "partial"
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "overview.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.28",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.28/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "product",
+      "title": "Official exact-SKU storefront selection",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-c6-touch-lcd-1.28.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "factory",
+      "title": "firmware/ESP32-C6-Touch-LCD-1.28_FactoryOnly_20260821.bin",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/firmware/ESP32-C6-Touch-LCD-1.28_FactoryOnly_20260821.bin",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-c6-touch-lcd-1-28-b/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-c6-touch-lcd128-factory"
+}

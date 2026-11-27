@@ -1,0 +1,51 @@
+{
+  "id": "waveshare-esp32-s3-lcd-1-28-b",
+  "name": "Waveshare ESP32-S3-LCD-1.28-B（裸板参考，外壳未建模）",
+  "sku": "26956",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-lcd-1-28-b"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-lcd-1-28-b.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-lcd128",
+    "flashMb": 16,
+    "psramMb": 2,
+    "touch": false,
+    "status": "partial"
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "overview.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-S3-LCD-1.28",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-S3-LCD-1.28/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "product",
+      "title": "Exact officialSKU/options",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-lcd-1.28-b.htm",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-lcd-1-28-b/model.json",
+    "status": "partial",
+    "provenance": "official-cad"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-lcd-1-28-factory"
+}

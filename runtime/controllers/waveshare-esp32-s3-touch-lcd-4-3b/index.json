@@ -1,0 +1,57 @@
+{
+  "id": "waveshare-esp32-s3-touch-lcd-4-3b",
+  "name": "Waveshare ESP32-S3-Touch-LCD-4.3B",
+  "sku": "27848",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-touch-lcd-4-3b"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-touch-lcd-4-3b.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-touch-lcd43b",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": true
+  },
+  "sources": [
+    {
+      "id": "product",
+      "title": "esp32-s3-touch-lcd-4.3b.html",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-touch-lcd-4.3b.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "doc-0",
+      "title": "overview.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-4.3B",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "doc-4",
+      "title": "ESP32-S3-Touch-LCD-4.3B-Sch.pdf",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4.3B/ESP32-S3-Touch-LCD-4.3B-Sch.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "doc-8",
+      "title": "upstream-firmware__README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-4.3B/9e1e8e301af49825c53a3e31cdd446d66467d1eb/firmware/README.md",
+      "checkedAt": "2026-11-24"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-touch-lcd-4-3b/model.json",
+    "status": "partial",
+    "provenance": "official-cad"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-touch-lcd-4-3b-integrated-lvgl"
+}

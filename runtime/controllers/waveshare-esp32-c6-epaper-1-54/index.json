@@ -1,0 +1,57 @@
+{
+  "id": "waveshare-esp32-c6-epaper-1-54",
+  "name": "Waveshare ESP32-C6-ePaper-1.54",
+  "sku": "34393",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-c6-epaper-1-54"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-c6-epaper-1-54.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-c6-epaper154",
+    "flashMb": 16,
+    "psramMb": 0,
+    "touch": false,
+    "status": "partial"
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "overview.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C6-ePaper-1.54",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C6-ePaper-1.54/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "product",
+      "title": "Official exact-SKU selection",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-c6-epaper-1.54.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "factory",
+      "title": "firmware/ESP32-C6-ePaper-1.54_FactoryOnly_20260422.bin",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-ePaper-1.54/30d5082567da2fa300fee762f06d9bc6fd027873/firmware/ESP32-C6-ePaper-1.54_FactoryOnly_20260422.bin",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-c6-epaper-1-54/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-c6-epaper154-factory"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "waveshare-esp32-s3-cam-ov5640",
+  "name": "Waveshare ESP32-S3-CAM-OV5640",
+  "sku": "33699",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-s3-camera-controller-mechanical"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-cam-ov5640.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-cam-ov5640",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "storefront",
+      "title": "Official exact SKU options",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-cam-ov5640.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "overview",
+      "title": "overview.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-CAM-OVxxxx",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-bsp",
+      "title": "esp32_s3_cam_ovxxxx.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-CAM-OVxxxx/72af9302030bb6f018d5c21b1225005481e09fda/examples/ESP-IDF-v5.5.1/04_dvp_camera_display/components/waveshare__esp32_s3_cam_ovxxxx/include/bsp/esp32_s3_cam_ovxxxx.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "manufacturer-image",
+      "title": "ESP32-S3-CAM-XXXX-Factory.bin",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-CAM-OVxxxx/72af9302030bb6f018d5c21b1225005481e09fda/Firmware/ESP32-S3-CAM-XXXX-Factory.bin",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-s3-camera-controller-mechanical/model.json",
+    "status": "partial",
+    "provenance": "official-cad-partial"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-cam-ov5640-factory"
+}

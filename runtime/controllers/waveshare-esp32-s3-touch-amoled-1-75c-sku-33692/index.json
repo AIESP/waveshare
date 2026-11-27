@@ -1,0 +1,99 @@
+{
+  "id": "waveshare-esp32-s3-touch-amoled-1-75c-sku-33692",
+  "name": "Waveshare ESP32-S3-Touch-AMOLED-1.75C (Battery Not Included)",
+  "sku": "33692",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-touch-amoled-1-75c"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-touch-amoled-1-75c-sku-33692.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-touch-amoled175c",
+    "flashMb": 32,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": true
+  },
+  "sources": [
+    {
+      "id": "official-store",
+      "title": "官方商品页与精确SKU选项",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-touch-amoled-1.75c.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "official-overview",
+      "title": "官方型号、容量、接口与屏幕规格",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-1.75C",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-0",
+      "title": "固定提交：README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.75C/9b295b183746e96dad519f47575b787a014b3fec/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-1",
+      "title": "固定提交：examples/arduino/libraries/board_config/pin_config.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.75C/9b295b183746e96dad519f47575b787a014b3fec/examples/arduino/libraries/board_config/pin_config.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-2",
+      "title": "固定提交：firmware/README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.75C/9b295b183746e96dad519f47575b787a014b3fec/firmware/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-3",
+      "title": "固定提交：firmware/README_ZH.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.75C/9b295b183746e96dad519f47575b787a014b3fec/firmware/README_ZH.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-4",
+      "title": "固定提交：examples/arduino/libraries/GFX_Library_for_Arduino/src/display/Arduino_CO5300.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.75C/9b295b183746e96dad519f47575b787a014b3fec/examples/arduino/libraries/GFX_Library_for_Arduino/src/display/Arduino_CO5300.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-5",
+      "title": "固定提交：examples/arduino/libraries/GFX_Library_for_Arduino/src/display/Arduino_CO5300.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.75C/9b295b183746e96dad519f47575b787a014b3fec/examples/arduino/libraries/GFX_Library_for_Arduino/src/display/Arduino_CO5300.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-6",
+      "title": "固定提交：examples/arduino/libraries/SensorLib/src/touch/TouchDrvCST92xx.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.75C/9b295b183746e96dad519f47575b787a014b3fec/examples/arduino/libraries/SensorLib/src/touch/TouchDrvCST92xx.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-7",
+      "title": "固定提交：examples/arduino/libraries/SensorLib/src/touch/TouchDrvCST92xx.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.75C/9b295b183746e96dad519f47575b787a014b3fec/examples/arduino/libraries/SensorLib/src/touch/TouchDrvCST92xx.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-8",
+      "title": "固定提交：examples/arduino/libraries/SensorLib/src/REG/CST9xxConstants.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.75C/9b295b183746e96dad519f47575b787a014b3fec/examples/arduino/libraries/SensorLib/src/REG/CST9xxConstants.h",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-touch-amoled-1-75c/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-touch-amoled-1-75c-factory"
+}

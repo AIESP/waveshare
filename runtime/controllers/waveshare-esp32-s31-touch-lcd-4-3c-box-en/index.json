@@ -1,0 +1,57 @@
+{
+  "id": "waveshare-esp32-s31-touch-lcd-4-3c-box-en",
+  "name": "Waveshare ESP32-S31-Touch-LCD-4.3C-BOX-EN",
+  "sku": "36106",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-s31-touch43c-mechanical"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s31-touch-lcd-4-3c-box-en.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s31-touch-lcd43c",
+    "flashMb": 16,
+    "psramMb": 16,
+    "status": "partial",
+    "touch": true
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "ESP32-S31-Touch-LCD-4.3C-overview.html",
+      "url": "https://docs.waveshare.com/ESP32-S31-Touch-LCD-4.3C",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "ESP32-S31-Touch-LCD-4.3C-Resources-And-Documents.html",
+      "url": "https://docs.waveshare.com/ESP32-S31-Touch-LCD-4.3C/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "readme",
+      "title": "README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S31-Touch-LCD-4.3C/aeafb2ce1c37fc05409856cff1bfed7d83fc0d58/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "factory-readme",
+      "title": "README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S31-Touch-LCD-4.3C/aeafb2ce1c37fc05409856cff1bfed7d83fc0d58/firmware/README.md",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-s31-touch43c-mechanical/model.json",
+    "status": "partial",
+    "provenance": "official-cad-partial"
+  },
+  "defaultFirmwareId": "waveshare-s31-touch-lcd43c-factory"
+}

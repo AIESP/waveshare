@@ -1,0 +1,165 @@
+{
+  "id": "waveshare-esp32-s3-epaper-1-54g",
+  "name": "Waveshare ESP32-S3-ePaper-1.54G",
+  "sku": "34586",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-epaper-1-54g"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-epaper-1-54g.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-epaper154g",
+    "flashMb": 8,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "official-store",
+      "title": "官方商品页与精确SKU选项",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-epaper-1.54g.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "official-overview",
+      "title": "官方型号、容量、接口与屏幕规格",
+      "url": "https://docs.waveshare.com/ESP32-S3-ePaper-1.54G",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-0",
+      "title": "固定提交：Example/Arduino_3.2.0/examples/08_E_paper_test/DEV_Config.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-1.54G/55eb1278f482c0cfd1e0cba5611a4132022eea48/Example/Arduino_3.2.0/examples/08_E_paper_test/DEV_Config.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-1",
+      "title": "固定提交：Example/Arduino_3.2.0/examples/08_E_paper_test/DEV_Config.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-1.54G/55eb1278f482c0cfd1e0cba5611a4132022eea48/Example/Arduino_3.2.0/examples/08_E_paper_test/DEV_Config.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-2",
+      "title": "固定提交：Example/ESP-IDF_5.5.1/09_E_Paper_Test/components/epaper_src/DEV_Config.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-1.54G/55eb1278f482c0cfd1e0cba5611a4132022eea48/Example/ESP-IDF_5.5.1/09_E_Paper_Test/components/epaper_src/DEV_Config.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-3",
+      "title": "固定提交：Example/XiaoZhi/01_xiaozhi-esp32/components/epaper_src/DEV_Config.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-1.54G/55eb1278f482c0cfd1e0cba5611a4132022eea48/Example/XiaoZhi/01_xiaozhi-esp32/components/epaper_src/DEV_Config.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-4",
+      "title": "固定提交：Example/XiaoZhi/01_xiaozhi-esp32/main/display/display.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-1.54G/55eb1278f482c0cfd1e0cba5611a4132022eea48/Example/XiaoZhi/01_xiaozhi-esp32/main/display/display.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-5",
+      "title": "固定提交：README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-1.54G/55eb1278f482c0cfd1e0cba5611a4132022eea48/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-6",
+      "title": "固定提交：Example/Arduino_3.2.0/examples/08_E_paper_test/EPD_1in54g.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-1.54G/55eb1278f482c0cfd1e0cba5611a4132022eea48/Example/Arduino_3.2.0/examples/08_E_paper_test/EPD_1in54g.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-7",
+      "title": "固定提交：Example/Arduino_3.2.0/examples/08_E_paper_test/EPD_1in54g.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-1.54G/55eb1278f482c0cfd1e0cba5611a4132022eea48/Example/Arduino_3.2.0/examples/08_E_paper_test/EPD_1in54g.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-8",
+      "title": "固定提交：Example/ESP-IDF_5.5.1/09_E_Paper_Test/components/board_power_bsp/board_power_bsp.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-1.54G/55eb1278f482c0cfd1e0cba5611a4132022eea48/Example/ESP-IDF_5.5.1/09_E_Paper_Test/components/board_power_bsp/board_power_bsp.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-9",
+      "title": "固定提交：Example/ESP-IDF_5.5.1/09_E_Paper_Test/components/board_power_bsp/board_power_bsp.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-1.54G/55eb1278f482c0cfd1e0cba5611a4132022eea48/Example/ESP-IDF_5.5.1/09_E_Paper_Test/components/board_power_bsp/board_power_bsp.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-10",
+      "title": "固定提交：Example/ESP-IDF_5.5.1/09_E_Paper_Test/components/button_bsp/button_bsp.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-1.54G/55eb1278f482c0cfd1e0cba5611a4132022eea48/Example/ESP-IDF_5.5.1/09_E_Paper_Test/components/button_bsp/button_bsp.c",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-11",
+      "title": "固定提交：Example/ESP-IDF_5.5.1/09_E_Paper_Test/components/button_bsp/button_bsp.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-1.54G/55eb1278f482c0cfd1e0cba5611a4132022eea48/Example/ESP-IDF_5.5.1/09_E_Paper_Test/components/button_bsp/button_bsp.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-12",
+      "title": "固定提交：Example/ESP-IDF_5.5.1/09_E_Paper_Test/components/led_bsp/led_bsp.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-1.54G/55eb1278f482c0cfd1e0cba5611a4132022eea48/Example/ESP-IDF_5.5.1/09_E_Paper_Test/components/led_bsp/led_bsp.c",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-13",
+      "title": "固定提交：Example/ESP-IDF_5.5.1/09_E_Paper_Test/components/led_bsp/led_bsp.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-1.54G/55eb1278f482c0cfd1e0cba5611a4132022eea48/Example/ESP-IDF_5.5.1/09_E_Paper_Test/components/led_bsp/led_bsp.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-14",
+      "title": "固定提交：Example/ESP-IDF_5.5.1/09_E_Paper_Test/components/sdcard_bsp/sdcard_bsp.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-1.54G/55eb1278f482c0cfd1e0cba5611a4132022eea48/Example/ESP-IDF_5.5.1/09_E_Paper_Test/components/sdcard_bsp/sdcard_bsp.c",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-15",
+      "title": "固定提交：Example/ESP-IDF_5.5.1/09_E_Paper_Test/components/sdcard_bsp/sdcard_bsp.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-1.54G/55eb1278f482c0cfd1e0cba5611a4132022eea48/Example/ESP-IDF_5.5.1/09_E_Paper_Test/components/sdcard_bsp/sdcard_bsp.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-16",
+      "title": "固定提交：Example/ESP-IDF_5.5.1/09_E_Paper_Test/main/user_config.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-1.54G/55eb1278f482c0cfd1e0cba5611a4132022eea48/Example/ESP-IDF_5.5.1/09_E_Paper_Test/main/user_config.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-17",
+      "title": "固定提交：Example/Arduino_3.2.0/examples/08_E_paper_test/GUI_Paint.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-1.54G/55eb1278f482c0cfd1e0cba5611a4132022eea48/Example/Arduino_3.2.0/examples/08_E_paper_test/GUI_Paint.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-18",
+      "title": "固定提交：Example/Arduino_3.2.0/examples/08_E_paper_test/GUI_Paint.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-1.54G/55eb1278f482c0cfd1e0cba5611a4132022eea48/Example/Arduino_3.2.0/examples/08_E_paper_test/GUI_Paint.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-19",
+      "title": "固定提交：Example/Arduino_3.2.0/examples/08_E_paper_test/08_E_paper_test.ino",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-1.54G/55eb1278f482c0cfd1e0cba5611a4132022eea48/Example/Arduino_3.2.0/examples/08_E_paper_test/08_E_paper_test.ino",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-epaper-1-54g/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-epaper-1-54g-factory"
+}

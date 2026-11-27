@@ -1,0 +1,56 @@
+{
+  "id": "waveshare-esp32-c6-geek-v1",
+  "name": "Waveshare ESP32-C6-GEEK · V1",
+  "sku": "33675",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-c6-geek"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-c6-geek-v1.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-c6-geek-v1",
+    "flashMb": 16,
+    "psramMb": 0,
+    "touch": false,
+    "status": "partial"
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "overview.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C6-GEEK",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C6-GEEK/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "product",
+      "title": "Official exact-SKU selection",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-c6-geek.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "factory",
+      "title": "firmware/ESP32-C6-GEEK_FactoryOnly_20260323.bin",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-GEEK/24f8b80606132189f37cfce2381824d256c939ff/firmware/ESP32-C6-GEEK_FactoryOnly_20260323.bin",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-c6-geek/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  }
+}

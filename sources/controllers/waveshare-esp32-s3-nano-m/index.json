@@ -1,0 +1,100 @@
+{
+  "id": "waveshare-esp32-s3-nano-m",
+  "name": "Waveshare ESP32-S3-Nano-M",
+  "sku": "26752",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-nano-m"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-nano-m.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "visualVariantOf": "waveshare-esp32-s3-nano",
+  "runtime": {
+    "board": "waveshare-s3-nano-m",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "storefront",
+      "title": "Official exact SKU/options and manufacturer product description",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-nano.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "overview",
+      "title": "overview.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Nano",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Nano/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "arduino-guide",
+      "title": "Arduino.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Nano/Arduino",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "micropython-guide",
+      "title": "MicroPython.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Nano/MicroPython",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic",
+      "title": "ESP32-S3-Nano-Schematic.pdf",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Nano/ESP32-S3-Nano-Schematic.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "led-example",
+      "title": "官方 LED 程序与线序",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Nano/ESP32-S3-Nano-Demo-Code.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "led-datasheet",
+      "title": "ROHM LED 封装资料",
+      "url": "https://fscdn.rohm.com/en/products/databook/datasheet/opto/led/chip_multi/smlp34rgb-e.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "arduino-pins",
+      "title": "固定版本 Arduino Nano GPIO 映射",
+      "url": "https://raw.githubusercontent.com/espressif/arduino-esp32/bc8ab15634eb0402d39e1e259a5a4a29be3e6e1c/variants/arduino_nano_nora/pins_arduino.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "firmware-archive",
+      "title": "厂家链接的原始固件 ZIP",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Nano/ESP32-S3-NANO-Firmware.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "led-bsp",
+      "title": "Arduino/0.RTC/sketch_nov13c/sketch_nov13c.ino",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Nano/ESP32-S3-Nano-Demo-Code.zip",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-nano-m/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-nano-m-official-test"
+}

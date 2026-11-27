@@ -1,0 +1,57 @@
+{
+  "id": "waveshare-esp32-p4-wifi6-touch-lcd-3-4c",
+  "name": "Waveshare ESP32-P4-WIFI6-Touch-LCD-3.4C",
+  "sku": "31523",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-p4-lcd34c-mechanical"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-p4-wifi6-touch-lcd-3-4c.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-p4-lcd34c",
+    "flashMb": 32,
+    "psramMb": 32,
+    "status": "partial",
+    "touch": true
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "ESP32-P4-WIFI6-Touch-LCD-XC-overview.html",
+      "url": "https://docs.waveshare.com/ESP32-P4-WIFI6-Touch-LCD-XC",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "ESP32-P4-WIFI6-Touch-LCD-XC-Resources-And-Documents.html",
+      "url": "https://docs.waveshare.com/ESP32-P4-WIFI6-Touch-LCD-XC/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "readme",
+      "title": "README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-P4-WIFI6-Touch-LCD-XC/5635f7095ca188ba00ce7690961279f2d84a7187/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "factory-readme",
+      "title": "README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-P4-WIFI6-Touch-LCD-XC/5635f7095ca188ba00ce7690961279f2d84a7187/firmware/README.md",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-p4-lcd34c-mechanical/model.json",
+    "status": "partial",
+    "provenance": "official-cad"
+  },
+  "defaultFirmwareId": "waveshare-esp32-p4-wifi6-touch-lcd-xc-20261106-3-4c-factory"
+}

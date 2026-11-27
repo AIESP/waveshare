@@ -1,0 +1,76 @@
+{
+  "id": "waveshare-esp32-c5-lcd-1-47-m",
+  "name": "Waveshare ESP32-C5-LCD-1.47-M",
+  "sku": "34960",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-c5-lcd-1-47"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-c5-lcd-1-47-m.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "visualVariantOf": "waveshare-esp32-c5-lcd-1-47",
+  "runtime": {
+    "board": "waveshare-c5-lcd147",
+    "flashMb": 4,
+    "psramMb": 0,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "官方规格、SKU 与排针选项",
+      "url": "https://docs.waveshare.com/ESP32-C5-LCD-1.47",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "hardware",
+      "title": "HARDWARE_REFERENCE.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/esp32-c5-lcd-1.47/acf81d83f8cc580fb8bc4f3f13e7332ab6b1332d/HARDWARE_REFERENCE.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic",
+      "title": "schematic.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/esp32-c5-lcd-1.47/acf81d83f8cc580fb8bc4f3f13e7332ab6b1332d/hardware/schematics/esp32_c5_lcd_1_47_schematics.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "bsp",
+      "title": "bsp1.0.0.zip",
+      "url": "https://components.espressif.com/api/downloads/?object_type=component&object_id=8f8780f1-3d41-40b3-803f-413a445724f9",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "factory",
+      "title": "未修改的官方出厂完整镜像",
+      "url": "https://raw.githubusercontent.com/waveshareteam/esp32-c5-lcd-1.47/acf81d83f8cc580fb8bc4f3f13e7332ab6b1332d/firmware/ESP32-C5-LCD-1.47_FactoryOnly_20260618.bin",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "sku-store-20261124",
+      "title": "Official storefront package options",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-c5-lcd-1.47.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "sku-doc-20261124",
+      "title": "Official exact SKU and product table",
+      "url": "https://docs.waveshare.com/ESP32-C5-LCD-1.47",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-c5-lcd-1-47/model.json",
+    "status": "partial",
+    "provenance": "official-cad"
+  },
+  "defaultFirmwareId": "waveshare-c5-lcd147-factory"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "waveshare-esp32-s3-pico",
+  "name": "Waveshare ESP32-S3-Pico",
+  "sku": "23803",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-pico"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-pico.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-pico",
+    "flashMb": 16,
+    "psramMb": 2,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "storefront",
+      "title": "Official exact SKU/options and manufacturer product description",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-pico.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "overview",
+      "title": "overview.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Pico",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Pico/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "arduino-guide",
+      "title": "Arduino.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Pico/Arduino",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "micropython-guide",
+      "title": "MicroPython.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Pico/MicroPython",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic",
+      "title": "ESP32-S3-Pico-Schematics.pdf",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Pico/ESP32-S3-Pico-Schematics.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "led-example",
+      "title": "官方 LED 程序与线序",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Pico/f0d0562a53e2087eb14d646ff1daa791e47e0aa0/examples/ESP32-S3-Pico-MPY-Example/7-RGB-LED/rgb.py",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "firmware-archive",
+      "title": "厂家链接的原始固件 ZIP",
+      "url": "https://files.waveshare.com/wiki/common/ESP32-S3-MicroPythn-4MB-Flash.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "led-bsp",
+      "title": "rgb.py",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Pico/f0d0562a53e2087eb14d646ff1daa791e47e0aa0/examples/ESP32-S3-Pico-MPY-Example/7-RGB-LED/rgb.py",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-pico/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-pico-micropython"
+}

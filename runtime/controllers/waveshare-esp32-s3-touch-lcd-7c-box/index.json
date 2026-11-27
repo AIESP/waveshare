@@ -1,0 +1,219 @@
+{
+  "id": "waveshare-esp32-s3-touch-lcd-7c-box",
+  "name": "Waveshare ESP32-S3-Touch-LCD-7C-BOX",
+  "sku": "34894",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-touch-lcd-7c-box"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-touch-lcd-7c-box.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-touch-lcd7c",
+    "flashMb": 32,
+    "psramMb": 16,
+    "status": "partial",
+    "touch": true
+  },
+  "sources": [
+    {
+      "id": "official-store",
+      "title": "官方商品页与精确SKU选项",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-touch-lcd-7c-box.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "official-overview",
+      "title": "官方型号、容量、接口与屏幕规格",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-7C-BOX",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-0",
+      "title": "固定提交：README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-1",
+      "title": "固定提交：firmware/README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/firmware/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-2",
+      "title": "固定提交：firmware/README_ZH.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/firmware/README_ZH.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-3",
+      "title": "固定提交：example/arduino/06_TOUCH/06_TOUCH.ino",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/06_TOUCH.ino",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-4",
+      "title": "固定提交：example/arduino/06_TOUCH/src/gt911/gt911.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/gt911/gt911.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-5",
+      "title": "固定提交：example/arduino/06_TOUCH/src/gt911/gt911.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/gt911/gt911.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-6",
+      "title": "固定提交：example/arduino/06_TOUCH/src/gt911/touch.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/gt911/touch.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-7",
+      "title": "固定提交：example/arduino/06_TOUCH/src/gt911/touch.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/gt911/touch.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-8",
+      "title": "固定提交：example/arduino/06_TOUCH/src/i2c/i2c.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/i2c/i2c.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-9",
+      "title": "固定提交：example/arduino/06_TOUCH/src/i2c/i2c.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/i2c/i2c.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-10",
+      "title": "固定提交：example/arduino/06_TOUCH/src/io_extension/io_extension.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/io_extension/io_extension.c",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-11",
+      "title": "固定提交：example/arduino/06_TOUCH/src/io_extension/io_extension.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/io_extension/io_extension.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-12",
+      "title": "固定提交：example/arduino/06_TOUCH/src/rgb_lcd_port/fonts/font12.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/rgb_lcd_port/fonts/font12.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-13",
+      "title": "固定提交：example/arduino/06_TOUCH/src/rgb_lcd_port/fonts/font12CN.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/rgb_lcd_port/fonts/font12CN.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-14",
+      "title": "固定提交：example/arduino/06_TOUCH/src/rgb_lcd_port/fonts/font16.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/rgb_lcd_port/fonts/font16.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-15",
+      "title": "固定提交：example/arduino/06_TOUCH/src/rgb_lcd_port/fonts/font20.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/rgb_lcd_port/fonts/font20.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-16",
+      "title": "固定提交：example/arduino/06_TOUCH/src/rgb_lcd_port/fonts/font24.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/rgb_lcd_port/fonts/font24.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-17",
+      "title": "固定提交：example/arduino/06_TOUCH/src/rgb_lcd_port/fonts/font24CN.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/rgb_lcd_port/fonts/font24CN.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-18",
+      "title": "固定提交：example/arduino/06_TOUCH/src/rgb_lcd_port/fonts/font48.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/rgb_lcd_port/fonts/font48.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-19",
+      "title": "固定提交：example/arduino/06_TOUCH/src/rgb_lcd_port/fonts/font48CN.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/rgb_lcd_port/fonts/font48CN.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-20",
+      "title": "固定提交：example/arduino/06_TOUCH/src/rgb_lcd_port/fonts/font8.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/rgb_lcd_port/fonts/font8.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-21",
+      "title": "固定提交：example/arduino/06_TOUCH/src/rgb_lcd_port/fonts/fonts.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/rgb_lcd_port/fonts/fonts.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-22",
+      "title": "固定提交：example/arduino/06_TOUCH/src/rgb_lcd_port/gui_paint/Debug.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/rgb_lcd_port/gui_paint/Debug.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-23",
+      "title": "固定提交：example/arduino/06_TOUCH/src/rgb_lcd_port/gui_paint/gui_paint.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/rgb_lcd_port/gui_paint/gui_paint.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-24",
+      "title": "固定提交：example/arduino/06_TOUCH/src/rgb_lcd_port/gui_paint/gui_paint.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/rgb_lcd_port/gui_paint/gui_paint.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-25",
+      "title": "固定提交：example/arduino/06_TOUCH/src/rgb_lcd_port/rgb_lcd_port.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/rgb_lcd_port/rgb_lcd_port.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-26",
+      "title": "固定提交：example/arduino/06_TOUCH/src/rgb_lcd_port/rgb_lcd_port.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/rgb_lcd_port/rgb_lcd_port.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-27",
+      "title": "固定提交：example/arduino/06_TOUCH/src/user_sd/user_sd.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/user_sd/user_sd.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-28",
+      "title": "固定提交：example/arduino/06_TOUCH/src/user_sd/user_sd.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7C/32387f2bc52ecb53e5c5cff644b37607530c76a1/example/arduino/06_TOUCH/src/user_sd/user_sd.h",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-touch-lcd-7c-box/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-touch-lcd-7c-box-factory"
+}

@@ -1,0 +1,130 @@
+{
+  "id": "waveshare-esp32-s3-touch-amoled-1-43c-en",
+  "name": "Waveshare ESP32-S3-Touch-AMOLED-1.43C-EN",
+  "sku": "34384",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-touch-amoled-1-43c"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-touch-amoled-1-43c-en.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-touch-amoled143c",
+    "flashMb": 8,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": true
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "官方精确型号、SKU 与包装关系",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-1.43C",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "官方资源目录",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-1.43C/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic",
+      "title": "精确板电路及 PCB 正反面",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.43C/8cea11ddae6167dd591d1f5465fd7b615080360f/hardware/schematic/ESP32-S3-Touch-AMOLED-1.43C-Schematic.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "bsp-header",
+      "title": "官方 QSPI、I2C 和按键引脚",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.43C/8cea11ddae6167dd591d1f5465fd7b615080360f/examples/factory/components/esp32_s3_touch_amoled_1_43c/include/bsp/esp32_s3_touch_amoled_1_43c.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "lcd-driver",
+      "title": "官方显示窗口、方向与启动亮度",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.43C/8cea11ddae6167dd591d1f5465fd7b615080360f/examples/factory/components/esp32_s3_touch_amoled_1_43c/esp32_s3_touch_amoled_1_43c.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "touch-driver",
+      "title": "CST820 原厂报告解析与复位",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.43C/8cea11ddae6167dd591d1f5465fd7b615080360f/examples/factory/components/esp32_s3_touch_amoled_1_43c/esp_lcd_touch_cst820.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "factory-guide",
+      "title": "原厂九应用操作与 BOOT 退出说明",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.43C/8cea11ddae6167dd591d1f5465fd7b615080360f/examples/factory/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "factory-readme",
+      "title": "原始出厂恢复镜像与地址",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.43C/8cea11ddae6167dd591d1f5465fd7b615080360f/firmware/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "factory-binary",
+      "title": "固定提交的未修改原厂镜像",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.43C/8cea11ddae6167dd591d1f5465fd7b615080360f/firmware/ESP32-S3-Touch-AMOLED-1.43C_FactoryOnly_20261027.bin",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "current-official-store",
+      "title": "官方商品页与精确SKU选项",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-touch-amoled-1.43c.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "current-official-overview",
+      "title": "官方型号、容量、接口与屏幕规格",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-1.43C",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "current-board-source-0",
+      "title": "固定提交：README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.43C/8cea11ddae6167dd591d1f5465fd7b615080360f/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "current-board-source-1",
+      "title": "固定提交：examples/factory/components/esp32_s3_touch_amoled_1_43c/include/bsp/display.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.43C/8cea11ddae6167dd591d1f5465fd7b615080360f/examples/factory/components/esp32_s3_touch_amoled_1_43c/include/bsp/display.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "current-board-source-2",
+      "title": "固定提交：examples/factory/components/esp32_s3_touch_amoled_1_43c/include/bsp/esp32_s3_touch_amoled_1_43c.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.43C/8cea11ddae6167dd591d1f5465fd7b615080360f/examples/factory/components/esp32_s3_touch_amoled_1_43c/include/bsp/esp32_s3_touch_amoled_1_43c.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "current-board-source-3",
+      "title": "固定提交：firmware/README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.43C/8cea11ddae6167dd591d1f5465fd7b615080360f/firmware/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "current-board-source-4",
+      "title": "固定提交：firmware/README_ZH.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.43C/8cea11ddae6167dd591d1f5465fd7b615080360f/firmware/README_ZH.md",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-touch-amoled-1-43c/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "firmwareTargetId": "waveshare-esp32-s3-touch-amoled-1-43c",
+  "defaultFirmwareId": "waveshare-esp32-s3-touch-amoled-1-43c-factory"
+}

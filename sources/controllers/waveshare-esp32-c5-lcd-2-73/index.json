@@ -1,0 +1,81 @@
+{
+  "id": "waveshare-esp32-c5-lcd-2-73",
+  "name": "Waveshare ESP32-C5-LCD-2.73",
+  "sku": "35224",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-c5-lcd-2-73"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-c5-lcd-2-73.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-c5-lcd273",
+    "flashMb": 32,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "canonical-overview.html",
+      "url": "https://docs.waveshare.com/ESP32-C5-LCD-2.73",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic",
+      "title": "schematic/ESP32-C5-LCD-2.73.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C5-LCD-2.73/418de818f4f40c5a04c4292dbe293bfaa1351068/schematic/ESP32-C5-LCD-2.73.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "bsp",
+      "title": "example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c5_lcd_2_73/esp32_c5_lcd_2_73.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C5-LCD-2.73/418de818f4f40c5a04c4292dbe293bfaa1351068/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c5_lcd_2_73/esp32_c5_lcd_2_73.c",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "bsp-pins",
+      "title": "example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c5_lcd_2_73/include/bsp/esp32_c5_lcd_2_73.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C5-LCD-2.73/418de818f4f40c5a04c4292dbe293bfaa1351068/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c5_lcd_2_73/include/bsp/esp32_c5_lcd_2_73.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "display-driver",
+      "title": "example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/esp_lcd_ili9488.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C5-LCD-2.73/418de818f4f40c5a04c4292dbe293bfaa1351068/example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/esp_lcd_ili9488.c",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "factory",
+      "title": "Unmodified ESP32-C5-LCD-2.73_FactoryOnly_20260724.bin",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C5-LCD-2.73/418de818f4f40c5a04c4292dbe293bfaa1351068/firmware/ESP32-C5-LCD-2.73_FactoryOnly_20260724.bin",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "sku-store-20261124",
+      "title": "Official storefront package options",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-c5-lcd-2.73.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "sku-doc-20261124",
+      "title": "Official exact SKU and product table",
+      "url": "https://docs.waveshare.com/ESP32-C5-LCD-2.73",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-c5-lcd-2-73/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-c5-lcd273-factory"
+}

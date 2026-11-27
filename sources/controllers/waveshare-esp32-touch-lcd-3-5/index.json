@@ -1,0 +1,69 @@
+{
+  "id": "waveshare-esp32-touch-lcd-3-5",
+  "name": "Waveshare ESP32-Touch-LCD-3.5 · 含电池",
+  "sku": "32870",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-touch-lcd-3-5"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-touch-lcd-3-5.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-esp32-touch35",
+    "flashMb": 16,
+    "psramMb": 2,
+    "status": "partial",
+    "touch": true
+  },
+  "sources": [
+    {
+      "id": "readme",
+      "title": "README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-Touch-LCD-3.5/51f354d2aeb2245fd7b748c9f3ea93cea1c527ae/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "bsp-pins",
+      "title": "examples__factory__components__esp32_touch_lcd_3_5__include__bsp__config.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-Touch-LCD-3.5/51f354d2aeb2245fd7b748c9f3ea93cea1c527ae/examples/factory/components/esp32_touch_lcd_3_5/include/bsp/config.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "factory",
+      "title": "firmware__ESP32-Touch-LCD-3.5_FactoryOnly_20261021.bin",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-Touch-LCD-3.5/51f354d2aeb2245fd7b748c9f3ea93cea1c527ae/firmware/ESP32-Touch-LCD-3.5_FactoryOnly_20261021.bin",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "firmware-readme",
+      "title": "firmware__README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-Touch-LCD-3.5/51f354d2aeb2245fd7b748c9f3ea93cea1c527ae/firmware/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic-v12",
+      "title": "hardware__schematic__ESP32-Touch-LCD-3.5-Schematic-V1.2.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-Touch-LCD-3.5/51f354d2aeb2245fd7b748c9f3ea93cea1c527ae/hardware/schematic/ESP32-Touch-LCD-3.5-Schematic-V1.2.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "overview",
+      "title": "overview.html",
+      "url": "https://www.waveshare.com/wiki/ESP32-Touch-LCD-3.5",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-touch-lcd-3-5/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-esp32-touch-lcd-3-5-factory-20261021"
+}

@@ -1,0 +1,94 @@
+{
+  "id": "waveshare-esp32-s3-lr1121-oled-1-54",
+  "modelSha256": "c6fea9b0844f54f95a9f439755b7828335955b78eabf007cf24f65f530801b98",
+  "geometry": {
+    "rawBytes": 10368,
+    "rawSha256": "640b725a6a1156c166791b39255bf9bcf8a3c2f19fdcddca2d8a9b9a71433d9e",
+    "gzipBytes": 957,
+    "gzipSha256": "c38a9c9299f264f6b29fafc9622eb6b4e011419d4910194d9370fa5be14a09d8"
+  },
+  "generatorSha256": "4dba59d4dc1973226dce3184d3e9c26c9322b606df8f309ebc2c142ac3a4e780",
+  "engine": {
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5"
+  },
+  "checks": [
+    {
+      "name": "case-side-ring",
+      "maxFloat32ErrorMm": 0.0,
+      "triangles": 92
+    },
+    {
+      "name": "case-front-annulus",
+      "maxFloat32ErrorMm": 0.0,
+      "triangles": 32
+    },
+    {
+      "name": "case-rear-cap",
+      "maxFloat32ErrorMm": 0.0,
+      "triangles": 12
+    },
+    {
+      "name": "official-front-photo",
+      "maxFloat32ErrorMm": 2.0980834936068504e-07,
+      "triangles": 8
+    }
+  ],
+  "dimensionTargets": [
+    {
+      "part": "case-front-annulus",
+      "sizeMm": [
+        55,
+        110,
+        1.5
+      ],
+      "toleranceMm": 0.001
+    },
+    {
+      "part": "case-rear-cap",
+      "sizeMm": [
+        55,
+        110,
+        1.5
+      ],
+      "toleranceMm": 0.001
+    },
+    {
+      "part": "case-front-annulus",
+      "sizeMm": [
+        55,
+        110,
+        1.5
+      ],
+      "toleranceMm": 0.001
+    },
+    {
+      "part": "case-rear-cap",
+      "sizeMm": [
+        55,
+        110,
+        1.5
+      ],
+      "toleranceMm": 0.001
+    },
+    {
+      "part": "case-front-annulus",
+      "sizeMm": [
+        55,
+        110,
+        1.5
+      ],
+      "toleranceMm": 0.001
+    },
+    {
+      "part": "case-rear-cap",
+      "sizeMm": [
+        55,
+        110,
+        1.5
+      ],
+      "toleranceMm": 0.001
+    }
+  ],
+  "scope": "Hash-pinned source export and finite/range/bounds checks. Photo, browser, hardware fit and firmware acceptance are separate."
+}

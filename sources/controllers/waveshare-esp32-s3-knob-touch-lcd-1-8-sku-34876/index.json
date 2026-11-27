@@ -1,0 +1,243 @@
+{
+  "id": "waveshare-esp32-s3-knob-touch-lcd-1-8-sku-34876",
+  "name": "Waveshare ESP32-S3-KNOB-TOUCH-LCD-1.8 · NOT Included, Black",
+  "sku": "34876",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-knob-touch-lcd-1-8-black"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-knob-touch-lcd-1-8-sku-34876.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-knob-touch-lcd18",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": true
+  },
+  "sources": [
+    {
+      "id": "official-store",
+      "title": "官方商品页与精确SKU选项",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-knob-touch-lcd-1.8.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "official-overview",
+      "title": "官方Wiki硬件文档",
+      "url": "https://www.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-0",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/Arduino/examples/04_Encoder_Test/04_Encoder_Test.ino",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-1",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/Arduino/examples/04_Encoder_Test/bidi_switch_knob.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-2",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/Arduino/examples/04_Encoder_Test/bidi_switch_knob.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-3",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/Arduino/examples/08_LVGL_Test/08_LVGL_Test.ino",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-4",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/Arduino/examples/08_LVGL_Test/cst816.cpp",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-5",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/Arduino/examples/08_LVGL_Test/cst816.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-6",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/Arduino/examples/08_LVGL_Test/esp_lcd_sh8601.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-7",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/Arduino/examples/08_LVGL_Test/esp_lcd_sh8601.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-8",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/Arduino/examples/08_LVGL_Test/lcd_bl_pwm_bsp.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-9",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/Arduino/examples/08_LVGL_Test/lcd_bl_pwm_bsp.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-10",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/Arduino/examples/08_LVGL_Test/lcd_bsp.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-11",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/Arduino/examples/08_LVGL_Test/lcd_bsp.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-12",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/Arduino/examples/08_LVGL_Test/lcd_config.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-13",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/ESP-IDF/02_SD_Card/components/sdcard_bsp/sdcard_bsp.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-14",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/ESP-IDF/02_SD_Card/components/sdcard_bsp/sdcard_bsp.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-15",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/ESP-IDF/02_SD_Card/components/user_app/user_app.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-16",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/ESP-IDF/02_SD_Card/components/user_app/user_app.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-17",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/ESP-IDF/02_SD_Card/main/main.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-18",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/ESP-IDF/08_LVGL_Test/.vscode/settings.json",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-19",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/ESP-IDF/08_LVGL_Test/components/i2c_bsp/i2c_bsp.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-20",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/ESP-IDF/08_LVGL_Test/components/i2c_bsp/i2c_bsp.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-21",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/ESP-IDF/08_LVGL_Test/components/lcd_bl_pwm_bsp/lcd_bl_pwm_bsp.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-22",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/ESP-IDF/08_LVGL_Test/components/lcd_bl_pwm_bsp/lcd_bl_pwm_bsp.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-23",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/ESP-IDF/08_LVGL_Test/components/lcd_touch_bsp/lcd_touch_bsp.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-24",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/ESP-IDF/08_LVGL_Test/components/lcd_touch_bsp/lcd_touch_bsp.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-25",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/ESP-IDF/08_LVGL_Test/main/idf_component.yml",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-26",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/ESP-IDF/08_LVGL_Test/main/main.c",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-27",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-Demo/ESP-IDF/08_LVGL_Test/main/user_config.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-28",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-schematic/1_LCD&POWER.png",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-schematic.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-29",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-schematic/2_ESP32S3-R8.png",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-schematic.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-30",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-schematic/3_ESP32-CHIP.png",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-schematic.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-31",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-schematic/4_OTHER.png",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-schematic.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-32",
+      "title": "固定原始来源：ESP32-S3-Knob-Touch-LCD-1.8-schematic/5_DAC.png",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Knob-Touch-LCD-1.8/ESP32-S3-Knob-Touch-LCD-1.8-schematic.zip",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-knob-touch-lcd-1-8-black/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-knob-touch-lcd-1-8-factory"
+}

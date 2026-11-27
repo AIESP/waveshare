@@ -1,0 +1,63 @@
+{
+  "id": "waveshare-esp32-p4-wifi6-db",
+  "name": "Waveshare ESP32-P4-WIFI6-DB",
+  "sku": "35800",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-p4-wifi6-db-mechanical"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-p4-wifi6-db.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-p4-wifi6-db",
+    "flashMb": 32,
+    "psramMb": 32,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "官方规格、SKU 与选项",
+      "url": "https://docs.waveshare.com/ESP32-P4-WIFI6-DB",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic",
+      "title": "官方原理图／数据资料",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-P4-WIFI6-DB/f6e1d1ab2d8b03036c59f43e87d8621667ca43a4/hardware/ESP32-P4-WIFI6-DB.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "platform-factory",
+      "title": "官方原厂镜像适用板表",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-P4-Platform/c943ea11a74024ca46ee57d413a7d271760d2a37/firmware/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "platform-bsp",
+      "title": "Waveshare esp32_p4_platform 2.0.1 BSP",
+      "url": "https://components-file.espressif.com/components/waveshare/esp32_p4_platform/2.0.1/download/4d1f0663-bf7a-4c19-acb4-ec8af0687c8f.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "sd-power",
+      "title": "此板 TF 供电 GPIO45 低有效示例",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-P4-WIFI6-DB/f6e1d1ab2d8b03036c59f43e87d8621667ca43a4/examples/esp_idf/03_sdmmc/main/sd_card_example_main.c",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-p4-wifi6-db-mechanical/model.json",
+    "status": "partial",
+    "provenance": "official-cad"
+  },
+  "defaultFirmwareId": "waveshare-esp32-p4-wifi6-db-factory"
+}

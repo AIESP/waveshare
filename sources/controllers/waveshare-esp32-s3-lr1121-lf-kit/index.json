@@ -1,0 +1,57 @@
+{
+  "id": "waveshare-esp32-s3-lr1121-lf-kit",
+  "name": "Waveshare ESP32-S3-LR1121-LF-Kit",
+  "sku": "33929",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-s3-lr1121-kit-mechanical"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-lr1121-lf-kit.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-lr1121-lf-kit",
+    "flashMb": 4,
+    "psramMb": 2,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "storefront",
+      "title": "Official exact SKU options",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-lr1121.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "overview",
+      "title": "overview.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-LR1121-XF",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "factory-readme",
+      "title": "README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-LR1121-XF/1a3b6989b65a709dde52f1005d8665820b984654/firmware/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "manufacturer-image",
+      "title": "ESP32-S3-LR1121-XF_FactoryOnly_20260313.bin",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-LR1121-XF/1a3b6989b65a709dde52f1005d8665820b984654/firmware/ESP32-S3-LR1121-XF_FactoryOnly_20260313.bin",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-s3-lr1121-kit-mechanical/model.json",
+    "status": "partial",
+    "provenance": "official-cad-partial"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-lr1121-factory"
+}

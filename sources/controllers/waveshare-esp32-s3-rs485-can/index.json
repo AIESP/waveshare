@@ -1,0 +1,63 @@
+{
+  "id": "waveshare-esp32-s3-rs485-can",
+  "name": "Waveshare ESP32-S3-RS485-CAN",
+  "sku": "32154",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-s3-rs485-can-mechanical"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-rs485-can.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-rs485-can",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "storefront",
+      "title": "Official exact SKU table",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-rs485-can.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "overview",
+      "title": "overview.html",
+      "url": "https://www.waveshare.com/wiki/ESP32-S3-RS485-CAN",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic",
+      "title": "ESP32-S3-RS485-CAN-Schematic.pdf",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-RS485-CAN/ESP32-S3-RS485-CAN-Schematic.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "bsp",
+      "title": "Arduino/examples/MAIN_WIFI_AP/WS_GPIO.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-RS485-CAN/ESP32-S3-RS485-CAN-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "manufacturer-image",
+      "title": "Exact original manufacturer image",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-RS485-CAN/ESP32-S3-RS485-CAN-Demo.zip",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-s3-rs485-can-mechanical/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-rs485-can-factory"
+}

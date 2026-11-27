@@ -1,0 +1,63 @@
+{
+  "id": "waveshare-esp32-s3-relay-1ch-u",
+  "name": "Waveshare ESP32-S3-Relay-1CH-U",
+  "sku": "35086",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-s3-relay-1ch-u-mechanical"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-relay-1ch-u.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-relay-1ch-u",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "storefront",
+      "title": "Official exact SKU table",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-relay-1ch.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "overview",
+      "title": "overview.html",
+      "url": "https://www.waveshare.com/wiki/ESP32-S3-Relay-1CH",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic",
+      "title": "ESP32-S3-Relay-1CH-schematic.pdf",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Relay-1CH/ESP32-S3-Relay-1CH-schematic.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "bsp",
+      "title": "Arduino/examples/MAIN_ALL/WS_GPIO.h",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Relay-1CH/ESP32-S3-Relay-1CH-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "manufacturer-image",
+      "title": "Exact original manufacturer image",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Relay-1CH/ESP32-S3-Relay-1CH-Demo.zip",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-s3-relay-1ch-u-mechanical/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-relay-1ch-factory"
+}

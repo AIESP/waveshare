@@ -1,0 +1,123 @@
+{
+  "id": "waveshare-esp32-s3-epaper-13-3e6",
+  "name": "Waveshare ESP32-S3-ePaper-13.3E6",
+  "sku": "34349",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-epaper-13-3e6"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-epaper-13-3e6.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-epaper133e6",
+    "flashMb": 32,
+    "psramMb": 16,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "official-repository",
+      "title": "官方固定版本仓库与出厂用途",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-13.3E6/f8e9456bd1ca520f638786142fc17a74154f4e05/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "panel-driver",
+      "title": "原厂双控制器显示驱动",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-13.3E6/f8e9456bd1ca520f638786142fc17a74154f4e05/example/ESP-IDF-5.5.1/06_xiaozhi-esp32/components/port_bsp/display_bsp.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic",
+      "title": "官方驱动板原理图",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-ePaper-13.3E6/ESP32-S3-ePaper-Driver-Board.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "glass-manual",
+      "title": "13.3 英寸 E6 玻璃手册",
+      "url": "https://files.waveshare.com/wiki/13.3inch%20e-Paper%20HAT%2B/13.3inch_e-Paper_(E)_user_manual.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "glass-product",
+      "title": "官方可选玻璃规格",
+      "url": "https://www.waveshare.com/13.3inch-e-paper-hat-plus-e.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "official-overview",
+      "title": "官方型号、SKU 与硬件介绍",
+      "url": "https://docs.waveshare.com/ESP32-S3-ePaper-13.3E6",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "official-resources",
+      "title": "官方资源目录",
+      "url": "https://docs.waveshare.com/ESP32-S3-ePaper-13.3E6/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "current-official-store",
+      "title": "官方商品页与精确SKU选项",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-epaper-13.3e6.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "current-official-overview",
+      "title": "官方型号、容量、接口与屏幕规格",
+      "url": "https://docs.waveshare.com/ESP32-S3-ePaper-13.3E6",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "current-board-source-0",
+      "title": "固定提交：README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-13.3E6/f8e9456bd1ca520f638786142fc17a74154f4e05/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "current-board-source-1",
+      "title": "固定提交：example/Arduino-3.2.0/examples/03_E-Paper_Example/DEV_Config.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-13.3E6/f8e9456bd1ca520f638786142fc17a74154f4e05/example/Arduino-3.2.0/examples/03_E-Paper_Example/DEV_Config.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "current-board-source-2",
+      "title": "固定提交：example/Arduino-3.2.0/examples/03_E-Paper_Example/DEV_Config.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-13.3E6/f8e9456bd1ca520f638786142fc17a74154f4e05/example/Arduino-3.2.0/examples/03_E-Paper_Example/DEV_Config.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "current-board-source-3",
+      "title": "固定提交：example/Arduino-3.2.0/examples/04_SD_Test/DEV_Config.cpp",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-13.3E6/f8e9456bd1ca520f638786142fc17a74154f4e05/example/Arduino-3.2.0/examples/04_SD_Test/DEV_Config.cpp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "current-board-source-4",
+      "title": "固定提交：example/Arduino-3.2.0/examples/04_SD_Test/DEV_Config.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-13.3E6/f8e9456bd1ca520f638786142fc17a74154f4e05/example/Arduino-3.2.0/examples/04_SD_Test/DEV_Config.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "current-board-source-5",
+      "title": "固定提交：example/ESP-IDF-5.5.1/06_xiaozhi-esp32/main/display/display.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-ePaper-13.3E6/f8e9456bd1ca520f638786142fc17a74154f4e05/example/ESP-IDF-5.5.1/06_xiaozhi-esp32/main/display/display.h",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-epaper-13-3e6/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-epaper-13-3e6-factory"
+}

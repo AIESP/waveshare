@@ -1,0 +1,57 @@
+{
+  "id": "waveshare-esp32-s31-zero-n16r16-m",
+  "name": "Waveshare ESP32-S31-Zero-N16R16-M",
+  "sku": "36165",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-s31-zero-headers"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s31-zero-n16r16-m.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s31-zero-n16r16",
+    "flashMb": 16,
+    "psramMb": 16,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "ESP32-S31-Zero-overview.html",
+      "url": "https://docs.waveshare.com/ESP32-S31-Zero",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "ESP32-S31-Zero-Resources-And-Documents.html",
+      "url": "https://docs.waveshare.com/ESP32-S31-Zero/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "readme",
+      "title": "README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S31-Zero/8feb078e9a7c958635cc77db3a61f8bb527f0156/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "factory-readme",
+      "title": "README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S31-Zero/8feb078e9a7c958635cc77db3a61f8bb527f0156/firmware/README.md",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-s31-zero-headers/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-s31-zero-factory"
+}

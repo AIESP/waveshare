@@ -1,0 +1,63 @@
+{
+  "id": "waveshare-esp32-c5-zero-m",
+  "name": "Waveshare ESP32-C5-Zero-M",
+  "sku": "34598",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-c5-zero"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-c5-zero-m.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-c5-zero",
+    "flashMb": 4,
+    "psramMb": 0,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "Exact official overview and SKU table",
+      "url": "https://docs.waveshare.com/ESP32-C5-Zero",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "rgb-example",
+      "title": "example__Ardunio__02_BlinkRGB__02_BlinkRGB.ino",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C5-Zero/0dc2567a87741639be311ff0d4a60f588f63b58f/example/Ardunio/02_BlinkRGB/02_BlinkRGB.ino",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "test-image",
+      "title": "factory-test-code.bin",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C5-Zero/0dc2567a87741639be311ff0d4a60f588f63b58f/firmware/ESP32-C5-Zero-TestCode.bin",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic",
+      "title": "hardware__schematics__ESP32-C5-Zero.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C5-Zero/0dc2567a87741639be311ff0d4a60f588f63b58f/hardware/schematics/ESP32-C5-Zero.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html",
+      "url": "https://docs.waveshare.com/ESP32-C5-Zero/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-c5-zero/model.json",
+    "status": "partial",
+    "provenance": "official-cad"
+  },
+  "defaultFirmwareId": "waveshare-esp32-c5-zero-testcode"
+}

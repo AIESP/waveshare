@@ -1,0 +1,63 @@
+{
+  "id": "waveshare-esp32-dev-kit-wrover-ie-n16r8-m",
+  "name": "Waveshare ESP32-DEV-KIT-WROVER-IE-N16R8-M",
+  "sku": "35699",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-devkit-wrover-ie-n16r8-headers"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-dev-kit-wrover-ie-n16r8-m.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-esp32-devkit-wrover-ie-n16r8",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "storefront",
+      "title": "Official storefront exact SKU options",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-dev-kit-wroxx.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "overview",
+      "title": "overview.html",
+      "url": "https://docs.waveshare.com/ESP32-DEV-KIT-XX",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "manufacturer-source",
+      "title": "ESP32-DEV-KIT-XX-DemoTest.zip",
+      "url": "https://files.waveshare.com/wiki/ESP32-DEV-KIT-XX/ESP32-DEV-KIT-XX-DemoTest.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html",
+      "url": "https://docs.waveshare.com/ESP32-DEV-KIT-XX/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic",
+      "title": "ESP32-DEV-KIT-XX.pdf",
+      "url": "https://files.waveshare.com/wiki/ESP32-DEV-KIT-XX/ESP32-DEV-KIT-XX.pdf",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-devkit-wrover-ie-n16r8-headers/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-esp32-dev-kit-wroxx-official-source"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "waveshare-esp32-s3-lcd-5b",
+  "name": "Waveshare ESP32-S3-LCD-5B",
+  "sku": "30320",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-lcd-5b"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-lcd-5b.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-lcd5-1024",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "product",
+      "title": "esp32-s3-touch-lcd-5.html",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-touch-lcd-5.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "doc-0",
+      "title": "overview.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-5",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "doc-4",
+      "title": "ESP32-S3-Touch-LCD-5-Sch.pdf",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-5/ESP32-S3-Touch-LCD-5-Sch.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "doc-8",
+      "title": "upstream-firmware__README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-5/77252e5ebd2f1ff9b06e22d8693903c960652669/firmware/README.md",
+      "checkedAt": "2026-11-24"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-lcd-5b/model.json",
+    "status": "partial",
+    "provenance": "official-cad"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-lcd-5b-integrated-lvgl"
+}

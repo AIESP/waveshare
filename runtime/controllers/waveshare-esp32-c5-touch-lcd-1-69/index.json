@@ -1,0 +1,75 @@
+{
+  "id": "waveshare-esp32-c5-touch-lcd-1-69",
+  "name": "Waveshare ESP32-C5-Touch-LCD-1.69",
+  "sku": "35471",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-c5-touch-lcd-1-69"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-c5-touch-lcd-1-69.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-c5-touch169",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": true
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "overview.html",
+      "url": "https://docs.waveshare.com/ESP32-C5-Touch-LCD-1.69",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic",
+      "title": "hardware__schematic__ESP32-C5-Touch-LCD-1.69.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C5-Touch-LCD-1.69/136f2a8c68b3808ce4a9dbea218e9c3a4928212f/hardware/schematic/ESP32-C5-Touch-LCD-1.69.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "bsp",
+      "title": "example__esp-idf__components__esp32_c5_touch_lcd_1_69__esp32_c5_touch_lcd_1_69.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C5-Touch-LCD-1.69/136f2a8c68b3808ce4a9dbea218e9c3a4928212f/example/esp-idf/components/esp32_c5_touch_lcd_1_69/esp32_c5_touch_lcd_1_69.c",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "bsp-pins",
+      "title": "example__esp-idf__components__esp32_c5_touch_lcd_1_69__include__bsp__esp32_c5_touch_lcd_1_69.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C5-Touch-LCD-1.69/136f2a8c68b3808ce4a9dbea218e9c3a4928212f/example/esp-idf/components/esp32_c5_touch_lcd_1_69/include/bsp/esp32_c5_touch_lcd_1_69.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "factory",
+      "title": "Unmodified FactoryOnly_20260626 merged image",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C5-Touch-LCD-1.69/136f2a8c68b3808ce4a9dbea218e9c3a4928212f/firmware/ESP32-C5-Touch-LCD-1.69_FactoryOnly_20260626.bin",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "sku-store-20261124",
+      "title": "Official storefront package options",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-c5-touch-lcd-1.69.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "sku-doc-20261124",
+      "title": "Official exact SKU and product table",
+      "url": "https://docs.waveshare.com/ESP32-C5-Touch-LCD-1.69",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-c5-touch-lcd-1-69/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-c5-touch169-factory"
+}

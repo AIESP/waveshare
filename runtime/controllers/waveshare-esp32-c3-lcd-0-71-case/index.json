@@ -1,0 +1,57 @@
+{
+  "id": "waveshare-esp32-c3-lcd-0-71-case",
+  "name": "Waveshare ESP32-C3-LCD-0.71 with protective case",
+  "sku": "29512",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-c3-lcd-0-71-case"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-c3-lcd-0-71-case.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-c3-lcd071",
+    "flashMb": 4,
+    "psramMb": 0,
+    "touch": false,
+    "status": "partial"
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "overview.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C3-LCD-0.71",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C3-LCD-0.71/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "product",
+      "title": "Exact official SKU/options",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-c3-lcd-0.71.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "firmware",
+      "title": "archive-members/ESP32-C3-LCD-0.71-Demo/Firmware/ESP32-C3-LCD-0.71-factory.bin",
+      "url": "https://files.waveshare.com/wiki/ESP32-C3-LCD-0.71/ESP32-C3-LCD-0.71-Demo.zip",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-c3-lcd-0-71-case/model.json",
+    "status": "partial",
+    "provenance": "official-cad"
+  },
+  "defaultFirmwareId": "waveshare-c3-lcd-071-example"
+}

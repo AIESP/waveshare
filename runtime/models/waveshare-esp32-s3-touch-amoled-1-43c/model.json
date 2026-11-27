@@ -1,0 +1,316 @@
+{
+  "id": "waveshare-esp32-s3-touch-amoled-1-43c",
+  "dimensions": {
+    "widthMm": 50.2,
+    "heightMm": 50.2,
+    "depthMm": 14.5,
+    "basis": "official outer envelope"
+  },
+  "presentation": {
+    "screen": {
+      "shape": "circle",
+      "sizeMm": [
+        36.55,
+        36.55
+      ],
+      "positionMm": [
+        0,
+        0,
+        7.3
+      ],
+      "basis": "Exact annotated manufacturer optical window; center is photo registered, with1.5mm positional uncertainty."
+    },
+    "inspectionGroups": [
+      {
+        "id": "front-cap-inspection",
+        "parts": [
+          "case-front-annulus",
+          "live-display",
+          "official-front-photo"
+        ],
+        "offsetMm": [
+          65.2,
+          0,
+          12
+        ],
+        "sourceIds": [
+          "dimension-photo"
+        ],
+        "notes": "Illustrative front-cap separation reveals UNKNOWN PCB. The displacement is not assembly travel."
+      },
+      {
+        "id": "rear-cap-inspection",
+        "parts": [
+          "case-rear-cap"
+        ],
+        "offsetMm": [
+          -65.2,
+          0,
+          -12
+        ],
+        "sourceIds": [
+          "dimension-photo"
+        ],
+        "notes": "Independent rear-cap separation; hollow walls remain in place. Exact internal mounting is unknown."
+      }
+    ]
+  },
+  "limitations": [
+    "Manufacturer CAD not found in the inspected exact repository/resources. Outer dimensions and original front photograph are retained; hidden PCB/battery, detailed moulding, side controls and connector mating geometry are UNKNOWN.",
+    "The source photo is unchanged and clipped outside the live display; displayed source artwork is never used as simulated pixels. No physical fit or colour calibration is claimed.",
+    "Hollow repair: Previous solid-envelope representation is superseded. Exterior printed dimensions retained; 1.5mm wall/cap thickness, simplified corner/side profiles and unannotated port positions are explicit estimates. Only visible openings are approximated; no screw threads, hidden electronics, battery, seals or connector mating model is invented."
+  ],
+  "method": "dimension-photo-reconstruction",
+  "sourceSearch": {
+    "priority": "Manufacturer CAD, then manufacturer dimensioned photographs",
+    "date": "2026-11-23",
+    "scope": "Pinned official product resources and manufacturer repository tree inspected; see S3 source manifests."
+  },
+  "photoRegistration": {
+    "image": "dimension-photo.jpg",
+    "sourcePixels": [
+      115,
+      63,
+      493,
+      441
+    ],
+    "physicalSizeMm": [
+      50.2,
+      50.2
+    ],
+    "method": "Front-face pixel bounds registered to the printed manufacturer dimension; source image is unchanged.",
+    "uncertaintyMm": 1.5,
+    "review": {
+      "file": "dimension-photo.jpg",
+      "pixelFromModelXY": [
+        [
+          7.529880478087649,
+          0,
+          304.0
+        ],
+        [
+          0,
+          -7.529880478087649,
+          252.0
+        ]
+      ],
+      "includeParts": [
+        "case-front-annulus"
+      ],
+      "basis": "Same explicitly declared source-pixel registration as the production front texture. Overlay checks the exterior contour only; no hidden dimensions or independent camera calibration inferred."
+    }
+  },
+  "schemaVersion": "1",
+  "unit": "mm",
+  "strideFloats": 6,
+  "binary": "geometry.bin.gz",
+  "binaryCompression": "gzip",
+  "parts": [
+    {
+      "name": "case-side-ring",
+      "role": "shell",
+      "color": "#24272b",
+      "basis": "Printed manufacturer outer dimensions; hollow presentation only. Wall/cap thickness 1.5mm and unannotated split/opening dimensions are estimates, not a measured enclosure interior, connector mating interface or manufacturing CAD.",
+      "byteOffset": 0,
+      "vertexCount": 3348,
+      "boundsMm": [
+        [
+          -25.100000381469727,
+          -25.100000381469727,
+          -5.75
+        ],
+        [
+          25.100000381469727,
+          25.100000381469727,
+          5.75
+        ]
+      ]
+    },
+    {
+      "name": "case-front-annulus",
+      "role": "shell",
+      "color": "#24272b",
+      "basis": "Printed manufacturer outer dimensions; hollow presentation only. Wall/cap thickness 1.5mm and unannotated split/opening dimensions are estimates, not a measured enclosure interior, connector mating interface or manufacturing CAD.",
+      "byteOffset": 80352,
+      "vertexCount": 2688,
+      "boundsMm": [
+        [
+          -25.100000381469727,
+          -25.100000381469727,
+          5.75
+        ],
+        [
+          25.100000381469727,
+          25.100000381469727,
+          7.25
+        ]
+      ]
+    },
+    {
+      "name": "case-rear-cap",
+      "role": "shell",
+      "color": "#24272b",
+      "basis": "Printed manufacturer outer dimensions; hollow presentation only. Wall/cap thickness 1.5mm and unannotated split/opening dimensions are estimates, not a measured enclosure interior, connector mating interface or manufacturing CAD.",
+      "byteOffset": 144864,
+      "vertexCount": 1524,
+      "boundsMm": [
+        [
+          -25.100000381469727,
+          -25.100000381469727,
+          -7.25
+        ],
+        [
+          25.100000381469727,
+          25.100000381469727,
+          -5.75
+        ]
+      ]
+    },
+    {
+      "name": "official-front-photo",
+      "role": "component",
+      "color": "#ffffff",
+      "texture": {
+        "file": "dimension-photo.jpg",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -40.37248677248677,
+          -32.53703703703704,
+          87.11957671957673,
+          33.46666666666667
+        ]
+      },
+      "basis": "Manufacturer annotated dimensions and unchanged photo; perspective/registration uncertainty stated separately.",
+      "byteOffset": 181440,
+      "vertexCount": 672,
+      "boundsMm": [
+        [
+          -25.100000381469727,
+          -25.100000381469727,
+          7.28000020980835
+        ],
+        [
+          25.100000381469727,
+          25.100000381469727,
+          7.28000020980835
+        ]
+      ]
+    }
+  ],
+  "derivedParts": [
+    {
+      "id": "unknown-internal-reference",
+      "kind": "printed-marking",
+      "lines": [
+        "UNKNOWN"
+      ],
+      "color": "#8b918f",
+      "geometry": {
+        "sizeMm": [
+          20,
+          5
+        ],
+        "centerMm": [
+          0,
+          0,
+          -7.28
+        ],
+        "rotation": [
+          0,
+          3.141592653589793,
+          0
+        ]
+      },
+      "basis": "Unmodeled reverse/internal structures are explicitly unknown; this text is an annotation, not a PCB replica."
+    },
+    {
+      "id": "pcb-inner-unknown",
+      "kind": "pcb-placeholder",
+      "geometry": {
+        "sizeMm": [
+          40.2,
+          40.2,
+          1
+        ],
+        "centerMm": [
+          0,
+          0,
+          0
+        ],
+        "labelSide": "front",
+        "shape": "disc"
+      },
+      "color": "#596767",
+      "basis": "UNKNOWN hidden PCB: size/thickness are inspection placeholders only; no sourced layout or assembly-fit claim."
+    }
+  ],
+  "artifacts": {
+    "dimension-photo.jpg": "bf165f5e53c3594170afdb796b7affa2d1fd7b893659c603c4ab8b9fc5fb8060",
+    "geometry.bin.gz": "f3548e8bceb68030a133a70a26fa6f24bb9bde2787fe0610ab362bc5ba922d76",
+    "model-plan.json": "89d22e637231110b6590b6d7ee6824c07ead670a7355978335765342b503f574",
+    "source-manifest.json": "7770ad04d3b53a6a1b073becd0f09e75d4df3088be3e982c5e9e35803734d6e0",
+    "SOURCE-RIGHTS.txt": "04a305bbd4984f08fe8f5399987976d9b52d7677d64eec6c4efc6f85e89870bb"
+  },
+  "provenance": {
+    "kind": "dimension-photo-reconstruction",
+    "sources": [
+      {
+        "url": "https://www.waveshare.com/img/devkit/ESP32-S3-Touch-AMOLED-1.43C/ESP32-S3-Touch-AMOLED-1.43C-details-size.jpg",
+        "resolvedUrl": "https://www.waveshare.com/img/devkit/ESP32-S3-Touch-AMOLED-1.43C/ESP32-S3-Touch-AMOLED-1.43C-details-size.jpg",
+        "discoveredFrom": "https://www.waveshare.com/product/esp32-related/esp32-s3-touch-amoled-1.43c.htm",
+        "fetchedAt": "2026-11-23T16:48:54.164614Z",
+        "sha256": "bf165f5e53c3594170afdb796b7affa2d1fd7b893659c603c4ab8b9fc5fb8060",
+        "bytes": 47174,
+        "archiveName": "ESP32-S3-Touch-AMOLED-1.43C-details-size.jpg",
+        "mediaType": "image/jpeg",
+        "id": "dimension-photo",
+        "file": "dimension-photo.jpg",
+        "role": "dimension-and-photo-reference",
+        "rights": "Manufacturer rights retained; public access does not establish a general redistribution licence.",
+        "imagePixels": [
+          960,
+          497
+        ]
+      }
+    ],
+    "generator": "tools/build-waveshare-models.py",
+    "generatorSha256": "4dba59d4dc1973226dce3184d3e9c26c9322b606df8f309ebc2c142ac3a4e780",
+    "tessellation": {
+      "deflectionMm": 0.05,
+      "angleRadians": 0.25
+    },
+    "licenseFile": "SOURCE-RIGHTS.txt",
+    "materialBasis": "Unchanged manufacturer photograph where mapped; simplified untextured materials are visual estimates, not measured optical properties."
+  },
+  "sourceTransform": {
+    "matrixRows": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "scale": 1,
+    "note": "Native millimetre dimensions. Photo registration and illustrative layouts do not establish internal electronics or connector mating geometry."
+  }
+}

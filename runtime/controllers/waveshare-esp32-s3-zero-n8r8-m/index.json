@@ -1,0 +1,88 @@
+{
+  "id": "waveshare-esp32-s3-zero-n8r8-m",
+  "name": "Waveshare ESP32-S3-Zero-N8R8-M",
+  "sku": "33549",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-zero-n8r8-m"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-zero-n8r8-m.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "visualVariantOf": "waveshare-esp32-s3-zero",
+  "runtime": {
+    "board": "waveshare-s3-zero-n8r8-m",
+    "flashMb": 8,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "storefront",
+      "title": "Official exact SKU/options and manufacturer product description",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-zero.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "overview",
+      "title": "overview.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Zero",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Zero/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "arduino-guide",
+      "title": "Arduino.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Zero/Arduino",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "micropython-guide",
+      "title": "MicroPython.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Zero/MicroPython",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic",
+      "title": "ESP32-S3-Zero-Sch.pdf",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Zero/ESP32-S3-Zero-Sch.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "led-example",
+      "title": "官方 LED 程序与线序",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Zero/Esp32-s3-zero-code.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "firmware-archive",
+      "title": "厂家链接的原始固件 ZIP",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Zero/Esp32-s3-zero-code.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "led-bsp",
+      "title": "BlinkRGB/BlinkRGB.ino",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Zero/Esp32-s3-zero-code.zip",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-zero-n8r8-m/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-zero-factory-reference"
+}

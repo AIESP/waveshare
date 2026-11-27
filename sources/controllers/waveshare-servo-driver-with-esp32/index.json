@@ -1,0 +1,63 @@
+{
+  "id": "waveshare-servo-driver-with-esp32",
+  "name": "Waveshare Servo Driver with ESP32",
+  "sku": "21593",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-servo-driver-esp32-mechanical"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-servo-driver-with-esp32.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-servo-driver-esp32",
+    "flashMb": 4,
+    "psramMb": 0,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "storefront",
+      "title": "Official storefront exact SKU options",
+      "url": "https://www.waveshare.com/product/esp32-related/servo-driver-with-esp32.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "overview",
+      "title": "overview.html",
+      "url": "https://docs.waveshare.com/Servo_Driver_with_ESP32",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "manufacturer-source",
+      "title": "SERVO_DRIVER_WITH_ESP32.zip",
+      "url": "https://files.waveshare.com/wiki/Servo-Driver-with-ESP32/SERVO_DRIVER_WITH_ESP32.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html",
+      "url": "https://docs.waveshare.com/Servo_Driver_with_ESP32/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic",
+      "title": "Servo_Driver_with_ESP32.pdf",
+      "url": "https://files.waveshare.com/wiki/Servo-Driver-with-ESP32/Servo_Driver_with_ESP32.pdf",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-servo-driver-esp32-mechanical/model.json",
+    "status": "partial",
+    "provenance": "official-cad"
+  },
+  "defaultFirmwareId": "waveshare-servo-driver-with-esp32-official-source"
+}

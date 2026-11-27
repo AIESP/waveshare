@@ -1,0 +1,88 @@
+{
+  "id": "waveshare-esp32-s3-dev-kit-n16r8-m",
+  "name": "Waveshare ESP32-S3-DEV-KIT-N16R8-M",
+  "sku": "28836",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-dev-kit-n16r8-m"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-dev-kit-n16r8-m.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "visualVariantOf": "waveshare-esp32-s3-dev-kit-n8r8",
+  "runtime": {
+    "board": "waveshare-s3-devkit-n16r8-m",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "storefront",
+      "title": "Official exact SKU/options and manufacturer product description",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-dev-kit-n8r8.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "overview",
+      "title": "overview.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-DEV-KIT-N8R8",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-DEV-KIT-N8R8/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "arduino-guide",
+      "title": "Arduino.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-DEV-KIT-N8R8/Arduino",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "micropython-guide",
+      "title": "MicroPython.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-DEV-KIT-N8R8/MicroPython",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic",
+      "title": "ESP32-S3-DEV-KIT-N8R8-schematic.pdf",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-DEV-KIT-N8R8/ESP32-S3-DEV-KIT-N8R8-schematic.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "led-example",
+      "title": "官方 LED 程序与线序",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-DEV-KIT-N8R8/ESP32-S3-DEV-KIT-MPY-Example.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "firmware-archive",
+      "title": "厂家链接的原始固件 ZIP",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-DEV-KIT-N8R8/ESP32-S3-DEV-KIT-N8R8-micropython-firmware.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "led-bsp",
+      "title": "ESP32-S3-DEV-KIT-MPY-Example/7-RGB-LED/rgb.py",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-DEV-KIT-N8R8/ESP32-S3-DEV-KIT-MPY-Example.zip",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-dev-kit-n16r8-m/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-dev-kit-n16r8-m-micropython"
+}

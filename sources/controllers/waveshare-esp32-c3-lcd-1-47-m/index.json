@@ -1,0 +1,57 @@
+{
+  "id": "waveshare-esp32-c3-lcd-1-47-m",
+  "name": "Waveshare ESP32-C3-LCD-1.47-M",
+  "sku": "34664",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-c3-lcd-1-47-m"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-c3-lcd-1-47-m.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-c3-lcd147",
+    "flashMb": 4,
+    "psramMb": 0,
+    "touch": false,
+    "status": "partial"
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "overview.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C3-LCD-1.47",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C3-LCD-1.47/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "product",
+      "title": "Official exact-SKU selection",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-c3-lcd-1.47.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "factory",
+      "title": "firmware/ESP32-C3-LCD-1.47_FactoryOnly_20260514.bin",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C3-LCD-1.47/a62da5a5c5dfdc1f2b2c8fe37283aa784f47cbab/firmware/ESP32-C3-LCD-1.47_FactoryOnly_20260514.bin",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-c3-lcd-1-47-m/model.json",
+    "status": "partial",
+    "provenance": "official-cad"
+  },
+  "defaultFirmwareId": "waveshare-c3-lcd147-factory"
+}

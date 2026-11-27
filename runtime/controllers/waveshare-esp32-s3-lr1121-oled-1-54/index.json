@@ -1,0 +1,57 @@
+{
+  "id": "waveshare-esp32-s3-lr1121-oled-1-54",
+  "name": "Waveshare ESP32-S3-LR1121-OLED-1.54-HF",
+  "sku": "35899",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-lr1121-oled-1-54"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-lr1121-oled-1-54.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-lr1121-oled154",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "official-store",
+      "title": "官方商品页与精确SKU选项",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-lr1121-oled-1.54.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "official-overview",
+      "title": "官方型号、容量、接口与屏幕规格",
+      "url": "https://docs.waveshare.com/ESP32-S3-LR1121-OLED-1.54",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-0",
+      "title": "固定提交：README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/esp32-s3-lr1121-oled-1.54/4bc5007b471ab6ac0b25645e049ddb42b2d5e757/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-1",
+      "title": "固定提交：firmware/README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/esp32-s3-lr1121-oled-1.54/4bc5007b471ab6ac0b25645e049ddb42b2d5e757/firmware/README.md",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-lr1121-oled-1-54/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-lr1121-oled-1-54-factory"
+}

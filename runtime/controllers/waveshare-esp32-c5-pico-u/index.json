@@ -1,0 +1,57 @@
+{
+  "id": "waveshare-esp32-c5-pico-u",
+  "name": "Waveshare ESP32-C5-Pico-U",
+  "sku": "35532",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-c5-pico"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-c5-pico-u.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-c5-pico",
+    "flashMb": 4,
+    "psramMb": 0,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "Exact official overview and SKU table",
+      "url": "https://docs.waveshare.com/ESP32-C5-Pico",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "rgb-example",
+      "title": "examples__Arduino__examples__01_WS2812_RGB__01_WS2812_RGB.ino",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C5-Pico/cd413f3b76723516c8c264034f462381fe0ac0ac/examples/Arduino/examples/01_WS2812_RGB/01_WS2812_RGB.ino",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html",
+      "url": "https://docs.waveshare.com/ESP32-C5-Pico/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic",
+      "title": "schematic__ESP32-C5-Pico.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C5-Pico/cd413f3b76723516c8c264034f462381fe0ac0ac/schematic/ESP32-C5-Pico.pdf",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-c5-pico/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-esp32-c5-pico-official-reference"
+}

@@ -1,0 +1,94 @@
+{
+  "id": "waveshare-esp32-s3-touch-amoled-2-16",
+  "modelSha256": "ffcaeeb1903f8aa1bc221a1420ccd9f443d89acf35300e26a69e07aace61c4c1",
+  "geometry": {
+    "rawBytes": 84960,
+    "rawSha256": "1d0aae4db75dd6a32a36aa1d02fd314a5cbeda8362186da2c422f908af0fd7a0",
+    "gzipBytes": 7996,
+    "gzipSha256": "3bafa46f688438313b5b13a49af4cbb95449ec4b4273a324e822e2e62d61a983"
+  },
+  "generatorSha256": "4dba59d4dc1973226dce3184d3e9c26c9322b606df8f309ebc2c142ac3a4e780",
+  "engine": {
+    "cadquery-ocp": "7.8.1.1.post1",
+    "numpy": "2.3.5"
+  },
+  "checks": [
+    {
+      "name": "case-side-ring",
+      "maxFloat32ErrorMm": 9.087001657803739e-07,
+      "triangles": 456
+    },
+    {
+      "name": "case-front-annulus",
+      "maxFloat32ErrorMm": 9.122726680743654e-07,
+      "triangles": 416
+    },
+    {
+      "name": "case-rear-cap",
+      "maxFloat32ErrorMm": 9.087001657803739e-07,
+      "triangles": 204
+    },
+    {
+      "name": "official-front-photo",
+      "maxFloat32ErrorMm": 9.122726680743654e-07,
+      "triangles": 104
+    }
+  ],
+  "dimensionTargets": [
+    {
+      "part": "case-front-annulus",
+      "sizeMm": [
+        46,
+        46,
+        1.5
+      ],
+      "toleranceMm": 0.001
+    },
+    {
+      "part": "case-rear-cap",
+      "sizeMm": [
+        46,
+        46,
+        1.5
+      ],
+      "toleranceMm": 0.001
+    },
+    {
+      "part": "case-front-annulus",
+      "sizeMm": [
+        46,
+        46,
+        1.5
+      ],
+      "toleranceMm": 0.001
+    },
+    {
+      "part": "case-rear-cap",
+      "sizeMm": [
+        46,
+        46,
+        1.5
+      ],
+      "toleranceMm": 0.001
+    },
+    {
+      "part": "case-front-annulus",
+      "sizeMm": [
+        46,
+        46,
+        1.5
+      ],
+      "toleranceMm": 0.001
+    },
+    {
+      "part": "case-rear-cap",
+      "sizeMm": [
+        46,
+        46,
+        1.5
+      ],
+      "toleranceMm": 0.001
+    }
+  ],
+  "scope": "Hash-pinned source export and finite/range/bounds checks. Photo, browser, hardware fit and firmware acceptance are separate."
+}

@@ -1,0 +1,57 @@
+{
+  "id": "waveshare-esp32-c5-wifi6-kit-n32r8-u",
+  "name": "Waveshare ESP32-C5-WIFI6-KIT-N32R8-U",
+  "sku": "34455",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-c5-wifi6-kit"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-c5-wifi6-kit-n32r8-u.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-c5-wifi6-n32r8",
+    "flashMb": 32,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "overview",
+      "title": "Exact official overview and SKU table",
+      "url": "https://docs.waveshare.com/ESP32-C5-WIFI6-KIT",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "demo-archive",
+      "title": "ESP32-C5-WIFI6-KIT-NXRX-Demo.zip",
+      "url": "https://files.waveshare.com/wiki/ESP32-C5-WIFI6-KIT-NXRX/ESP32-C5-WIFI6-KIT-NXRX-Demo.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic",
+      "title": "ESP32-C5-WIFI6-KIT-NXRX-Schematic.pdf",
+      "url": "https://files.waveshare.com/wiki/ESP32-C5-WIFI6-KIT-NXRX/ESP32-C5-WIFI6-KIT-NXRX-Schematic.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html",
+      "url": "https://docs.waveshare.com/ESP32-C5-WIFI6-KIT/Resources-And-Documents",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-c5-wifi6-kit/model.json",
+    "status": "partial",
+    "provenance": "official-cad"
+  },
+  "defaultFirmwareId": "waveshare-esp32-c5-wifi6-kit-official-reference"
+}

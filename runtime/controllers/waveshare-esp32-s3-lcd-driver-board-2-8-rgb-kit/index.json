@@ -1,0 +1,57 @@
+{
+  "id": "waveshare-esp32-s3-lcd-driver-board-2-8-rgb-kit",
+  "name": "Waveshare ESP32-S3-LCD-Driver-Board-2.8-RGB-Kit",
+  "sku": "27780",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-s3-lcd-driver-28-mechanical"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-lcd-driver-board-2-8-rgb-kit.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-lcd-driver-28",
+    "flashMb": 8,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": true
+  },
+  "sources": [
+    {
+      "id": "storefront",
+      "title": "Official exact SKU/options and manufacturer product description",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-lcd-driver-board.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "overview",
+      "title": "overview.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-LCD-Driver-Board",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "schematic",
+      "title": "ESP32-S3-LCD-Driver-Board-Sch.pdf",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-LCD-Driver-Board/ESP32-S3-LCD-Driver-Board-Sch.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "manufacturer-archive",
+      "title": "Original legacy RGB example bundle; exceeds browser archive bounds",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-LCD-Driver-Board/ESP32-S3-LCD-Driver-Board-demo.zip",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-s3-lcd-driver-28-mechanical/model.json",
+    "status": "partial",
+    "provenance": "dimension-photo-reconstruction"
+  },
+  "defaultFirmwareId": "waveshare-esp32-s3-lcd-driver-board-factory"
+}

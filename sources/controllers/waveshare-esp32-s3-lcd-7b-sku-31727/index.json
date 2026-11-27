@@ -1,0 +1,200 @@
+{
+  "id": "waveshare-esp32-s3-lcd-7b-sku-31727",
+  "name": "Waveshare ESP32-S3-LCD-7B",
+  "sku": "31727",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "waveshare-esp32-s3-lcd-7b"
+  ],
+  "knowledgeUrl": "./knowledge/waveshare-esp32-s3-lcd-7b-sku-31727.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "waveshare-s3-lcd7b",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "id": "official-store",
+      "title": "官方商品页与精确SKU选项",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-lcd-7b.htm",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "official-overview",
+      "title": "官方型号、容量、接口与屏幕规格",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-7B",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-0",
+      "title": "固定提交：README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/README.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-1",
+      "title": "固定提交：README_ZH.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/README_ZH.md",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-2",
+      "title": "固定提交：examples/ESP-IDF/06_LCD/main/main.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/06_LCD/main/main.c",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-3",
+      "title": "固定提交：examples/ESP-IDF/07_SD/main/main.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/07_SD/main/main.c",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-4",
+      "title": "固定提交：examples/ESP-IDF/08_Touch/components/i2c/CMakeLists.txt",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/08_Touch/components/i2c/CMakeLists.txt",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-5",
+      "title": "固定提交：examples/ESP-IDF/08_Touch/components/i2c/i2c.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/08_Touch/components/i2c/i2c.c",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-6",
+      "title": "固定提交：examples/ESP-IDF/08_Touch/components/i2c/i2c.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/08_Touch/components/i2c/i2c.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-7",
+      "title": "固定提交：examples/ESP-IDF/08_Touch/components/io_extension/CMakeLists.txt",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/08_Touch/components/io_extension/CMakeLists.txt",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-8",
+      "title": "固定提交：examples/ESP-IDF/08_Touch/components/io_extension/io_extension.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/08_Touch/components/io_extension/io_extension.c",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-9",
+      "title": "固定提交：examples/ESP-IDF/08_Touch/components/io_extension/io_extension.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/08_Touch/components/io_extension/io_extension.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-10",
+      "title": "固定提交：examples/ESP-IDF/08_Touch/components/rgb_lcd_port/CMakeLists.txt",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/08_Touch/components/rgb_lcd_port/CMakeLists.txt",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-11",
+      "title": "固定提交：examples/ESP-IDF/08_Touch/components/rgb_lcd_port/rgb_lcd_port.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/08_Touch/components/rgb_lcd_port/rgb_lcd_port.c",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-12",
+      "title": "固定提交：examples/ESP-IDF/08_Touch/components/rgb_lcd_port/rgb_lcd_port.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/08_Touch/components/rgb_lcd_port/rgb_lcd_port.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-13",
+      "title": "固定提交：examples/ESP-IDF/08_Touch/components/sd/CMakeLists.txt",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/08_Touch/components/sd/CMakeLists.txt",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-14",
+      "title": "固定提交：examples/ESP-IDF/08_Touch/components/sd/sd.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/08_Touch/components/sd/sd.c",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-15",
+      "title": "固定提交：examples/ESP-IDF/08_Touch/components/sd/sd.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/08_Touch/components/sd/sd.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-16",
+      "title": "固定提交：examples/ESP-IDF/08_Touch/components/touch/CMakeLists.txt",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/08_Touch/components/touch/CMakeLists.txt",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-17",
+      "title": "固定提交：examples/ESP-IDF/08_Touch/components/touch/gt911.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/08_Touch/components/touch/gt911.c",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-18",
+      "title": "固定提交：examples/ESP-IDF/08_Touch/components/touch/gt911.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/08_Touch/components/touch/gt911.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-19",
+      "title": "固定提交：examples/ESP-IDF/08_Touch/components/touch/touch.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/08_Touch/components/touch/touch.c",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-20",
+      "title": "固定提交：examples/ESP-IDF/08_Touch/components/touch/touch.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/08_Touch/components/touch/touch.h",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-21",
+      "title": "固定提交：examples/ESP-IDF/08_Touch/main/CMakeLists.txt",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/08_Touch/main/CMakeLists.txt",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-22",
+      "title": "固定提交：examples/ESP-IDF/08_Touch/main/idf_component.yml",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/08_Touch/main/idf_component.yml",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-23",
+      "title": "固定提交：examples/ESP-IDF/08_Touch/main/main.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/examples/ESP-IDF/08_Touch/main/main.c",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-24",
+      "title": "固定提交：hardware/dimensions/ESP32-S3-Touch-LCD-7B-20251025.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/hardware/dimensions/ESP32-S3-Touch-LCD-7B-20251025.pdf",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "board-source-25",
+      "title": "固定提交：hardware/schematics/ESP32-S3-Touch-LCD-7B-Schematic.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-7B/c652c902db607f7ffb376257393cfd7657aa6428/hardware/schematics/ESP32-S3-Touch-LCD-7B-Schematic.pdf",
+      "checkedAt": "2026-11-23"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/waveshare-esp32-s3-lcd-7b/model.json",
+    "status": "partial",
+    "provenance": "official-cad"
+  }
+}
