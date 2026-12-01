@@ -757,5 +757,39 @@
       "grouping": "Every native solid/shell retained at original millimetre scale; identical source materials grouped for rendering."
     }
   },
-  "photoRegistration": {}
+  "photoRegistration": {},
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-shell",
+      "positionMm": [
+        -7.619961142539978,
+        10.426202774047852,
+        1.6695214956998825
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "photo-0"
+      ],
+      "allowConnections": false,
+      "basis": "native-CAD-lip-and-inner-section-mechanical-reference",
+      "notes": "Original non-centered manufacturer CAD frame retained. USB lip/inner aperture measured independently of rear legs. CurrentFH8 versus retainedFH4 electrical/CAD revision correspondence remains unverified; no memory-capacity or mating conclusion."
+    }
+  ],
+  "portFramePostprocess": {
+    "builder": "tools/fix-waveshare-c6zero-ports-20261201.py",
+    "inputModelSha256": "cdb07324aaee8bae90a91bd149c8a39fef238037b534df5c08d85d54826312b9"
+  }
 }

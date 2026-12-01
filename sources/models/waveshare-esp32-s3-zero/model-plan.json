@@ -903,5 +903,39 @@
       ],
       "scope": "Nominal board rectangle registration. Package positions remain unscaled native CAD."
     }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-shell",
+      "positionMm": [
+        4.029273986816406e-05,
+        12.98401927947998,
+        1.670000672340393
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "component-photo"
+      ],
+      "allowConnections": false,
+      "basis": "native-CAD-positive-Y-lip-and-inner-aperture-section",
+      "notes": "Exact base FH4R2 board retained CAD. Positive-Y lip vertices and0.02mm inward section establish mouth center, excluding rear legs. No N8R8/other-capacity identity or plug/pin mating certification."
+    }
+  ],
+  "usbMouthPostprocess": {
+    "builder": "tools/fix-waveshare-s3zero-usb-20261201.py",
+    "inputModelSha256": "06e1e214db504e50028dc3c7470575347781698210c640f72616ddaf0ce840ee"
   }
 }

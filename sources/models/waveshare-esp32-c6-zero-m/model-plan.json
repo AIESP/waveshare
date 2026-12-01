@@ -780,5 +780,97 @@
       "grouping": "Every native solid/shell retained at original millimetre scale; identical source materials grouped for rendering."
     }
   },
-  "photoRegistration": {}
+  "photoRegistration": {},
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-shell",
+      "positionMm": [
+        -7.619961142539978,
+        10.426202774047852,
+        1.6695214956998825
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "photo-0"
+      ],
+      "allowConnections": false,
+      "basis": "native-CAD-lip-and-inner-section-mechanical-reference",
+      "notes": "Original non-centered manufacturer CAD frame retained. USB lip/inner aperture measured independently of rear legs. CurrentFH8 versus retainedFH4 electrical/CAD revision correspondence remains unverified; no memory-capacity or mating conclusion."
+    },
+    {
+      "id": "gpio-front-left",
+      "type": "2.54mm-1x9-male-header",
+      "parentPart": "native-header-left",
+      "positionMm": [
+        -15.239997863769531,
+        -2.548215627670288,
+        -9.899999618530273
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "photo-4",
+        "photo-6"
+      ],
+      "allowConnections": false,
+      "basis": "native-CAD-nine-terminal-tip-plane",
+      "notes": "Left/right is explicit manufacturer front-photo identity, not rear-view image order. Source native row retained, including its small original placement offset. Anchor is the center of nine male pin tips at negativeZ. Pin1/index, exact mate and insertion depth remain unverified; no routing enabled."
+    },
+    {
+      "id": "gpio-front-right",
+      "type": "2.54mm-1x9-male-header",
+      "parentPart": "native-header-right",
+      "positionMm": [
+        0.0,
+        -2.5399997234344482,
+        -9.899999618530273
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "photo-4",
+        "photo-6"
+      ],
+      "allowConnections": false,
+      "basis": "native-CAD-nine-terminal-tip-plane",
+      "notes": "Left/right is explicit manufacturer front-photo identity, not rear-view image order. Source native row retained, including its small original placement offset. Anchor is the center of nine male pin tips at negativeZ. Pin1/index, exact mate and insertion depth remain unverified; no routing enabled."
+    }
+  ],
+  "portFramePostprocess": {
+    "builder": "tools/fix-waveshare-c6zero-ports-20261201.py",
+    "inputModelSha256": "a8b5436669b778dac7c528e8414af36324783d0a6815f9eddb0ec01d8ec17fb1"
+  }
 }

@@ -1354,7 +1354,7 @@
     "dimension-photo.webp": "36f7e6052a823dd51b31d19adb3a20339345222ba16bf675a1e4c44dbf6c34b2",
     "component-photo.webp": "9fd9070d20bb31a1d6ac37bfe5eb18201de6c04398f41bf5c814bcd060f17c53",
     "geometry.bin.gz": "5cf29755f8fed218647ed6b2e459bc9a9deb588826b19d5b2108805775de00ec",
-    "model-plan.json": "01ee59f6e6012a0bc21428fecab0e0fb601b995399f6adbdebda3a7ad697c7e8",
+    "model-plan.json": "0a589336375740f8e686d0ee317863245e2dfe2e9adcc99fff1bbf802e5c114c",
     "source-manifest.json": "69308aea39e1315e3382c5d92edd6c713419033988f4dc63123ad7904571bc13",
     "SOURCE-RIGHTS.txt": "21c3b632757186f2043b5762b325beca69b1dddd0544650fc009508fd016a21f"
   },
@@ -1444,7 +1444,14 @@
       "angleRadians": 0.25
     },
     "licenseFile": "SOURCE-RIGHTS.txt",
-    "materialBasis": "Manufacturer CAD colors where useful; explicit photo-based overrides and simple PBR approximations are visual choices, not measured materials."
+    "materialBasis": "Manufacturer CAD colors where useful; explicit photo-based overrides and simple PBR approximations are visual choices, not measured materials.",
+    "usbMouthPostprocess": {
+      "builder": "tools/fix-waveshare-s3zero-usb-20261201.py",
+      "sha256": "70a04fa68433881c2cba9b8630c59413aa1d9477d6f77999e3c070e4ddb3a0bb",
+      "helper": "tools/correct-waveshare-usb-mouth-slice-20261201.py",
+      "helperSha256": "f140635ef365f9689412e952a9b87c58af0a8802f8ce736029f1db072ace1319",
+      "geometryUnchanged": true
+    }
   },
   "sourceTransform": {
     "matrixRows": [
@@ -1475,5 +1482,35 @@
     ],
     "scale": 1,
     "note": "Millimetre geometry. Documented rigid transforms only. No CAD scaling."
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-shell",
+      "positionMm": [
+        4.029273986816406e-05,
+        12.98401927947998,
+        1.670000672340393
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "component-photo"
+      ],
+      "allowConnections": false,
+      "basis": "native-CAD-positive-Y-lip-and-inner-aperture-section",
+      "notes": "Exact base FH4R2 board retained CAD. Positive-Y lip vertices and0.02mm inward section establish mouth center, excluding rear legs. No N8R8/other-capacity identity or plug/pin mating certification."
+    }
+  ]
 }

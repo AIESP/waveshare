@@ -2284,13 +2284,26 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-zero-m/model-plan.json",
-      "sha256": "ec179ee6413f376f6436ff7532ed52acba63fa7f1dcc29feba1feae7dd29c12b",
-      "bytes": 23701,
+      "sha256": "00aba794f0b428a17dcff7ffcde433570477170f524bbb8d92b51f86417e15cb",
+      "bytes": 26454,
       "mode": 420,
       "storage": {
         "module": "waveshare-sources",
         "path": "models/waveshare-esp32-c6-zero-m/model-plan.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "ec179ee6413f376f6436ff7532ed52acba63fa7f1dcc29feba1feae7dd29c12b",
+        "bytes": 23701,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round02",
+          "receipt": "docs/platform/evidence/ports-waveshare-20261201/round02-adoption.json",
+          "sha256": "00aba794f0b428a17dcff7ffcde433570477170f524bbb8d92b51f86417e15cb",
+          "scope": "Declared visual frames and source/corrective reconstruction only; no new mating/electrical/guest certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-zero-m/overview.html.gz",
@@ -2334,13 +2347,26 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-zero/model-plan.json",
-      "sha256": "0ef4aa9a609f83fa16ef72cd2cd0a7bff06273fa812a90b653df2dc3cd70dac5",
-      "bytes": 23055,
+      "sha256": "e39025bf70f550faf1ea51bf9505f1477179cd44af4420351d3dfacd8615bfdb",
+      "bytes": 24059,
       "mode": 420,
       "storage": {
         "module": "waveshare-sources",
         "path": "models/waveshare-esp32-c6-zero/model-plan.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "0ef4aa9a609f83fa16ef72cd2cd0a7bff06273fa812a90b653df2dc3cd70dac5",
+        "bytes": 23055,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round02",
+          "receipt": "docs/platform/evidence/ports-waveshare-20261201/round02-adoption.json",
+          "sha256": "e39025bf70f550faf1ea51bf9505f1477179cd44af4420351d3dfacd8615bfdb",
+          "scope": "Declared visual frames and source/corrective reconstruction only; no new mating/electrical/guest certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-zero/overview.html.gz",
@@ -5976,13 +6002,26 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-s3-touch-lcd-1-28/model-plan.json",
-      "sha256": "aac510789ba490533a257666e54ed9be248e35e1385fe481a292dbde80397998",
-      "bytes": 74926,
+      "sha256": "09f1d65edb7b2580f1bdd482d9c3fb90c39d22c69783687aecb486ebb6c7c151",
+      "bytes": 76252,
       "mode": 420,
       "storage": {
         "module": "waveshare-sources",
         "path": "models/waveshare-esp32-s3-touch-lcd-1-28/model-plan.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "aac510789ba490533a257666e54ed9be248e35e1385fe481a292dbde80397998",
+        "bytes": 74926,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round02",
+          "receipt": "docs/platform/evidence/ports-waveshare-20261201/round02-adoption.json",
+          "sha256": "09f1d65edb7b2580f1bdd482d9c3fb90c39d22c69783687aecb486ebb6c7c151",
+          "scope": "Declared visual frames and source/corrective reconstruction only; no new mating/electrical/guest certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-s3-touch-lcd-1-28/overview.html.gz",
@@ -8156,13 +8195,26 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-s3-zero-m/model-plan.json",
-      "sha256": "0dc6514842cfe4f32d7746080be08a567afb6662e674c46551d0ee85a0efa78b",
-      "bytes": 46456,
+      "sha256": "ff6f164d593f4a0639cf2cbedfb23f814dd568f3abadd268009efead6fa8e655",
+      "bytes": 47494,
       "mode": 420,
       "storage": {
         "module": "waveshare-sources",
         "path": "models/waveshare-esp32-s3-zero-m/model-plan.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "0dc6514842cfe4f32d7746080be08a567afb6662e674c46551d0ee85a0efa78b",
+        "bytes": 46456,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round02",
+          "receipt": "docs/platform/evidence/ports-waveshare-20261201/round02-adoption.json",
+          "sha256": "ff6f164d593f4a0639cf2cbedfb23f814dd568f3abadd268009efead6fa8e655",
+          "scope": "Declared visual frames and source/corrective reconstruction only; no new mating/electrical/guest certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-s3-zero-m/resources.html.gz",
@@ -8246,13 +8298,26 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-s3-zero/model-plan.json",
-      "sha256": "01ee59f6e6012a0bc21428fecab0e0fb601b995399f6adbdebda3a7ad697c7e8",
-      "bytes": 22874,
+      "sha256": "0a589336375740f8e686d0ee317863245e2dfe2e9adcc99fff1bbf802e5c114c",
+      "bytes": 23835,
       "mode": 420,
       "storage": {
         "module": "waveshare-sources",
         "path": "models/waveshare-esp32-s3-zero/model-plan.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "01ee59f6e6012a0bc21428fecab0e0fb601b995399f6adbdebda3a7ad697c7e8",
+        "bytes": 22874,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round02",
+          "receipt": "docs/platform/evidence/ports-waveshare-20261201/round02-adoption.json",
+          "sha256": "0a589336375740f8e686d0ee317863245e2dfe2e9adcc99fff1bbf802e5c114c",
+          "scope": "Declared visual frames and source/corrective reconstruction only; no new mating/electrical/guest certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-s3-zero/resources.html.gz",

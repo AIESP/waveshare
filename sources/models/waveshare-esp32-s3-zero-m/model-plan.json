@@ -1988,5 +1988,40 @@
       "omittedIndices": [],
       "basis": "All40 unmodified native components retained; only explicitly estimated headers added."
     }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-shell",
+      "positionMm": [
+        4.029273986816406e-05,
+        12.98401927947998,
+        1.670000672340393
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "component-photo",
+        "exact-header-photo"
+      ],
+      "allowConnections": false,
+      "basis": "native-CAD-positive-Y-lip-and-inner-aperture-section",
+      "notes": "Exact M25517 uses the retained base FH4R2 USB CAD plus manufacturer exact-M photo. Positive-Y lip vertices and0.02mm inward section establish mouth center, excluding rear legs. No N8R8/other-capacity identity or plug/pin mating certification."
+    }
+  ],
+  "usbMouthPostprocess": {
+    "builder": "tools/fix-waveshare-s3zerom-usb-20261201.py",
+    "inputModelSha256": "da7885c325457622406a70b601ac00d8b930bfafbba1179c0d976426db6b45be"
   }
 }

@@ -712,7 +712,7 @@
     "source-archive.zip": "930ab0672fdf5faacd00328a72d0eea5a8cf9a296232aef0cb8e6c647ee68afd",
     "source.stp.gz": "8a311678519e16cf02e4f8a070a7866e637f81dda49d2a7a9d61edc513897132",
     "geometry.bin.gz": "03b425bc8610962321d6d8fe293d2673b6b964ca9a482633b989b6771e77ec2f",
-    "model-plan.json": "ec179ee6413f376f6436ff7532ed52acba63fa7f1dcc29feba1feae7dd29c12b",
+    "model-plan.json": "00aba794f0b428a17dcff7ffcde433570477170f524bbb8d92b51f86417e15cb",
     "source-manifest.json": "a1741333816191363fce80d1b8e4183cd4fa83e72c68f3ac1824aeeb8bd88aa6",
     "SOURCE-RIGHTS.txt": "43191eff45f7a306045ec863a8b465a946be1589bc05fec630038831edccca22"
   },
@@ -977,7 +977,15 @@
       "angleRadians": 0.25
     },
     "licenseFile": "SOURCE-RIGHTS.txt",
-    "materialBasis": "Native linear source colors converted to sRGB; absent source materials are neutral grey. No generated silkscreen or fabricated photo texture."
+    "materialBasis": "Native linear source colors converted to sRGB; absent source materials are neutral grey. No generated silkscreen or fabricated photo texture.",
+    "portFramePostprocess": {
+      "builder": "tools/fix-waveshare-c6zero-ports-20261201.py",
+      "sha256": "c8861bd31e3700c458c401846d22e31452c01658ed146033a1986c195fb772d1",
+      "helper": "tools/correct-waveshare-usb-mouth-slice-20261201.py",
+      "helperSha256": "f140635ef365f9689412e952a9b87c58af0a8802f8ce736029f1db072ace1319",
+      "geometryUnchanged": true,
+      "scope": "Mechanical reference frames only. ExactFH4/FH8 electrical/CAD revision mapping remains unknown."
+    }
   },
   "sourceTransform": {
     "matrixRows": [
@@ -1008,5 +1016,93 @@
     ],
     "scale": 1,
     "note": "Original native millimetre coordinates retained, front+Z andUSB toward+Y. No recentering, scaling, component replacement or assembly-depth fitting."
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-shell",
+      "positionMm": [
+        -7.619961142539978,
+        10.426202774047852,
+        1.6695214956998825
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "photo-0"
+      ],
+      "allowConnections": false,
+      "basis": "native-CAD-lip-and-inner-section-mechanical-reference",
+      "notes": "Original non-centered manufacturer CAD frame retained. USB lip/inner aperture measured independently of rear legs. CurrentFH8 versus retainedFH4 electrical/CAD revision correspondence remains unverified; no memory-capacity or mating conclusion."
+    },
+    {
+      "id": "gpio-front-left",
+      "type": "2.54mm-1x9-male-header",
+      "parentPart": "native-header-left",
+      "positionMm": [
+        -15.239997863769531,
+        -2.548215627670288,
+        -9.899999618530273
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "photo-4",
+        "photo-6"
+      ],
+      "allowConnections": false,
+      "basis": "native-CAD-nine-terminal-tip-plane",
+      "notes": "Left/right is explicit manufacturer front-photo identity, not rear-view image order. Source native row retained, including its small original placement offset. Anchor is the center of nine male pin tips at negativeZ. Pin1/index, exact mate and insertion depth remain unverified; no routing enabled."
+    },
+    {
+      "id": "gpio-front-right",
+      "type": "2.54mm-1x9-male-header",
+      "parentPart": "native-header-right",
+      "positionMm": [
+        0.0,
+        -2.5399997234344482,
+        -9.899999618530273
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "photo-4",
+        "photo-6"
+      ],
+      "allowConnections": false,
+      "basis": "native-CAD-nine-terminal-tip-plane",
+      "notes": "Left/right is explicit manufacturer front-photo identity, not rear-view image order. Source native row retained, including its small original placement offset. Anchor is the center of nine male pin tips at negativeZ. Pin1/index, exact mate and insertion depth remain unverified; no routing enabled."
+    }
+  ]
 }

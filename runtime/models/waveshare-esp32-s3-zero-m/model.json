@@ -1910,7 +1910,7 @@
     "component-photo.webp": "9fd9070d20bb31a1d6ac37bfe5eb18201de6c04398f41bf5c814bcd060f17c53",
     "header-reference.webp": "728fcf65e351998bfe6ade953c248f598fea074128002f9244f75c7e047afd78",
     "geometry.bin.gz": "e93f7503076f65b604a4be5825afb2cfbd950433fab1618888f46854326c2dd1",
-    "model-plan.json": "0dc6514842cfe4f32d7746080be08a567afb6662e674c46551d0ee85a0efa78b",
+    "model-plan.json": "ff6f164d593f4a0639cf2cbedfb23f814dd568f3abadd268009efead6fa8e655",
     "source-manifest.json": "c6418e86986d179a39986b78368b1baf88ac5902630a5585d33f2d1bbb37b174",
     "SOURCE-RIGHTS.txt": "a888c09626a1e8132d7c55c960d8da2cf67d0e06ded3406354d6d5264363618d"
   },
@@ -2018,7 +2018,14 @@
       "angleRadians": 0.25
     },
     "licenseFile": "SOURCE-RIGHTS.txt",
-    "materialBasis": "Manufacturer CAD colors where useful; explicit photo-based overrides and simple PBR approximations are visual choices, not measured materials."
+    "materialBasis": "Manufacturer CAD colors where useful; explicit photo-based overrides and simple PBR approximations are visual choices, not measured materials.",
+    "usbMouthPostprocess": {
+      "builder": "tools/fix-waveshare-s3zerom-usb-20261201.py",
+      "sha256": "832bc39b15359ce4094866ea0e4f3e0eea370863006b3e8603a0c49c94eb6c94",
+      "helper": "tools/correct-waveshare-usb-mouth-slice-20261201.py",
+      "helperSha256": "f140635ef365f9689412e952a9b87c58af0a8802f8ce736029f1db072ace1319",
+      "geometryUnchanged": true
+    }
   },
   "sourceTransform": {
     "matrixRows": [
@@ -2049,5 +2056,36 @@
     ],
     "scale": 1,
     "note": "Millimetre geometry. Documented rigid transforms only. No CAD scaling."
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-shell",
+      "positionMm": [
+        4.029273986816406e-05,
+        12.98401927947998,
+        1.670000672340393
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "component-photo",
+        "exact-header-photo"
+      ],
+      "allowConnections": false,
+      "basis": "native-CAD-positive-Y-lip-and-inner-aperture-section",
+      "notes": "Exact M25517 uses the retained base FH4R2 USB CAD plus manufacturer exact-M photo. Positive-Y lip vertices and0.02mm inward section establish mouth center, excluding rear legs. No N8R8/other-capacity identity or plug/pin mating certification."
+    }
+  ]
 }

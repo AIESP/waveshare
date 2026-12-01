@@ -598,9 +598,9 @@
       "positionMm": [
         0,
         0,
-        2.033
+        2.008
       ],
-      "basis": "Official 32.4 mm active circle, 240×240 pixels. Front cover projection, no photographic framebuffer."
+      "basis": "Official32.4mm active circle. Native touch-cover projected active face is z=2.000mm, its surrounding rim z=2.025mm; live projection retains0.008mm anti-flicker offset at2.008mm,0.017mm below rim. This is an optical presentation plane, not physical LCD laminate depth."
     },
     "inspectionGroups": [
       {
@@ -1749,5 +1749,39 @@
       ]
     },
     "ledIndices": []
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "cad-093",
+      "positionMm": [
+        0.04573893955412667,
+        -21.769498526681833,
+        -4.644999980926514
+      ],
+      "normal": [
+        0.002537999390266681,
+        -0.999996779274361,
+        0.0
+      ],
+      "tangent": [
+        0.999996779274361,
+        0.002537999390266681,
+        0.0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "back-photo",
+        "overview"
+      ],
+      "allowConnections": false,
+      "basis": "native-rotated-CAD-lip-and-inner-section",
+      "notes": "Source component93 retains its native small Z rotation. Lip support plane and inner section are measured in that frame, excluding rear solder legs. Unversioned2024 CAD is a mechanical reference; correspondence to current Rev3 connector placement is only approximate photo agreement. No contact, mating or electrical/runtime conclusion."
+    }
+  ],
+  "portFramePostprocess": {
+    "builder": "tools/fix-waveshare-touch128-optics-usb-20261201.py",
+    "inputModelSha256": "4bf813293cc971de9e651251c967ae4c98fabaa5ad18dff743e780dc7b3485a6"
   }
 }
