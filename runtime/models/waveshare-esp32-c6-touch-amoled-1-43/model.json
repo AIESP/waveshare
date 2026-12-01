@@ -34,9 +34,9 @@
       "positionMm": [
         0,
         0,
-        0.608
+        0.588
       ],
-      "basis": "Native emissive36.35 diameter projected above native36.75 viewing window; offset only for live framebuffer."
+      "basis": "Active pixel dimensions retained separately from the larger native viewing aperture. Native front-cover viewing planeZ0.5800000mm receives the optical projection at0.5880000mm,0.008mm above it and below its0.6000000mm surrounding rim. Underlying emissive plane remains native at-0.5000000mm; this viewing projection is not laminate or case-fit calibration."
     },
     "inspectionGroups": [
       {
@@ -65,7 +65,8 @@
     "Native emissive36.35 mm differs from36.75 mm cover viewing aperture. The latter is not relabelled active area.",
     "Native total height11.8003 mm includes headers; current photograph9.60 mm differs. Source is not rescaled; revision/measurement scope remains unresolved.",
     "Bare native switch282 maps to BOOT and283 to PWR from the unchanged rear photo and USB/connector frame. Case actuators have no retained3D geometry and remain workbench-only controls.",
-    "No physical assembly fit, calibrated optical appearance, touch registration or browser WebGL acceptance claim."
+    "No physical assembly fit, calibrated optical appearance, touch registration or browser WebGL acceptance claim.",
+    "2026-12-01: optical viewing-surface depth only corrected from native cover face, excluding the maximum outer rim. Active dimensions are unchanged and never substituted with larger cover/viewing dimensions. Prior circuit revision, total-depth conflict and Case-B debug-opening/fit limitations remain; no new port, actuator, electrical or physical mating acceptance."
   ],
   "referencePhotos": [
     {
@@ -2311,7 +2312,7 @@
     "photo-3.webp": "e584cc4e6d8eda6331a5b6df3080a51fa3de332da7a840f340cb7f5b103118c7",
     "photo-6.webp": "7e78e76057281501a642930ea56e2b0f44d319ad59cdd151030e425a4c9f9051",
     "geometry.bin.gz": "5912d739b06b6bf960fbd94f88b9ba119650ad8b4c659343bfc1840c369cb7dc",
-    "model-plan.json": "4331d2bfc1dea81fad11570540015dd7d21061603f22d4b70d5815e2b8b91e84",
+    "model-plan.json": "527db16d564ec3470c8f56b9b463df5b92497859b7489cf51e77922e3a02b1d7",
     "source-manifest.json": "0e91a6260790d46581f780e60fc1ef2b6943fdc360f165cc7c2cfb28da77f887",
     "SOURCE-RIGHTS.txt": "43191eff45f7a306045ec863a8b465a946be1589bc05fec630038831edccca22"
   },
@@ -2565,7 +2566,14 @@
       "angleRadians": 0.25
     },
     "licenseFile": "SOURCE-RIGHTS.txt",
-    "materialBasis": "Native linear colors converted to sRGB; unsupplied materials neutral grey. No generated silkscreen."
+    "materialBasis": "Native linear colors converted to sRGB; unsupplied materials neutral grey. No generated silkscreen.",
+    "viewingDepthPostprocess": {
+      "builder": "tools/fix-waveshare-native-viewing-depth-20261201.py",
+      "sha256": "2a1e6ed31e56229d923047e13fd6fd4f8ed99dd3074d455b6994d72d0636311f",
+      "helper": "tools/correct-waveshare-usb-mouth-slice-20261201.py",
+      "helperSha256": "f140635ef365f9689412e952a9b87c58af0a8802f8ce736029f1db072ace1319",
+      "geometryUnchanged": true
+    }
   },
   "sourceTransform": {
     "matrixRows": [

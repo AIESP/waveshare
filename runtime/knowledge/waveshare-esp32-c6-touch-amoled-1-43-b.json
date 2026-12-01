@@ -39,7 +39,7 @@
     "overview",
     "resources"
   ],
-  "updatedAt": "2026-11-23T20:00:15Z",
+  "updatedAt": "2026-12-01T15:15:28.274640Z",
   "hardwareRevision": "Rev1.3 schematic; September2025 bare CAD",
   "facts": [
     {
@@ -300,6 +300,88 @@
         "resources",
         "official-cad"
       ]
+    },
+    {
+      "id": "source-model-review-round03-20261201",
+      "label": "当前来源模型、屏壳配置与接口观察映射",
+      "group": "mechanical",
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "overview",
+        "product"
+      ],
+      "value": {
+        "modelSha256": "8d1312115f3540d4ab7ec7b92ebab5a7144ad8a6fa1ad543afced5beec174739",
+        "modelUrl": "./assets/waveshare-esp32-c6-touch-amoled-1-43-b/model.json",
+        "screen": {
+          "shape": "circle",
+          "sizeMm": [
+            36.35,
+            36.35
+          ],
+          "positionMm": [
+            0,
+            0,
+            0.588
+          ],
+          "basis": "Active pixel dimensions retained separately from the larger native viewing aperture. Native front-cover viewing planeZ0.5800000mm receives the optical projection at0.5880000mm,0.008mm above it and below its0.6000000mm surrounding rim. Underlying emissive plane remains native at-0.5000000mm; this viewing projection is not laminate or case-fit calibration."
+        },
+        "ports": [
+          {
+            "id": "gpio-front-left",
+            "name": "GPIO · 正面左排（8P）",
+            "type": "header",
+            "modelAnchorId": "gpio-front-left",
+            "modelAnchorType": "header-2.54mm-2x4-female",
+            "sourceIds": [
+              "overview",
+              "product"
+            ],
+            "notes": "Source negativeZ housing-face center, not pin1/contact. Left/right is front+Z view with nativeUSB at-Y; manufacturer rear photo reverses these. Native/source depth versus current bare9.60mm revision remains unresolved. Case window has estimated0.3mm per-edge clearance; keyed mate, local pin order/polarity and insertion fit remain unverified."
+          },
+          {
+            "id": "gpio-front-right",
+            "name": "GPIO · 正面右排（8P）",
+            "type": "header",
+            "modelAnchorId": "gpio-front-right",
+            "modelAnchorType": "header-2.54mm-2x4-female",
+            "sourceIds": [
+              "overview",
+              "product"
+            ],
+            "notes": "Source negativeZ housing-face center, not pin1/contact. Left/right is front+Z view with nativeUSB at-Y; manufacturer rear photo reverses these. Native/source depth versus current bare9.60mm revision remains unresolved. Case window has estimated0.3mm per-edge clearance; keyed mate, local pin order/polarity and insertion fit remain unverified."
+          },
+          {
+            "id": "battery",
+            "name": "MX1.25 · 3.7V电池",
+            "type": "battery",
+            "modelAnchorId": "battery",
+            "modelAnchorType": "MX1.25-2P",
+            "sourceIds": [
+              "overview",
+              "product"
+            ],
+            "notes": "Source negativeZ housing-face center, not pin1/contact. Left/right is front+Z view with nativeUSB at-Y; manufacturer rear photo reverses these. Native/source depth versus current bare9.60mm revision remains unresolved. Case window has estimated0.3mm per-edge clearance; keyed mate, local pin order/polarity and insertion fit remain unverified."
+          },
+          {
+            "id": "speaker",
+            "name": "MX1.25 · 外接扬声器",
+            "type": "speaker",
+            "modelAnchorId": "speaker",
+            "modelAnchorType": "MX1.25-2P",
+            "sourceIds": [
+              "overview",
+              "product"
+            ],
+            "notes": "Source negativeZ housing-face center, not pin1/contact. Left/right is front+Z view with nativeUSB at-Y; manufacturer rear photo reverses these. Native/source depth versus current bare9.60mm revision remains unresolved. Case window has estimated0.3mm per-edge clearance; keyed mate, local pin order/polarity and insertion fit remain unverified."
+          }
+        ],
+        "representationScope": null,
+        "status": "来源模型与观察配置草稿；未完成全实体口/隐藏结构/针1和完整插合校准",
+        "runtimePermissionChanged": false
+      },
+      "method": "读取本批冻结模型与该SKU来源计划中已记录的CAD/照片数值；绑定精确资产SHA，不新增独立实物测量或制造公差结论。",
+      "uncertainty": "位置/深度/可见承载的来源与估算分别见本批数值及负面结果；共享CAD不证明缺失排针、外壳和隐藏堆叠已补齐，版次用途冲突不合并为单一功能。"
     }
   ],
   "revisions": [],
@@ -1213,6 +1295,7 @@
     "Published FT6146 identity uses common FT5x06 report byte layout. This subset returns sourced contacts and rejects unknown private version/ID selectors; it does not assert an FT3168 die identity.",
     "Exact official BIN and11_FactoryProgram demonstrate a comprehensive example. A distinct default-shipping/recovery purpose is not explicitly documented in retained prose, so it is labelled official example trial, not accepted factory recovery.",
     "Native689 source components are retained in34 draw groups. Emissive36.35 mm, cover viewing36.75 mm, cover46 mm and case48 mm are distinct; no rescaling. Case-B archive is only2D PDF/DWG, so case shell is explicit unverified reconstruction.",
-    "Original full image stops at4.594s in BLE encryption assertion; green test image/performance overlay is not application acceptance."
+    "Original full image stops at4.594s in BLE encryption assertion; green test image/performance overlay is not application acceptance.",
+    "2026-12-01第三批视觉来源修订：当前模型hash见source-model-review-round03-20261201；先前模型hash与评审记录按其原版本保留。端口可见/可转向不表示电气、完整机械或客体固件已验证。"
   ]
 }

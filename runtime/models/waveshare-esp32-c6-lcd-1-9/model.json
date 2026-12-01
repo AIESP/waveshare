@@ -52,9 +52,9 @@
       "positionMm": [
         0,
         0,
-        2.658
+        2.608
       ],
-      "basis": "Unscaled22.7×42.72 native LCD active face projected above outer cover. Touch23.1×43.12 opening is not substituted for active area."
+      "basis": "Native optical source component276 face11 active plane2.6000000mm, with0.008mm projection offset at2.6080000mm below surrounding source rim2.6500000mm. This corrects the prior projection above the rim; no exterior-case, complete circuit, electrical identity or mating calibration is implied."
     },
     "inspectionGroups": [
       {
@@ -81,7 +81,8 @@
     "No physical fit, enclosure clearance, optical calibration, touch registration or browser WebGL acceptance is claimed.",
     "Known workbench GPIO controls are independent of unverified physical actuator registration; no guessed3D click targets.",
     "Official C6 resources link an archive whose native STEP filename identifies ESP32-S3. Published C6 dimensions match the retained major mechanical envelope; exact electrical revision/layout identity is UNVERIFIED. Do not infer C6 electronics from the S3-named assembly.",
-    "Native front backing total50 mm and cover49.72 mm are distinct source geometries. Published26×51 mm PCB is approximately matched; no replacement scale is fitted."
+    "Native front backing total50 mm and cover49.72 mm are distinct source geometries. Published26×51 mm PCB is approximately matched; no replacement scale is fitted.",
+    "2026-12-01 optical-depth correction only: framebuffer is projected0.008mm above the actual retained-CAD active face and below its surrounding rim. Source geometry/materials, missing-circuit or missing-case limitations and current electrical revision uncertainty are unchanged. No new port calibration or physical mating claim."
   ],
   "referencePhotos": [
     {
@@ -1342,7 +1343,7 @@
     "source-archive.rar": "021c3f9e8cc78ff087ad930632853110b08220d3f39831e838506754e00e01b7",
     "source.stp.gz": "8b371209c88caee1dea90d2ec04be50f08cea18c8bee8d8deff3141a578c2b22",
     "geometry.bin.gz": "641bb33e7782324e176ba501f352f175a8029ea64ce522dd481be9d624404add",
-    "model-plan.json": "b70f21ad89b453bd4f90e2766183924ebc45d9779ea8ac200328176c95b25398",
+    "model-plan.json": "4822b6c7313d36287abdbcae19897a882eaf5e06794dbd28bc35925add53ffee",
     "source-manifest.json": "4f781eda1b4974f8e1cd12d73a1320a88a2f5e75019f8148ede72e36dd6ba766",
     "SOURCE-RIGHTS.txt": "43191eff45f7a306045ec863a8b465a946be1589bc05fec630038831edccca22"
   },
@@ -1558,7 +1559,14 @@
       "angleRadians": 0.25
     },
     "licenseFile": "SOURCE-RIGHTS.txt",
-    "materialBasis": "Native linear source colors converted to sRGB. Missing optical materials use an explicitly illustrative dark color; other missing materials are neutral grey. No generated silkscreen or photo texture."
+    "materialBasis": "Native linear source colors converted to sRGB. Missing optical materials use an explicitly illustrative dark color; other missing materials are neutral grey. No generated silkscreen or photo texture.",
+    "opticalDepthPostprocess": {
+      "builder": "tools/fix-waveshare-native-optical-depth-20261201.py",
+      "sha256": "524bc17893203ed6325a14871affd0a95d17960ffa01951ba4611fc3df4694e0",
+      "helper": "tools/correct-waveshare-usb-mouth-slice-20261201.py",
+      "helperSha256": "f140635ef365f9689412e952a9b87c58af0a8802f8ce736029f1db072ace1319",
+      "geometryUnchanged": true
+    }
   },
   "sourceTransform": {
     "matrixRows": [

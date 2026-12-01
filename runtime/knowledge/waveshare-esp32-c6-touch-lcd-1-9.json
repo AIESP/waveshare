@@ -80,7 +80,7 @@
     "electrical-69",
     "electrical-70"
   ],
-  "updatedAt": "2026-11-23T20:30:09Z",
+  "updatedAt": "2026-12-01T15:15:28.274640Z",
   "hardwareRevision": "retained schematic/CAD revision; sale revision unspecified",
   "facts": [
     {
@@ -439,6 +439,110 @@
         "firmware"
       ],
       "notes": "Native outcome is independently recorded in docs/evidence/waveshare-c6-fifth-five-2026-11-23; this official source identity does not establish runtime success."
+    },
+    {
+      "id": "source-model-review-round03-20261201",
+      "label": "当前来源模型、屏壳配置与接口观察映射",
+      "group": "mechanical",
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "overview",
+        "resources",
+        "electrical-0",
+        "electrical-1",
+        "electrical-2",
+        "electrical-3",
+        "electrical-4",
+        "electrical-5",
+        "electrical-6",
+        "electrical-7",
+        "electrical-8",
+        "electrical-9",
+        "electrical-10",
+        "electrical-11",
+        "electrical-12",
+        "electrical-13",
+        "electrical-14",
+        "electrical-15",
+        "electrical-16",
+        "electrical-17",
+        "electrical-18",
+        "electrical-19",
+        "electrical-20",
+        "electrical-21",
+        "electrical-22",
+        "electrical-23",
+        "electrical-24",
+        "electrical-25",
+        "electrical-26",
+        "electrical-27",
+        "electrical-28",
+        "electrical-29",
+        "electrical-30",
+        "electrical-31",
+        "electrical-32",
+        "electrical-33",
+        "electrical-34",
+        "electrical-35",
+        "electrical-36",
+        "electrical-37",
+        "electrical-38",
+        "electrical-39",
+        "electrical-40",
+        "electrical-41",
+        "electrical-42",
+        "electrical-43",
+        "electrical-44",
+        "electrical-45",
+        "electrical-46",
+        "electrical-47",
+        "electrical-48",
+        "electrical-49",
+        "electrical-50",
+        "electrical-51",
+        "electrical-52",
+        "electrical-53",
+        "electrical-54",
+        "electrical-55",
+        "electrical-56",
+        "electrical-57",
+        "electrical-58",
+        "electrical-59",
+        "electrical-60",
+        "electrical-61",
+        "electrical-62",
+        "electrical-63",
+        "electrical-64",
+        "electrical-65",
+        "electrical-66",
+        "electrical-67",
+        "electrical-68",
+        "electrical-69",
+        "electrical-70"
+      ],
+      "value": {
+        "modelSha256": "6681adb6bbd7a3f9aa750fad68e1cffa2a0e233c0a16bdc5e6669cb8006a857d",
+        "modelUrl": "./assets/waveshare-esp32-c6-touch-lcd-1-9/model.json",
+        "screen": {
+          "shape": "rectangle",
+          "sizeMm": [
+            22.7,
+            42.72
+          ],
+          "positionMm": [
+            0,
+            0,
+            2.778
+          ],
+          "basis": "Active pixel dimensions retained separately from the larger native viewing aperture. Native native-touch-cover viewing planeZ2.7700000mm receives the optical projection at2.7780000mm,0.008mm above it and below its2.8000000mm surrounding rim. Underlying emissive plane remains native at1.3500000mm; this viewing projection is not laminate or case-fit calibration."
+        },
+        "ports": [],
+        "representationScope": null,
+        "status": "来源模型与观察配置草稿；未完成全实体口/隐藏结构/针1和完整插合校准",
+        "runtimePermissionChanged": false
+      },
+      "method": "读取本批冻结模型与该SKU来源计划中已记录的CAD/照片数值；绑定精确资产SHA，不新增独立实物测量或制造公差结论。",
+      "uncertainty": "位置/深度/可见承载的来源与估算分别见本批数值及负面结果；共享CAD不证明缺失排针、外壳和隐藏堆叠已补齐，版次用途冲突不合并为单一功能。"
     }
   ],
   "revisions": [],
@@ -2077,6 +2181,7 @@
     "Exact current firmware README explicitly documents the factory recovery image and offset0. The same unmodified source image attempts CST816 discovery; no touch device is invented for non-touch SKU30937.",
     "Backlight GPIO15 is low-active; TFT source window is X35/Y0. Non-touch SKU has GPIO3 RGB LED, while touch SKU does not.",
     "Official C6 mechanical downloads contain S3-named native STEP files. All native components and source dimensions are preserved, but C6 electrical-layout/revision identity remains unverified.",
-    "With and without64MiB TF card: non-touch original image reaches LCD creation but has noRAMWR at5s; touch image renders6 RAMWR then reaches originalBLE encryption assertion. Full application acceptance is not claimed."
+    "With and without64MiB TF card: non-touch original image reaches LCD creation but has noRAMWR at5s; touch image renders6 RAMWR then reaches originalBLE encryption assertion. Full application acceptance is not claimed.",
+    "2026-12-01第三批视觉来源修订：当前模型hash见source-model-review-round03-20261201；先前模型hash与评审记录按其原版本保留。端口可见/可转向不表示电气、完整机械或客体固件已验证。"
   ]
 }

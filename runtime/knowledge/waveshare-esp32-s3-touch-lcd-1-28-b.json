@@ -16,7 +16,7 @@
     "electrical-17",
     "electrical-18"
   ],
-  "updatedAt": "2026-11-23T23:07:08Z",
+  "updatedAt": "2026-12-01T15:15:28.274640Z",
   "hardwareRevision": "Rev3 electrical baseline; case revision unspecified",
   "facts": [
     {
@@ -273,6 +273,46 @@
         "firmware"
       ],
       "notes": "Runtimeobservation is simulator-derived, not manufacturercompatibility assurance."
+    },
+    {
+      "id": "source-model-review-round03-20261201",
+      "label": "当前来源模型、屏壳配置与接口观察映射",
+      "group": "mechanical",
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "overview",
+        "resources",
+        "electrical-12",
+        "electrical-13",
+        "electrical-14",
+        "electrical-15",
+        "electrical-16",
+        "electrical-17",
+        "electrical-18"
+      ],
+      "value": {
+        "modelSha256": "fe113fc1a1ebe6310c67e526107a40538b994cf0636c2cecf2e6e14378957279",
+        "modelUrl": "./assets/waveshare-esp32-s3-touch-lcd-1-28-b/model.json",
+        "screen": {
+          "shape": "circle",
+          "sizeMm": [
+            32.4,
+            32.4
+          ],
+          "positionMm": [
+            0,
+            0,
+            2.008
+          ],
+          "basis": "Published32.4mm AA retained separately from source33.4mm viewing diameter. Native touch-cover viewing planeZ2.000mm plus0.008mm offset, below surrounding rimZ2.025mm. This only fixes retained bare internal optics: exactSKU26959 exterior case, cover clearances and through-case access remain unknown and absent."
+        },
+        "ports": [],
+        "representationScope": null,
+        "status": "来源模型与观察配置草稿；未完成全实体口/隐藏结构/针1和完整插合校准",
+        "runtimePermissionChanged": false
+      },
+      "method": "读取本批冻结模型与该SKU来源计划中已记录的CAD/照片数值；绑定精确资产SHA，不新增独立实物测量或制造公差结论。",
+      "uncertainty": "位置/深度/可见承载的来源与估算分别见本批数值及负面结果；共享CAD不证明缺失排针、外壳和隐藏堆叠已补齐，版次用途冲突不合并为单一功能。"
     }
   ],
   "revisions": [],
@@ -716,6 +756,7 @@
     "No hardware fit, optical alignment, browser WebGL or full factory application acceptance claim.",
     "SKU26959 includes a CNCmetal case and acrylic rear cover. No matching case CAD/dimensions successfully fetched in the retained scope; this explicitly previews the230-component bare inner assembly only. It is not a completed case reproduction.",
     "Canonical documentation explicitly maps bare25098 and cased26959 to the same base electronics; internal case clearance/placement and externally accessible actuators remain UNKNOWN. No through-case3D button targets.",
-    "原始BIN 5秒有界观测：{\"board\":\"waveshare-s3-touch-lcd128\",\"guestCycles\":1200000000,\"guestMilliseconds\":5000,\"stop\":\"Halted\",\"reboots\":0,\"width\":240,\"height\":240,\"distinctColors\":50,\"version\":230570,\"frames\":40,\"pc\":[1073921397,1077406830],\"sdCommands\":0,\"sdTimeouts\":0,\"sdBytesRead\":0,\"sdBytesWritten\":0,\"physicalValidated\":false,\"fullApplicationValidated\":false}"
+    "原始BIN 5秒有界观测：{\"board\":\"waveshare-s3-touch-lcd128\",\"guestCycles\":1200000000,\"guestMilliseconds\":5000,\"stop\":\"Halted\",\"reboots\":0,\"width\":240,\"height\":240,\"distinctColors\":50,\"version\":230570,\"frames\":40,\"pc\":[1073921397,1077406830],\"sdCommands\":0,\"sdTimeouts\":0,\"sdBytesRead\":0,\"sdBytesWritten\":0,\"physicalValidated\":false,\"fullApplicationValidated\":false}",
+    "2026-12-01第三批视觉来源修订：当前模型hash见source-model-review-round03-20261201；先前模型hash与评审记录按其原版本保留。端口可见/可转向不表示电气、完整机械或客体固件已验证。"
   ]
 }

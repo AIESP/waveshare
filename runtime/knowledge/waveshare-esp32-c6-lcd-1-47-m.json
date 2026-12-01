@@ -44,7 +44,7 @@
     "electrical-33",
     "electrical-34"
   ],
-  "updatedAt": "2026-11-23T20:30:09Z",
+  "updatedAt": "2026-12-01T15:15:28.274640Z",
   "hardwareRevision": "retained schematic/CAD revision; sale revision unspecified",
   "facts": [
     {
@@ -331,6 +331,53 @@
         "firmware"
       ],
       "notes": "Native outcome is independently recorded in docs/evidence/waveshare-c6-fifth-five-2026-11-23; this official source identity does not establish runtime success."
+    },
+    {
+      "id": "source-model-review-round03-20261201",
+      "label": "当前来源模型、屏壳配置与接口观察映射",
+      "group": "mechanical",
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "overview",
+        "product"
+      ],
+      "value": {
+        "modelSha256": "669e05455ff0b8c4dba8eb883148c91fe569ee7d55a247394ac7d3cb47f88609",
+        "modelUrl": "./assets/waveshare-esp32-c6-lcd-1-47-m/model.json",
+        "screen": {
+          "shape": "rounded-rectangle",
+          "sizeMm": [
+            17.39,
+            32.35
+          ],
+          "positionMm": [
+            0,
+            0,
+            1.408
+          ],
+          "cornerRadiusMm": 2.3,
+          "basis": "Native component0 active face44 atz1.4mm and14 unique rounded-boundary samples recoverR2.3mm.32.35×17.39mm AA retained. Projection at1.408mm is0.008mm above active face and0.042mm below1.45mm rim; no estimatedR2.6 or above-rim projection."
+        },
+        "ports": [
+          {
+            "id": "usb-c",
+            "name": "USB-C · 电源/下载",
+            "type": "USB-C",
+            "modelAnchorId": "usb-c",
+            "modelAnchorType": "USB-C",
+            "sourceIds": [
+              "overview",
+              "product"
+            ],
+            "notes": "Native source component108 USB shell; lip and inner section measured separately from rear legs. M retains the same base mechanical reference plus explicitly estimated header dimensions; no exact M terminal/mating claim. TF aperture and18 individual solder/header contacts remain uncalibrated."
+          }
+        ],
+        "representationScope": null,
+        "status": "来源模型与观察配置草稿；未完成全实体口/隐藏结构/针1和完整插合校准",
+        "runtimePermissionChanged": false
+      },
+      "method": "读取本批冻结模型与该SKU来源计划中已记录的CAD/照片数值；绑定精确资产SHA，不新增独立实物测量或制造公差结论。",
+      "uncertainty": "位置/深度/可见承载的来源与估算分别见本批数值及负面结果；共享CAD不证明缺失排针、外壳和隐藏堆叠已补齐，版次用途冲突不合并为单一功能。"
     }
   ],
   "revisions": [],
@@ -1323,6 +1370,7 @@
     "Canonical LCD147 board now uses phase-checked physical GPIO routing, source4MiB capacity and exact shared SPI TF pins; legacy bring-up helper is preserved without routing public products to it.",
     "Official Test.bin is the complete4MiB example image. No retained prose explicitly establishes shipping-recovery purpose; source/example role is retained.",
     "With64MiB FAT32 card, original image reports successful SD initialization and4 read blocks, then originalBLE encryption assertion before anyRAMWR. A black final frame is retained, not substituted.",
-    "All184 native components and17.39×32.35-mm active face are preserved. M headers use source9-pin/pitch geometry plus explicit unmeasured body/pin estimates."
+    "All184 native components and17.39×32.35-mm active face are preserved. M headers use source9-pin/pitch geometry plus explicit unmeasured body/pin estimates.",
+    "2026-12-01第三批视觉来源修订：当前模型hash见source-model-review-round03-20261201；先前模型hash与评审记录按其原版本保留。端口可见/可转向不表示电气、完整机械或客体固件已验证。"
   ]
 }

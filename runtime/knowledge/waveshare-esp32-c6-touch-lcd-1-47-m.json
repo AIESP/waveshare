@@ -39,7 +39,7 @@
     "overview",
     "resources"
   ],
-  "updatedAt": "2026-11-23T20:00:15Z",
+  "updatedAt": "2026-12-01T15:15:28.274640Z",
   "hardwareRevision": "native model/source revision retained",
   "facts": [
     {
@@ -290,6 +290,94 @@
         "resources",
         "official-cad"
       ]
+    },
+    {
+      "id": "source-model-review-round03-20261201",
+      "label": "当前来源模型、屏壳配置与接口观察映射",
+      "group": "mechanical",
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "overview",
+        "resources",
+        "product"
+      ],
+      "value": {
+        "modelSha256": "cd460bc0074092161ae9f8765976f98a1c293160d1338d7b9452ce2f1f80cd6d",
+        "modelUrl": "./assets/waveshare-esp32-c6-touch-lcd-1-47-m/model.json",
+        "screen": {
+          "shape": "rectangle",
+          "cornerRadiusMm": 2.3,
+          "sizeMm": [
+            17.39,
+            32.35
+          ],
+          "positionMm": [
+            0,
+            0,
+            3.208
+          ],
+          "basis": "Native LCD active face46 projected through native touch viewing face40. Active area is smaller than cover VA; 0.008 mm rendering offset."
+        },
+        "ports": [
+          {
+            "id": "tf",
+            "name": "TF / microSD",
+            "type": "microSD",
+            "modelAnchorId": "tf",
+            "modelAnchorType": "microSD",
+            "sourceIds": [
+              "overview",
+              "resources",
+              "product"
+            ],
+            "notes": "此硬件版本精确接线 {'CLK': 1, 'MOSI': 2, 'MISO': 3, 'CS': 4}；本次原厂运行未插卡。 原厂CAD正Y侧TF口沿机械参考；完整插卡轨迹/物理配合与触点针序未认证。"
+          },
+          {
+            "id": "usb-c",
+            "name": "USB-C 编程 / 电源",
+            "type": "USB-C",
+            "modelAnchorId": "usb-c",
+            "modelAnchorType": "USB-C",
+            "sourceIds": [
+              "overview",
+              "resources",
+              "product"
+            ],
+            "notes": "仅原厂CAD口沿机械参考；针序、插合和USB总线行为未核验。原TF口沿与GPIO/排针仍待校准。"
+          },
+          {
+            "id": "gpio-front-left",
+            "name": "GPIO 排针 / 正面左排（11P）",
+            "type": "header",
+            "modelAnchorId": "gpio-front-left",
+            "modelAnchorType": "pin-header-2.54mm-1x11-male",
+            "sourceIds": [
+              "overview",
+              "resources",
+              "product"
+            ],
+            "notes": "Front+Z naming with nativeUSB at-Y; photo orientation differs. Eleven native male-pin flat tip faces, not sockets. Five actual internal observations per hole/tip use absolute carrier-local millimetres. No local pin1, polarity/contact order, connector mating or solder certification."
+          },
+          {
+            "id": "gpio-front-right",
+            "name": "GPIO 排针 / 正面右排（11P）",
+            "type": "header",
+            "modelAnchorId": "gpio-front-right",
+            "modelAnchorType": "pin-header-2.54mm-1x11-male",
+            "sourceIds": [
+              "overview",
+              "resources",
+              "product"
+            ],
+            "notes": "Front+Z naming with nativeUSB at-Y; photo orientation differs. Eleven native male-pin flat tip faces, not sockets. Five actual internal observations per hole/tip use absolute carrier-local millimetres. No local pin1, polarity/contact order, connector mating or solder certification."
+          }
+        ],
+        "representationScope": null,
+        "status": "来源模型与观察配置草稿；未完成全实体口/隐藏结构/针1和完整插合校准",
+        "runtimePermissionChanged": false
+      },
+      "method": "读取本批冻结模型与该SKU来源计划中已记录的CAD/照片数值；绑定精确资产SHA，不新增独立实物测量或制造公差结论。",
+      "uncertainty": "位置/深度/可见承载的来源与估算分别见本批数值及负面结果；共享CAD不证明缺失排针、外壳和隐藏堆叠已补齐，版次用途冲突不合并为单一功能。"
     }
   ],
   "revisions": [],
@@ -1289,6 +1377,7 @@
     "Latest original20261119 image5s0exceptions/524colors shows SquareLine/DrawPanel icons, but left white strip/window placement remains visually unresolved. Native outputPNG is3×scaled; actualpanel172×320.",
     "JD9853 physical identity is retained; implemented DCS/control subset does not establish vendor-private timing/gamma/TE or full physical touch registration.",
     "[修复前历史记录] 2026-11-23公开Worker/生产WASM原镜像尝试：代表配置waveshare-esp32-c6-touch-lcd-1-47运行5.16客体秒。172×320末帧524色，启动器可见Squareline/DrawPanel；左侧34像素白条仍待查。64MiB FAT32卡挂载，当前观察0页改写。RF校准和手势告警保留。证据见docs/platform/evidence/waveshare-batch012-20261124/touch147-worker。仅代表所选配置的有界原图执行，不代表同家族所有SKU、浏览器WebGL或实物整机验收。 显示窗口错误已修复，见后续修复验证。",
-    "2026-11-23修复验证：按厂家main.c的set_gap(34,0)，将JD9853独立GRAM设为240×320、可视列34..205；首末像素和隐藏列负例通过。同一完整原镜像在公开Worker/生产WASM运行5.02秒，30帧、530色，目视确认左侧34px白条消失且Squareline/DrawPanel居中。修复前后原图及UART均保留，见docs/platform/evidence/waveshare-batch012-20261124/touch147-worker-fixed与docs/evidence/waveshare-c6-touch147-window-fix-2026-11-23。该结论仅针对该显示窗口错误，不扩大为整机验收。"
+    "2026-11-23修复验证：按厂家main.c的set_gap(34,0)，将JD9853独立GRAM设为240×320、可视列34..205；首末像素和隐藏列负例通过。同一完整原镜像在公开Worker/生产WASM运行5.02秒，30帧、530色，目视确认左侧34px白条消失且Squareline/DrawPanel居中。修复前后原图及UART均保留，见docs/platform/evidence/waveshare-batch012-20261124/touch147-worker-fixed与docs/evidence/waveshare-c6-touch147-window-fix-2026-11-23。该结论仅针对该显示窗口错误，不扩大为整机验收。",
+    "2026-12-01第三批视觉来源修订：当前模型hash见source-model-review-round03-20261201；先前模型hash与评审记录按其原版本保留。端口可见/可转向不表示电气、完整机械或客体固件已验证。"
   ]
 }

@@ -1306,9 +1306,9 @@
       "positionMm": [
         0,
         0,
-        0.608
+        0.588
       ],
-      "basis": "Native emissive36.35 diameter projected above native36.75 viewing window; offset only for live framebuffer."
+      "basis": "Active pixel dimensions retained separately from the larger native viewing aperture. Native front-cover viewing planeZ0.5800000mm receives the optical projection at0.5880000mm,0.008mm above it and below its0.6000000mm surrounding rim. Underlying emissive plane remains native at-0.5000000mm; this viewing projection is not laminate or case-fit calibration."
     },
     "inspectionGroups": [
       {
@@ -2129,5 +2129,9 @@
       "grouping": "689 unscaled native components grouped only by identical retained material; mechanical/optical controls stay separate. Every source index is exported and checked."
     }
   },
-  "photoRegistration": {}
+  "photoRegistration": {},
+  "viewingDepthPostprocess": {
+    "builder": "tools/fix-waveshare-native-viewing-depth-20261201.py",
+    "inputModelSha256": "e3d6e650d3bb2c3d983535a2941f6fae59b0799c884de98c80dd7ef653291c4f"
+  }
 }

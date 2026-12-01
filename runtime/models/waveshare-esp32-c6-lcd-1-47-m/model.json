@@ -13,7 +13,8 @@
       "nativeActiveFace": {
         "component": 0,
         "face": 44,
-        "zMm": 1.4
+        "zMm": 1.4,
+        "cornerRadiusMm": 2.3
       },
       "sourceIds": [
         "official-cad",
@@ -33,7 +34,7 @@
   },
   "presentation": {
     "screen": {
-      "shape": "rectangle",
+      "shape": "rounded-rectangle",
       "sizeMm": [
         17.39,
         32.35
@@ -41,10 +42,10 @@
       "positionMm": [
         0,
         0,
-        1.458
+        1.408
       ],
-      "cornerRadiusMm": 2.6,
-      "basis": "Native face0/44 and published LCD AA dimensions; corner radius2.6 is an explicit illustrative estimate."
+      "cornerRadiusMm": 2.3,
+      "basis": "Native component0 active face44 atz1.4mm and14 unique rounded-boundary samples recoverR2.3mm.32.35×17.39mm AA retained. Projection at1.408mm is0.008mm above active face and0.042mm below1.45mm rim; no estimatedR2.6 or above-rim projection."
     },
     "inspectionGroups": [
       {
@@ -70,7 +71,8 @@
     "Every native source component is preserved at original millimetre scale. Native material colors are not calibrated hardware color measurements.",
     "No physical fit, enclosure clearance, optical calibration, touch registration or browser WebGL acceptance is claimed.",
     "Known workbench GPIO controls are independent of unverified physical actuator registration; no guessed3D click targets.",
-    "Pre-soldered header option uses source pitch/count with explicit estimated body/pin dimensions and registration. These derived headers are not manufacturer CAD and must not be used as a fit template."
+    "Pre-soldered header option uses source pitch/count with explicit estimated body/pin dimensions and registration. These derived headers are not manufacturer CAD and must not be used as a fit template.",
+    "2026-12-01: source-bound USB mouth added; optical projection1.458→1.408mm and estimated cornerR2.6→nativeR2.3 corrected. TF aperture,18 individual pad/header frames, exact insertion and physical mating remain pending. Existing-M illustrative header geometry is unchanged and is not a calibrated terminal source."
   ],
   "referencePhotos": [
     {
@@ -1282,7 +1284,7 @@
     "source-archive.rar": "55f999ccec3ba41e38da8893afbe2137d75bd82b0e1b06ea96808c5ac33a7037",
     "source.stp.gz": "578320c7c0cfa0e1de5dc01215aebe8ba7b83340bada9e316c105ac1f17d9c36",
     "geometry.bin.gz": "c11419b278bff37ecd65cb58ec15d10a9592b4edf833bebbc3dc014d3bda0eaa",
-    "model-plan.json": "44383be7473f7b6e340c96c6fbb581dee43fcf13f602eebaa6ac4058ad5e34a6",
+    "model-plan.json": "76ff6f4aad89a47d8d0132ee38ddacb7ff5eae51ea18f85479ae51f66465d58a",
     "source-manifest.json": "437d28043ea6f527524b912188be5672ac3850a2bb4225c10c9aab3fc8c2c0ec",
     "SOURCE-RIGHTS.txt": "43191eff45f7a306045ec863a8b465a946be1589bc05fec630038831edccca22"
   },
@@ -1528,7 +1530,14 @@
       "angleRadians": 0.25
     },
     "licenseFile": "SOURCE-RIGHTS.txt",
-    "materialBasis": "Native linear source colors converted to sRGB. Missing optical materials use an explicitly illustrative dark color; other missing materials are neutral grey. No generated silkscreen or photo texture."
+    "materialBasis": "Native linear source colors converted to sRGB. Missing optical materials use an explicitly illustrative dark color; other missing materials are neutral grey. No generated silkscreen or photo texture.",
+    "opticsUsbPostprocess": {
+      "builder": "tools/fix-waveshare-c6lcd147-optics-usb-20261201.py",
+      "sha256": "4049f2682ed1e5f62195a833fdf8d1b761366e505c06941090dc95e79301e6e9",
+      "helper": "tools/correct-waveshare-usb-mouth-slice-20261201.py",
+      "helperSha256": "f140635ef365f9689412e952a9b87c58af0a8802f8ce736029f1db072ace1319",
+      "geometryUnchanged": true
+    }
   },
   "sourceTransform": {
     "matrixRows": [
@@ -1559,5 +1568,35 @@
     ],
     "scale": 1,
     "note": "Original native millimetres and coordinates retained, front+Z andUSB toward-Y. All184 native components preserved."
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-shell",
+      "positionMm": [
+        -0.016062498092651367,
+        -20.401187896728516,
+        -5.3195202350616455
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "photo-4",
+        "dimension-photo"
+      ],
+      "allowConnections": false,
+      "basis": "native-CAD-front-lip-and-inner-aperture-section",
+      "notes": "Native source component108 USB shell; lip and inner section measured separately from rear legs. M retains the same base mechanical reference plus explicitly estimated header dimensions; no exact M terminal/mating claim. TF aperture and18 individual solder/header contacts remain uncalibrated."
+    }
+  ]
 }

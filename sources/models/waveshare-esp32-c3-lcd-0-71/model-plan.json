@@ -348,8 +348,9 @@
       "positionMm": [
         4.318522791385,
         10.13146285187,
-        2.3179968
-      ]
+        2.2979968
+      ],
+      "basis": "Native optical source component27 face4 active plane2.2899968mm, with0.008mm projection offset at2.2979968mm below surrounding source rim2.3099968mm. This corrects the prior projection above the rim; no exterior-case, complete circuit, electrical identity or mating calibration is implied."
     },
     "inspectionGroups": [
       {
@@ -468,5 +469,9 @@
       "grouping": "Every native component is retained without scaling; only identical source materials are grouped for rendering."
     }
   },
-  "photoRegistration": {}
+  "photoRegistration": {},
+  "opticalDepthPostprocess": {
+    "builder": "tools/fix-waveshare-native-optical-depth-20261201.py",
+    "inputModelSha256": "8cc3517f4a90fe41e80a810e331e13b4b53c9686895aadfc78ec420cae47d617"
+  }
 }

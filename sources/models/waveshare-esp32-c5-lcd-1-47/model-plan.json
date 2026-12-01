@@ -3594,5 +3594,67 @@
     "ledIndices": [
       0
     ]
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-shell",
+      "positionMm": [
+        0.025765657672250784,
+        -20.359088080684757,
+        -5.619520902633667
+      ],
+      "normal": [
+        0.00012099999642130035,
+        -0.9999999926795005,
+        0.0
+      ],
+      "tangent": [
+        0.9999999926795005,
+        0.00012099999642130035,
+        0.0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "component-photo",
+        "mechanical-drawing"
+      ],
+      "allowConnections": false,
+      "basis": "native-rotated-CAD-lip-and-inner-section",
+      "notes": "Native shell128 front lip and inward section measured independently of rear solder legs. Native rotation retained. No contact-to-pin1 frame or insertion/plug fit certification."
+    },
+    {
+      "id": "micro-sd",
+      "type": "microSD",
+      "parentPart": "tf-socket",
+      "positionMm": [
+        -0.324939489364624,
+        -5.804018497467041,
+        -5.885
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "component-photo",
+        "mechanical-drawing"
+      ],
+      "allowConnections": false,
+      "basis": "native-socket-roof-floor-and-lateral-aperture-sections",
+      "notes": "Native metal shell240 positiveY lip is the entry edge; independent base239 floor and metal roof enclose the center-height mouth. The nominal11mm metal aperture contains an asymmetric keyed base profile; this center frame does not certify the full card envelope, notch or insertion depth. The socket remains on its native PCB frame; no card geometry or hidden source mesh is substituted."
+    }
+  ],
+  "portFramePostprocess": {
+    "builder": "tools/fix-waveshare-c5lcd147-ports-20261201.py",
+    "inputModelSha256": "e2fa539e07152e23ded8c64c2edf46a70d4d3c094cb6f2178d4c42f63b93f137"
   }
 }

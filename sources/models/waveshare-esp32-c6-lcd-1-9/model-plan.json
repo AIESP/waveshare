@@ -815,9 +815,9 @@
       "positionMm": [
         0,
         0,
-        2.658
+        2.608
       ],
-      "basis": "Unscaled22.7×42.72 native LCD active face projected above outer cover. Touch23.1×43.12 opening is not substituted for active area."
+      "basis": "Native optical source component276 face11 active plane2.6000000mm, with0.008mm projection offset at2.6080000mm below surrounding source rim2.6500000mm. This corrects the prior projection above the rim; no exterior-case, complete circuit, electrical identity or mating calibration is implied."
     },
     "inspectionGroups": [
       {
@@ -1201,5 +1201,9 @@
       "grouping": "Every native component is retained without scaling; only identical source materials are grouped for rendering."
     }
   },
-  "photoRegistration": {}
+  "photoRegistration": {},
+  "opticalDepthPostprocess": {
+    "builder": "tools/fix-waveshare-native-optical-depth-20261201.py",
+    "inputModelSha256": "9be551f15dc89ad70211376274403761ec23cddf3cb3d1e647631a5731ff452d"
+  }
 }

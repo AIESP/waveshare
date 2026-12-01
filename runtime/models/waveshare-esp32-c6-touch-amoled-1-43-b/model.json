@@ -47,9 +47,9 @@
       "positionMm": [
         0,
         0,
-        0.608
+        0.588
       ],
-      "basis": "Native emissive36.35 diameter projected above native36.75 viewing window; offset only for live framebuffer."
+      "basis": "Active pixel dimensions retained separately from the larger native viewing aperture. Native front-cover viewing planeZ0.5800000mm receives the optical projection at0.5880000mm,0.008mm above it and below its0.6000000mm surrounding rim. Underlying emissive plane remains native at-0.5000000mm; this viewing projection is not laminate or case-fit calibration."
     },
     "inspectionGroups": [
       {
@@ -76,7 +76,11 @@
         "parts": [
           "case-front-rim",
           "case-wall",
-          "case-rear"
+          "case-rear-closed",
+          "case-rear-screw-1",
+          "case-rear-screw-2",
+          "case-rear-screw-3",
+          "case-rear-screw-4"
         ],
         "offsetMm": [
           -58,
@@ -86,7 +90,7 @@
         "sourceIds": [
           "case-drawing"
         ],
-        "notes": "Illustrative case separates from exact native board; unmeasured case sockets/supports/clearances remain UNKNOWN."
+        "notes": "Reconstructed case and visible rear heads move as one inspection group. Rear four-window pattern and seam corrected; side openings/actuators/fit remain uncalibrated."
       }
     ]
   },
@@ -97,7 +101,9 @@
     "Bare native switch282 maps to BOOT and283 to PWR from the unchanged rear photo and USB/connector frame. Case actuators have no retained3D geometry and remain workbench-only controls.",
     "No physical assembly fit, calibrated optical appearance, touch registration or browser WebGL acceptance claim.",
     "Case-B is a hybrid: exact bare native board plus exterior dimension reconstruction. The official case archive contains2D PDF/DWG only. Shell wall/rim/back thickness, port openings, support bosses and registration are UNKNOWN; fit is not claimed.",
-    "Broad rear debug openings intentionally reveal native headers/connectors; they are not measured production cutouts. Side openings/key actuators are reference-only, and shell placement may overlap the native USB until a solid case source is available."
+    "2026-12-01: optical viewing-surface depth only corrected from native cover face, excluding the maximum outer rim. Active dimensions are unchanged and never substituted with larger cover/viewing dimensions. Prior circuit revision, total-depth conflict and Case-B debug-opening/fit limitations remain; no new port, actuator, electrical or physical mating acceptance.",
+    "2026-12-01: rear broad debug windows replaced with four source-housing mouth windows and four visible screw heads at the published31.5×23mm pattern. Window margins0.3mm per edge, rearplate0.5mm, counterbores/head shapes are explicit estimates; no hidden shafts/threads invented. The former0.2mm wall/rear circumferential gap is closed without changing total48×12.3mm case envelope.",
+    "Sidewall USB/TF/UART/I2C openings and side actuators remain unrepaired; original continuous wall may intersect nativeUSB. Only the four rear source-bound ports receive new mappings. No whole-case fit, current electrical revision, keyed mating, local pin sequence or physical hardware certification."
   ],
   "referencePhotos": [
     {
@@ -136,7 +142,7 @@
       "views": "Original manufacturer image, unchanged."
     }
   ],
-  "method": "manufacturer-cad",
+  "method": "official-cad-with-dimensioned-rear-cover-reconstruction",
   "sourceSearch": {
     "status": "official-native-STEP-found",
     "inspected": [
@@ -2323,6 +2329,146 @@
           -3.5003020763397217
         ]
       ]
+    },
+    {
+      "name": "case-rear-closed",
+      "role": "panel",
+      "color": "#202326",
+      "material": {
+        "roughness": 0.72
+      },
+      "byteOffset": 43172280,
+      "vertexCount": 21024,
+      "boundsMm": [
+        [
+          -24.0,
+          -24.0,
+          -11.699999809265137
+        ],
+        [
+          24.0,
+          24.0,
+          -11.199999809265137
+        ]
+      ],
+      "basis": "manufacturer-four-window-pattern-source-face-derived-clearance-estimate",
+      "sourceIds": [
+        "case-drawing",
+        "case-dimension-photo",
+        "official-cad"
+      ]
+    },
+    {
+      "name": "case-rear-screw-1",
+      "role": "fastener",
+      "color": "#242526",
+      "material": {
+        "roughness": 0.72
+      },
+      "byteOffset": 43676856,
+      "vertexCount": 2454,
+      "boundsMm": [
+        [
+          -17.450000762939453,
+          -13.199999809265137,
+          -11.649999618530273
+        ],
+        [
+          -14.050000190734863,
+          -9.800000190734863,
+          -11.350000381469727
+        ]
+      ],
+      "basis": "visible-photo-head-only-no-shaft-thread-certification",
+      "sourceIds": [
+        "case-drawing",
+        "case-dimension-photo",
+        "official-cad"
+      ]
+    },
+    {
+      "name": "case-rear-screw-2",
+      "role": "fastener",
+      "color": "#242526",
+      "material": {
+        "roughness": 0.72
+      },
+      "byteOffset": 43735752,
+      "vertexCount": 2454,
+      "boundsMm": [
+        [
+          -17.450000762939453,
+          9.800000190734863,
+          -11.649999618530273
+        ],
+        [
+          -14.050000190734863,
+          13.199999809265137,
+          -11.350000381469727
+        ]
+      ],
+      "basis": "visible-photo-head-only-no-shaft-thread-certification",
+      "sourceIds": [
+        "case-drawing",
+        "case-dimension-photo",
+        "official-cad"
+      ]
+    },
+    {
+      "name": "case-rear-screw-3",
+      "role": "fastener",
+      "color": "#242526",
+      "material": {
+        "roughness": 0.72
+      },
+      "byteOffset": 43794648,
+      "vertexCount": 2454,
+      "boundsMm": [
+        [
+          14.050000190734863,
+          -13.199999809265137,
+          -11.649999618530273
+        ],
+        [
+          17.450000762939453,
+          -9.800000190734863,
+          -11.350000381469727
+        ]
+      ],
+      "basis": "visible-photo-head-only-no-shaft-thread-certification",
+      "sourceIds": [
+        "case-drawing",
+        "case-dimension-photo",
+        "official-cad"
+      ]
+    },
+    {
+      "name": "case-rear-screw-4",
+      "role": "fastener",
+      "color": "#242526",
+      "material": {
+        "roughness": 0.72
+      },
+      "byteOffset": 43853544,
+      "vertexCount": 2454,
+      "boundsMm": [
+        [
+          14.050000190734863,
+          9.800000190734863,
+          -11.649999618530273
+        ],
+        [
+          17.450000762939453,
+          13.199999809265137,
+          -11.350000381469727
+        ]
+      ],
+      "basis": "visible-photo-head-only-no-shaft-thread-certification",
+      "sourceIds": [
+        "case-drawing",
+        "case-dimension-photo",
+        "official-cad"
+      ]
     }
   ],
   "derivedParts": [
@@ -3898,457 +4044,14 @@
             ]
           ]
         ],
-        "depthMm": 10.9,
+        "depthMm": 11.1,
         "centerMm": [
           0,
           0,
-          -5.55
+          -5.65
         ]
       },
-      "basis": "Published48 mm case diameter and12.3 mm overall depth. Wall/rim thickness and broad debug openings are explicit estimates; original bare CAD remains intact.",
-      "sourceIds": [
-        "case-drawing",
-        "case-dimension-photo"
-      ],
-      "role": "shell"
-    },
-    {
-      "id": "case-rear",
-      "kind": "plate",
-      "color": "#202326",
-      "geometry": {
-        "outlineMm": [
-          [
-            24.0,
-            0.0
-          ],
-          [
-            23.94861415772648,
-            1.5696751015234334
-          ],
-          [
-            23.79467667297145,
-            3.1326286132812378
-          ],
-          [
-            23.53884672967753,
-            4.682167728387078
-          ],
-          [
-            23.18221983093764,
-            6.211657082460498
-          ],
-          [
-            22.726323107882536,
-            7.714547167275878
-          ],
-          [
-            22.17310878027088,
-            9.184402376762154
-          ],
-          [
-            21.52494579678452,
-            10.61492856525603
-          ],
-          [
-            20.784609690826528,
-            11.999999999999998
-          ],
-          [
-            19.955270695261085,
-            13.333685592470452
-          ],
-          [
-            19.040480166989646,
-            14.610274296209296
-          ],
-          [
-            18.044155379495457,
-            15.824299562401652
-          ],
-          [
-            16.970562748477143,
-            16.97056274847714
-          ],
-          [
-            15.824299562401652,
-            18.044155379495457
-          ],
-          [
-            14.610274296209296,
-            19.040480166989646
-          ],
-          [
-            13.333685592470458,
-            19.955270695261085
-          ],
-          [
-            12.000000000000004,
-            20.784609690826528
-          ],
-          [
-            10.61492856525603,
-            21.52494579678452
-          ],
-          [
-            9.184402376762156,
-            22.17310878027088
-          ],
-          [
-            7.714547167275881,
-            22.726323107882536
-          ],
-          [
-            6.211657082460498,
-            23.18221983093764
-          ],
-          [
-            4.68216772838708,
-            23.53884672967753
-          ],
-          [
-            3.1326286132812413,
-            23.79467667297145
-          ],
-          [
-            1.5696751015234385,
-            23.94861415772648
-          ],
-          [
-            1.4695761589768238e-15,
-            24.0
-          ],
-          [
-            -1.5696751015234356,
-            23.94861415772648
-          ],
-          [
-            -3.1326286132812386,
-            23.79467667297145
-          ],
-          [
-            -4.682167728387077,
-            23.53884672967753
-          ],
-          [
-            -6.211657082460495,
-            23.18221983093764
-          ],
-          [
-            -7.714547167275878,
-            22.726323107882536
-          ],
-          [
-            -9.184402376762147,
-            22.173108780270883
-          ],
-          [
-            -10.614928565256028,
-            21.52494579678452
-          ],
-          [
-            -11.999999999999995,
-            20.784609690826528
-          ],
-          [
-            -13.333685592470456,
-            19.955270695261085
-          ],
-          [
-            -14.610274296209296,
-            19.040480166989646
-          ],
-          [
-            -15.824299562401652,
-            18.044155379495457
-          ],
-          [
-            -16.97056274847714,
-            16.970562748477143
-          ],
-          [
-            -18.044155379495454,
-            15.824299562401656
-          ],
-          [
-            -19.040480166989642,
-            14.610274296209301
-          ],
-          [
-            -19.95527069526108,
-            13.33368559247046
-          ],
-          [
-            -20.784609690826528,
-            11.999999999999998
-          ],
-          [
-            -21.524945796784515,
-            10.61492856525604
-          ],
-          [
-            -22.17310878027088,
-            9.184402376762158
-          ],
-          [
-            -22.726323107882536,
-            7.714547167275882
-          ],
-          [
-            -23.182219830937637,
-            6.211657082460505
-          ],
-          [
-            -23.53884672967753,
-            4.682167728387076
-          ],
-          [
-            -23.79467667297145,
-            3.1326286132812475
-          ],
-          [
-            -23.94861415772648,
-            1.5696751015234347
-          ],
-          [
-            -24.0,
-            2.9391523179536475e-15
-          ],
-          [
-            -23.94861415772648,
-            -1.569675101523429
-          ],
-          [
-            -23.79467667297145,
-            -3.132628613281242
-          ],
-          [
-            -23.538846729677534,
-            -4.6821677283870695
-          ],
-          [
-            -23.18221983093764,
-            -6.2116570824604995
-          ],
-          [
-            -22.726323107882536,
-            -7.714547167275876
-          ],
-          [
-            -22.173108780270883,
-            -9.184402376762153
-          ],
-          [
-            -21.524945796784518,
-            -10.614928565256035
-          ],
-          [
-            -20.78460969082653,
-            -11.999999999999993
-          ],
-          [
-            -19.955270695261092,
-            -13.333685592470447
-          ],
-          [
-            -19.040480166989646,
-            -14.610274296209296
-          ],
-          [
-            -18.04415537949546,
-            -15.824299562401652
-          ],
-          [
-            -16.97056274847715,
-            -16.970562748477132
-          ],
-          [
-            -15.824299562401658,
-            -18.044155379495454
-          ],
-          [
-            -14.610274296209301,
-            -19.04048016698964
-          ],
-          [
-            -13.333685592470452,
-            -19.955270695261085
-          ],
-          [
-            -12.00000000000001,
-            -20.78460969082652
-          ],
-          [
-            -10.614928565256033,
-            -21.524945796784518
-          ],
-          [
-            -9.184402376762147,
-            -22.173108780270883
-          ],
-          [
-            -7.714547167275883,
-            -22.726323107882536
-          ],
-          [
-            -6.211657082460495,
-            -23.18221983093764
-          ],
-          [
-            -4.682167728387088,
-            -23.538846729677527
-          ],
-          [
-            -3.132628613281239,
-            -23.79467667297145
-          ],
-          [
-            -1.5696751015234254,
-            -23.94861415772648
-          ],
-          [
-            -4.408728476930472e-15,
-            -24.0
-          ],
-          [
-            1.569675101523417,
-            -23.948614157726485
-          ],
-          [
-            3.1326286132812307,
-            -23.794676672971452
-          ],
-          [
-            4.682167728387079,
-            -23.53884672967753
-          ],
-          [
-            6.211657082460487,
-            -23.18221983093764
-          ],
-          [
-            7.714547167275875,
-            -22.726323107882536
-          ],
-          [
-            9.18440237676214,
-            -22.173108780270887
-          ],
-          [
-            10.614928565256024,
-            -21.52494579678452
-          ],
-          [
-            12.000000000000004,
-            -20.784609690826528
-          ],
-          [
-            13.333685592470445,
-            -19.955270695261092
-          ],
-          [
-            14.610274296209276,
-            -19.040480166989656
-          ],
-          [
-            15.824299562401658,
-            -18.04415537949545
-          ],
-          [
-            16.970562748477136,
-            -16.970562748477143
-          ],
-          [
-            18.04415537949546,
-            -15.824299562401649
-          ],
-          [
-            19.04048016698964,
-            -14.610274296209301
-          ],
-          [
-            19.955270695261074,
-            -13.33368559247047
-          ],
-          [
-            20.78460969082652,
-            -12.00000000000001
-          ],
-          [
-            21.524945796784518,
-            -10.614928565256033
-          ],
-          [
-            22.173108780270883,
-            -9.184402376762149
-          ],
-          [
-            22.726323107882536,
-            -7.714547167275885
-          ],
-          [
-            23.182219830937633,
-            -6.211657082460517
-          ],
-          [
-            23.538846729677527,
-            -4.682167728387089
-          ],
-          [
-            23.79467667297145,
-            -3.1326286132812404
-          ],
-          [
-            23.94861415772648,
-            -1.5696751015234272
-          ]
-        ],
-        "holesMm": [
-          [
-            [
-              -19.0,
-              -8.0
-            ],
-            [
-              19.0,
-              -8.0
-            ],
-            [
-              19.0,
-              8.0
-            ],
-            [
-              -19.0,
-              8.0
-            ]
-          ],
-          [
-            [
-              -12.0,
-              11.0
-            ],
-            [
-              12.0,
-              11.0
-            ],
-            [
-              12.0,
-              18.0
-            ],
-            [
-              -12.0,
-              18.0
-            ]
-          ]
-        ],
-        "depthMm": 0.5,
-        "centerMm": [
-          0,
-          0,
-          -11.45
-        ]
-      },
-      "basis": "Published48 mm case diameter and12.3 mm overall depth. Wall/rim thickness and broad debug openings are explicit estimates; original bare CAD remains intact.",
+      "basis": "Existing estimated0.9mm wall retained. Its bottom now meets the rear inner plane atZ-11.2, closing the former0.2mm circumferential gap. Side IO cutouts remain uncalibrated/unrepaired.",
       "sourceIds": [
         "case-drawing",
         "case-dimension-photo"
@@ -4373,8 +4076,8 @@
     "case-source.zip": "8b36c70f29b29c9e2b2a345def2391a883f5a61f62eb9c668561d367cb74edd2",
     "case.rar": "5b6273d352ae6149e41aca9da23044eafa771abb850afbbc4a869298d48b9429",
     "case-drawing.pdf": "398b0aeddcc6b1c7eb49885915cf657ff53038455c2b7fa641f89908896d697c",
-    "geometry.bin.gz": "5912d739b06b6bf960fbd94f88b9ba119650ad8b4c659343bfc1840c369cb7dc",
-    "model-plan.json": "46ffa46f5c8065f430bdb4561f3e510735bf85dcaa73288ed14ecac22c438171",
+    "geometry.bin.gz": "4d962b328f8f258893fabde21eaca4dc03821caf4bd13dc913efa2966386b840",
+    "model-plan.json": "9c9d9e7e6cdb58b873e824e3fa50da85f013b66024b8c273066fef8517b67dd9",
     "source-manifest.json": "89ddec77930a2e28fad29ebc6c10c57688f64677b9a71894c08befc276ce2a7b",
     "SOURCE-RIGHTS.txt": "43191eff45f7a306045ec863a8b465a946be1589bc05fec630038831edccca22"
   },
@@ -4704,7 +4407,31 @@
       "angleRadians": 0.25
     },
     "licenseFile": "SOURCE-RIGHTS.txt",
-    "materialBasis": "Native linear colors converted to sRGB; unsupplied materials neutral grey. No generated silkscreen."
+    "materialBasis": "Native linear colors converted to sRGB; unsupplied materials neutral grey. No generated silkscreen.",
+    "viewingDepthPostprocess": {
+      "builder": "tools/fix-waveshare-native-viewing-depth-20261201.py",
+      "sha256": "2a1e6ed31e56229d923047e13fd6fd4f8ed99dd3074d455b6994d72d0636311f",
+      "helper": "tools/correct-waveshare-usb-mouth-slice-20261201.py",
+      "helperSha256": "f140635ef365f9689412e952a9b87c58af0a8802f8ce736029f1db072ace1319",
+      "geometryUnchanged": true
+    },
+    "rearCoverPostprocess": {
+      "builder": "tools/fix-waveshare-c6amoled143-rear-20261201.py",
+      "sha256": "b5c1f6ea149dc53ec72d28e16345759db6d7db86c130bd2ec4c109717cc7562f",
+      "shapeHelper": "tools/rebuild-waveshare-lcd128b-case-20261201.py",
+      "shapeHelperSha256": "5212abf0a910b5e31af4ac255f9aa5aef1474cf9591dea50836fd137ecaf0688",
+      "inputFrozenModelSha256": "17bb7be85e65a031fecd3399d5eb134433b861ae8cce7c0cbba4f8b86873b40b",
+      "nativeGeometryPrefixBytes": 43172280,
+      "nativeGeometryPrefixSha256": "f2d4ead30d7d6adab80820d5da6c48256fe9aeb4fe10325c13b417da948c2bec",
+      "scope": "Rear cover/visible screws and circumferential seam only; existing sidewall IO problems remain."
+    },
+    "compoundMouthViewPostprocess": {
+      "builder": "tools/add-waveshare-c6amoled143-mouth-samples-20261201.py",
+      "builderSha256": "01b495b102a56b86462f4b2ff8fc7f3655f07d1cb87729bab17e5a322eb934c6",
+      "inputModelSha256": "5acb228c0814b601fa3ded68393fed77921c50aa13d2f0f2bf00862cdd570c7b",
+      "helper": "tools/correct-waveshare-usb-mouth-slice-20261201.py",
+      "helperSha256": "f140635ef365f9689412e952a9b87c58af0a8802f8ce736029f1db072ace1319"
+    }
   },
   "sourceTransform": {
     "matrixRows": [
@@ -4735,5 +4462,527 @@
     ],
     "scale": 1,
     "note": "Native source coordinates and millimetres retained. Front+Z, USB at-Y. No scaling or flattening; inspection offsets only."
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "gpio-front-left",
+      "type": "header-2.54mm-2x4-female",
+      "parentPart": "header-left",
+      "positionMm": [
+        -16.510000228881836,
+        -0.5699999332427979,
+        -11.200302124023438
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "case-drawing",
+        "case-dimension-photo",
+        "overview"
+      ],
+      "allowConnections": false,
+      "basis": "native-rear-mouth-face-with-dimensioned-case-window-registration",
+      "notes": "Source negativeZ housing-face center, not pin1/contact. Left/right is front+Z view with nativeUSB at-Y; manufacturer rear photo reverses these. Native/source depth versus current bare9.60mm revision remains unresolved. Case window has estimated0.3mm per-edge clearance; keyed mate, local pin order/polarity and insertion fit remain unverified.",
+      "mouthViewSamplesMm": [
+        [
+          -17.78,
+          -4.38,
+          -11.200302124023438
+        ],
+        [
+          -18.03,
+          -4.38,
+          -11.200302124023438
+        ],
+        [
+          -17.53,
+          -4.38,
+          -11.200302124023438
+        ],
+        [
+          -17.78,
+          -4.63,
+          -11.200302124023438
+        ],
+        [
+          -17.78,
+          -4.13,
+          -11.200302124023438
+        ],
+        [
+          -15.239999999999998,
+          -4.38,
+          -11.200302124023438
+        ],
+        [
+          -15.489999999999998,
+          -4.38,
+          -11.200302124023438
+        ],
+        [
+          -14.989999999999998,
+          -4.38,
+          -11.200302124023438
+        ],
+        [
+          -15.239999999999998,
+          -4.63,
+          -11.200302124023438
+        ],
+        [
+          -15.239999999999998,
+          -4.13,
+          -11.200302124023438
+        ],
+        [
+          -17.78,
+          -1.84,
+          -11.200302124023438
+        ],
+        [
+          -18.03,
+          -1.84,
+          -11.200302124023438
+        ],
+        [
+          -17.53,
+          -1.84,
+          -11.200302124023438
+        ],
+        [
+          -17.78,
+          -2.09,
+          -11.200302124023438
+        ],
+        [
+          -17.78,
+          -1.59,
+          -11.200302124023438
+        ],
+        [
+          -15.239999999999998,
+          -1.84,
+          -11.200302124023438
+        ],
+        [
+          -15.489999999999998,
+          -1.84,
+          -11.200302124023438
+        ],
+        [
+          -14.989999999999998,
+          -1.84,
+          -11.200302124023438
+        ],
+        [
+          -15.239999999999998,
+          -2.09,
+          -11.200302124023438
+        ],
+        [
+          -15.239999999999998,
+          -1.59,
+          -11.200302124023438
+        ],
+        [
+          -17.78,
+          0.7,
+          -11.200302124023438
+        ],
+        [
+          -18.03,
+          0.7,
+          -11.200302124023438
+        ],
+        [
+          -17.53,
+          0.7,
+          -11.200302124023438
+        ],
+        [
+          -17.78,
+          0.44999999999999996,
+          -11.200302124023438
+        ],
+        [
+          -17.78,
+          0.95,
+          -11.200302124023438
+        ],
+        [
+          -15.239999999999998,
+          0.7,
+          -11.200302124023438
+        ],
+        [
+          -15.489999999999998,
+          0.7,
+          -11.200302124023438
+        ],
+        [
+          -14.989999999999998,
+          0.7,
+          -11.200302124023438
+        ],
+        [
+          -15.239999999999998,
+          0.44999999999999996,
+          -11.200302124023438
+        ],
+        [
+          -15.239999999999998,
+          0.95,
+          -11.200302124023438
+        ],
+        [
+          -17.78,
+          3.24,
+          -11.200302124023438
+        ],
+        [
+          -18.03,
+          3.24,
+          -11.200302124023438
+        ],
+        [
+          -17.53,
+          3.24,
+          -11.200302124023438
+        ],
+        [
+          -17.78,
+          2.99,
+          -11.200302124023438
+        ],
+        [
+          -17.78,
+          3.49,
+          -11.200302124023438
+        ],
+        [
+          -15.239999999999998,
+          3.24,
+          -11.200302124023438
+        ],
+        [
+          -15.489999999999998,
+          3.24,
+          -11.200302124023438
+        ],
+        [
+          -14.989999999999998,
+          3.24,
+          -11.200302124023438
+        ],
+        [
+          -15.239999999999998,
+          2.99,
+          -11.200302124023438
+        ],
+        [
+          -15.239999999999998,
+          3.49,
+          -11.200302124023438
+        ]
+      ]
+    },
+    {
+      "id": "gpio-front-right",
+      "type": "header-2.54mm-2x4-female",
+      "parentPart": "header-right",
+      "positionMm": [
+        16.510000228881836,
+        -0.5699999332427979,
+        -11.200302124023438
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "case-drawing",
+        "case-dimension-photo",
+        "overview"
+      ],
+      "allowConnections": false,
+      "basis": "native-rear-mouth-face-with-dimensioned-case-window-registration",
+      "notes": "Source negativeZ housing-face center, not pin1/contact. Left/right is front+Z view with nativeUSB at-Y; manufacturer rear photo reverses these. Native/source depth versus current bare9.60mm revision remains unresolved. Case window has estimated0.3mm per-edge clearance; keyed mate, local pin order/polarity and insertion fit remain unverified.",
+      "mouthViewSamplesMm": [
+        [
+          15.239999999999998,
+          -4.38,
+          -11.200302124023438
+        ],
+        [
+          14.989999999999998,
+          -4.38,
+          -11.200302124023438
+        ],
+        [
+          15.489999999999998,
+          -4.38,
+          -11.200302124023438
+        ],
+        [
+          15.239999999999998,
+          -4.63,
+          -11.200302124023438
+        ],
+        [
+          15.239999999999998,
+          -4.13,
+          -11.200302124023438
+        ],
+        [
+          17.78,
+          -4.38,
+          -11.200302124023438
+        ],
+        [
+          17.53,
+          -4.38,
+          -11.200302124023438
+        ],
+        [
+          18.03,
+          -4.38,
+          -11.200302124023438
+        ],
+        [
+          17.78,
+          -4.63,
+          -11.200302124023438
+        ],
+        [
+          17.78,
+          -4.13,
+          -11.200302124023438
+        ],
+        [
+          15.239999999999998,
+          -1.84,
+          -11.200302124023438
+        ],
+        [
+          14.989999999999998,
+          -1.84,
+          -11.200302124023438
+        ],
+        [
+          15.489999999999998,
+          -1.84,
+          -11.200302124023438
+        ],
+        [
+          15.239999999999998,
+          -2.09,
+          -11.200302124023438
+        ],
+        [
+          15.239999999999998,
+          -1.59,
+          -11.200302124023438
+        ],
+        [
+          17.78,
+          -1.84,
+          -11.200302124023438
+        ],
+        [
+          17.53,
+          -1.84,
+          -11.200302124023438
+        ],
+        [
+          18.03,
+          -1.84,
+          -11.200302124023438
+        ],
+        [
+          17.78,
+          -2.09,
+          -11.200302124023438
+        ],
+        [
+          17.78,
+          -1.59,
+          -11.200302124023438
+        ],
+        [
+          15.239999999999998,
+          0.7,
+          -11.200302124023438
+        ],
+        [
+          14.989999999999998,
+          0.7,
+          -11.200302124023438
+        ],
+        [
+          15.489999999999998,
+          0.7,
+          -11.200302124023438
+        ],
+        [
+          15.239999999999998,
+          0.44999999999999996,
+          -11.200302124023438
+        ],
+        [
+          15.239999999999998,
+          0.95,
+          -11.200302124023438
+        ],
+        [
+          17.78,
+          0.7,
+          -11.200302124023438
+        ],
+        [
+          17.53,
+          0.7,
+          -11.200302124023438
+        ],
+        [
+          18.03,
+          0.7,
+          -11.200302124023438
+        ],
+        [
+          17.78,
+          0.44999999999999996,
+          -11.200302124023438
+        ],
+        [
+          17.78,
+          0.95,
+          -11.200302124023438
+        ],
+        [
+          15.239999999999998,
+          3.24,
+          -11.200302124023438
+        ],
+        [
+          14.989999999999998,
+          3.24,
+          -11.200302124023438
+        ],
+        [
+          15.489999999999998,
+          3.24,
+          -11.200302124023438
+        ],
+        [
+          15.239999999999998,
+          2.99,
+          -11.200302124023438
+        ],
+        [
+          15.239999999999998,
+          3.49,
+          -11.200302124023438
+        ],
+        [
+          17.78,
+          3.24,
+          -11.200302124023438
+        ],
+        [
+          17.53,
+          3.24,
+          -11.200302124023438
+        ],
+        [
+          18.03,
+          3.24,
+          -11.200302124023438
+        ],
+        [
+          17.78,
+          2.99,
+          -11.200302124023438
+        ],
+        [
+          17.78,
+          3.49,
+          -11.200302124023438
+        ]
+      ]
+    },
+    {
+      "id": "battery",
+      "type": "MX1.25-2P",
+      "parentPart": "battery-connector",
+      "positionMm": [
+        7.199999809265137,
+        13.779998302459717,
+        -10.800302505493164
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "case-drawing",
+        "case-dimension-photo",
+        "overview"
+      ],
+      "allowConnections": false,
+      "basis": "native-rear-mouth-face-with-dimensioned-case-window-registration",
+      "notes": "Source negativeZ housing-face center, not pin1/contact. Left/right is front+Z view with nativeUSB at-Y; manufacturer rear photo reverses these. Native/source depth versus current bare9.60mm revision remains unresolved. Case window has estimated0.3mm per-edge clearance; keyed mate, local pin order/polarity and insertion fit remain unverified."
+    },
+    {
+      "id": "speaker",
+      "type": "MX1.25-2P",
+      "parentPart": "speaker-connector",
+      "positionMm": [
+        -7.199999809265137,
+        13.780000686645508,
+        -10.800302505493164
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "case-drawing",
+        "case-dimension-photo",
+        "overview"
+      ],
+      "allowConnections": false,
+      "basis": "native-rear-mouth-face-with-dimensioned-case-window-registration",
+      "notes": "Source negativeZ housing-face center, not pin1/contact. Left/right is front+Z view with nativeUSB at-Y; manufacturer rear photo reverses these. Native/source depth versus current bare9.60mm revision remains unresolved. Case window has estimated0.3mm per-edge clearance; keyed mate, local pin order/polarity and insertion fit remain unverified."
+    }
+  ]
 }

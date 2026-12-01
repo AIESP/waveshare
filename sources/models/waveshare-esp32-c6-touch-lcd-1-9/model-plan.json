@@ -845,9 +845,9 @@
       "positionMm": [
         0,
         0,
-        2.908
+        2.778
       ],
-      "basis": "Unscaled22.7×42.72 native LCD active face projected above outer cover. Touch23.1×43.12 opening is not substituted for active area."
+      "basis": "Active pixel dimensions retained separately from the larger native viewing aperture. Native native-touch-cover viewing planeZ2.7700000mm receives the optical projection at2.7780000mm,0.008mm above it and below its2.8000000mm surrounding rim. Underlying emissive plane remains native at1.3500000mm; this viewing projection is not laminate or case-fit calibration."
     },
     "inspectionGroups": [
       {
@@ -1235,5 +1235,9 @@
       "grouping": "Every native component is retained without scaling; only identical source materials are grouped for rendering."
     }
   },
-  "photoRegistration": {}
+  "photoRegistration": {},
+  "viewingDepthPostprocess": {
+    "builder": "tools/fix-waveshare-native-viewing-depth-20261201.py",
+    "inputModelSha256": "7a51159db97cffe7620f141a65b148e95926b8dd7d5048ad9674a9b2d649c65b"
+  }
 }

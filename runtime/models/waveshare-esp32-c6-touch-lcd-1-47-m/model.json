@@ -174,7 +174,8 @@
     "No source stock screenshot is substituted for the live framebuffer. Source photos remain unchanged references; no battery, cable or extra accessory is invented.",
     "No lost pre-reset model, archive or historical acceptance receipt is reused.",
     "The -M native pin tips extend the complete source assembly to15.60 mm depth. The PDF10.60 mm annotation stops at the standoffs and excludes those tips.",
-    "The rear photo shows the base board. Its outline comparison covers only common native components; header geometry is supported by the separate -M STEP/PDF and -M package photo, not inferred from that base photograph."
+    "The rear photo shows the base board. Its outline comparison covers only common native components; header geometry is supported by the separate -M STEP/PDF and -M package photo, not inferred from that base photograph.",
+    "2026-12-01 twoGPIO array mechanical frames and finite samples added: base has actualPCB through-holes; exactM has actual native male-pin tips. ExistingUSB/TF frames and all native geometry/optics remain unchanged. Local contact order/pin1, copper/solder metallurgy, insertion/fit, current electrical behavior and physical acceptance remain unverified."
   ],
   "referencePhotos": [
     {
@@ -2691,7 +2692,7 @@
     "loose-header-photo.jpg": "1879ef97de0f2c5973754a38d37164dee22ba1e09b46f487871fd1da0c838c55",
     "m-package-photo.jpg": "316f61de24cc6c59cbe2e1d876bd688b63437a22a3f7576f225036487550879f",
     "geometry.bin.gz": "2d2ac048dcaa0d930073306253266d3cd71b6c93de214368a2db7876dc6820c9",
-    "model-plan.json": "d6526a6eb2a879de948a49e47cdd476a5e90cb64578475dfc6de6d3526c1a932",
+    "model-plan.json": "dc299ae14321bc933b83188565463f44713531f1e066db682ec256509d865b15",
     "source-manifest.json": "ad56dff8a2b98cbf7d51a18abb259930710a4d91c534f4b3e1db256a86319efe",
     "SOURCE-RIGHTS.txt": "9f5a9f997c07efba8724191c3df721f7b23e5b9f71e0f7512cf900e6b014f0f6"
   },
@@ -3056,7 +3057,31 @@
       "angleRadians": 0.25
     },
     "licenseFile": "SOURCE-RIGHTS.txt",
-    "materialBasis": "Native sRGB except source-photograph dark optical cover, case and PCB. No invented exact material properties."
+    "materialBasis": "Native sRGB except source-photograph dark optical cover, case and PCB. No invented exact material properties.",
+    "usbSourcePostprocess": {
+      "builder": "tools/fix-waveshare-c6touch147-usb-20261201.py",
+      "builderSha256": "e3228dc1f446d270d4cbb30222ca23157d2ae8faed85e80d78a32eb87b9560f8",
+      "sliceHelper": "tools/correct-waveshare-usb-mouth-slice-20261201.py",
+      "sliceHelperSha256": "f140635ef365f9689412e952a9b87c58af0a8802f8ce736029f1db072ace1319",
+      "nativeGeometryUnchanged": true
+    },
+    "tfEntryPostprocess": {
+      "builder": "tools/fix-waveshare-c6touch147-tf-20261201.py",
+      "builderSha256": "aece793f53621b9e3e53d5ec58c312257ebc75a782ea9ae199672a2fb269dcfc",
+      "sliceHelper": "tools/correct-waveshare-usb-mouth-slice-20261201.py",
+      "sliceHelperSha256": "f140635ef365f9689412e952a9b87c58af0a8802f8ce736029f1db072ace1319",
+      "inputUsbModelSha256": "c9fa40fbef3e3f4f47c61a1a50cff7e9c8f19d59d823933a15b79a949039e7ce",
+      "geometryUnchanged": true
+    },
+    "gpioArrayPostprocess": {
+      "builder": "tools/fix-waveshare-c6touch147-gpio-20261201.py",
+      "builderSha256": "de8c288c4bde17afb4ad3c2e5f0ce783f48a9913024c556321c37d270e81666e",
+      "loopsHelper": "tools/waveshare-mouth-face-loops-20261201.py",
+      "loopsHelperSha256": "10d103a2e91b9b3c1c7c26d9a7f115e3f39caacb3cc9cfb373891241ce1c6798",
+      "sliceHelper": "tools/correct-waveshare-usb-mouth-slice-20261201.py",
+      "sliceHelperSha256": "f140635ef365f9689412e952a9b87c58af0a8802f8ce736029f1db072ace1319",
+      "geometryUnchanged": true
+    }
   },
   "sourceTransform": {
     "matrixRows": [
@@ -3087,5 +3112,675 @@
     ],
     "scale": 1,
     "note": "Native m assembly, proper identity millimetre transform, complete243components."
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-native-body",
+      "positionMm": [
+        0.0006973744423363216,
+        -22.522823273061015,
+        -5.02
+      ],
+      "normal": [
+        0.00011026263315490845,
+        -0.9999999939210757,
+        0.0
+      ],
+      "tangent": [
+        0.9999999939210757,
+        0.00011026263315490845,
+        0.0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "back-photo"
+      ],
+      "allowConnections": false,
+      "basis": "native-front-support-plane-and-inward-shell-slice-photo-registered",
+      "notes": "Actual751-vertex entry lip, excluding higher rear solder legs. Inward0.02mm shell section defines cavity midpoint. Native tinyZ rotation retained. Independent dimension-photo registration uses four actual standoff centers;1mm photographic uncertainty. No contact order, physical mating/insertion or electrical USB behavior certification."
+    },
+    {
+      "id": "tf",
+      "type": "microSD",
+      "parentPart": "tf-native-shell",
+      "positionMm": [
+        -0.2999399999999999,
+        -5.500106334686279,
+        -5.285
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "back-photo",
+        "dimension-photo"
+      ],
+      "allowConnections": false,
+      "basis": "native-positiveY-shell-roof-and-keyed-base-entry-section",
+      "notes": "ActualpositiveY entry plane, not negativeY closed guide tab or whole-bounds center. Native shell roof and base floor0.02mm inward define1.13mm center gap; shell sidewalls define11mm inner width, while asymmetric plastic narrows this specific center-height section to10.21mm. Keyed/asymmetric plastic and contacts are retained. No full-card insertion swept fit, pin order, card-present or physical mating certification. A long normal-axis sightline can meet the separate native main package; no blocker is hidden or normal changed."
+    },
+    {
+      "id": "gpio-front-left",
+      "type": "pin-header-2.54mm-1x11-male",
+      "parentPart": "header-left",
+      "positionMm": [
+        -8.915005000000003,
+        3.0499899999999998,
+        -12.350000381469727
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -8.915005,
+          -9.65001,
+          -12.350000381469727
+        ],
+        [
+          -8.965005000000001,
+          -9.65001,
+          -12.350000381469727
+        ],
+        [
+          -8.865005,
+          -9.65001,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          -9.70001,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          -9.60001,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          -7.11001,
+          -12.350000381469727
+        ],
+        [
+          -8.965005000000001,
+          -7.11001,
+          -12.350000381469727
+        ],
+        [
+          -8.865005,
+          -7.11001,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          -7.16001,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          -7.06001,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          -4.57001,
+          -12.350000381469727
+        ],
+        [
+          -8.965005000000001,
+          -4.57001,
+          -12.350000381469727
+        ],
+        [
+          -8.865005,
+          -4.57001,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          -4.62001,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          -4.52001,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          -2.03001,
+          -12.350000381469727
+        ],
+        [
+          -8.965005000000001,
+          -2.03001,
+          -12.350000381469727
+        ],
+        [
+          -8.865005,
+          -2.03001,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          -2.0800099999999997,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          -1.9800099999999998,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          0.5099899999999999,
+          -12.350000381469727
+        ],
+        [
+          -8.965005000000001,
+          0.5099899999999999,
+          -12.350000381469727
+        ],
+        [
+          -8.865005,
+          0.5099899999999999,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          0.45998999999999995,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          0.55999,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          3.04999,
+          -12.350000381469727
+        ],
+        [
+          -8.965005000000001,
+          3.04999,
+          -12.350000381469727
+        ],
+        [
+          -8.865005,
+          3.04999,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          2.9999900000000004,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          3.09999,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          5.58999,
+          -12.350000381469727
+        ],
+        [
+          -8.965005000000001,
+          5.58999,
+          -12.350000381469727
+        ],
+        [
+          -8.865005,
+          5.58999,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          5.53999,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          5.63999,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          8.12999,
+          -12.350000381469727
+        ],
+        [
+          -8.965005000000001,
+          8.12999,
+          -12.350000381469727
+        ],
+        [
+          -8.865005,
+          8.12999,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          8.079989999999999,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          8.17999,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          10.66999,
+          -12.350000381469727
+        ],
+        [
+          -8.965005000000001,
+          10.66999,
+          -12.350000381469727
+        ],
+        [
+          -8.865005,
+          10.66999,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          10.61999,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          10.719990000000001,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          13.20999,
+          -12.350000381469727
+        ],
+        [
+          -8.965005000000001,
+          13.20999,
+          -12.350000381469727
+        ],
+        [
+          -8.865005,
+          13.20999,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          13.159989999999999,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          13.25999,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          15.74999,
+          -12.350000381469727
+        ],
+        [
+          -8.965005000000001,
+          15.74999,
+          -12.350000381469727
+        ],
+        [
+          -8.865005,
+          15.74999,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          15.69999,
+          -12.350000381469727
+        ],
+        [
+          -8.915005,
+          15.799990000000001,
+          -12.350000381469727
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "back-photo",
+        "m-package-photo"
+      ],
+      "allowConnections": false,
+      "basis": "actual-native-tip-face-loops",
+      "notes": "Front+Z naming with nativeUSB at-Y; photo orientation differs. Eleven native male-pin flat tip faces, not sockets. Five actual internal observations per hole/tip use absolute carrier-local millimetres. No local pin1, polarity/contact order, connector mating or solder certification."
+    },
+    {
+      "id": "gpio-front-right",
+      "type": "pin-header-2.54mm-1x11-male",
+      "parentPart": "header-right",
+      "positionMm": [
+        8.865004999999998,
+        3.0499899999999998,
+        -12.350000381469727
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          8.865005,
+          -9.65001,
+          -12.350000381469727
+        ],
+        [
+          8.815005,
+          -9.65001,
+          -12.350000381469727
+        ],
+        [
+          8.915005,
+          -9.65001,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          -9.70001,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          -9.60001,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          -7.11001,
+          -12.350000381469727
+        ],
+        [
+          8.815005,
+          -7.11001,
+          -12.350000381469727
+        ],
+        [
+          8.915005,
+          -7.11001,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          -7.16001,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          -7.06001,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          -4.57001,
+          -12.350000381469727
+        ],
+        [
+          8.815005,
+          -4.57001,
+          -12.350000381469727
+        ],
+        [
+          8.915005,
+          -4.57001,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          -4.62001,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          -4.52001,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          -2.03001,
+          -12.350000381469727
+        ],
+        [
+          8.815005,
+          -2.03001,
+          -12.350000381469727
+        ],
+        [
+          8.915005,
+          -2.03001,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          -2.0800099999999997,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          -1.9800099999999998,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          0.5099899999999999,
+          -12.350000381469727
+        ],
+        [
+          8.815005,
+          0.5099899999999999,
+          -12.350000381469727
+        ],
+        [
+          8.915005,
+          0.5099899999999999,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          0.45998999999999995,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          0.55999,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          3.04999,
+          -12.350000381469727
+        ],
+        [
+          8.815005,
+          3.04999,
+          -12.350000381469727
+        ],
+        [
+          8.915005,
+          3.04999,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          2.9999900000000004,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          3.09999,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          5.58999,
+          -12.350000381469727
+        ],
+        [
+          8.815005,
+          5.58999,
+          -12.350000381469727
+        ],
+        [
+          8.915005,
+          5.58999,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          5.53999,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          5.63999,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          8.12999,
+          -12.350000381469727
+        ],
+        [
+          8.815005,
+          8.12999,
+          -12.350000381469727
+        ],
+        [
+          8.915005,
+          8.12999,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          8.079989999999999,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          8.17999,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          10.66999,
+          -12.350000381469727
+        ],
+        [
+          8.815005,
+          10.66999,
+          -12.350000381469727
+        ],
+        [
+          8.915005,
+          10.66999,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          10.61999,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          10.719990000000001,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          13.20999,
+          -12.350000381469727
+        ],
+        [
+          8.815005,
+          13.20999,
+          -12.350000381469727
+        ],
+        [
+          8.915005,
+          13.20999,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          13.159989999999999,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          13.25999,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          15.74999,
+          -12.350000381469727
+        ],
+        [
+          8.815005,
+          15.74999,
+          -12.350000381469727
+        ],
+        [
+          8.915005,
+          15.74999,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          15.69999,
+          -12.350000381469727
+        ],
+        [
+          8.865005,
+          15.799990000000001,
+          -12.350000381469727
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "back-photo",
+        "m-package-photo"
+      ],
+      "allowConnections": false,
+      "basis": "actual-native-tip-face-loops",
+      "notes": "Front+Z naming with nativeUSB at-Y; photo orientation differs. Eleven native male-pin flat tip faces, not sockets. Five actual internal observations per hole/tip use absolute carrier-local millimetres. No local pin1, polarity/contact order, connector mating or solder certification."
+    }
+  ]
 }

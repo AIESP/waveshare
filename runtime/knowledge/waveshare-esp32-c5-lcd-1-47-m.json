@@ -9,7 +9,7 @@
     "overview",
     "hardware"
   ],
-  "updatedAt": "2026-11-23T16:40:21Z",
+  "updatedAt": "2026-12-01T15:15:28.274640Z",
   "hardwareRevision": "unspecified",
   "facts": [
     {
@@ -151,6 +151,40 @@
         "sku-store-20261124",
         "sku-doc-20261124"
       ]
+    },
+    {
+      "id": "source-model-review-round03-20261201",
+      "label": "当前来源模型、屏壳配置与接口观察映射",
+      "group": "mechanical",
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "overview",
+        "hardware"
+      ],
+      "value": {
+        "modelSha256": "1f2e84be270a7222159e5f1625f054f99fc2cb23ae02c5f2a5dc564012471d1d",
+        "modelUrl": "./assets/waveshare-esp32-c5-lcd-1-47/model.json",
+        "screen": {
+          "shape": "rounded-rectangle",
+          "sizeMm": [
+            17.39,
+            32.35
+          ],
+          "positionMm": [
+            0,
+            0,
+            1.408
+          ],
+          "basis": "Native face 44 matches PDF AA17.39×32.35 mm and R2.30; dimensions are not rescaled to force an exact pixel aspect.",
+          "cornerRadiusMm": 2.3
+        },
+        "ports": [],
+        "representationScope": null,
+        "status": "来源模型与观察配置草稿；未完成全实体口/隐藏结构/针1和完整插合校准",
+        "runtimePermissionChanged": false
+      },
+      "method": "读取本批冻结模型与该SKU来源计划中已记录的CAD/照片数值；绑定精确资产SHA，不新增独立实物测量或制造公差结论。",
+      "uncertainty": "位置/深度/可见承载的来源与估算分别见本批数值及负面结果；共享CAD不证明缺失排针、外壳和隐藏堆叠已补齐，版次用途冲突不合并为单一功能。"
     }
   ],
   "revisions": [],
@@ -554,6 +588,7 @@
     "3D 来源：官方 CAD 机械参考。 生产加载器几何与输入射线已检查；浏览器 WebGL 和实物装配尚未验收。",
     "官方 SKU 34961；套装选项：Without pinheader。电池与排针包装差异不代表额外固件或实机验收。",
     "共用板型的既有测试只证明已建模数字接口；不继承任何真实硬件、摄像头、射频或电池验证。",
-    "官方 SKU 34960；套装选项：With pre-soldered headers。电池与排针包装差异不代表额外固件或实机验收。"
+    "官方 SKU 34960；套装选项：With pre-soldered headers。电池与排针包装差异不代表额外固件或实机验收。",
+    "2026-12-01第三批视觉来源修订：当前模型hash见source-model-review-round03-20261201；先前模型hash与评审记录按其原版本保留。端口可见/可转向不表示电气、完整机械或客体固件已验证。"
   ]
 }

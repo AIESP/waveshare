@@ -78,7 +78,8 @@
     "The official AA dimensions 17.39×32.35 mm differ from exact 172:320 aspect by approximately 0.0108% due to published dimensional precision. The native physical dimensions are preserved, with normalized UVs and clipped corners.",
     "WS2812 GPIO8 is mapped only to the actual native LED package under the LCD stack. It is naturally occluded in the assembled view and becomes visible when the optical stack is separated for inspection.",
     "The 36.28 mm LCM drawing height describes the main display body. Native component0 also includes folded flex extending to37.00 mm; these extents are not forced into agreement.",
-    "PMMA and adhesive names mention S3; they are reused mechanical parts inside the explicitly C5 assembly, not a substitution of an S3 circuit."
+    "PMMA and adhesive names mention S3; they are reused mechanical parts inside the explicitly C5 assembly, not a substitution of an S3 circuit.",
+    "2026-12-01: USB andTF mechanical mouth frames measured from native aperture sections. Optical carrier independently checked at128 rounded-edge points and left at the valid1.408mm plane.18 solder/through-hole contacts, local contact numbering, card keyed fit and physical mating remain uncalibrated; no full-product calibration claim."
   ],
   "referencePhotos": [
     {
@@ -7663,7 +7664,7 @@
     "component-photo.jpg": "d44456ebb81646c71be2a816ae2a2531e7f84dd0a0614576db088bee59ec0442",
     "dimension-photo.jpg": "00176c71242da6b2747e31d0e89cf41a461614dca4ddefd04c695311f5609192",
     "geometry.bin.gz": "358afdeccc8c96a9b8800a2a5ced3b2bef381165d25563aaab607cc74e537e57",
-    "model-plan.json": "40bca96b1ea968b3c48df64bd417185736cfb77bf094cbcb29cfe641810d3b11",
+    "model-plan.json": "6858d16088bca5abf1cdc750feafd33919690e8d1edd406504ab45ce3e8eb965",
     "source-manifest.json": "6d56848a395ad4a74a46199422f73d22f8dbde6b10f6fbdbdf619c2f0daebc24",
     "SOURCE-RIGHTS.txt": "111d9314b9c931766e9cb5e13b5a8fc5c9a80b3fb2502eede0c5cd9351f1623b"
   },
@@ -7883,7 +7884,14 @@
       "angleRadians": 0.25
     },
     "licenseFile": "SOURCE-RIGHTS.txt",
-    "materialBasis": "Native CAD sRGB colors with dark optical surfaces; LCD147 PCB darkened and brass standoffs colored from exact official photos. Missing source colors remain neutral. No photo or static UI is used as a framebuffer."
+    "materialBasis": "Native CAD sRGB colors with dark optical surfaces; LCD147 PCB darkened and brass standoffs colored from exact official photos. Missing source colors remain neutral. No photo or static UI is used as a framebuffer.",
+    "portFramePostprocess": {
+      "builder": "tools/fix-waveshare-c5lcd147-ports-20261201.py",
+      "sha256": "8253cf818028048267da6886a5510defb0d9b7037ee9f7c79171c9fcf18225d0",
+      "helper": "tools/correct-waveshare-usb-mouth-slice-20261201.py",
+      "helperSha256": "f140635ef365f9689412e952a9b87c58af0a8802f8ce736029f1db072ace1319",
+      "geometryUnchanged": true
+    }
   },
   "sourceTransform": {
     "matrixRows": [
@@ -7914,5 +7922,63 @@
     ],
     "scale": 1,
     "note": "Native millimetres and identity transform. Internal CAD with explicitly documented optional-part omissions, without a reconstructed enclosure or battery. Source part naming is retained without inferring undocumented electrical functions."
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-shell",
+      "positionMm": [
+        0.025765657672250784,
+        -20.359088080684757,
+        -5.619520902633667
+      ],
+      "normal": [
+        0.00012099999642130035,
+        -0.9999999926795005,
+        0.0
+      ],
+      "tangent": [
+        0.9999999926795005,
+        0.00012099999642130035,
+        0.0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "component-photo",
+        "mechanical-drawing"
+      ],
+      "allowConnections": false,
+      "basis": "native-rotated-CAD-lip-and-inner-section",
+      "notes": "Native shell128 front lip and inward section measured independently of rear solder legs. Native rotation retained. No contact-to-pin1 frame or insertion/plug fit certification."
+    },
+    {
+      "id": "micro-sd",
+      "type": "microSD",
+      "parentPart": "tf-socket",
+      "positionMm": [
+        -0.324939489364624,
+        -5.804018497467041,
+        -5.885
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "component-photo",
+        "mechanical-drawing"
+      ],
+      "allowConnections": false,
+      "basis": "native-socket-roof-floor-and-lateral-aperture-sections",
+      "notes": "Native metal shell240 positiveY lip is the entry edge; independent base239 floor and metal roof enclose the center-height mouth. The nominal11mm metal aperture contains an asymmetric keyed base profile; this center frame does not certify the full card envelope, notch or insertion depth. The socket remains on its native PCB frame; no card geometry or hidden source mesh is substituted."
+    }
+  ]
 }

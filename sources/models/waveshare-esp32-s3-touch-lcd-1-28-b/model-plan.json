@@ -716,9 +716,9 @@
       "positionMm": [
         0,
         0,
-        2.033
+        2.008
       ],
-      "basis": "Published active/window XY mapped above retained original optical stack; rigid registration only. No source geometry rescaled."
+      "basis": "Published32.4mm AA retained separately from source33.4mm viewing diameter. Native touch-cover viewing planeZ2.000mm plus0.008mm offset, below surrounding rimZ2.025mm. This only fixes retained bare internal optics: exactSKU26959 exterior case, cover clearances and through-case access remain unknown and absent."
     },
     "inspectionGroups": [
       {
@@ -1073,5 +1073,10 @@
       ],
       "basis": "Bare-board manufacturer38.51mm cover in originalphoto. This comparison provides no evidence of the unknown metalcase."
     }
+  },
+  "internalViewingDepthPostprocess": {
+    "builder": "tools/fix-waveshare-touch128b-viewing-depth-20261201.py",
+    "inputModelSha256": "6e1f1352aba4de56ae4c2e17ad35787292f56e17561d271a6f4df0f6389bae20",
+    "caseExteriorComplete": false
   }
 }
