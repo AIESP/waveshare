@@ -2167,9 +2167,9 @@
       "positionMm": [
         0,
         0,
-        0.008
+        -0.042
       ],
-      "basis": "Official 32.4 mm active circle, 240\u00d7240 pixels. Front cover projection, no photographic framebuffer."
+      "basis": "Official 32.4 mm active circle. Retained native optical CAD active disk z=-0.05 mm; live image z=-0.042 mm retains a 0.008 mm anti-flicker offset below the z=0 front rim. No enclosure on this exact bare SKU."
     },
     "inspectionGroups": [
       {
@@ -2224,7 +2224,7 @@
     "No enclosure, battery or external cable is supplied by this model. RESET is visible geometry only; reset remains a platform action.",
     "The live circular display is a 32.4 mm optical projection at the front cover plane, slightly offset to avoid coplanar rendering; it is not a manufactured laminate thickness.",
     "Photographic registration is approximate and does not certify hidden dimensions or physical fit.",
-    "The LCD solid includes its folded flex tail; its total native depth is 1.7000001 mm while the mechanical drawing labels the LCD body as 1.55\u00b10.1 mm. These different extents are retained, not forced into agreement.",
+    "The LCD solid includes its folded flex tail; its total native depth is 1.7000001 mm while the mechanical drawing labels the LCD body as 1.55±0.1 mm. These different extents are retained, not forced into agreement.",
     "All 207 native components are retained, including two 1.27 mm receptacle assemblies visible in the exact product photographs."
   ],
   "referencePhotos": [
@@ -2300,5 +2300,126 @@
       ]
     },
     "ledIndices": []
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "cad-046",
+      "positionMm": [
+        -0.011543512344360352,
+        -20.93792152404785,
+        -5.019999980926514
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "back-photo",
+        "overview"
+      ],
+      "basis": "manufacturer-CAD-front-lip-plane-and-inner-aperture-section",
+      "notes": "Actual negative-Y lip vertices define the mouth center. A section0.02mm inward gives independent inner opening Z boundaries; their center agrees with the lip center. Rear solder legs are excluded. Plug fit and pin/contact mapping remain unverified.",
+      "allowConnections": false
+    },
+    {
+      "id": "gpio-h1",
+      "type": "header-1.27mm-2x10",
+      "parentPart": "cad-017",
+      "positionMm": [
+        -13.5017108917,
+        0.1777486801,
+        -7.900001049
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "back-photo",
+        "dimension-photo",
+        "overview"
+      ],
+      "basis": "manufacturer-cad-mouth-plane",
+      "notes": "H1 is the photo-left 2-column receptacle in the EXIF-oriented USB-up rear photo; explicit photo registration maps it to negative model X. Source EXTRUDED-17152 component17. Center of receptacle face, not a contact or pin1. Individual pin1/needle order and mate depth unknown.",
+      "allowConnections": false
+    },
+    {
+      "id": "gpio-h2",
+      "type": "header-1.27mm-2x10",
+      "parentPart": "cad-018",
+      "positionMm": [
+        13.4981899261,
+        0.1777486801,
+        -7.900001049
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "back-photo",
+        "dimension-photo",
+        "overview"
+      ],
+      "basis": "manufacturer-cad-mouth-plane",
+      "notes": "H2 is the photo-right 2-column receptacle in the EXIF-oriented USB-up rear photo; positive model X. Source EXTRUDED-17152 component18. Face center is not pin1. Individual pin1/needle order and mate depth unknown.",
+      "allowConnections": false
+    },
+    {
+      "id": "battery",
+      "type": "MX1.25-2P",
+      "parentPart": "cad-202",
+      "positionMm": [
+        -7,
+        -7.120054245,
+        -4.999999881
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "back-photo",
+        "overview"
+      ],
+      "basis": "manufacturer-cad-housing-face-photo-direction",
+      "notes": "Official overview calls this MX1.25, not generic JST. Source HP1_25MMX2PIN-SMT component202; opening faces positive Y toward board center in the rear photo. Housing mouth proxy; keyed inner aperture, polarity-to-local-axes and exact mating depth remain unverified.",
+      "allowConnections": false
+    }
+  ],
+  "mouthSlicePostprocess": {
+    "builder": "tools/correct-waveshare-usb-mouth-slice-20261201.py",
+    "inputFrozenModelSha256": "22b10236bc6cd3a0bc10adb3166f18a8402d59e5a41fa53d611afb83c76fe820",
+    "nativeGeometryNotRescaled": true
   }
 }

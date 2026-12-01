@@ -676,11 +676,18 @@
       ]
     },
     "case": {
-      "sizeMm": null,
-      "sourceIds": [
-        "product"
+      "sizeMm": [
+        48,
+        48,
+        11.5
       ],
-      "status": "unknown-case-not-rendered"
+      "bodyDiameterMm": 46,
+      "bodyDepthMm": 9.5,
+      "windowDiameterMm": 33,
+      "sourceIds": [
+        "case-dimension-photo"
+      ],
+      "status": "manufacturer-dimensioned-exterior-estimated-interior"
     }
   },
   "presentation": {
@@ -693,26 +700,61 @@
       "positionMm": [
         0,
         0,
-        0.008
+        -0.042
       ],
-      "basis": "Published active/window XY mapped above retained original optical stack; rigid registration only. No source geometry rescaled."
+      "basis": "Official32.4mm active disk, retained optical CAD z=-.05, image .008mm above it. Manufacturer33mm case aperture; case front z=.5 is photo-estimated, yielding .542mm image recess."
     },
     "inspectionGroups": [
       {
-        "id": "native-optics",
+        "id": "outer-case",
+        "parts": [
+          "case-shell"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          18
+        ],
+        "sourceIds": [
+          "case-photo-3",
+          "case-photo-4"
+        ],
+        "notes": "Case separates axially for inspection. Travel is a viewing offset, not a measured assembly spacing."
+      },
+      {
+        "id": "optical-stack",
         "parts": [
           "native-lcd-stack",
           "live-display"
         ],
         "offsetMm": [
-          57.4,
           0,
-          20
+          0,
+          9
         ],
         "sourceIds": [
           "official-cad"
         ],
-        "notes": "Inspection separates intact native optical components, not operating spacing."
+        "notes": "Keep the native optical stack and its live image rigidly together above the stationary board assembly."
+      },
+      {
+        "id": "rear-cover",
+        "parts": [
+          "rear-cover",
+          "rear-screw-1",
+          "rear-screw-2",
+          "rear-screw-3"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -12
+        ],
+        "sourceIds": [
+          "case-photo-4",
+          "case-photo-5"
+        ],
+        "notes": "Rear acrylic cover and visible fastener-head approximations separate together for review; exact shaft, thread, boss and disassembly sequence unknown."
       }
     ]
   },
@@ -1022,5 +1064,53 @@
       ],
       "basis": "Rear photo is viewed through reversed face; source PCB circular body centered around x479.5,y401.5. Original negativeY USB extension projects toward image top. Published36.5mm circular body only; native extension untouched."
     }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-shell",
+      "positionMm": [
+        -0.011543512344360352,
+        -20.93792152404785,
+        -5.019999980926514
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "case-photo-3",
+        "case-photo-4"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-CAD-front-lip-plane-and-inner-aperture-section",
+      "notes": "Actual negative-Y lip vertices define the mouth center. A section0.02mm inward gives independent inner opening Z boundaries; their center agrees with the lip center. Rear solder legs are excluded. Plug fit and pin/contact mapping remain unverified."
+    }
+  ],
+  "enclosurePostprocess": {
+    "builder": "tools/rebuild-waveshare-lcd128b-case-20261201.py",
+    "sourceIds": [
+      "case-dimension-photo",
+      "case-interface-photo",
+      "case-photo-1",
+      "case-photo-2",
+      "case-photo-3",
+      "case-photo-4",
+      "case-photo-5"
+    ],
+    "preserveOriginalNativeCAD": true
+  },
+  "mouthSlicePostprocess": {
+    "builder": "tools/correct-waveshare-usb-mouth-slice-20261201.py",
+    "inputFrozenModelSha256": "51f24d88f9d8da47f56bed9b56c138ddb0ae3d80997ad42f205aa1562665f1db",
+    "nativeGeometryNotRescaled": true
   }
 }
