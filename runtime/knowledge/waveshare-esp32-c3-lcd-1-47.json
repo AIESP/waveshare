@@ -48,7 +48,7 @@
     "overview",
     "resources"
   ],
-  "updatedAt": "2026-11-23T18:10:04Z",
+  "updatedAt": "2026-12-01T17:57:53Z",
   "hardwareRevision": "unspecified",
   "facts": [
     {
@@ -293,6 +293,62 @@
         "resources",
         "official-cad"
       ]
+    },
+    {
+      "id": "source-model-byte-binding-round04-20261202",
+      "label": "本轮来源模型与压缩几何的精确字节绑定",
+      "group": "mechanical",
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "back-photo",
+        "dimension-photo",
+        "official-cad"
+      ],
+      "value": {
+        "modelUrl": "./assets/waveshare-esp32-c3-lcd-1-47/model.json",
+        "modelSha256": "7d0c2ad8f451c7cb7d6b6f31a79a92763337b0fce00cbc18b780a21550c99fab",
+        "modelBytes": 115975,
+        "binaryUrl": "./assets/waveshare-esp32-c3-lcd-1-47/geometry.bin.gz",
+        "binaryCompression": "gzip",
+        "storedBinarySha256": "5bdd477ef588064ec39ca0e44dec5292d379dc396491da2e06815f1e0da8ea03",
+        "storedBinaryBytes": 2826110,
+        "decodedBinarySha256": "3101e7aaebabf0f40cd34f29ed4e553b6854b799130124fb0a37064276580acc",
+        "decodedBinaryBytes": 11976768,
+        "modelPlanSha256": "ea53e71a639aa7e3b46da6a6881f9b0fb31d09e804421aaf184a72bec1942232",
+        "modelAnchorBindings": [
+          {
+            "catalogPortId": "tf",
+            "modelAnchorId": "tf",
+            "modelAnchorType": "microSD"
+          },
+          {
+            "catalogPortId": "usb-c",
+            "modelAnchorId": "usb-c",
+            "modelAnchorType": "USB-C"
+          }
+        ],
+        "modelSourceToKnowledgeSourceBindings": [
+          {
+            "modelSourceId": "back-photo",
+            "knowledgeSourceId": "back-photo",
+            "sourceOriginalSha256": "76521f3dcb91bf5bcb099a03af7bf168a2c240567e6da628bdfb6f7d7ea9fa03"
+          },
+          {
+            "modelSourceId": "dimension-photo",
+            "knowledgeSourceId": "dimension-photo",
+            "sourceOriginalSha256": "d9d625f306c5e7c73a4906ed31c49b3480002c029b60311010af341622456d38"
+          },
+          {
+            "modelSourceId": "official-cad",
+            "knowledgeSourceId": "official-cad",
+            "sourceOriginalSha256": "d658257286ccd8ae0ab8259363b7bc157996ca7a304bb32181592eb434b75882"
+          }
+        ],
+        "scope": "仅绑定当前model/压缩binary字节与原始厂家来源身份；原生口沿定位与观察点不代表全部实体口、隐藏堆叠、针序/接点、插合、生产版或客体固件完成。",
+        "runtimeOrPhysicalPermissionChanged": false
+      },
+      "method": "只读计算已冻结model/压缩binary及解压内容SHA；逐项核对既有知识来源与本地原始CAD/照片/PDF字节。CAD/图纸仅为来源，不代表生成壳体或整机已有厂家fit认证。",
+      "notes": "此前model-scope及round03等事实保留为其历史材料/评审范围。当前文件身份以本条为准；没有重测总堆叠或硬件运行，也没有更新来源获取时间。"
     }
   ],
   "revisions": [],
@@ -1295,6 +1351,7 @@
     "原厂最终快照 55 种RGB颜色；多色界面已观察，仍非完整应用验收。",
     "Storefront has ST7798 typo; exact ST7789T driver uses180×320/X30 while published glass is172×320. Runtime exposes172-pixel centre crop/X34 and retains4-pixel-per-side discrepancy.",
     "Original binary image headers identify real ESP32-C3; copied application project-name string saysESP32-S3-LCD-1.47 and is not used to relabel the CPU.",
-    "Front orientation uses pinned ST7789.c mirror(true,false) as a fixed glass reference; guest MADCTL remains meaningful. Native STEP contains bare assembly. Presoldered SKU34664-M uses exact native hole centres but added pin length/section are explicitly UNKNOWN illustrative estimates."
+    "Front orientation uses pinned ST7789.c mirror(true,false) as a fixed glass reference; guest MADCTL remains meaningful. Native STEP contains bare assembly. Presoldered SKU34664-M uses exact native hole centres but added pin length/section are explicitly UNKNOWN illustrative estimates.",
+    "2026-12-02第四批材料候选：精确model与压缩binary绑定见source-model-byte-binding-round04-20261202。保留原事实、未知、获取记录和历史模型评审；本条不扩大完整stack、制造适配或固件通过范围。"
   ]
 }

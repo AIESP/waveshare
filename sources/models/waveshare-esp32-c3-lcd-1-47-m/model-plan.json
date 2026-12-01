@@ -2502,5 +2502,152 @@
       "grouping": "Every retained native topology is independently represented. No scaling, invented fillet or source-coordinate flattening."
     }
   },
-  "photoRegistration": {}
+  "photoRegistration": {},
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-shell",
+      "positionMm": [
+        -0.016062498092652158,
+        -20.401187949322907,
+        -5.3195202350616455
+      ],
+      "normal": [
+        -1.1766082252756061e-08,
+        -1.0,
+        0.0
+      ],
+      "tangent": [
+        1.0,
+        -1.1766082252756061e-08,
+        0.0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "back-photo"
+      ],
+      "allowConnections": false,
+      "basis": "native751-lip-and-inward-cavity-with-independent-PTH-photo-register",
+      "notes": "Retained native component108 entry lip and0.02mm inward metal/cavity sections, excluding higher rear solder legs. Independent dimension photo fit uses four actual nativePCB hole centers and separately marks the USB lip.1mm photo uncertainty; no pin/contact order, insertion/mating or production-revision guarantee. ExistingM header geometry remains an UNKNOWN estimate."
+    },
+    {
+      "id": "tf",
+      "type": "microSD",
+      "parentPart": "tf-socket",
+      "positionMm": [
+        -0.5120479167563937,
+        -5.844763735094926,
+        -5.484999999999999
+      ],
+      "normal": [
+        0.00028023316679791875,
+        0.9999999607346854,
+        0.0
+      ],
+      "tangent": [
+        0.9999999607346854,
+        -0.00028023316679791875,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -5.46704772219676,
+          -5.8433751797534415,
+          -5.8999999999999995
+        ],
+        [
+          -3.054547816924331,
+          -5.844051242268342,
+          -5.8999999999999995
+        ],
+        [
+          -0.6420479116519031,
+          -5.844727304783242,
+          -5.8999999999999995
+        ],
+        [
+          1.770451993620525,
+          -5.845403367298141,
+          -5.8999999999999995
+        ],
+        [
+          4.182951898892954,
+          -5.846079429813042,
+          -5.8999999999999995
+        ],
+        [
+          -5.46704772219676,
+          -5.8433751797534415,
+          -5.484999999999999
+        ],
+        [
+          -2.9895478194765763,
+          -5.844069457424183,
+          -5.484999999999999
+        ],
+        [
+          -0.5120479167563933,
+          -5.844763735094926,
+          -5.484999999999999
+        ],
+        [
+          1.9654519859637898,
+          -5.8454580127656675,
+          -5.484999999999999
+        ],
+        [
+          4.442951888683972,
+          -5.846152290436409,
+          -5.484999999999999
+        ],
+        [
+          -5.46704772219676,
+          -5.8433751797534415,
+          -5.07
+        ],
+        [
+          -2.9895478194765763,
+          -5.844069457424183,
+          -5.07
+        ],
+        [
+          -0.5120479167563933,
+          -5.844763735094926,
+          -5.07
+        ],
+        [
+          1.9654519859637898,
+          -5.8454580127656675,
+          -5.07
+        ],
+        [
+          4.442951888683972,
+          -5.846152290436409,
+          -5.07
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "back-photo"
+      ],
+      "allowConnections": false,
+      "basis": "native-component181-lip-support-and183-keyed-floor-with-independent-PTH-photo-register",
+      "notes": "Original short TF metal shell181 and keyed plastic183 define the positive-Y mouth. Actual tiny in-plane rotation is retained; keyed central10.21mm void,1.13mm height is narrower than11mm metal span. Fifteen source-inward-profile points are absolute carrier-local mm. No card/contact pin order, bus routing, insertion/mating or current-production claim. Existing-M schematic-header dimensions remain UNKNOWN estimates."
+    }
+  ],
+  "usbLipPostprocess": {
+    "builder": "tools/fix-waveshare-c3lcd147-usb-20261201.py",
+    "inputModelSha256": "1c8a72f140f7e5fe49e2f48d218e85479acbae45df0424187f7b71e8d7577350",
+    "affectedCatalogIds": [
+      "waveshare-esp32-c3-lcd-1-47-m"
+    ]
+  },
+  "tfMouthPostprocess": {
+    "builder": "tools/add-waveshare-c3lcd147-tf-20261202.py",
+    "inputModelSha256": "3d3d75b4fa99fb4e7abb09aab86e7b6eec64c772c2345a2d4d054c986ac3f6b8",
+    "geometryUnchanged": true
+  }
 }

@@ -95,7 +95,9 @@
     "Live framebuffer is projected onto the native front viewing face; this rendering offset is not glass thickness.",
     "Published resolution172×320 conflicts with pinned BSP180×320 plus30-column gap. Runtime exposes the advertised172-pixel physical centre crop with34-column gap; side4 pixels from each BSP edge are outside the declared visible screen.",
     "The photographed rear view is rotated180 degrees relative to the native USB-down front convention; native negative-X side switch is BOOT9.",
-    "The official STEP is the bare-board assembly. SKU34664-M adds source-positioned schematic header geometry; exact header body, section, length and plating remain UNKNOWN estimates. This subset is not manufacturer CAD for the added pins."
+    "The official STEP is the bare-board assembly. SKU34664-M adds source-positioned schematic header geometry; exact header body, section, length and plating remain UNKNOWN estimates. This subset is not manufacturer CAD for the added pins.",
+    "2026-12-01 USB retained-CAD mouth reference only. ExistingTF and GPIO/contact mapping remain pending; source production revision, BSP172/180crop conflict and physical fit remain unverified. M schematic-header dimension estimates remain unverified. No USB bus/physical routing enabled.",
+    "2026-12-02 TF source mouth frame and15 keyed profile samples added. Original metal/plastic/contact geometry and framebuffer retained. GPIO and-M estimated headers, pin order, production revision and physical/firmware behavior remain unaccepted."
   ],
   "referencePhotos": [
     {
@@ -4876,7 +4878,7 @@
     "back-photo.jpg": "76521f3dcb91bf5bcb099a03af7bf168a2c240567e6da628bdfb6f7d7ea9fa03",
     "angle-photo.jpg": "245d3979340165f3e3dc931181b88b333a196a8cc600785a72958f3643831b7b",
     "geometry.bin.gz": "a15721a1be40e2ba9ee3e6138011e67716f1043210b3defa081bd2ca2e23e829",
-    "model-plan.json": "c023bed87c4d6f0e3653410761c7478f2e641da65a98f06d2a83c449d5945024",
+    "model-plan.json": "5a183ee53f28d5f1074d24a7d42b1cdbc7c95e6acfea1c446853464bb3e6c82a",
     "source-manifest.json": "5b1aafecc05ba6841a161b3304c9d9a3d39fe426ef4c55e72e32530745db222a",
     "SOURCE-RIGHTS.txt": "43191eff45f7a306045ec863a8b465a946be1589bc05fec630038831edccca22"
   },
@@ -5052,7 +5054,22 @@
       "angleRadians": 0.25
     },
     "licenseFile": "SOURCE-RIGHTS.txt",
-    "materialBasis": "Native OCCT linear RGB converted to sRGB where present. Uncoloured optical component0 uses source-photo black; remaining uncoloured topology uses neutral grey, without pretending the source supplied a material."
+    "materialBasis": "Native OCCT linear RGB converted to sRGB where present. Uncoloured optical component0 uses source-photo black; remaining uncoloured topology uses neutral grey, without pretending the source supplied a material.",
+    "usbLipPostprocess": {
+      "builder": "tools/fix-waveshare-c3lcd147-usb-20261201.py",
+      "builderSha256": "ad9ab75dff4c01165f7f31ae480b13c5e3e173e489400c30f44d1a4c2a17032a",
+      "mouthHelper": "tools/measure-waveshare-native-usb-lip-20261201.py",
+      "mouthHelperSha256": "55e891615c8b4080c945f04756621b626fa8833965fbbcbf8f52c655b8aeccd3",
+      "holeHelper": "tools/waveshare-mouth-face-loops-20261201.py",
+      "holeHelperSha256": "10d103a2e91b9b3c1c7c26d9a7f115e3f39caacb3cc9cfb373891241ce1c6798",
+      "geometryUnchanged": true
+    },
+    "tfMouthPostprocess": {
+      "builder": "tools/add-waveshare-c3lcd147-tf-20261202.py",
+      "sha256": "93481c3ef9a85b2fe99810d4d081863df12b9777ed7bd8e4d8c0c72d08b2dd21",
+      "inputModelSha256": "3d3d75b4fa99fb4e7abb09aab86e7b6eec64c772c2345a2d4d054c986ac3f6b8",
+      "geometryUnchanged": true
+    }
   },
   "sourceTransform": {
     "matrixRows": [
@@ -5083,5 +5100,140 @@
     ],
     "scale": 1,
     "note": "Native source coordinates preserved exactly; front is +Z. Optical flex tails keep their real source poses. Debug separation is not assembly spacing."
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-shell",
+      "positionMm": [
+        -0.016062498092652158,
+        -20.401187949322907,
+        -5.3195202350616455
+      ],
+      "normal": [
+        -1.1766082252756061e-08,
+        -1.0,
+        0.0
+      ],
+      "tangent": [
+        1.0,
+        -1.1766082252756061e-08,
+        0.0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "back-photo"
+      ],
+      "allowConnections": false,
+      "basis": "native751-lip-and-inward-cavity-with-independent-PTH-photo-register",
+      "notes": "Retained native component108 entry lip and0.02mm inward metal/cavity sections, excluding higher rear solder legs. Independent dimension photo fit uses four actual nativePCB hole centers and separately marks the USB lip.1mm photo uncertainty; no pin/contact order, insertion/mating or production-revision guarantee. ExistingM header geometry remains an UNKNOWN estimate."
+    },
+    {
+      "id": "tf",
+      "type": "microSD",
+      "parentPart": "tf-socket",
+      "positionMm": [
+        -0.5120479167563937,
+        -5.844763735094926,
+        -5.484999999999999
+      ],
+      "normal": [
+        0.00028023316679791875,
+        0.9999999607346854,
+        0.0
+      ],
+      "tangent": [
+        0.9999999607346854,
+        -0.00028023316679791875,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -5.46704772219676,
+          -5.8433751797534415,
+          -5.8999999999999995
+        ],
+        [
+          -3.054547816924331,
+          -5.844051242268342,
+          -5.8999999999999995
+        ],
+        [
+          -0.6420479116519031,
+          -5.844727304783242,
+          -5.8999999999999995
+        ],
+        [
+          1.770451993620525,
+          -5.845403367298141,
+          -5.8999999999999995
+        ],
+        [
+          4.182951898892954,
+          -5.846079429813042,
+          -5.8999999999999995
+        ],
+        [
+          -5.46704772219676,
+          -5.8433751797534415,
+          -5.484999999999999
+        ],
+        [
+          -2.9895478194765763,
+          -5.844069457424183,
+          -5.484999999999999
+        ],
+        [
+          -0.5120479167563933,
+          -5.844763735094926,
+          -5.484999999999999
+        ],
+        [
+          1.9654519859637898,
+          -5.8454580127656675,
+          -5.484999999999999
+        ],
+        [
+          4.442951888683972,
+          -5.846152290436409,
+          -5.484999999999999
+        ],
+        [
+          -5.46704772219676,
+          -5.8433751797534415,
+          -5.07
+        ],
+        [
+          -2.9895478194765763,
+          -5.844069457424183,
+          -5.07
+        ],
+        [
+          -0.5120479167563933,
+          -5.844763735094926,
+          -5.07
+        ],
+        [
+          1.9654519859637898,
+          -5.8454580127656675,
+          -5.07
+        ],
+        [
+          4.442951888683972,
+          -5.846152290436409,
+          -5.07
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "back-photo"
+      ],
+      "allowConnections": false,
+      "basis": "native-component181-lip-support-and183-keyed-floor-with-independent-PTH-photo-register",
+      "notes": "Original short TF metal shell181 and keyed plastic183 define the positive-Y mouth. Actual tiny in-plane rotation is retained; keyed central10.21mm void,1.13mm height is narrower than11mm metal span. Fifteen source-inward-profile points are absolute carrier-local mm. No card/contact pin order, bus routing, insertion/mating or current-production claim. Existing-M schematic-header dimensions remain UNKNOWN estimates."
+    }
+  ]
 }

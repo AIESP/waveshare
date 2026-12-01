@@ -370,13 +370,26 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c3-lcd-1-47-m/model.json",
-      "sha256": "1c8a72f140f7e5fe49e2f48d218e85479acbae45df0424187f7b71e8d7577350",
-      "bytes": 123071,
+      "sha256": "abd7dcf8f7b4f311a335392fab4abb96c8f83a06baaa31b2700d56a1d1ead0d8",
+      "bytes": 128205,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "models/waveshare-esp32-c3-lcd-1-47-m/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "1c8a72f140f7e5fe49e2f48d218e85479acbae45df0424187f7b71e8d7577350",
+        "bytes": 123071,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c3-lcd-1-47-m/repository-tree.json.gz",
@@ -480,13 +493,26 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c3-lcd-1-47/model.json",
-      "sha256": "22a0b5ee306b97b3822b07b50f83523d717ab7933ab1aecdee382245cdf4d142",
-      "bytes": 111017,
+      "sha256": "7d0c2ad8f451c7cb7d6b6f31a79a92763337b0fce00cbc18b780a21550c99fab",
+      "bytes": 115975,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "models/waveshare-esp32-c3-lcd-1-47/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "22a0b5ee306b97b3822b07b50f83523d717ab7933ab1aecdee382245cdf4d142",
+        "bytes": 111017,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c3-lcd-1-47/repository-tree.json.gz",
@@ -3772,12 +3798,12 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-touch-amoled-1-43-b/geometry.bin.gz",
-      "sha256": "4d962b328f8f258893fabde21eaca4dc03821caf4bd13dc913efa2966386b840",
-      "bytes": 11144462,
+      "sha256": "f4bc0bcfb3202194a3dfcd6e4fdf380943f2aa913fd3a24577dc8796e596d3f1",
+      "bytes": 11173401,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "objects/4d/4d962b328f8f258893fabde21eaca4dc03821caf4bd13dc913efa2966386b840.bin.gz"
+        "path": "objects/f4/f4bc0bcfb3202194a3dfcd6e4fdf380943f2aa913fd3a24577dc8796e596d3f1.bin.gz"
       },
       "migrationSource": {
         "sha256": "5912d739b06b6bf960fbd94f88b9ba119650ad8b4c659343bfc1840c369cb7dc",
@@ -3790,13 +3816,19 @@
           "receipt": "docs/platform/evidence/ports-round03-20261201/adoption.json",
           "sourceRevision": "c4c59733cc3590cc2379ac1daed86b551c36009b",
           "scope": "Visual source calibration/reconstruction draft only; unresolved covers/source variants retained; no new runtime or mating certification"
+        },
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
         }
       ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-touch-amoled-1-43-b/model.json",
-      "sha256": "8d1312115f3540d4ab7ec7b92ebab5a7144ad8a6fa1ad543afced5beec174739",
-      "bytes": 115093,
+      "sha256": "a5f1975ee5f2ea0f6710a95db9e038935d3c0afe530d9c857743936b7ed2b3b5",
+      "bytes": 94627,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
@@ -3813,6 +3845,12 @@
           "receipt": "docs/platform/evidence/ports-round03-20261201/adoption.json",
           "sourceRevision": "4d261e96af9df8d4f5c71d53cd778b3b3f43327e",
           "scope": "Visual source calibration/reconstruction draft only; unresolved covers/source variants retained; no new runtime or mating certification"
+        },
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
         }
       ]
     },
@@ -20062,23 +20100,49 @@
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-c3-lcd-1-47-m.json",
-      "sha256": "b1c8bdc9fd67bc27fc81331e3a124be5a945a6fdcc56ffac48877ef7d52e5d3f",
-      "bytes": 69191,
+      "sha256": "0189a67417e8b539948e4dfacb0065724768e5ab9e4838478bed9785dddfb777",
+      "bytes": 72294,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "knowledge/waveshare-esp32-c3-lcd-1-47-m.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "b1c8bdc9fd67bc27fc81331e3a124be5a945a6fdcc56ffac48877ef7d52e5d3f",
+        "bytes": 69191,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-c3-lcd-1-47.json",
-      "sha256": "5ec71b006553b5f66a73570dd8948fd522d80004d9af478ee3b15cf3ea2b0723",
-      "bytes": 68923,
+      "sha256": "c8df09e17d9f2b83ad83881ec52cb87c17b96dfffcd4b82d1a3d644200e604b9",
+      "bytes": 71935,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "knowledge/waveshare-esp32-c3-lcd-1-47.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "5ec71b006553b5f66a73570dd8948fd522d80004d9af478ee3b15cf3ea2b0723",
+        "bytes": 68923,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-c3-zero-basic-kit.json",
@@ -20707,8 +20771,8 @@
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-c6-touch-amoled-1-43-b.json",
-      "sha256": "18887ea03caeb960c687af600bb1cbee23b860357bd7e1d73417ac2d0a5633d4",
-      "bytes": 71965,
+      "sha256": "3407d5b65d77b4b706db6a0acc8d59e7a2918f83af818b690d3674aa3ccc6c84",
+      "bytes": 76533,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
@@ -20725,6 +20789,12 @@
           "receipt": "docs/platform/evidence/ports-round03-20261201/adoption.json",
           "scope": "Visual source calibration/reconstruction draft only; unresolved covers/source variants retained; no new runtime or mating certification",
           "sourceBaseCommit": "ea079d81032e6791254926b2a28866a54ddf9a2a"
+        },
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
         }
       ]
     },

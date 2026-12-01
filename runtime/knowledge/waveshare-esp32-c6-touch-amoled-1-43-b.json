@@ -39,7 +39,7 @@
     "overview",
     "resources"
   ],
-  "updatedAt": "2026-12-01T15:15:28.274640Z",
+  "updatedAt": "2026-12-01T17:57:53Z",
   "hardwareRevision": "Rev1.3 schematic; September2025 bare CAD",
   "facts": [
     {
@@ -382,6 +382,104 @@
       },
       "method": "读取本批冻结模型与该SKU来源计划中已记录的CAD/照片数值；绑定精确资产SHA，不新增独立实物测量或制造公差结论。",
       "uncertainty": "位置/深度/可见承载的来源与估算分别见本批数值及负面结果；共享CAD不证明缺失排针、外壳和隐藏堆叠已补齐，版次用途冲突不合并为单一功能。"
+    },
+    {
+      "id": "source-model-byte-binding-round04-20261202",
+      "label": "本轮来源模型与压缩几何的精确字节绑定",
+      "group": "mechanical",
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "case-dimension-photo",
+        "electrical-29",
+        "official-cad",
+        "overview",
+        "photo-2"
+      ],
+      "value": {
+        "modelUrl": "./assets/waveshare-esp32-c6-touch-amoled-1-43-b/model.json",
+        "modelSha256": "a5f1975ee5f2ea0f6710a95db9e038935d3c0afe530d9c857743936b7ed2b3b5",
+        "modelBytes": 94627,
+        "binaryUrl": "./assets/waveshare-esp32-c6-touch-amoled-1-43-b/geometry.bin.gz",
+        "binaryCompression": "gzip",
+        "storedBinarySha256": "f4bc0bcfb3202194a3dfcd6e4fdf380943f2aa913fd3a24577dc8796e596d3f1",
+        "storedBinaryBytes": 11173401,
+        "decodedBinarySha256": "f2a47a227758b3bcb825c250cf6ddd0d799b4154a48725f47bf680eef36b32ea",
+        "decodedBinaryBytes": 44094024,
+        "modelPlanSha256": "55985718c36a43c61fe8658d6e845d938202e534ecfdb9bb175ec25a95f2a6df",
+        "modelAnchorBindings": [
+          {
+            "catalogPortId": "tf",
+            "modelAnchorId": "tf",
+            "modelAnchorType": "microSD"
+          },
+          {
+            "catalogPortId": "gpio-front-left",
+            "modelAnchorId": "gpio-front-left",
+            "modelAnchorType": "header-2.54mm-2x4-female"
+          },
+          {
+            "catalogPortId": "gpio-front-right",
+            "modelAnchorId": "gpio-front-right",
+            "modelAnchorType": "header-2.54mm-2x4-female"
+          },
+          {
+            "catalogPortId": "battery",
+            "modelAnchorId": "battery",
+            "modelAnchorType": "MX1.25-2P"
+          },
+          {
+            "catalogPortId": "speaker",
+            "modelAnchorId": "speaker",
+            "modelAnchorType": "MX1.25-2P"
+          },
+          {
+            "catalogPortId": "usb-c",
+            "modelAnchorId": "usb-c",
+            "modelAnchorType": "USB-C"
+          },
+          {
+            "catalogPortId": "uart",
+            "modelAnchorId": "uart",
+            "modelAnchorType": "SH1.0-4PIN"
+          },
+          {
+            "catalogPortId": "i2c",
+            "modelAnchorId": "i2c",
+            "modelAnchorType": "SH1.0-4PIN"
+          }
+        ],
+        "modelSourceToKnowledgeSourceBindings": [
+          {
+            "modelSourceId": "case-dimension-photo",
+            "knowledgeSourceId": "case-dimension-photo",
+            "sourceOriginalSha256": "cface4f46dfc2d814b28b0c682b139a08df7c89184bef2e1284787ed24ab4f25"
+          },
+          {
+            "modelSourceId": "case-drawing",
+            "knowledgeSourceId": "electrical-29",
+            "sourceOriginalSha256": "398b0aeddcc6b1c7eb49885915cf657ff53038455c2b7fa641f89908896d697c"
+          },
+          {
+            "modelSourceId": "official-cad",
+            "knowledgeSourceId": "official-cad",
+            "sourceOriginalSha256": "4081917ad3056bac65ad4e31f2b8a70b306e8b0fd07ba2618bc98f3724e95e4c"
+          },
+          {
+            "modelSourceId": "overview",
+            "knowledgeSourceId": "overview",
+            "sourceOriginalSha256": "aace3e1670c8e0f473b74bbcef3082370686dba92991ad7add33aa5ae7c68d1a"
+          },
+          {
+            "modelSourceId": "photo-2",
+            "knowledgeSourceId": "photo-2",
+            "sourceOriginalSha256": "3502d94a1595d7715709ddacb0d341d78692f600a9123acd925a3114d2b4d890"
+          }
+        ],
+        "scope": "仅绑定当前model/压缩binary字节与原始厂家来源身份；原生口沿定位与观察点不代表全部实体口、隐藏堆叠、针序/接点、插合、生产版或客体固件完成。 B外壳为2D来源的显式重建；侧键实体/隐藏支撑/倒角与完整TF有限相机负例继续保留。",
+        "runtimeOrPhysicalPermissionChanged": false
+      },
+      "method": "只读计算已冻结model/压缩binary及解压内容SHA；逐项核对既有知识来源与本地原始CAD/照片/PDF字节。CAD/图纸仅为来源，不代表生成壳体或整机已有厂家fit认证。",
+      "notes": "此前model-scope及round03等事实保留为其历史材料/评审范围。当前文件身份以本条为准；没有重测总堆叠或硬件运行，也没有更新来源获取时间。"
     }
   ],
   "revisions": [],
@@ -1296,6 +1394,7 @@
     "Exact official BIN and11_FactoryProgram demonstrate a comprehensive example. A distinct default-shipping/recovery purpose is not explicitly documented in retained prose, so it is labelled official example trial, not accepted factory recovery.",
     "Native689 source components are retained in34 draw groups. Emissive36.35 mm, cover viewing36.75 mm, cover46 mm and case48 mm are distinct; no rescaling. Case-B archive is only2D PDF/DWG, so case shell is explicit unverified reconstruction.",
     "Original full image stops at4.594s in BLE encryption assertion; green test image/performance overlay is not application acceptance.",
-    "2026-12-01第三批视觉来源修订：当前模型hash见source-model-review-round03-20261201；先前模型hash与评审记录按其原版本保留。端口可见/可转向不表示电气、完整机械或客体固件已验证。"
+    "2026-12-01第三批视觉来源修订：当前模型hash见source-model-review-round03-20261201；先前模型hash与评审记录按其原版本保留。端口可见/可转向不表示电气、完整机械或客体固件已验证。",
+    "2026-12-02第四批材料候选：精确model与压缩binary绑定见source-model-byte-binding-round04-20261202。保留原事实、未知、获取记录和历史模型评审；本条不扩大完整stack、制造适配或固件通过范围。"
   ]
 }
