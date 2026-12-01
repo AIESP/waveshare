@@ -25,7 +25,7 @@
     "overview",
     "resources"
   ],
-  "updatedAt": "2026-11-23T18:10:04Z",
+  "updatedAt": "2026-12-01T20:09:18Z",
   "hardwareRevision": "unspecified",
   "facts": [
     {
@@ -250,6 +250,428 @@
         "resources",
         "official-cad"
       ]
+    },
+    {
+      "id": "source-model-ports-derived-stage-round05-20261202",
+      "label": "第五批派生模型、端口与原始来源的精确字节绑定",
+      "group": "mechanical",
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "angle-photo",
+        "back-photo",
+        "dimension-photo",
+        "electrical-15",
+        "official-cad",
+        "overview"
+      ],
+      "value": {
+        "modelUrl": "./assets/waveshare-esp32-c6-touch-amoled-1-64/model.json",
+        "artifactKind": "generated-runtime-model/plan/tessellation; not manufacturer-original acquisition",
+        "finalModelSha256": "c8db659d7b684a12979be120d8655fcfbb6c94fcdd9e76f78ed317496cd3560a",
+        "finalModelBytes": 174888,
+        "finalModelPlanSha256": "7ce44c0ce137cc32eccb6914d65812f2086883ae85e2b380c2feace52ccbd8f5",
+        "finalModelPlanBytes": 91187,
+        "binaryUrl": "./assets/waveshare-esp32-c6-touch-amoled-1-64/geometry.bin.gz",
+        "binaryCompression": "gzip",
+        "storedBinarySha256": "4d8642b9444fcfee379182713bc61572fb9cae724a410140dae3af68471a70f0",
+        "storedBinaryBytes": 3992988,
+        "decodedBinarySha256": "829216f8f376285ae99f39c38860c45ce08eabc94d203b0ce776cfa6a837321e",
+        "decodedBinaryBytes": 16384320,
+        "finalFrozenModelBinding": {
+          "commit": "8a1c0d6d09f6b0550ae603010083c1d19c5d60f1",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6amoled164-gpio10/payload/web/platform/assets/waveshare-esp32-c6-touch-amoled-1-64/model.json",
+          "sha256": "c8db659d7b684a12979be120d8655fcfbb6c94fcdd9e76f78ed317496cd3560a",
+          "bytes": 174888
+        },
+        "finalFrozenPlanBinding": {
+          "commit": "8a1c0d6d09f6b0550ae603010083c1d19c5d60f1",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6amoled164-gpio10/payload/web/platform/assets/waveshare-esp32-c6-touch-amoled-1-64/model-plan.json",
+          "sha256": "7ce44c0ce137cc32eccb6914d65812f2086883ae85e2b380c2feace52ccbd8f5",
+          "bytes": 91187
+        },
+        "finalStoredGeometryBinding": {
+          "commit": "8a1c0d6d09f6b0550ae603010083c1d19c5d60f1",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6amoled164-gpio10/payload/web/platform/assets/waveshare-esp32-c6-touch-amoled-1-64/geometry.bin.gz",
+          "sha256": "4d8642b9444fcfee379182713bc61572fb9cae724a410140dae3af68471a70f0",
+          "bytes": 3992988
+        },
+        "materialStages": [
+          {
+            "commit": "cb8b4c7cd92bf2d1e2c8e17d206434ebf28d1aaa",
+            "evidenceDirectory": "docs/platform/evidence/ports-waveshare-20261201/followups/c6amoled164-screen-usb"
+          },
+          {
+            "commit": "204c4c8bf427712319bee414429538898ceee94e",
+            "evidenceDirectory": "docs/platform/evidence/ports-waveshare-20261201/followups/c6amoled164-tf"
+          },
+          {
+            "commit": "ee781bf2a77163ffa735ac7df36a4fe84d9e4160",
+            "evidenceDirectory": "docs/platform/evidence/ports-waveshare-20261201/followups/c6amoled164-battery"
+          },
+          {
+            "commit": "8a1c0d6d09f6b0550ae603010083c1d19c5d60f1",
+            "evidenceDirectory": "docs/platform/evidence/ports-waveshare-20261201/followups/c6amoled164-gpio10"
+          }
+        ],
+        "geometryEditedFromNativeSource": true,
+        "derivedMeshChanges": [
+          {
+            "name": "pcb-main",
+            "sourceComponent": 4,
+            "inputNativeVertexBytesSha256": "e664d6869b1d06183637e61413001f93c855ab0080953ee30391afe85b4323e0",
+            "outputDerivedVertexBytesSha256": "5e0419ec1cb0c556612381af523c0f5e201172d77ba08a5aa1e65c48f9ee9dda",
+            "vertexCountBefore": 23676,
+            "vertexCountAfter": 23676
+          }
+        ],
+        "sourceModelToExistingKnowledgeBindings": [
+          {
+            "modelSourceId": "angle-photo",
+            "knowledgeSourceId": "angle-photo",
+            "sourceOriginalSha256": "965c0ff18ee8bddd7d7815398272faae1822b1d7b6fcd1d08452086e1a3ff12d",
+            "sourceOriginalBytes": 80095,
+            "sourceUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-touch-amoled-1.64-4.jpg",
+            "originalArchiveNameUnchanged": "angle-photo.jpg",
+            "originalFetchedAtExactPrecisionUnchanged": "2026-11-23T17:38:09Z",
+            "retainedOriginalBinding": {
+              "logicalPath": "web/platform/assets/waveshare-esp32-c6-touch-amoled-1-64/angle-photo.jpg",
+              "module": "waveshare-runtime",
+              "pinnedOrigin": "894b7ec89b26217d8498abf68826b86b70a3c682:runtime/objects/96/965c0ff18ee8bddd7d7815398272faae1822b1d7b6fcd1d08452086e1a3ff12d.jpg",
+              "storedSha256": "965c0ff18ee8bddd7d7815398272faae1822b1d7b6fcd1d08452086e1a3ff12d",
+              "storedBytes": 80095
+            },
+            "aliasReason": "Existing source namespace and exact original bytes."
+          },
+          {
+            "modelSourceId": "back-photo",
+            "knowledgeSourceId": "back-photo",
+            "sourceOriginalSha256": "ed819eabf4a5aa72a412c9b818cf0ff585e8ad6a6a2f9757bffc6ba5c18c03c3",
+            "sourceOriginalBytes": 22418,
+            "sourceUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-touch-amoled-1.64-3.jpg",
+            "originalArchiveNameUnchanged": "back-photo.jpg",
+            "originalFetchedAtExactPrecisionUnchanged": "2026-11-23T17:37:58Z",
+            "retainedOriginalBinding": {
+              "logicalPath": "web/platform/assets/waveshare-esp32-c6-touch-amoled-1-64/back-photo.jpg",
+              "module": "waveshare-runtime",
+              "pinnedOrigin": "894b7ec89b26217d8498abf68826b86b70a3c682:runtime/objects/ed/ed819eabf4a5aa72a412c9b818cf0ff585e8ad6a6a2f9757bffc6ba5c18c03c3.jpg",
+              "storedSha256": "ed819eabf4a5aa72a412c9b818cf0ff585e8ad6a6a2f9757bffc6ba5c18c03c3",
+              "storedBytes": 22418
+            },
+            "aliasReason": "Existing source namespace and exact original bytes."
+          },
+          {
+            "modelSourceId": "dimension-photo",
+            "knowledgeSourceId": "dimension-photo",
+            "sourceOriginalSha256": "6589d157338dafe868620f571c618113cd6334b17bf568f30c4e22d3018fc4d5",
+            "sourceOriginalBytes": 48276,
+            "sourceUrl": "https://docs.waveshare.com/assets/images/product_5-417a117d0288d5e9490f129ca8931525.webp",
+            "originalArchiveNameUnchanged": "dimension-photo.webp",
+            "originalFetchedAtExactPrecisionUnchanged": "2026-11-23T17:37:59Z",
+            "retainedOriginalBinding": {
+              "logicalPath": "web/platform/assets/waveshare-esp32-c6-touch-amoled-1-64/dimension-photo.webp",
+              "module": "waveshare-runtime",
+              "pinnedOrigin": "894b7ec89b26217d8498abf68826b86b70a3c682:runtime/objects/65/6589d157338dafe868620f571c618113cd6334b17bf568f30c4e22d3018fc4d5.webp",
+              "storedSha256": "6589d157338dafe868620f571c618113cd6334b17bf568f30c4e22d3018fc4d5",
+              "storedBytes": 48276
+            },
+            "aliasReason": "Existing source namespace and exact original bytes."
+          },
+          {
+            "modelSourceId": "gpio-schematic",
+            "knowledgeSourceId": "electrical-15",
+            "sourceOriginalSha256": "d5365e90804e1bfe1bc1853fd69e1c4691f8412772df1bd95a3e6ed304ab25be",
+            "sourceOriginalBytes": 165893,
+            "sourceUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-AMOLED-1.64/1ffd13e28f4ef8f4a49f9bf25bd62acaa7f94e5a/hardware/schematics/ESP32-C6-Touch-AMOLED-1.64-schematic.pdf",
+            "originalArchiveNameUnchanged": "ESP32-C6-Touch-AMOLED-1.64_files_hardware_schematics_ESP32-C6-Touch-AMOLED-1.64-schematic.pdf.gz",
+            "originalFetchedAtExactPrecisionUnchanged": "2026-11-23T16:52:51Z",
+            "retainedOriginalBinding": {
+              "logicalPath": "docs/platform/research/waveshare-c6-second-five-sources/ESP32-C6-Touch-AMOLED-1.64_files_hardware_schematics_ESP32-C6-Touch-AMOLED-1.64-schematic.pdf.gz",
+              "module": "research-evidence",
+              "pinnedOrigin": "a24a9a04798c8bb141ed6b2956bf36ab21556fc0d8c4174e8ae4e22250a7c1e8:objects/a5/a502f8c34367a1e44d205bc287a0dbef87edd22b84dd442b3a4b3f5e35f051d3.pdf.gz",
+              "storedSha256": "a502f8c34367a1e44d205bc287a0dbef87edd22b84dd442b3a4b3f5e35f051d3",
+              "storedBytes": 158894
+            },
+            "aliasReason": "ExactexistingpinnedPDFsourceidentity, no new manufacturer source/acquisition."
+          },
+          {
+            "modelSourceId": "official-cad",
+            "knowledgeSourceId": "official-cad",
+            "sourceOriginalSha256": "43e2f1ef7cce4ce1142aace6c01796185ff484d04d98aa98973af3f23e47dfb2",
+            "sourceOriginalBytes": 12940412,
+            "sourceUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-AMOLED-1.64/1ffd13e28f4ef8f4a49f9bf25bd62acaa7f94e5a/hardware/dimensions/esp32-c6-touch-amoled-1_64.stp",
+            "originalArchiveNameUnchanged": "source.stp.gz",
+            "originalFetchedAtExactPrecisionUnchanged": "2026-11-23T16:52:51Z",
+            "retainedOriginalBinding": {
+              "logicalPath": "web/platform/assets/waveshare-esp32-c6-touch-amoled-1-64/source.stp.gz",
+              "module": "waveshare-sources",
+              "pinnedOrigin": "894b7ec89b26217d8498abf68826b86b70a3c682:sources/objects/e1/e1fd8a4f80abc28db9e2e3451f757bd8d45652192bd36e0e9d15302bdb3b1989.stp.gz",
+              "storedSha256": "e1fd8a4f80abc28db9e2e3451f757bd8d45652192bd36e0e9d15302bdb3b1989",
+              "storedBytes": 2378065
+            },
+            "aliasReason": "Existing source namespace and exact original bytes."
+          },
+          {
+            "modelSourceId": "overview",
+            "knowledgeSourceId": "overview",
+            "sourceOriginalSha256": "e3a25514bcd9b79f529ad5d4dc7882a34538aa7c61ef126e21dd10cda5f0684f",
+            "sourceOriginalBytes": 41745,
+            "sourceUrl": "https://docs.waveshare.com/ESP32-C6-Touch-AMOLED-1.64",
+            "originalArchiveNameUnchanged": "overview.html.gz",
+            "originalFetchedAtExactPrecisionUnchanged": "2026-11-23T16:32:06Z",
+            "retainedOriginalBinding": {
+              "logicalPath": "web/platform/assets/waveshare-esp32-c6-touch-amoled-1-64/overview.html.gz",
+              "module": "waveshare-sources",
+              "pinnedOrigin": "894b7ec89b26217d8498abf68826b86b70a3c682:sources/objects/2b/2bd121b31aa58c58e18aacdf905b376bf0394098c2089d8af3501a8ec6f03008.html.gz",
+              "storedSha256": "2bd121b31aa58c58e18aacdf905b376bf0394098c2089d8af3501a8ec6f03008",
+              "storedBytes": 9291
+            },
+            "aliasReason": "Existing source namespace and exact original bytes."
+          }
+        ],
+        "modelPortBindings": [
+          {
+            "catalogPortId": "tf",
+            "modelAnchorId": "tf",
+            "modelAnchorType": "microSD",
+            "parentPart": "tf-socket",
+            "positionMm": [
+              0.012940000000000396,
+              3.1671626567840576,
+              -5.925
+            ],
+            "normal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "tangent": [
+              1.0,
+              -0.0,
+              0.0
+            ],
+            "actualMouthViewSampleCount": 15,
+            "allowConnections": false,
+            "sourceIdsInExistingKnowledge": [
+              "official-cad",
+              "dimension-photo",
+              "angle-photo"
+            ]
+          },
+          {
+            "catalogPortId": "usb-c",
+            "modelAnchorId": "usb-c",
+            "modelAnchorType": "USB-C",
+            "parentPart": "usb-shell",
+            "positionMm": [
+              9.839414633225241e-17,
+              -22.70000076364926,
+              -5.6695215702056885
+            ],
+            "normal": [
+              1.5879362335090796e-10,
+              -1.0,
+              0.0
+            ],
+            "tangent": [
+              1.0,
+              1.5879362335090796e-10,
+              0.0
+            ],
+            "actualMouthViewSampleCount": 0,
+            "allowConnections": false,
+            "sourceIdsInExistingKnowledge": [
+              "official-cad",
+              "dimension-photo",
+              "back-photo"
+            ]
+          },
+          {
+            "catalogPortId": "battery",
+            "modelAnchorId": "battery",
+            "modelAnchorType": "MX1.25-2P",
+            "parentPart": "battery-connector",
+            "positionMm": [
+              -2.72295,
+              -7.793044567108154,
+              -5.7
+            ],
+            "normal": [
+              0,
+              1,
+              0
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "actualMouthViewSampleCount": 15,
+            "allowConnections": false,
+            "sourceIdsInExistingKnowledge": [
+              "official-cad",
+              "overview",
+              "dimension-photo",
+              "angle-photo"
+            ]
+          },
+          {
+            "catalogPortId": "gpio-front-right",
+            "modelAnchorId": "gpio-front-right",
+            "modelAnchorType": "through-hole-2.54mm-1x10",
+            "parentPart": "pcb-main",
+            "positionMm": [
+              11.442939999999998,
+              1.0217399999999996,
+              -4.0
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "tangent": [
+              0,
+              -1,
+              0
+            ],
+            "actualMouthViewSampleCount": 50,
+            "allowConnections": false,
+            "sourceIdsInExistingKnowledge": [
+              "official-cad",
+              "electrical-15",
+              "dimension-photo",
+              "angle-photo"
+            ]
+          },
+          {
+            "catalogPortId": "gpio-front-left",
+            "modelAnchorId": "gpio-front-left",
+            "modelAnchorType": "through-hole-2.54mm-1x10",
+            "parentPart": "pcb-main",
+            "positionMm": [
+              -11.417069999999997,
+              1.0217399999999996,
+              -4.0
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "tangent": [
+              0,
+              -1,
+              0
+            ],
+            "actualMouthViewSampleCount": 50,
+            "allowConnections": false,
+            "sourceIdsInExistingKnowledge": [
+              "official-cad",
+              "electrical-15",
+              "dimension-photo",
+              "angle-photo"
+            ]
+          }
+        ],
+        "nativePackageControlBindings": [
+          {
+            "nativePart": "boot-key",
+            "sourceComponent": 184,
+            "controlId": "boot",
+            "existingPinnedCatalogControl": {
+              "id": "boot",
+              "name": "BOOT",
+              "type": "button",
+              "pin": 9,
+              "activeLow": true,
+              "defaultKeyCode": "Space"
+            },
+            "targetScope": "Whole native switch package perexistingrenderercontract; not a separate moving actuator/contacttravel/analogPMIC certification."
+          }
+        ],
+        "legacyPartRoleCorrections": [],
+        "headerGeometryScope": {
+          "originalCadPositionsPerRow": 11,
+          "derivedPositionsPerRow": 10,
+          "noRemainingTipOrHoleTranslatedOrScaled": true,
+          "modifiedMeshIds": [
+            "pcb-main"
+          ],
+          "sourceSchematicKnowledgeId": "electrical-15",
+          "factoryEndChamferOrContactMatingAccepted": false
+        },
+        "photoSourceRoleCaveats": [
+          {
+            "sourceId": "back-photo",
+            "actualDepictedFace": "front optical face, not rearPCB; inherited USB sourceID is not independent rear-mouth evidence",
+            "legacyFilenameAndOriginalFetchedBytesTimeKept": true
+          },
+          {
+            "sourceId": "angle-photo",
+            "actualDepictedFace": "actualrearPCB withports",
+            "readOnlyMatrixCorrectionReceiptSha256": "c1242d79eda3cf788e1d7ce93c5824d89d82ff3e74e75d572ab447e04da52bbe",
+            "materialStageIsStillFinal8a1NotThisAudit": true
+          }
+        ],
+        "screenProjection": {
+          "shape": "rounded-rectangle",
+          "sizeMm": [
+            21.84,
+            35.57
+          ],
+          "positionMm": [
+            0,
+            0,
+            1.458
+          ],
+          "basis": "Actual component0 AA footprint21.84x35.57 at nativeZ0.75/0.8 has fourR2.3 arcs. Its optical projection remainsZ1.458,0.008mm above native viewing face1.45 and0.042mm below1.5 surrounding cover rim. Native largerVA22.34x36.06 and outercover26.74x41.62 retain separate roles; neither substitutes for AA.",
+          "cornerRadiusMm": 2.3
+        },
+        "historicalNegativeEvidencePreserved": [
+          {
+            "negative": "cb8/204 wrong mirror registration and mislabeled back-photo original records retained, not rewritten or retroactively signed off.",
+            "originalFrozenRecords": [
+              {
+                "commit": "cb8b4c7cd92bf2d1e2c8e17d206434ebf28d1aaa",
+                "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6amoled164-screen-usb/source-checks.json",
+                "sha256": "a616951b016e61af0a3e644d90af388c6da83fe33088628575f5267477ca392f",
+                "bytes": 73509
+              },
+              {
+                "commit": "204c4c8bf427712319bee414429538898ceee94e",
+                "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6amoled164-tf/source-checks.json",
+                "sha256": "2961604a40fbc3602435f3a4cd890dd0db1012ed109676809870b76fed85ce7f",
+                "bytes": 17903
+              }
+            ],
+            "readOnlyEvidenceCorrection": {
+              "commit": "3c78b6807ddd7bf4a5cfbab162a0387359710093",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/photo-handedness-audit/c6amoled164-registration-correction.json",
+              "sha256": "c1242d79eda3cf788e1d7ce93c5824d89d82ff3e74e75d572ab447e04da52bbe",
+              "bytes": 9719
+            },
+            "correctionIsNotMaterialStage": true,
+            "actualFinalMaterialStage": {
+              "commit": "8a1c0d6d09f6b0550ae603010083c1d19c5d60f1",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6amoled164-gpio10/payload/web/platform/assets/waveshare-esp32-c6-touch-amoled-1-64/model.json",
+              "sha256": "c8db659d7b684a12979be120d8655fcfbb6c94fcdd9e76f78ed317496cd3560a",
+              "bytes": 174888
+            }
+          }
+        ],
+        "currentScopeLimitations": [
+          "Original unedited CAD11position rows conflict with exact same pinned P1/P2 schematic10 and independent20photo circles; original11negative/rawCAD/sourceUTC retained.",
+          "Only two obsolete PCB holes and M extra pin/end corrected; remaining10 source tips/holes unmoved/unscaled. ModifiedPCB/Mheaders explicitly DERIVED; rawSTEP is not claimed corrected/currentproduction truth.",
+          "M derivedflat cut-end/factorychamfer, native section/length/currentproduction/contact insertion/mating, hiddenstack andfirmware remain unaccepted.",
+          "Battery localclear does not erase its five complete normal-path remote blockers. No physical electricalrouting/mating is enabled by these reference anchors."
+        ],
+        "originalKnowledgeSourcesFactsRuntimeAndRawAssetsChanged": false,
+        "manufacturerAcquisitionsAdded": false,
+        "runtimeOrElectricalContractChanged": false,
+        "guestFirmwareOrWholeStackFitAccepted": false
+      },
+      "method": "只读507eaff0指定材料pin与固定品牌提交，计算model/model-plan/存储及解压geometry SHA；逐项核对既有CAD、照片、原理图原始字节与原采集UTC。派生字段仅放本独立fact，不写入厂家来源下载项。",
+      "notes": "原sources、facts前缀、revisions、assets、unknowns、固件/运行事实全部保留。当前材料身份及机械参考适配见本条；历史错误与限制不追认，3c78仅是只读证据纠错而非采用物料stage。updatedAt为知识记录更新时间，不替代来源获取时间。"
     }
   ],
   "revisions": [],

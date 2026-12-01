@@ -163,6 +163,21 @@
         800,
         800
       ]
+    },
+    {
+      "id": "gpio-schematic",
+      "title": "hardware/schematics/ESP32-C6-Touch-AMOLED-1.64-schematic.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-AMOLED-1.64/1ffd13e28f4ef8f4a49f9bf25bd62acaa7f94e5a/hardware/schematics/ESP32-C6-Touch-AMOLED-1.64-schematic.pdf",
+      "kind": "primary-electrical-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-AMOLED-1.64/1ffd13e28f4ef8f4a49f9bf25bd62acaa7f94e5a/hardware/schematics/ESP32-C6-Touch-AMOLED-1.64-schematic.pdf",
+      "fetchedAt": "2026-11-23T16:52:51Z",
+      "bytes": 165893,
+      "sha256": "d5365e90804e1bfe1bc1853fd69e1c4691f8412772df1bd95a3e6ed304ab25be",
+      "archiveName": "ESP32-C6-Touch-AMOLED-1.64_files_hardware_schematics_ESP32-C6-Touch-AMOLED-1.64-schematic.pdf.gz",
+      "notes": "Original pinned manufacturer schematic bytes and UTC receipt retained under the existing research archive; no duplicate original stored in this product folder and no new acquisition time claimed.",
+      "role": "reference-only",
+      "retainedResearchPath": "docs/platform/research/waveshare-c6-second-five-sources/ESP32-C6-Touch-AMOLED-1.64_files_hardware_schematics_ESP32-C6-Touch-AMOLED-1.64-schematic.pdf.gz"
     }
   ],
   "matrixRows": [
@@ -217,7 +232,15 @@
       "sourceComponent": 4,
       "sourceTopology": "solid-or-shell",
       "role": "component",
-      "color": "#17396b"
+      "color": "#17396b",
+      "geometryModifiedFromNativeSource": true,
+      "basis": "Derived correction of native component4 from same pinned official10-position P1/P2 schematic and independent photographs. Original11-position CAD is retained as a conflicting source; this mesh is not unmodified manufacturer CAD.",
+      "sourceIds": [
+        "official-cad",
+        "gpio-schematic",
+        "dimension-photo",
+        "angle-photo"
+      ]
     },
     {
       "name": "native-005",
@@ -2334,13 +2357,18 @@
       "pitchMm": 2.54,
       "sourceIds": [
         "official-cad",
-        "dimension-photo"
-      ]
+        "gpio-schematic",
+        "dimension-photo",
+        "angle-photo"
+      ],
+      "positionsPerRow": 10,
+      "originalCadPositionsPerRow": 11,
+      "basis": "Ten original retained source positions, not moved/scaled; unsupported11th position corrected from primary schematic and photographs."
     }
   },
   "presentation": {
     "screen": {
-      "shape": "rectangle",
+      "shape": "rounded-rectangle",
       "sizeMm": [
         21.84,
         35.57
@@ -2350,7 +2378,8 @@
         0,
         1.458
       ],
-      "basis": "Native optical face plus0.008 mm presentation offset; exact face indices and viewing/emissive distinction recorded in dimensions."
+      "basis": "Actual component0 AA footprint21.84x35.57 at nativeZ0.75/0.8 has fourR2.3 arcs. Its optical projection remainsZ1.458,0.008mm above native viewing face1.45 and0.042mm below1.5 surrounding cover rim. Native largerVA22.34x36.06 and outercover26.74x41.62 retain separate roles; neither substitutes for AA.",
+      "cornerRadiusMm": 2.3
     },
     "inspectionGroups": [
       {
@@ -2731,8 +2760,839 @@
         1,
         2
       ],
-      "grouping": "Every retained native topology is independently represented. No scaling, invented fillet or source-coordinate flattening."
+      "grouping": "Every retained native topology is independently represented. No scaling, invented fillet or source-coordinate flattening.",
+      "geometryModifiedIndices": [
+        4
+      ],
+      "modificationScope": "Current reference photos/same pinned schematic have10positions per row. Original native11 CAD remains a source, not current physical truth; only PCBextra holes andMextra pin/end derived here."
     }
   },
-  "photoRegistration": {}
+  "photoRegistration": {},
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-shell",
+      "positionMm": [
+        9.839414633225241e-17,
+        -22.70000076364926,
+        -5.6695215702056885
+      ],
+      "normal": [
+        1.5879362335090796e-10,
+        -1.0,
+        0.0
+      ],
+      "tangent": [
+        1.0,
+        1.5879362335090796e-10,
+        0.0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "back-photo"
+      ],
+      "allowConnections": false,
+      "basis": "native751-lip-and-inward-cavity-with-independent-four-mount-hole-photo-register",
+      "notes": "Exact native component209 mouth, excluding rear solder legs whose whole-bounds center is0.5mm high. Actual inward cavity8.5x2.72mm differs from nominal metal8.94x3.16mm lip. Independent source mounting-hole photo register,1mm uncertainty. TF, MX1.25battery and two11-positionGPIO rows remain mechanically uncalibrated; no pin/contact order or insertion/mating/bus guarantee."
+    },
+    {
+      "id": "tf",
+      "type": "microSD",
+      "parentPart": "tf-socket",
+      "positionMm": [
+        0.012940000000000396,
+        3.1671626567840576,
+        -5.925
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "tangent": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -4.837059999999999,
+          3.1671626567840576,
+          -6.199999999999999
+        ],
+        [
+          -2.4120599999999994,
+          3.1671626567840576,
+          -6.199999999999999
+        ],
+        [
+          0.012940000000000396,
+          3.1671626567840576,
+          -6.199999999999999
+        ],
+        [
+          2.43794,
+          3.1671626567840576,
+          -6.199999999999999
+        ],
+        [
+          4.86294,
+          3.1671626567840576,
+          -6.199999999999999
+        ],
+        [
+          -4.837059999999999,
+          3.1671626567840576,
+          -5.925
+        ],
+        [
+          -2.4120599999999994,
+          3.1671626567840576,
+          -5.925
+        ],
+        [
+          0.012940000000000396,
+          3.1671626567840576,
+          -5.925
+        ],
+        [
+          2.43794,
+          3.1671626567840576,
+          -5.925
+        ],
+        [
+          4.86294,
+          3.1671626567840576,
+          -5.925
+        ],
+        [
+          -4.837059999999999,
+          3.1671626567840576,
+          -5.65
+        ],
+        [
+          -2.4120599999999994,
+          3.1671626567840576,
+          -5.65
+        ],
+        [
+          0.012940000000000396,
+          3.1671626567840576,
+          -5.65
+        ],
+        [
+          2.43794,
+          3.1671626567840576,
+          -5.65
+        ],
+        [
+          4.86294,
+          3.1671626567840576,
+          -5.65
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "angle-photo"
+      ],
+      "allowConnections": false,
+      "basis": "native-component3-positiveY-front-support-and-inward-keyed-cavity-with-independent-four-mount-rear-photo-register",
+      "notes": "Actual source1104-vertex short TF envelope, positiveY mouth with10mm by0.85mm central section.15 source-profile interior points are absolute carrier-local mm. Opposite negativeY central section has only two crossings and does not establish this bounded mouth datum. Manufacturer CAD is not card/contact/insertion-fit certification; body envelope width cannot replace keyed mouth. Existing native-M headers retained but contactframes unverified. No pin1/bus/routing/current-production claim."
+    },
+    {
+      "id": "battery",
+      "type": "MX1.25-2P",
+      "parentPart": "battery-connector",
+      "positionMm": [
+        -2.72295,
+        -7.793044567108154,
+        -5.7
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -4.32795,
+          -7.793044567108154,
+          -6.8
+        ],
+        [
+          -3.52545,
+          -7.793044567108154,
+          -6.8
+        ],
+        [
+          -2.72295,
+          -7.793044567108154,
+          -6.8
+        ],
+        [
+          -1.9204500000000002,
+          -7.793044567108154,
+          -6.8
+        ],
+        [
+          -1.11795,
+          -7.793044567108154,
+          -6.8
+        ],
+        [
+          -4.34795,
+          -7.793044567108154,
+          -5.7
+        ],
+        [
+          -3.53545,
+          -7.793044567108154,
+          -5.7
+        ],
+        [
+          -2.72295,
+          -7.793044567108154,
+          -5.7
+        ],
+        [
+          -1.91045,
+          -7.793044567108154,
+          -5.7
+        ],
+        [
+          -1.09795,
+          -7.793044567108154,
+          -5.7
+        ],
+        [
+          -4.32795,
+          -7.793044567108154,
+          -4.6000000000000005
+        ],
+        [
+          -3.52545,
+          -7.793044567108154,
+          -4.6000000000000005
+        ],
+        [
+          -2.72295,
+          -7.793044567108154,
+          -4.6000000000000005
+        ],
+        [
+          -1.9204500000000002,
+          -7.793044567108154,
+          -4.6000000000000005
+        ],
+        [
+          -1.11795,
+          -7.793044567108154,
+          -4.6000000000000005
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "overview",
+        "dimension-photo",
+        "angle-photo"
+      ],
+      "allowConnections": false,
+      "basis": "native-component257-positiveY20-triangle-two12-vertex-keyed-rails-and-corrected-asymmetric-photo-registration",
+      "notes": "Actual open+Y entry, not the closed negativeZ cap. Native front plane has two keyed L-shaped rail supports;3.45mm central width and2.6mm inner-rail observation band are not a certified enclosed rectangular mating envelope.15actual-inward-profile points use absolute parentlocal mm. Full exterior normal approach has5samples blocked by far nativeTF/components, while short entry is clear; finite camera is separately checked. Original source/production/contact order/polarity/card/plugfit/firmware and nativeM header-contact limits remain."
+    },
+    {
+      "id": "gpio-front-right",
+      "type": "through-hole-2.54mm-1x10",
+      "parentPart": "pcb-main",
+      "positionMm": [
+        11.442939999999998,
+        1.0217399999999996,
+        -4.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        0,
+        -1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          11.44294,
+          12.451740000000001,
+          -4.0
+        ],
+        [
+          11.60294,
+          12.451740000000001,
+          -4.0
+        ],
+        [
+          11.28294,
+          12.451740000000001,
+          -4.0
+        ],
+        [
+          11.44294,
+          12.611740000000001,
+          -4.0
+        ],
+        [
+          11.44294,
+          12.29174,
+          -4.0
+        ],
+        [
+          11.44294,
+          9.91174,
+          -4.0
+        ],
+        [
+          11.60294,
+          9.91174,
+          -4.0
+        ],
+        [
+          11.28294,
+          9.91174,
+          -4.0
+        ],
+        [
+          11.44294,
+          10.07174,
+          -4.0
+        ],
+        [
+          11.44294,
+          9.75174,
+          -4.0
+        ],
+        [
+          11.44294,
+          7.37174,
+          -4.0
+        ],
+        [
+          11.60294,
+          7.37174,
+          -4.0
+        ],
+        [
+          11.28294,
+          7.37174,
+          -4.0
+        ],
+        [
+          11.44294,
+          7.53174,
+          -4.0
+        ],
+        [
+          11.44294,
+          7.21174,
+          -4.0
+        ],
+        [
+          11.44294,
+          4.83174,
+          -4.0
+        ],
+        [
+          11.60294,
+          4.83174,
+          -4.0
+        ],
+        [
+          11.28294,
+          4.83174,
+          -4.0
+        ],
+        [
+          11.44294,
+          4.99174,
+          -4.0
+        ],
+        [
+          11.44294,
+          4.67174,
+          -4.0
+        ],
+        [
+          11.44294,
+          2.29174,
+          -4.0
+        ],
+        [
+          11.60294,
+          2.29174,
+          -4.0
+        ],
+        [
+          11.28294,
+          2.29174,
+          -4.0
+        ],
+        [
+          11.44294,
+          2.45174,
+          -4.0
+        ],
+        [
+          11.44294,
+          2.1317399999999997,
+          -4.0
+        ],
+        [
+          11.44294,
+          -0.24826000000000004,
+          -4.0
+        ],
+        [
+          11.60294,
+          -0.24826000000000004,
+          -4.0
+        ],
+        [
+          11.28294,
+          -0.24826000000000004,
+          -4.0
+        ],
+        [
+          11.44294,
+          -0.08826000000000003,
+          -4.0
+        ],
+        [
+          11.44294,
+          -0.40826000000000007,
+          -4.0
+        ],
+        [
+          11.44294,
+          -2.78826,
+          -4.0
+        ],
+        [
+          11.60294,
+          -2.78826,
+          -4.0
+        ],
+        [
+          11.28294,
+          -2.78826,
+          -4.0
+        ],
+        [
+          11.44294,
+          -2.62826,
+          -4.0
+        ],
+        [
+          11.44294,
+          -2.9482600000000003,
+          -4.0
+        ],
+        [
+          11.44294,
+          -5.32826,
+          -4.0
+        ],
+        [
+          11.60294,
+          -5.32826,
+          -4.0
+        ],
+        [
+          11.28294,
+          -5.32826,
+          -4.0
+        ],
+        [
+          11.44294,
+          -5.16826,
+          -4.0
+        ],
+        [
+          11.44294,
+          -5.48826,
+          -4.0
+        ],
+        [
+          11.44294,
+          -7.86826,
+          -4.0
+        ],
+        [
+          11.60294,
+          -7.86826,
+          -4.0
+        ],
+        [
+          11.28294,
+          -7.86826,
+          -4.0
+        ],
+        [
+          11.44294,
+          -7.70826,
+          -4.0
+        ],
+        [
+          11.44294,
+          -8.02826,
+          -4.0
+        ],
+        [
+          11.44294,
+          -10.40826,
+          -4.0
+        ],
+        [
+          11.60294,
+          -10.40826,
+          -4.0
+        ],
+        [
+          11.28294,
+          -10.40826,
+          -4.0
+        ],
+        [
+          11.44294,
+          -10.24826,
+          -4.0
+        ],
+        [
+          11.44294,
+          -10.56826,
+          -4.0
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "gpio-schematic",
+        "dimension-photo",
+        "angle-photo"
+      ],
+      "allowConnections": false,
+      "basis": "documented10-position-revision-corrected-actual-pcb-hole-void-and-independent-fixed-photo-circle-register",
+      "notes": "Original native11-position row conflicts with same pinned officialP1/P2 schematic and10visible photo circles. Only extra positiveY hole/pin removed/closed; remaining10 source centers andtip sizes unchanged, no row translation/scale. Fifty absolute carrier-local points visit actualholes/metal tips, never bridge datum alone. P1document net order is retained as reference, not electrical routing/physical mating/current-production acceptance. M body cut-end/chamfer and contact fit remain derived/unverified."
+    },
+    {
+      "id": "gpio-front-left",
+      "type": "through-hole-2.54mm-1x10",
+      "parentPart": "pcb-main",
+      "positionMm": [
+        -11.417069999999997,
+        1.0217399999999996,
+        -4.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        0,
+        -1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -11.417069999999999,
+          12.451740000000001,
+          -4.0
+        ],
+        [
+          -11.257069999999999,
+          12.451740000000001,
+          -4.0
+        ],
+        [
+          -11.577069999999999,
+          12.451740000000001,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          12.611740000000001,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          12.29174,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          9.91174,
+          -4.0
+        ],
+        [
+          -11.257069999999999,
+          9.91174,
+          -4.0
+        ],
+        [
+          -11.577069999999999,
+          9.91174,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          10.07174,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          9.75174,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          7.37174,
+          -4.0
+        ],
+        [
+          -11.257069999999999,
+          7.37174,
+          -4.0
+        ],
+        [
+          -11.577069999999999,
+          7.37174,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          7.53174,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          7.21174,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          4.83174,
+          -4.0
+        ],
+        [
+          -11.257069999999999,
+          4.83174,
+          -4.0
+        ],
+        [
+          -11.577069999999999,
+          4.83174,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          4.99174,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          4.67174,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          2.29174,
+          -4.0
+        ],
+        [
+          -11.257069999999999,
+          2.29174,
+          -4.0
+        ],
+        [
+          -11.577069999999999,
+          2.29174,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          2.45174,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          2.1317399999999997,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          -0.24826000000000004,
+          -4.0
+        ],
+        [
+          -11.257069999999999,
+          -0.24826000000000004,
+          -4.0
+        ],
+        [
+          -11.577069999999999,
+          -0.24826000000000004,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          -0.08826000000000003,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          -0.40826000000000007,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          -2.78826,
+          -4.0
+        ],
+        [
+          -11.257069999999999,
+          -2.78826,
+          -4.0
+        ],
+        [
+          -11.577069999999999,
+          -2.78826,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          -2.62826,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          -2.9482600000000003,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          -5.32826,
+          -4.0
+        ],
+        [
+          -11.257069999999999,
+          -5.32826,
+          -4.0
+        ],
+        [
+          -11.577069999999999,
+          -5.32826,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          -5.16826,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          -5.48826,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          -7.86826,
+          -4.0
+        ],
+        [
+          -11.257069999999999,
+          -7.86826,
+          -4.0
+        ],
+        [
+          -11.577069999999999,
+          -7.86826,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          -7.70826,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          -8.02826,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          -10.40826,
+          -4.0
+        ],
+        [
+          -11.257069999999999,
+          -10.40826,
+          -4.0
+        ],
+        [
+          -11.577069999999999,
+          -10.40826,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          -10.24826,
+          -4.0
+        ],
+        [
+          -11.417069999999999,
+          -10.56826,
+          -4.0
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "gpio-schematic",
+        "dimension-photo",
+        "angle-photo"
+      ],
+      "allowConnections": false,
+      "basis": "documented10-position-revision-corrected-actual-pcb-hole-void-and-independent-fixed-photo-circle-register",
+      "notes": "Original native11-position row conflicts with same pinned officialP1/P2 schematic and10visible photo circles. Only extra positiveY hole/pin removed/closed; remaining10 source centers andtip sizes unchanged, no row translation/scale. Fifty absolute carrier-local points visit actualholes/metal tips, never bridge datum alone. P2document net order is retained as reference, not electrical routing/physical mating/current-production acceptance. M body cut-end/chamfer and contact fit remain derived/unverified."
+    }
+  ],
+  "screenUsbPostprocess": {
+    "builder": "tools/fix-waveshare-c6amoled164-screen-usb-20261202.py",
+    "inputModelSha256": "643a68e49914ac8737359a20da009b17b8afa4f59e49a7568ada376c69f73427",
+    "geometryUnchanged": true
+  },
+  "tfMouthPostprocess": {
+    "builder": "tools/add-waveshare-c6amoled164-tf-20261202.py",
+    "inputModelSha256": "51bec7d2fd5d98b20603017ce47621fa6de4d66cee02a70e3ffda860ae1ad5fb",
+    "geometryUnchanged": true
+  },
+  "batteryMouthPostprocess": {
+    "builder": "tools/add-waveshare-c6amoled164-battery-20261202.py",
+    "inputModelSha256": "f0a36fb5852de38fb1c769b131a8c772afc4c77c9bd9dead6dae2252b6fcc3d6",
+    "geometryUnchanged": true,
+    "photoHandednessCorrectionSha256": "c1242d79eda3cf788e1d7ce93c5824d89d82ff3e74e75d572ab447e04da52bbe"
+  },
+  "gpioTenPositionCorrection": {
+    "builder": "tools/correct-waveshare-c6amoled164-gpio10-20261202.py",
+    "inputModelSha256": "f9dabff37546c119e176c8950263b8e3fd85b4c4c216d720e2bb5573fb532a64",
+    "modifiedMeshes": [
+      "pcb-main"
+    ],
+    "sourceSchematicOriginalSha256": "d5365e90804e1bfe1bc1853fd69e1c4691f8412772df1bd95a3e6ed304ab25be"
+  }
 }

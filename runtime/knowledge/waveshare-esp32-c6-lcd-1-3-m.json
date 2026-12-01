@@ -26,7 +26,7 @@
     "overview",
     "resources"
   ],
-  "updatedAt": "2026-11-23T18:59:04Z",
+  "updatedAt": "2026-12-01T20:34:01Z",
   "hardwareRevision": "unspecified",
   "facts": [
     {
@@ -265,6 +265,308 @@
         "resources",
         "official-cad"
       ]
+    },
+    {
+      "id": "source-model-ports-derived-stage-round05-20261202",
+      "label": "第五批派生模型、端口与原始来源的精确字节绑定",
+      "group": "mechanical",
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "dimension-photo",
+        "official-cad",
+        "photo-2"
+      ],
+      "value": {
+        "modelUrl": "./assets/waveshare-esp32-c6-lcd-1-3-m/model.json",
+        "artifactKind": "generated-runtime-model/plan/tessellation; not manufacturer-original acquisition",
+        "finalModelSha256": "feb091534765e5d143a6cd6046cd7401b6b5930fe4c6626f6a9b3b025598ff64",
+        "finalModelBytes": 129338,
+        "finalModelPlanSha256": "d9d6629e8f7b7383bec106fe309983519f61fe92fa4ae64e2a80400dbe860ca6",
+        "finalModelPlanBytes": 68182,
+        "binaryUrl": "./assets/waveshare-esp32-c6-lcd-1-3-m/geometry.bin.gz",
+        "binaryCompression": "gzip",
+        "storedBinarySha256": "76f2328cfca1cc103a0cb7ba179df8541d3c7f1c41257e34b97edf8fe8fbdf3a",
+        "storedBinaryBytes": 1394513,
+        "decodedBinarySha256": "87d7eb722c1a3af56e184360d64ef9beafaab235c464f2be1e18ff6c7537baad",
+        "decodedBinaryBytes": 5843952,
+        "finalFrozenModelBinding": {
+          "commit": "8365a4df1ed477bb39401907d826ba78fd721c29",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6-viewing-depth/payload/web/platform/assets/waveshare-esp32-c6-lcd-1-3-m/model.json",
+          "sha256": "feb091534765e5d143a6cd6046cd7401b6b5930fe4c6626f6a9b3b025598ff64",
+          "bytes": 129338
+        },
+        "finalFrozenPlanBinding": {
+          "commit": "8365a4df1ed477bb39401907d826ba78fd721c29",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6-viewing-depth/payload/web/platform/assets/waveshare-esp32-c6-lcd-1-3-m/model-plan.json",
+          "sha256": "d9d6629e8f7b7383bec106fe309983519f61fe92fa4ae64e2a80400dbe860ca6",
+          "bytes": 68182
+        },
+        "finalStoredGeometryBinding": {
+          "logicalPath": "web/platform/assets/waveshare-esp32-c6-lcd-1-3-m/geometry.bin.gz",
+          "module": "waveshare-runtime",
+          "pinnedOrigin": "894b7ec89b26217d8498abf68826b86b70a3c682:runtime/objects/76/76f2328cfca1cc103a0cb7ba179df8541d3c7f1c41257e34b97edf8fe8fbdf3a.bin.gz",
+          "storedSha256": "76f2328cfca1cc103a0cb7ba179df8541d3c7f1c41257e34b97edf8fe8fbdf3a",
+          "storedBytes": 1394513
+        },
+        "materialStages": [
+          {
+            "commit": "ca70d01b618d5a605d93e23827247b8e3d8b7c6c",
+            "evidenceDirectory": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd13-ports"
+          },
+          {
+            "commit": "8365a4df1ed477bb39401907d826ba78fd721c29",
+            "evidenceDirectory": "docs/platform/evidence/ports-waveshare-20261201/followups/c6-viewing-depth"
+          }
+        ],
+        "geometryEditedFromNativeSource": false,
+        "derivedMeshChanges": [],
+        "sourceModelToExistingKnowledgeBindings": [
+          {
+            "modelSourceId": "dimension-photo",
+            "knowledgeSourceId": "dimension-photo",
+            "sourceOriginalSha256": "79813842e77558461220f85fad9f2621668cd65183bf0a4bc6f75d5db7bf4d3e",
+            "sourceOriginalBytes": 33708,
+            "sourceUrl": "https://docs.waveshare.com/assets/images/Product_Size-397a5881075bd2dd95328aac8ad1d9d6.webp",
+            "originalArchiveNameUnchanged": "dimension-photo.webp",
+            "originalFetchedAtExactPrecisionUnchanged": "2026-11-23T18:15:35Z",
+            "retainedOriginalBinding": {
+              "logicalPath": "web/platform/assets/waveshare-esp32-c6-lcd-1-3-m/dimension-photo.webp",
+              "module": "waveshare-runtime",
+              "pinnedOrigin": "894b7ec89b26217d8498abf68826b86b70a3c682:runtime/objects/79/79813842e77558461220f85fad9f2621668cd65183bf0a4bc6f75d5db7bf4d3e.webp",
+              "storedSha256": "79813842e77558461220f85fad9f2621668cd65183bf0a4bc6f75d5db7bf4d3e",
+              "storedBytes": 33708
+            },
+            "aliasReason": "Existing source namespace and exact original bytes."
+          },
+          {
+            "modelSourceId": "official-cad",
+            "knowledgeSourceId": "official-cad",
+            "sourceOriginalSha256": "88dcfc6f4d30b6eff40a955a1e2101411a8315cf56aa8f704bc9914eb75b26cb",
+            "sourceOriginalBytes": 8504363,
+            "sourceUrl": "https://files.waveshare.com/wiki/ESP32-C6-LCD-1.3/ESP32-C6-LCD-1.3-Structure.zip",
+            "originalArchiveNameUnchanged": "source.stp.gz",
+            "originalFetchedAtExactPrecisionUnchanged": "2026-11-23T18:13:43Z",
+            "retainedOriginalBinding": {
+              "logicalPath": "web/platform/assets/waveshare-esp32-c6-lcd-1-3-m/source.stp.gz",
+              "module": "waveshare-sources",
+              "pinnedOrigin": "894b7ec89b26217d8498abf68826b86b70a3c682:sources/objects/8b/8b278b03b712be850c7b6c0a90bb7868c60e5af6d4234601d7ab8793f3afe3a2.stp.gz",
+              "storedSha256": "8b278b03b712be850c7b6c0a90bb7868c60e5af6d4234601d7ab8793f3afe3a2",
+              "storedBytes": 1501603
+            },
+            "aliasReason": "Existing source namespace and exact original bytes."
+          },
+          {
+            "modelSourceId": "photo-2",
+            "knowledgeSourceId": "photo-2",
+            "sourceOriginalSha256": "9e50dcee7bdd45623fe839362cbf42a0ae80c07ed1049e1f265589da81c6e9b7",
+            "sourceOriginalBytes": 45628,
+            "sourceUrl": "https://docs.waveshare.com/assets/images/Resource_Overview-be2f5ec3f689a4e9eb300a329060fc97.webp",
+            "originalArchiveNameUnchanged": "photo-2.webp",
+            "originalFetchedAtExactPrecisionUnchanged": "2026-11-23T18:15:35Z",
+            "retainedOriginalBinding": {
+              "logicalPath": "web/platform/assets/waveshare-esp32-c6-lcd-1-3-m/photo-2.webp",
+              "module": "waveshare-runtime",
+              "pinnedOrigin": "894b7ec89b26217d8498abf68826b86b70a3c682:runtime/objects/9e/9e50dcee7bdd45623fe839362cbf42a0ae80c07ed1049e1f265589da81c6e9b7.webp",
+              "storedSha256": "9e50dcee7bdd45623fe839362cbf42a0ae80c07ed1049e1f265589da81c6e9b7",
+              "storedBytes": 45628
+            },
+            "aliasReason": "Existing source namespace and exact original bytes."
+          }
+        ],
+        "modelPortBindings": [
+          {
+            "catalogPortId": "tf",
+            "modelAnchorId": "tf",
+            "modelAnchorType": "microSD",
+            "parentPart": "tf-socket-shell",
+            "positionMm": [
+              0.16526174545288086,
+              0.3048146367073059,
+              -1.835
+            ],
+            "normal": [
+              0,
+              1,
+              0
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "actualMouthViewSampleCount": 15,
+            "allowConnections": false,
+            "sourceIdsInExistingKnowledge": [
+              "official-cad",
+              "photo-2",
+              "dimension-photo"
+            ]
+          },
+          {
+            "catalogPortId": "usb-c",
+            "modelAnchorId": "usb-c",
+            "modelAnchorType": "USB-C",
+            "parentPart": "usb-shell",
+            "positionMm": [
+              0.010888338088954964,
+              -15.511635217438677,
+              -2.093471437692642
+            ],
+            "normal": [
+              -8.742248680916162e-08,
+              -0.9999999999999962,
+              0.0
+            ],
+            "tangent": [
+              0.9999999999999962,
+              -8.742248680916162e-08,
+              0.0
+            ],
+            "actualMouthViewSampleCount": 0,
+            "allowConnections": false,
+            "sourceIdsInExistingKnowledge": [
+              "official-cad",
+              "photo-2",
+              "dimension-photo"
+            ]
+          }
+        ],
+        "nativePackageControlBindings": [
+          {
+            "nativePart": "boot-key",
+            "sourceComponent": 43,
+            "controlId": "boot",
+            "existingPinnedCatalogControl": {
+              "id": "boot",
+              "name": "BOOT",
+              "type": "button",
+              "pin": 9,
+              "activeLow": true,
+              "defaultKeyCode": "Space"
+            },
+            "targetScope": "Whole native switch package perexistingrenderercontract; not a separate moving actuator/contacttravel/analogPMIC certification."
+          }
+        ],
+        "legacyPartRoleCorrections": [],
+        "headerGeometryScope": {
+          "sourceRowCount": 2,
+          "sourcePositionsPerRow": 6,
+          "sourcePitchMm": 2.54,
+          "estimatedMHeaderPartCount": 14,
+          "gpioFrameOrMHeaderContactFitAccepted": false
+        },
+        "photoSourceRoleCaveats": [],
+        "screenProjection": {
+          "shape": "rectangle",
+          "sizeMm": [
+            23.4,
+            23.4
+          ],
+          "positionMm": [
+            0,
+            1.58,
+            5.3580036
+          ],
+          "basis": "Projection onto actual native viewing face plus estimated0.008mm visual separation, below surrounding native rim. This is not laminate thickness, cover transparency, mechanical fit or production revision certification."
+        },
+        "historicalNegativeEvidencePreserved": [
+          {
+            "negative": "Original source geometry/revision/whole-product limitations retained, not promoted into currentproductionfit."
+          },
+          {
+            "negative": "Prior projection at surroundingrim+.008 floated above rim; original frozen materials and GPU records retained. This extension projects onto real native viewingface+.008.",
+            "supersededBinding": {
+              "finalModelSha256": "f72807fbc275bf978f7518d73942eb6eb849d3a40b2b13e6eeb22b8d40a6dc2d",
+              "finalModelPlanSha256": "6c45d997586c1be980125bd06e305cecb664ebefb442374bf070d6e420a5a249",
+              "finalFrozenModelBinding": {
+                "commit": "ca70d01b618d5a605d93e23827247b8e3d8b7c6c",
+                "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd13-ports/payload/web/platform/assets/waveshare-esp32-c6-lcd-1-3-m/model.json",
+                "sha256": "f72807fbc275bf978f7518d73942eb6eb849d3a40b2b13e6eeb22b8d40a6dc2d",
+                "bytes": 128302
+              },
+              "finalFrozenPlanBinding": {
+                "commit": "ca70d01b618d5a605d93e23827247b8e3d8b7c6c",
+                "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd13-ports/payload/web/platform/assets/waveshare-esp32-c6-lcd-1-3-m/model-plan.json",
+                "sha256": "6c45d997586c1be980125bd06e305cecb664ebefb442374bf070d6e420a5a249",
+                "bytes": 67470
+              },
+              "screenProjection": {
+                "shape": "rectangle",
+                "sizeMm": [
+                  23.4,
+                  23.4
+                ],
+                "positionMm": [
+                  0,
+                  1.58,
+                  5.4580036
+                ]
+              }
+            }
+          }
+        ],
+        "currentScopeLimitations": [
+          "Nativecover26.16x29.22/PCB26.3067x29.2925 differ from photograph26.25x29.42/30mm; source revision mismatch unresolved and no geometryscaled.",
+          "Officialoverview9PIN phrase conflicts with photo/CADtwo6positionrows; GPIOframes/order remainunaccepted.",
+          "M14 pre-existing illustrative header body/pins remain UNKNOWN estimates and are not certified by USB/TF frames.",
+          "Production/contact/cardtravel/mating/hiddenstack/firmware unaccepted.",
+          "Framebuffer projection is estimated0.008mm above genuine native viewingface and below rim; not glass thickness/production revision/casefit calibration. Native cover opacity/AA/geometry untouched; old rim-based projection retained as negative."
+        ],
+        "originalKnowledgeSourcesFactsRuntimeAndRawAssetsChanged": false,
+        "manufacturerAcquisitionsAdded": false,
+        "runtimeOrElectricalContractChanged": false,
+        "guestFirmwareOrWholeStackFitAccepted": false,
+        "viewingDepthCorrection": {
+          "actualNativeViewingZmm": 5.350003623962402,
+          "nativeSurroundingRimZmm": 5.450003623962402,
+          "visualSeparationEstimateMm": 0.008,
+          "sourcePart": "lcd-cover",
+          "sourcePartBytesSha256": "c42cbbd695a766f89bdecd47623579b335fe77d24892ca091e40193a8d20313f",
+          "actualNativeCenterZCrossingsMm": [
+            3.95,
+            5.35
+          ],
+          "evidence": {
+            "source-checks.json": {
+              "commit": "8365a4df1ed477bb39401907d826ba78fd721c29",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6-viewing-depth/source-checks.json",
+              "sha256": "84782c8e35c699da70839d914fbf731e56e154c5533f7a3066383e5673557dcf",
+              "bytes": 5072
+            },
+            "browser-checks.json": {
+              "commit": "8365a4df1ed477bb39401907d826ba78fd721c29",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6-viewing-depth/browser-checks.json",
+              "sha256": "1c29fc1c94999f4ef3b3cbc7f3406c467d352449449e6eb95551b3a1c6210566",
+              "bytes": 171722
+            },
+            "render-checks.json": {
+              "commit": "8365a4df1ed477bb39401907d826ba78fd721c29",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6-viewing-depth/render-checks.json",
+              "sha256": "8c10d5954d45cfae3e6e86e3e301562ff5616830850aef7718f1995f80d5357f",
+              "bytes": 70350
+            },
+            "checking-limits.json": {
+              "commit": "8365a4df1ed477bb39401907d826ba78fd721c29",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6-viewing-depth/checking-limits.json",
+              "sha256": "5393ac75af32a5ea743ee6f1ce6fcdeef7b723d546ab34e07b46f5ef720a8138",
+              "bytes": 1394
+            },
+            "asset-change-plan.json": {
+              "commit": "8365a4df1ed477bb39401907d826ba78fd721c29",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6-viewing-depth/asset-change-plan.json",
+              "sha256": "ec0fd89ed49ad272e58246cf5a5ba3e696a79810f89089ce3fdac319641f454e",
+              "bytes": 3839
+            }
+          },
+          "originalGeometryMaterialsAAAnchorsAndControlsUnchanged": true,
+          "oldFourGrazingRaysFirstOpaque": "live-display",
+          "newFourGrazingRaysFirstOpaque": "lcd-cover",
+          "normalObliqueCheckerOnActualFramebuffer": true,
+          "wholeStackOrOpticalLaminateFitAccepted": false
+        }
+      },
+      "method": "只读507eaff0指定材料pin与固定品牌提交，计算model/model-plan/存储及解压geometry SHA；逐项核对既有CAD、照片、原理图原始字节与原采集UTC。派生字段仅放本独立fact，不写入厂家来源下载项。 本独立扩展以8365a4df真实源面/浏览器证据更正观看投影并重绑最终model/plan，原source/fetchedAt/厂家下载项不变。",
+      "notes": "原sources、facts前缀、revisions、assets、unknowns、固件/运行事实全部保留。当前材料身份及机械参考适配见本条；历史错误与限制不追认，3c78仅是只读证据纠错而非采用物料stage。updatedAt为知识记录更新时间，不替代来源获取时间。"
     }
   ],
   "revisions": [],

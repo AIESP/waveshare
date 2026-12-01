@@ -1894,8 +1894,9 @@
       "positionMm": [
         0,
         1.58,
-        5.4580036
-      ]
+        5.3580036
+      ],
+      "basis": "Projection onto actual native viewing face plus estimated0.008mm visual separation, below surrounding native rim. This is not laminate thickness, cover transparency, mechanical fit or production revision certification."
     },
     "inspectionGroups": [
       {
@@ -2195,5 +2196,155 @@
       "grouping": "Every native topology preserved; rigid source-coordinate transform only, no scaling."
     }
   },
-  "photoRegistration": {}
+  "photoRegistration": {},
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-shell",
+      "positionMm": [
+        0.010888338088954964,
+        -15.511635217438677,
+        -2.093471437692642
+      ],
+      "normal": [
+        -8.742248680916162e-08,
+        -0.9999999999999962,
+        0.0
+      ],
+      "tangent": [
+        0.9999999999999962,
+        -8.742248680916162e-08,
+        0.0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "photo-2",
+        "dimension-photo"
+      ],
+      "allowConnections": false,
+      "basis": "actual-native-mouth-inward-slice-and-independent-standoff-plus-asymmetric-photo-register",
+      "notes": "Retained nativeCAD differs from current dimension photo; exact source lip/cavity frame is not production-revision or pin/mating/routing certification. Canonical690vertex metal lip excludes rear solder legs."
+    },
+    {
+      "id": "tf",
+      "type": "microSD",
+      "parentPart": "tf-socket-shell",
+      "positionMm": [
+        0.16526174545288086,
+        0.3048146367073059,
+        -1.835
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "official-cad",
+        "photo-2",
+        "dimension-photo"
+      ],
+      "allowConnections": false,
+      "basis": "actual-native-mouth-inward-slice-and-independent-standoff-plus-asymmetric-photo-register",
+      "notes": "Retained nativeCAD differs from current dimension photo; exact source lip/cavity frame is not production-revision or pin/mating/routing certification. Actual positiveYentry has keyed plastic floor; opposite negativeYroof includes closed bent central tab and is rejected as mouth. Fifteen absolute carrier-local samples use actual inward profile, not bridge alone.",
+      "mouthViewSamplesMm": [
+        [
+          -4.88974,
+          0.3048146367073059,
+          -2.15
+        ],
+        [
+          -2.42474,
+          0.3048146367073059,
+          -2.15
+        ],
+        [
+          0.04025999999999996,
+          0.3048146367073059,
+          -2.15
+        ],
+        [
+          2.50526,
+          0.3048146367073059,
+          -2.15
+        ],
+        [
+          4.97026,
+          0.3048146367073059,
+          -2.15
+        ],
+        [
+          -4.88974,
+          0.3048146367073059,
+          -1.835
+        ],
+        [
+          -2.42474,
+          0.3048146367073059,
+          -1.835
+        ],
+        [
+          0.04025999999999996,
+          0.3048146367073059,
+          -1.835
+        ],
+        [
+          2.50526,
+          0.3048146367073059,
+          -1.835
+        ],
+        [
+          4.97026,
+          0.3048146367073059,
+          -1.835
+        ],
+        [
+          -4.88974,
+          0.3048146367073059,
+          -1.52
+        ],
+        [
+          -2.42474,
+          0.3048146367073059,
+          -1.52
+        ],
+        [
+          0.04025999999999996,
+          0.3048146367073059,
+          -1.52
+        ],
+        [
+          2.50526,
+          0.3048146367073059,
+          -1.52
+        ],
+        [
+          4.97026,
+          0.3048146367073059,
+          -1.52
+        ]
+      ]
+    }
+  ],
+  "portsPostprocess": {
+    "builder": "tools/add-waveshare-c6lcd13-ports-20261202.py",
+    "inputModelSha256": "0e6b7b3e8191ee9745d1ec823871dc39f93cdd7a69858e88b75c9ce9d48b2807",
+    "geometryUnchanged": true
+  },
+  "viewingDepthCorrection": {
+    "inputCommit": "ca70d01b618d5a605d93e23827247b8e3d8b7c6c",
+    "inputModelSha256": "587eef425cb42775862ab673e13667b16b282cafcb23637af413ae4dffd174cc",
+    "nativeViewingFaceZmm": 5.350003623962402,
+    "nativeSurroundingRimZmm": 5.450003623962402,
+    "visualSeparationEstimateMm": 0.008,
+    "builder": "tools/correct-waveshare-c6-viewing-depth-20261202.py",
+    "geometryUnchanged": true,
+    "priorRimBasedProjectionIncorrect": true
+  }
 }

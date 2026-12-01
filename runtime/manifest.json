@@ -2459,13 +2459,32 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-lcd-1-3-m/model.json",
-      "sha256": "3d3a6008cc5204a286875d8020768803cdfa59e275487290b5448a381e2b2c11",
-      "bytes": 124404,
+      "sha256": "feb091534765e5d143a6cd6046cd7401b6b5930fe4c6626f6a9b3b025598ff64",
+      "bytes": 129338,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "models/waveshare-esp32-c6-lcd-1-3-m/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "3d3a6008cc5204a286875d8020768803cdfa59e275487290b5448a381e2b2c11",
+        "bytes": 124404,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round05-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "507eaff0abb22a9c450703c942b023629214e49a",
+          "source": {
+            "sourceCommit": "8365a4df1ed477bb39401907d826ba78fd721c29",
+            "planSha256": "ec0fd89ed49ad272e58246cf5a5ba3e696a79810f89089ce3fdac319641f454e",
+            "inputCommit": "ca70d01b618d5a605d93e23827247b8e3d8b7c6c",
+            "beforeSha256": "f72807fbc275bf978f7518d73942eb6eb849d3a40b2b13e6eeb22b8d40a6dc2d"
+          },
+          "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
+          "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-lcd-1-3-m/photo-0.webp",
@@ -2569,13 +2588,32 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-lcd-1-3/model.json",
-      "sha256": "0e6b7b3e8191ee9745d1ec823871dc39f93cdd7a69858e88b75c9ce9d48b2807",
-      "bytes": 116234,
+      "sha256": "8d37f75efdb135cf3ec59feb8c9f423d71ba5a3f2ad08ec9c5b55f612925488a",
+      "bytes": 121168,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "models/waveshare-esp32-c6-lcd-1-3/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "0e6b7b3e8191ee9745d1ec823871dc39f93cdd7a69858e88b75c9ce9d48b2807",
+        "bytes": 116234,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round05-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "507eaff0abb22a9c450703c942b023629214e49a",
+          "source": {
+            "sourceCommit": "8365a4df1ed477bb39401907d826ba78fd721c29",
+            "planSha256": "ec0fd89ed49ad272e58246cf5a5ba3e696a79810f89089ce3fdac319641f454e",
+            "inputCommit": "ca70d01b618d5a605d93e23827247b8e3d8b7c6c",
+            "beforeSha256": "587eef425cb42775862ab673e13667b16b282cafcb23637af413ae4dffd174cc"
+          },
+          "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
+          "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-lcd-1-3/photo-0.webp",
@@ -3688,13 +3726,32 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-touch-amoled-1-32/model.json",
-      "sha256": "17a71b21db1e623343e6ed57cc34ed36c34f48aaa5f3384bf926318c216153ce",
-      "bytes": 227895,
+      "sha256": "bf1354ce4bba76aa56157a10398e1d92dfac0c87127874998c9d5ff5b3b5ce38",
+      "bytes": 249076,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "models/waveshare-esp32-c6-touch-amoled-1-32/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "17a71b21db1e623343e6ed57cc34ed36c34f48aaa5f3384bf926318c216153ce",
+        "bytes": 227895,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round05-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "507eaff0abb22a9c450703c942b023629214e49a",
+          "source": {
+            "sourceCommit": "8365a4df1ed477bb39401907d826ba78fd721c29",
+            "planSha256": "ec0fd89ed49ad272e58246cf5a5ba3e696a79810f89089ce3fdac319641f454e",
+            "inputCommit": "a256ec4c86e866490b63e345a4291de230cc8a70",
+            "beforeSha256": "40330ab10c75e106c19a3aee28c42e2711a34969c122d41e147e9ad641e2cf37"
+          },
+          "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
+          "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-touch-amoled-1-32/photo-0.webp",
@@ -4149,23 +4206,59 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-touch-amoled-1-64-m/geometry.bin.gz",
-      "sha256": "1bcf26fa62134e0ed4f70c71dafb35cadaaa9f01c9a24fdaa776da8a76c48800",
-      "bytes": 4058342,
+      "sha256": "3b69fb9d56054638f6d1016127865d03b6b11a30df44cb0c61fbb398b3c0aee5",
+      "bytes": 4065814,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "objects/1b/1bcf26fa62134e0ed4f70c71dafb35cadaaa9f01c9a24fdaa776da8a76c48800.bin.gz"
-      }
+        "path": "objects/3b/3b69fb9d56054638f6d1016127865d03b6b11a30df44cb0c61fbb398b3c0aee5.bin.gz"
+      },
+      "migrationSource": {
+        "sha256": "1bcf26fa62134e0ed4f70c71dafb35cadaaa9f01c9a24fdaa776da8a76c48800",
+        "bytes": 4058342,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round05-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "507eaff0abb22a9c450703c942b023629214e49a",
+          "source": {
+            "stage": 18,
+            "sourceCommit": "8a1c0d6d09f6b0550ae603010083c1d19c5d60f1",
+            "planSha256": "e1e0ae33bc1176025d422e17ce8b08752f09758b45c155da343b20dd283f38c5"
+          },
+          "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
+          "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-touch-amoled-1-64-m/model.json",
-      "sha256": "d7a6978f6f8ab18a267a12f215e276f7ff514bcca141466d95c1dabe9952b451",
-      "bytes": 151032,
+      "sha256": "88998046de59bdd824ff14db3085e33f7c828b5766c573a09d5190b725f34990",
+      "bytes": 178065,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "models/waveshare-esp32-c6-touch-amoled-1-64-m/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "d7a6978f6f8ab18a267a12f215e276f7ff514bcca141466d95c1dabe9952b451",
+        "bytes": 151032,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round05-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "507eaff0abb22a9c450703c942b023629214e49a",
+          "source": {
+            "stage": 18,
+            "sourceCommit": "8a1c0d6d09f6b0550ae603010083c1d19c5d60f1",
+            "planSha256": "e1e0ae33bc1176025d422e17ce8b08752f09758b45c155da343b20dd283f38c5"
+          },
+          "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
+          "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-touch-amoled-1-64-m/repository-tree.json.gz",
@@ -4259,23 +4352,59 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-touch-amoled-1-64/geometry.bin.gz",
-      "sha256": "34343847e4fe9b5e7f6eb3a97956187a7b87d94d4f0a65c6ae1b58f071297c3e",
-      "bytes": 3993376,
+      "sha256": "4d8642b9444fcfee379182713bc61572fb9cae724a410140dae3af68471a70f0",
+      "bytes": 3992988,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "objects/34/34343847e4fe9b5e7f6eb3a97956187a7b87d94d4f0a65c6ae1b58f071297c3e.bin.gz"
-      }
+        "path": "objects/4d/4d8642b9444fcfee379182713bc61572fb9cae724a410140dae3af68471a70f0.bin.gz"
+      },
+      "migrationSource": {
+        "sha256": "34343847e4fe9b5e7f6eb3a97956187a7b87d94d4f0a65c6ae1b58f071297c3e",
+        "bytes": 3993376,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round05-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "507eaff0abb22a9c450703c942b023629214e49a",
+          "source": {
+            "stage": 18,
+            "sourceCommit": "8a1c0d6d09f6b0550ae603010083c1d19c5d60f1",
+            "planSha256": "e1e0ae33bc1176025d422e17ce8b08752f09758b45c155da343b20dd283f38c5"
+          },
+          "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
+          "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-touch-amoled-1-64/model.json",
-      "sha256": "643a68e49914ac8737359a20da009b17b8afa4f59e49a7568ada376c69f73427",
-      "bytes": 150047,
+      "sha256": "c8db659d7b684a12979be120d8655fcfbb6c94fcdd9e76f78ed317496cd3560a",
+      "bytes": 174888,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "models/waveshare-esp32-c6-touch-amoled-1-64/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "643a68e49914ac8737359a20da009b17b8afa4f59e49a7568ada376c69f73427",
+        "bytes": 150047,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round05-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "507eaff0abb22a9c450703c942b023629214e49a",
+          "source": {
+            "stage": 18,
+            "sourceCommit": "8a1c0d6d09f6b0550ae603010083c1d19c5d60f1",
+            "planSha256": "e1e0ae33bc1176025d422e17ce8b08752f09758b45c155da343b20dd283f38c5"
+          },
+          "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
+          "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-touch-amoled-1-64/repository-tree.json.gz",
@@ -20602,23 +20731,57 @@
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-c6-lcd-1-3-m.json",
-      "sha256": "eba9a78fe102031215c02edcb6fcbb48d622c1250e21831aba9ca693710efc4e",
-      "bytes": 42322,
+      "sha256": "fd8ee42713fbd29e51073bad523b2888b4d9b2b09dbcf23b5bad74d38f569ca8",
+      "bytes": 57811,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "knowledge/waveshare-esp32-c6-lcd-1-3-m.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "eba9a78fe102031215c02edcb6fcbb48d622c1250e21831aba9ca693710efc4e",
+        "bytes": 42322,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round05-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "507eaff0abb22a9c450703c942b023629214e49a",
+          "source": {
+            "kind": "reviewed-per-id-knowledge-delta",
+            "baselineCoreCommit": "507eaff0abb22a9c450703c942b023629214e49a"
+          },
+          "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
+          "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-c6-lcd-1-3.json",
-      "sha256": "1682580d4daf53ffcc6e2ad979522e2c6b4a03794b586527f8e883e6e9445ec2",
-      "bytes": 42154,
+      "sha256": "da16a3754699961651164c243eec80a6069f3bdde53a23ca4e7e8b18a9de33bb",
+      "bytes": 57562,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "knowledge/waveshare-esp32-c6-lcd-1-3.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "1682580d4daf53ffcc6e2ad979522e2c6b4a03794b586527f8e883e6e9445ec2",
+        "bytes": 42154,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round05-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "507eaff0abb22a9c450703c942b023629214e49a",
+          "source": {
+            "kind": "reviewed-per-id-knowledge-delta",
+            "baselineCoreCommit": "507eaff0abb22a9c450703c942b023629214e49a"
+          },
+          "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
+          "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-c6-lcd-1-47-m.json",
@@ -20761,13 +20924,30 @@
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-c6-touch-amoled-1-32.json",
-      "sha256": "e5a139064e1667b42230131d83e104601d6a8f9afc336c0a7114dd25e1975f88",
-      "bytes": 56805,
+      "sha256": "3988d76e140ee83138c05531b7edc73d66a6df9095fb96c133d8458c179d5c6a",
+      "bytes": 77159,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "knowledge/waveshare-esp32-c6-touch-amoled-1-32.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "e5a139064e1667b42230131d83e104601d6a8f9afc336c0a7114dd25e1975f88",
+        "bytes": 56805,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round05-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "507eaff0abb22a9c450703c942b023629214e49a",
+          "source": {
+            "kind": "reviewed-per-id-knowledge-delta",
+            "baselineCoreCommit": "507eaff0abb22a9c450703c942b023629214e49a"
+          },
+          "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
+          "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-c6-touch-amoled-1-43-b.json",
@@ -20823,23 +21003,57 @@
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-c6-touch-amoled-1-64-m.json",
-      "sha256": "695d178a2d1764f7350309f40c3c685a4a1551a814487018de5e417a35971da4",
-      "bytes": 43852,
+      "sha256": "343303f1fda922663b1cd679f653986e2d5beee8038a06522af95b276419f6cb",
+      "bytes": 65364,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "knowledge/waveshare-esp32-c6-touch-amoled-1-64-m.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "695d178a2d1764f7350309f40c3c685a4a1551a814487018de5e417a35971da4",
+        "bytes": 43852,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round05-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "507eaff0abb22a9c450703c942b023629214e49a",
+          "source": {
+            "kind": "reviewed-per-id-knowledge-delta",
+            "baselineCoreCommit": "507eaff0abb22a9c450703c942b023629214e49a"
+          },
+          "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
+          "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-c6-touch-amoled-1-64.json",
-      "sha256": "20ab2ff8be97c4c98bb4e475660e5f8d87c84051203ad31bbdaa0ed8ff1d6a3c",
-      "bytes": 43833,
+      "sha256": "8b16652ed600b74f8214bf9b7117da447dcaac2d26b84ee1a8cd859f314dda9e",
+      "bytes": 64399,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "knowledge/waveshare-esp32-c6-touch-amoled-1-64.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "20ab2ff8be97c4c98bb4e475660e5f8d87c84051203ad31bbdaa0ed8ff1d6a3c",
+        "bytes": 43833,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round05-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "507eaff0abb22a9c450703c942b023629214e49a",
+          "source": {
+            "kind": "reviewed-per-id-knowledge-delta",
+            "baselineCoreCommit": "507eaff0abb22a9c450703c942b023629214e49a"
+          },
+          "receipt": "docs/platform/evidence/ports-round05-20261202/adoption.json",
+          "scope": "Source-backed visible model and mouth frame repair; no added electrical permission or firmware execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-c6-touch-amoled-1-8-en-v1.json",
