@@ -21239,12 +21239,12 @@
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-c6-lcd-0-85-en.json",
-      "sha256": "48a579193b35d095525a6de4e11a030b2eef6627e556e40b8a47c1aebb2b5330",
-      "bytes": 148392,
+      "sha256": "e5030fdd1c734696d3dc9eb6ade3e8d92fc973c06b78eeabb642a24f9b220246",
+      "bytes": 163495,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "objects/48/48a579193b35d095525a6de4e11a030b2eef6627e556e40b8a47c1aebb2b5330.json"
+        "path": "objects/e5/e5030fdd1c734696d3dc9eb6ade3e8d92fc973c06b78eeabb642a24f9b220246.json"
       },
       "migrationSource": {
         "sha256": "23e3d9c4a2a04e7c189e38f4ae36830bebb1e14fb05fe6c4693c5195cfd47bc8",
@@ -21276,17 +21276,25 @@
           "canonicalSourceOwnerCASPlanSha256": "ac56744a2ebd7a559ba9f1d5089ddab7a0fde771335778cd520b7f45700e8faf",
           "newFirmwareOrElectricalPermissions": false,
           "actualSourceAliasCompatibilityPlanSha256": "6942a53175eea0bb98b965c51846b723c284e14fe5a928dbca6bd08bf6159bd3"
+        },
+        {
+          "kind": "source-bound-camera-only-tf-case-focus",
+          "producerCommit": "eadcc6f99d041ab8cdf9832049416d48c2c40d21",
+          "producerArchiveSha256": "815fef6b0492b8e20011cae989bb7f72ee1031cc507ae88504b44b07bb8631aa",
+          "sourceArtifactSha256": "e5030fdd1c734696d3dc9eb6ade3e8d92fc973c06b78eeabb642a24f9b220246",
+          "electricalPermissionsChanged": false,
+          "scope": "Estimated own-SKU exterior TF aperture for visual focus; internal metal and mating remain unknown"
         }
       ]
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-c6-lcd-0-85.json",
-      "sha256": "190da252b262bff7d8c8f131efa0c268f034ef5b4e1646a7a8ea27baffe49bef",
-      "bytes": 148379,
+      "sha256": "3f50f515d272840d7496aaf90c305f9b3eacc0571807cb7032a7f1ed347a9618",
+      "bytes": 163482,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "objects/19/190da252b262bff7d8c8f131efa0c268f034ef5b4e1646a7a8ea27baffe49bef.json"
+        "path": "objects/3f/3f50f515d272840d7496aaf90c305f9b3eacc0571807cb7032a7f1ed347a9618.json"
       },
       "migrationSource": {
         "sha256": "e3650b3fe87d6a836cf8593c82923ca76db9d12627167c4c9e646307a341c24d",
@@ -21318,6 +21326,14 @@
           "canonicalSourceOwnerCASPlanSha256": "ac56744a2ebd7a559ba9f1d5089ddab7a0fde771335778cd520b7f45700e8faf",
           "newFirmwareOrElectricalPermissions": false,
           "actualSourceAliasCompatibilityPlanSha256": "6942a53175eea0bb98b965c51846b723c284e14fe5a928dbca6bd08bf6159bd3"
+        },
+        {
+          "kind": "source-bound-camera-only-tf-case-focus",
+          "producerCommit": "eadcc6f99d041ab8cdf9832049416d48c2c40d21",
+          "producerArchiveSha256": "815fef6b0492b8e20011cae989bb7f72ee1031cc507ae88504b44b07bb8631aa",
+          "sourceArtifactSha256": "3f50f515d272840d7496aaf90c305f9b3eacc0571807cb7032a7f1ed347a9618",
+          "electricalPermissionsChanged": false,
+          "scope": "Estimated own-SKU exterior TF aperture for visual focus; internal metal and mating remain unknown"
         }
       ]
     },
