@@ -45,6 +45,24 @@
       "title": "firmware/ESP32-C6-LCD-0.85_FactoryOnly_20260507.bin",
       "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-0.85/b73e5629985866bce242931464f24154716fcaeb/firmware/ESP32-C6-LCD-0.85_FactoryOnly_20260507.bin",
       "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "dimension-photo",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-size-8259db23c36824cbee71518f0c349a63.webp",
+      "sha256": "125a14f1c5278a8cf04e9305e332622f22cc7d0885ee40a9a37a5723fa748402",
+      "fetchedAt": "2026-11-23T17:37:40.575063Z",
+      "notes": "Existing own-SKU archived manufacturer photo, acquisition timestamp retained; binds estimated exterior access opening, not internal receptacle fit.",
+      "title": "dimension-photo.webp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "angle-photo",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-0.85-4.jpg",
+      "sha256": "fba2306e4fa50728bb97c1c93b19543c2a55933a48a6bb6f0fdc00e08a840a21",
+      "fetchedAt": "2026-11-23T17:37:43.661694Z",
+      "notes": "Existing own-SKU archived manufacturer photo, acquisition timestamp retained; binds estimated exterior access opening, not internal receptacle fit.",
+      "title": "angle-photo.jpg",
+      "checkedAt": "2026-11-23"
     }
   ],
   "model": {

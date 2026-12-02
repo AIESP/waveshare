@@ -1108,14 +1108,48 @@
       }
     },
     {
+      "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/caps-source-manifest.json",
+      "addedAfterImport": true,
+      "sha256": "2de16f75c496a3969b85aa32e61a93c2750bdba045b361b5757c6cf10b1d2f05",
+      "bytes": 1910,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round09-nine-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "2de16f75c496a3969b85aa32e61a93c2750bdba045b361b5757c6cf10b1d2f05",
+          "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ],
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/2d/2de16f75c496a3969b85aa32e61a93c2750bdba045b361b5757c6cf10b1d2f05.json"
+      }
+    },
+    {
       "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/model-plan.json",
-      "sha256": "c20b668b0bf26e7c8637b5805a4e278fc7506c89e865cb23c0dce094442c49cc",
-      "bytes": 42932,
+      "sha256": "57909bab279e66a0b1a3459542ddf91fe717c753d7f896c92feec1a590bd99cc",
+      "bytes": 117038,
       "mode": 420,
       "storage": {
         "module": "waveshare-sources",
-        "path": "models/waveshare-esp32-c6-lcd-0-85/model-plan.json"
-      }
+        "path": "objects/57/57909bab279e66a0b1a3459542ddf91fe717c753d7f896c92feec1a590bd99cc.json"
+      },
+      "migrationSource": {
+        "sha256": "c20b668b0bf26e7c8637b5805a4e278fc7506c89e865cb23c0dce094442c49cc",
+        "bytes": 42932,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round09-nine-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "57909bab279e66a0b1a3459542ddf91fe717c753d7f896c92feec1a590bd99cc",
+          "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/overview.html.gz",
@@ -7122,12 +7156,12 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-1/model-plan.json",
-      "sha256": "1f45c089f913d4c6206c92abe4cdc292af565762d7f8f59450beff306065230e",
-      "bytes": 281590,
+      "sha256": "29a479c9d1d5d22e4fe002256022f268c6a37b9a755102f54e9dee503151b2ea",
+      "bytes": 286577,
       "mode": 420,
       "storage": {
         "module": "waveshare-sources",
-        "path": "objects/1f/1f45c089f913d4c6206c92abe4cdc292af565762d7f8f59450beff306065230e.json"
+        "path": "objects/29/29a479c9d1d5d22e4fe002256022f268c6a37b9a755102f54e9dee503151b2ea.json"
       },
       "migrationSource": {
         "sha256": "50111d1b694fb06dbdd1fdd10b7caa556c5e7633d280b57b4ca7b633e1150b34",
@@ -7145,6 +7179,13 @@
             "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
           ],
           "firmwareAndElectricalPermissionsChanged": false
+        },
+        {
+          "kind": "round09-nine-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "29a479c9d1d5d22e4fe002256022f268c6a37b9a755102f54e9dee503151b2ea",
+          "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
         }
       ]
     },
@@ -13823,13 +13864,13 @@
     },
     {
       "path": "controllers/waveshare-esp32-c6-lcd-0-85-en/index.json",
-      "sha256": "9d1f37520c0579fdc7bacb3099f619c1703cb406cbd579ff25ccb0338e838fcf",
-      "bytes": 1686
+      "sha256": "94a2c38fdf2d481a367470c4a5e5b4a19a6e2e01cd6adc3770d3950d3f2926bf",
+      "bytes": 2780
     },
     {
       "path": "controllers/waveshare-esp32-c6-lcd-0-85/index.json",
-      "sha256": "6a8a156abf1aec59003b14e93e08eebb8850e53165a50e9a7f678778dc6b5014",
-      "bytes": 1677
+      "sha256": "4d4a6501126edaf5741361d1b42ddbee197d736cd665d89662568381f1c355d5",
+      "bytes": 2771
     },
     {
       "path": "controllers/waveshare-esp32-c6-lcd-1-28-b/index.json",
@@ -15650,6 +15691,11 @@
       "path": "shared/source-archives-round08-seven-role.json",
       "sha256": "51b12f3dbe43aaf34a10df1e1f3d9f9a10f26bc06b66aae70d4838d32cd173c8",
       "bytes": 29755
+    },
+    {
+      "path": "shared/source-archives-round09-nine-role.json",
+      "sha256": "7dd5a75713a97ca59b67c98fb77f48c3142bfcf302a98c315fb52baedd329aa2",
+      "bytes": 69289
     }
   ]
 }

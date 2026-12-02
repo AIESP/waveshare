@@ -1,0 +1,46 @@
+{
+  "sources": [
+    {
+      "id": "caps-cn-front-photo",
+      "file": "cn-gallery-2.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-2.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-2.jpg",
+      "requestedAt": "2026-12-02T12:45:53.139023Z",
+      "fetchedAt": "2026-12-02T12:45:53.460824Z",
+      "completedAt": "2026-12-02T12:45:53.460824Z",
+      "contentType": "image/jpeg",
+      "httpStatus": 200,
+      "bytes": 94975,
+      "sha256": "f28b7cb787b9094f8e7bd6627a3d159cb60f9f9ea55b8cc6129cc76f26c67ac3",
+      "captureKind": "raw-http-response",
+      "role": "reference-only",
+      "rights": "Manufacturer source rights retained. Public availability does not establish an MIT redistribution licence. Source bodies unchanged.",
+      "imagePixels": [
+        1600,
+        1200
+      ]
+    },
+    {
+      "id": "caps-cn-angle-photo",
+      "file": "cn-gallery-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-4.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-4.jpg",
+      "requestedAt": "2026-12-02T12:45:53.635290Z",
+      "fetchedAt": "2026-12-02T12:45:53.871055Z",
+      "completedAt": "2026-12-02T12:45:53.871055Z",
+      "contentType": "image/jpeg",
+      "httpStatus": 200,
+      "bytes": 91757,
+      "sha256": "babbe4ada8054731ff6eb418472d914bd2ba99b8bb93ac9f288a3740db5c2600",
+      "captureKind": "raw-http-response",
+      "role": "reference-only",
+      "rights": "Manufacturer source rights retained. Public availability does not establish an MIT redistribution licence. Source bodies unchanged.",
+      "imagePixels": [
+        1600,
+        1200
+      ]
+    }
+  ],
+  "originalSourceManifestUnchanged": true,
+  "sourceRecordsAdded": 2
+}
