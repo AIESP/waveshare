@@ -1,0 +1,1 @@
+ESP32-S3 datasheet: Espressif Systems; board schematic: Waveshare. Original manufacturer PDF bytes retained with URL, SHA-256, byte size and actual acquisition UTC in model-plan.json. Public download does not confer the repository MIT licence on manufacturer documents. Simplified derived envelope and replay code are repository-authored; no proprietary CAD geometry is replaced.
