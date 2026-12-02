@@ -2499,22 +2499,39 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/geometry.bin.gz",
-      "sha256": "856fd710c525690a427fa907bffe2e082c7d3198e06d014a5e54fee8bbf3e4bd",
-      "bytes": 139,
+      "sha256": "b9fcba3b3343ec27956aca7618c9fc7fe6da94382bfe0c29ce68f4ecf60ad768",
+      "bytes": 95625,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "objects/85/856fd710c525690a427fa907bffe2e082c7d3198e06d014a5e54fee8bbf3e4bd.bin.gz"
-      }
+        "path": "objects/b9/b9fcba3b3343ec27956aca7618c9fc7fe6da94382bfe0c29ce68f4ecf60ad768.gz"
+      },
+      "migrationSource": {
+        "sha256": "856fd710c525690a427fa907bffe2e082c7d3198e06d014a5e54fee8bbf3e4bd",
+        "bytes": 139,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round11-seven-role-source-bound-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "b9fcba3b3343ec27956aca7618c9fc7fe6da94382bfe0c29ce68f4ecf60ad768",
+          "inputFreezeSha256": "e2fe7c54e91b31d042994c3bcdc484ffd85ebc00939f8c913f670373a570e419",
+          "sourceAliasCompatibilityPlanSha256": "0e1ed9dcf7d15166bc7143649806082b37e55940509ef950470457020aa88f07",
+          "canonicalSourceOwnerCASPlanSha256": "ac56744a2ebd7a559ba9f1d5089ddab7a0fde771335778cd520b7f45700e8faf",
+          "newFirmwareOrElectricalPermissions": false,
+          "actualSourceAliasCompatibilityPlanSha256": "6942a53175eea0bb98b965c51846b723c284e14fe5a928dbca6bd08bf6159bd3"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/model.json",
-      "sha256": "8ec68341f09690172044cac0f5098dd59963521ab39614f6148647ecb0e2b952",
-      "bytes": 128939,
+      "sha256": "9ee639cd6de286122d955ff1fe489ad3087663d9e50b43ad9fe5e805ba3faed8",
+      "bytes": 167696,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "objects/8e/8ec68341f09690172044cac0f5098dd59963521ab39614f6148647ecb0e2b952.json"
+        "path": "objects/9e/9ee639cd6de286122d955ff1fe489ad3087663d9e50b43ad9fe5e805ba3faed8.json"
       },
       "migrationSource": {
         "sha256": "186eee8019ddef1aa900cbd2e9612f6d55c4a0d56205f2c2c419491de8e1a3dc",
@@ -2536,6 +2553,16 @@
           "inputFreezeSha256": "f6244b0f7cdd925fdb37b697b70778fb52a53c9abb5e385bc0b22e697587f3f2",
           "sourceSuffixFreezeSha256": "672216d1c55fa7ed3987563090fe1a4d32e35fbeb148f165d96794b41b01a11f",
           "newFirmwareOrElectricalPermissions": false
+        },
+        {
+          "kind": "round11-seven-role-source-bound-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "9ee639cd6de286122d955ff1fe489ad3087663d9e50b43ad9fe5e805ba3faed8",
+          "inputFreezeSha256": "e2fe7c54e91b31d042994c3bcdc484ffd85ebc00939f8c913f670373a570e419",
+          "sourceAliasCompatibilityPlanSha256": "0e1ed9dcf7d15166bc7143649806082b37e55940509ef950470457020aa88f07",
+          "canonicalSourceOwnerCASPlanSha256": "ac56744a2ebd7a559ba9f1d5089ddab7a0fde771335778cd520b7f45700e8faf",
+          "newFirmwareOrElectricalPermissions": false,
+          "actualSourceAliasCompatibilityPlanSha256": "6942a53175eea0bb98b965c51846b723c284e14fe5a928dbca6bd08bf6159bd3"
         }
       ]
     },
@@ -21212,12 +21239,12 @@
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-c6-lcd-0-85-en.json",
-      "sha256": "ff557f8ad40514eb85470bf5cd47002a7c7165c7ccb1fbd9cd71563137531bd3",
-      "bytes": 120675,
+      "sha256": "48a579193b35d095525a6de4e11a030b2eef6627e556e40b8a47c1aebb2b5330",
+      "bytes": 148392,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "objects/ff/ff557f8ad40514eb85470bf5cd47002a7c7165c7ccb1fbd9cd71563137531bd3.json"
+        "path": "objects/48/48a579193b35d095525a6de4e11a030b2eef6627e556e40b8a47c1aebb2b5330.json"
       },
       "migrationSource": {
         "sha256": "23e3d9c4a2a04e7c189e38f4ae36830bebb1e14fb05fe6c4693c5195cfd47bc8",
@@ -21239,17 +21266,27 @@
           "inputFreezeSha256": "f6244b0f7cdd925fdb37b697b70778fb52a53c9abb5e385bc0b22e697587f3f2",
           "sourceSuffixFreezeSha256": "672216d1c55fa7ed3987563090fe1a4d32e35fbeb148f165d96794b41b01a11f",
           "newFirmwareOrElectricalPermissions": false
+        },
+        {
+          "kind": "round11-seven-role-source-bound-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "48a579193b35d095525a6de4e11a030b2eef6627e556e40b8a47c1aebb2b5330",
+          "inputFreezeSha256": "e2fe7c54e91b31d042994c3bcdc484ffd85ebc00939f8c913f670373a570e419",
+          "sourceAliasCompatibilityPlanSha256": "0e1ed9dcf7d15166bc7143649806082b37e55940509ef950470457020aa88f07",
+          "canonicalSourceOwnerCASPlanSha256": "ac56744a2ebd7a559ba9f1d5089ddab7a0fde771335778cd520b7f45700e8faf",
+          "newFirmwareOrElectricalPermissions": false,
+          "actualSourceAliasCompatibilityPlanSha256": "6942a53175eea0bb98b965c51846b723c284e14fe5a928dbca6bd08bf6159bd3"
         }
       ]
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-c6-lcd-0-85.json",
-      "sha256": "51318787c48360cfd3115fb6c239f03c920f994552aa0db7e86d209f1b43f683",
-      "bytes": 120662,
+      "sha256": "190da252b262bff7d8c8f131efa0c268f034ef5b4e1646a7a8ea27baffe49bef",
+      "bytes": 148379,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "objects/51/51318787c48360cfd3115fb6c239f03c920f994552aa0db7e86d209f1b43f683.json"
+        "path": "objects/19/190da252b262bff7d8c8f131efa0c268f034ef5b4e1646a7a8ea27baffe49bef.json"
       },
       "migrationSource": {
         "sha256": "e3650b3fe87d6a836cf8593c82923ca76db9d12627167c4c9e646307a341c24d",
@@ -21271,6 +21308,16 @@
           "inputFreezeSha256": "f6244b0f7cdd925fdb37b697b70778fb52a53c9abb5e385bc0b22e697587f3f2",
           "sourceSuffixFreezeSha256": "672216d1c55fa7ed3987563090fe1a4d32e35fbeb148f165d96794b41b01a11f",
           "newFirmwareOrElectricalPermissions": false
+        },
+        {
+          "kind": "round11-seven-role-source-bound-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "190da252b262bff7d8c8f131efa0c268f034ef5b4e1646a7a8ea27baffe49bef",
+          "inputFreezeSha256": "e2fe7c54e91b31d042994c3bcdc484ffd85ebc00939f8c913f670373a570e419",
+          "sourceAliasCompatibilityPlanSha256": "0e1ed9dcf7d15166bc7143649806082b37e55940509ef950470457020aa88f07",
+          "canonicalSourceOwnerCASPlanSha256": "ac56744a2ebd7a559ba9f1d5089ddab7a0fde771335778cd520b7f45700e8faf",
+          "newFirmwareOrElectricalPermissions": false,
+          "actualSourceAliasCompatibilityPlanSha256": "6942a53175eea0bb98b965c51846b723c284e14fe5a928dbca6bd08bf6159bd3"
         }
       ]
     },
@@ -25467,13 +25514,13 @@
     },
     {
       "path": "controllers/waveshare-esp32-c6-lcd-0-85-en/index.json",
-      "sha256": "94a2c38fdf2d481a367470c4a5e5b4a19a6e2e01cd6adc3770d3950d3f2926bf",
-      "bytes": 2780
+      "sha256": "2061ac06bd3a9f88d0e0f58286a3cdc0992d29bb74a0e13fa237bac1d6163b89",
+      "bytes": 3344
     },
     {
       "path": "controllers/waveshare-esp32-c6-lcd-0-85/index.json",
-      "sha256": "4d4a6501126edaf5741361d1b42ddbee197d736cd665d89662568381f1c355d5",
-      "bytes": 2771
+      "sha256": "fc814c965ff6f837fcf6176bed59cd9bf3f3cf3afc61af6a4556a861e9c56da0",
+      "bytes": 3335
     },
     {
       "path": "controllers/waveshare-esp32-c6-lcd-1-28-b/index.json",

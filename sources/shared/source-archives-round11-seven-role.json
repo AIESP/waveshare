@@ -1,0 +1,1329 @@
+{
+  "schemaVersion": 1,
+  "kind": "full-source-archive-alias-registry",
+  "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+  "scopeRoles": 7,
+  "canonicalOwnerCASPlanSha256": "ac56744a2ebd7a559ba9f1d5089ddab7a0fde771335778cd520b7f45700e8faf",
+  "compatibilityMappingSha256": "6942a53175eea0bb98b965c51846b723c284e14fe5a928dbca6bd08bf6159bd3",
+  "scope": "110 source bindings classified across four physical/logical states. 52 new absent docs aliases and10 prior registry-only proposals stay metadata, not brand.files. Current2 rows refer one real new data photo; old46 actual entries remain verbatim. Historical153/71 debts intersect47 union177 remain separate.",
+  "aliases": [
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85",
+      "sourceId": "overview",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/overview.html.gz",
+      "logicalOwner": "waveshare-sources",
+      "existingLogicalOwner": "waveshare-sources",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "overview",
+        "title": "overview.html.gz",
+        "url": "https://docs.waveshare.com/ESP32-C6-LCD-0.85",
+        "kind": "manufacturer-source",
+        "status": "fetched",
+        "resolvedUrl": "https://docs.waveshare.com/ESP32-C6-LCD-0.85",
+        "fetchedAt": "2026-11-23T16:31:56Z",
+        "bytes": 43889,
+        "sha256": "f121985b6b0aaf14926c51693ab88cedc8a261c7f8a2f9925b89f47531f926dc",
+        "archiveName": "overview.html.gz",
+        "notes": "Retained at web/platform/assets/waveshare-esp32-c6-lcd-0-85/overview.html.gz"
+      },
+      "archiveName": "overview.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C6-LCD-0.85",
+      "fetchedAt": "2026-11-23T16:31:56Z",
+      "sha256": "f121985b6b0aaf14926c51693ab88cedc8a261c7f8a2f9925b89f47531f926dc",
+      "bytes": 43889,
+      "storedSha256": "dd76dc1121a0c914f3e7cdd43f124ec0f05a11529424ee2fedf977ea74b2b11e",
+      "storedBytes": 10474,
+      "encoding": "gzip",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/dd/dd76dc1121a0c914f3e7cdd43f124ec0f05a11529424ee2fedf977ea74b2b11e.html.gz"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/overview.html.gz",
+        "sha256": "dd76dc1121a0c914f3e7cdd43f124ec0f05a11529424ee2fedf977ea74b2b11e",
+        "bytes": 10474,
+        "mode": 420,
+        "storage": {
+          "module": "waveshare-sources",
+          "path": "objects/dd/dd76dc1121a0c914f3e7cdd43f124ec0f05a11529424ee2fedf977ea74b2b11e.html.gz"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85",
+      "sourceId": "resources",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/resources.html.gz",
+      "logicalOwner": "waveshare-sources",
+      "existingLogicalOwner": "waveshare-sources",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "resources",
+        "title": "resources.html.gz",
+        "url": "https://docs.waveshare.com/ESP32-C6-LCD-0.85/Resources-And-Documents",
+        "kind": "manufacturer-source",
+        "status": "fetched",
+        "resolvedUrl": "https://docs.waveshare.com/ESP32-C6-LCD-0.85/Resources-And-Documents",
+        "fetchedAt": "2026-11-23T16:39:12Z",
+        "bytes": 36310,
+        "sha256": "9651ca37414b35fe8ab6ad383e38ca6e1c8011232345c4f3f12ea6b8fce22d45",
+        "archiveName": "resources.html.gz",
+        "notes": "Retained at web/platform/assets/waveshare-esp32-c6-lcd-0-85/resources.html.gz"
+      },
+      "archiveName": "resources.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C6-LCD-0.85/Resources-And-Documents",
+      "fetchedAt": "2026-11-23T16:39:12Z",
+      "sha256": "9651ca37414b35fe8ab6ad383e38ca6e1c8011232345c4f3f12ea6b8fce22d45",
+      "bytes": 36310,
+      "storedSha256": "c2d9bbbb345634e9d2ad7f1bc493b934ae630169caad7fb05d79a822d2f39f3a",
+      "storedBytes": 7053,
+      "encoding": "gzip",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/c2/c2d9bbbb345634e9d2ad7f1bc493b934ae630169caad7fb05d79a822d2f39f3a.html.gz"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/resources.html.gz",
+        "sha256": "c2d9bbbb345634e9d2ad7f1bc493b934ae630169caad7fb05d79a822d2f39f3a",
+        "bytes": 7053,
+        "mode": 420,
+        "storage": {
+          "module": "waveshare-sources",
+          "path": "objects/c2/c2d9bbbb345634e9d2ad7f1bc493b934ae630169caad7fb05d79a822d2f39f3a.html.gz"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85",
+      "sourceId": "repository-tree",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/repository-tree.json.gz",
+      "logicalOwner": "waveshare-runtime",
+      "existingLogicalOwner": "waveshare-runtime",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "repository-tree",
+        "title": "repository-tree.json.gz",
+        "url": "https://github.com/waveshareteam/ESP32-C6-LCD-0.85/tree/b73e5629985866bce242931464f24154716fcaeb",
+        "kind": "manufacturer-source",
+        "status": "fetched",
+        "resolvedUrl": "https://github.com/waveshareteam/ESP32-C6-LCD-0.85/tree/b73e5629985866bce242931464f24154716fcaeb",
+        "fetchedAt": "2026-11-23T16:46:37Z",
+        "bytes": 1199123,
+        "sha256": "84ea112be2a48c1ade33320625406039a31e668546c737d0c25fd062b699aca6",
+        "archiveName": "repository-tree.json.gz",
+        "notes": "Derived Git tree, not raw HTTP response. Retained at web/platform/assets/waveshare-esp32-c6-lcd-0-85/repository-tree.json.gz"
+      },
+      "archiveName": "repository-tree.json.gz",
+      "url": "https://github.com/waveshareteam/ESP32-C6-LCD-0.85/tree/b73e5629985866bce242931464f24154716fcaeb",
+      "fetchedAt": "2026-11-23T16:46:37Z",
+      "sha256": "84ea112be2a48c1ade33320625406039a31e668546c737d0c25fd062b699aca6",
+      "bytes": 1199123,
+      "storedSha256": "c907bc7caea1544e03342f9c12115f5bd4b09a44ee33f999dd24a6959d87ae34",
+      "storedBytes": 202976,
+      "encoding": "gzip",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/c9/c907bc7caea1544e03342f9c12115f5bd4b09a44ee33f999dd24a6959d87ae34.json.gz"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/repository-tree.json.gz",
+        "sha256": "c907bc7caea1544e03342f9c12115f5bd4b09a44ee33f999dd24a6959d87ae34",
+        "bytes": 202976,
+        "mode": 420,
+        "storage": {
+          "module": "waveshare-runtime",
+          "path": "objects/c9/c907bc7caea1544e03342f9c12115f5bd4b09a44ee33f999dd24a6959d87ae34.json.gz"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85",
+      "sourceId": "dimension-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/dimension-photo.webp",
+      "logicalOwner": "waveshare-runtime",
+      "existingLogicalOwner": "waveshare-runtime",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "dimension-photo",
+        "title": "dimension-photo.webp",
+        "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-size-8259db23c36824cbee71518f0c349a63.webp",
+        "kind": "manufacturer-source",
+        "status": "fetched",
+        "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-size-8259db23c36824cbee71518f0c349a63.webp",
+        "fetchedAt": "2026-11-23T17:37:40Z",
+        "bytes": 23790,
+        "sha256": "125a14f1c5278a8cf04e9305e332622f22cc7d0885ee40a9a37a5723fa748402",
+        "archiveName": "dimension-photo.webp",
+        "notes": "Retained at web/platform/assets/waveshare-esp32-c6-lcd-0-85/dimension-photo.webp"
+      },
+      "archiveName": "dimension-photo.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-size-8259db23c36824cbee71518f0c349a63.webp",
+      "fetchedAt": "2026-11-23T17:37:40Z",
+      "sha256": "125a14f1c5278a8cf04e9305e332622f22cc7d0885ee40a9a37a5723fa748402",
+      "bytes": 23790,
+      "storedSha256": "125a14f1c5278a8cf04e9305e332622f22cc7d0885ee40a9a37a5723fa748402",
+      "storedBytes": 23790,
+      "encoding": "identity",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/12/125a14f1c5278a8cf04e9305e332622f22cc7d0885ee40a9a37a5723fa748402.webp"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/dimension-photo.webp",
+        "sha256": "125a14f1c5278a8cf04e9305e332622f22cc7d0885ee40a9a37a5723fa748402",
+        "bytes": 23790,
+        "mode": 420,
+        "storage": {
+          "module": "waveshare-runtime",
+          "path": "objects/12/125a14f1c5278a8cf04e9305e332622f22cc7d0885ee40a9a37a5723fa748402.webp"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85",
+      "sourceId": "front-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/front-photo.jpg",
+      "logicalOwner": "waveshare-runtime",
+      "existingLogicalOwner": "waveshare-runtime",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "front-photo",
+        "title": "front-photo.jpg",
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-0.85-2.jpg",
+        "kind": "manufacturer-source",
+        "status": "fetched",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-0.85-2.jpg",
+        "fetchedAt": "2026-11-23T17:37:36Z",
+        "bytes": 22953,
+        "sha256": "792039b058da12e9825bdf776c809cfcffa1ba0cef9761e97dfd8cf69ca2a58f",
+        "archiveName": "front-photo.jpg",
+        "notes": "Retained at web/platform/assets/waveshare-esp32-c6-lcd-0-85/front-photo.jpg"
+      },
+      "archiveName": "front-photo.jpg",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-0.85-2.jpg",
+      "fetchedAt": "2026-11-23T17:37:36Z",
+      "sha256": "792039b058da12e9825bdf776c809cfcffa1ba0cef9761e97dfd8cf69ca2a58f",
+      "bytes": 22953,
+      "storedSha256": "792039b058da12e9825bdf776c809cfcffa1ba0cef9761e97dfd8cf69ca2a58f",
+      "storedBytes": 22953,
+      "encoding": "identity",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/79/792039b058da12e9825bdf776c809cfcffa1ba0cef9761e97dfd8cf69ca2a58f.jpg"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/front-photo.jpg",
+        "sha256": "792039b058da12e9825bdf776c809cfcffa1ba0cef9761e97dfd8cf69ca2a58f",
+        "bytes": 22953,
+        "mode": 420,
+        "storage": {
+          "module": "waveshare-runtime",
+          "path": "objects/79/792039b058da12e9825bdf776c809cfcffa1ba0cef9761e97dfd8cf69ca2a58f.jpg"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85",
+      "sourceId": "back-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/back-photo.jpg",
+      "logicalOwner": "waveshare-runtime",
+      "existingLogicalOwner": "waveshare-runtime",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "back-photo",
+        "title": "back-photo.jpg",
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-0.85-3.jpg",
+        "kind": "manufacturer-source",
+        "status": "fetched",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-0.85-3.jpg",
+        "fetchedAt": "2026-11-23T17:37:37Z",
+        "bytes": 49891,
+        "sha256": "2743d97dcb28e68536ac754901f01b33313e03b69a88e952fe3e589689801b46",
+        "archiveName": "back-photo.jpg",
+        "notes": "Retained at web/platform/assets/waveshare-esp32-c6-lcd-0-85/back-photo.jpg"
+      },
+      "archiveName": "back-photo.jpg",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-0.85-3.jpg",
+      "fetchedAt": "2026-11-23T17:37:37Z",
+      "sha256": "2743d97dcb28e68536ac754901f01b33313e03b69a88e952fe3e589689801b46",
+      "bytes": 49891,
+      "storedSha256": "2743d97dcb28e68536ac754901f01b33313e03b69a88e952fe3e589689801b46",
+      "storedBytes": 49891,
+      "encoding": "identity",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/27/2743d97dcb28e68536ac754901f01b33313e03b69a88e952fe3e589689801b46.jpg"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/back-photo.jpg",
+        "sha256": "2743d97dcb28e68536ac754901f01b33313e03b69a88e952fe3e589689801b46",
+        "bytes": 49891,
+        "mode": 420,
+        "storage": {
+          "module": "waveshare-runtime",
+          "path": "objects/27/2743d97dcb28e68536ac754901f01b33313e03b69a88e952fe3e589689801b46.jpg"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85",
+      "sourceId": "angle-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/angle-photo.jpg",
+      "logicalOwner": "waveshare-runtime",
+      "existingLogicalOwner": "waveshare-runtime",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "angle-photo",
+        "title": "angle-photo.jpg",
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-0.85-4.jpg",
+        "kind": "manufacturer-source",
+        "status": "fetched",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-0.85-4.jpg",
+        "fetchedAt": "2026-11-23T17:37:43Z",
+        "bytes": 23917,
+        "sha256": "fba2306e4fa50728bb97c1c93b19543c2a55933a48a6bb6f0fdc00e08a840a21",
+        "archiveName": "angle-photo.jpg",
+        "notes": "Retained at web/platform/assets/waveshare-esp32-c6-lcd-0-85/angle-photo.jpg"
+      },
+      "archiveName": "angle-photo.jpg",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-0.85-4.jpg",
+      "fetchedAt": "2026-11-23T17:37:43Z",
+      "sha256": "fba2306e4fa50728bb97c1c93b19543c2a55933a48a6bb6f0fdc00e08a840a21",
+      "bytes": 23917,
+      "storedSha256": "fba2306e4fa50728bb97c1c93b19543c2a55933a48a6bb6f0fdc00e08a840a21",
+      "storedBytes": 23917,
+      "encoding": "identity",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/fb/fba2306e4fa50728bb97c1c93b19543c2a55933a48a6bb6f0fdc00e08a840a21.jpg"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/angle-photo.jpg",
+        "sha256": "fba2306e4fa50728bb97c1c93b19543c2a55933a48a6bb6f0fdc00e08a840a21",
+        "bytes": 23917,
+        "mode": 420,
+        "storage": {
+          "module": "waveshare-runtime",
+          "path": "objects/fb/fba2306e4fa50728bb97c1c93b19543c2a55933a48a6bb6f0fdc00e08a840a21.jpg"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85",
+      "sourceId": "ports-board-photo",
+      "logicalArchiveAlias": "docs/platform/research/sources/waveshare-esp32-c6-lcd-0-85/current-onboard-resources.webp",
+      "logicalOwner": "waveshare-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "PRIOR_REGISTRY_ONLY_LOGICAL_ABSENT",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "ports-board-photo",
+        "title": "ESP32-C6-LCD-0.85 official onboard resource photograph",
+        "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-intro-8fbcd7a1599d6fd4b1786967d5b77f20.webp",
+        "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-intro-8fbcd7a1599d6fd4b1786967d5b77f20.webp",
+        "kind": "manufacturer-hardware-source",
+        "status": "fetched",
+        "fetchedAt": "2026-12-02T05:42:26.912887Z",
+        "bytes": 67094,
+        "sha256": "e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec",
+        "archiveName": "current-onboard-resources.webp",
+        "mediaType": "image/webp",
+        "httpStatus": 200,
+        "notes": "Previously acquired frozen next10 source body; original UTC retained. Supports inventory and handedness only, not hidden layout/Z, matching CAD, connector fit or independently measured EN revision."
+      },
+      "archiveName": "current-onboard-resources.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-intro-8fbcd7a1599d6fd4b1786967d5b77f20.webp",
+      "fetchedAt": "2026-12-02T05:42:26.912887Z",
+      "sha256": "e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec",
+      "bytes": 67094,
+      "storedSha256": "e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec",
+      "storedBytes": 67094,
+      "encoding": "identity",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/e4/e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec.webp"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "recordId": "waveshare-esp32-c6-lcd-0-85",
+        "sourceId": "ports-board-photo",
+        "logicalPath": "docs/platform/research/sources/waveshare-esp32-c6-lcd-0-85/current-onboard-resources.webp",
+        "owner": "waveshare-sources",
+        "operation": "reuse-prior-or-data-proposed-entry-exact",
+        "beforeEntryOrProposal": {
+          "recordId": "waveshare-esp32-c6-lcd-0-85",
+          "sourceId": "ports-board-photo",
+          "owner": "waveshare-sources",
+          "path": "docs/platform/research/sources/waveshare-esp32-c6-lcd-0-85/current-onboard-resources.webp",
+          "beforeManifestEntry": null,
+          "operation": "append-source-alias-after-absence-guard",
+          "rawBodySha256": "e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec",
+          "rawBodyBytes": 67094,
+          "sourceRecord": {
+            "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-intro-8fbcd7a1599d6fd4b1786967d5b77f20.webp",
+            "fetchedAt": "2026-12-02T05:42:26.912887Z",
+            "archiveName": "current-onboard-resources.webp",
+            "sha256": "e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec",
+            "bytes": 67094
+          },
+          "origin": {
+            "kind": "fixed-tar-member",
+            "path": "parallel/waveshare-c6lcd085-tf-window-knowledge/c6lcd085-tf-window-knowledge-v1.tar.gz",
+            "tarSha256": "d75d0e046a11be07a5f5776b130f61f851c365c7b0241681ed2b0ed61fecc30e",
+            "member": "raw/current-onboard-resources.webp",
+            "archiveMode": 420,
+            "receipt": {
+              "targetId": "waveshare-esp32-c6-lcd-0-85",
+              "sourceId": "current-onboard-resources",
+              "archiveName": "current-onboard-resources.webp",
+              "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-intro-8fbcd7a1599d6fd4b1786967d5b77f20.webp",
+              "kind": "manufacturer-hardware-source",
+              "discoveredFrom": "sources/waveshare-esp32-c6-lcd-0-85/current-exact-overview.html",
+              "requestedAt": "2026-12-02T05:42:26.456189Z",
+              "completedAt": "2026-12-02T05:42:26.912887Z",
+              "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-intro-8fbcd7a1599d6fd4b1786967d5b77f20.webp",
+              "httpStatus": 200,
+              "mediaType": "image/webp",
+              "curlExitCode": 0,
+              "status": "fetched",
+              "sha256": "e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec",
+              "bytes": 67094,
+              "bodyPath": "sources/waveshare-esp32-c6-lcd-0-85/current-onboard-resources.webp",
+              "matchesHistoricalSha256": null,
+              "fetchedAt": "2026-12-02T05:42:26.912887Z"
+            }
+          },
+          "originPhysicalOrArchiveMode": 420,
+          "logicalMode": 420,
+          "storagePlan": {
+            "storage": {
+              "module": "waveshare-sources",
+              "path": "objects/e4/e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec.webp"
+            },
+            "bodyDisposition": "NEW_EXACT_ORIGINAL_OBJECT"
+          },
+          "ownedBodySource": "source-payload/e4/e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec.webp",
+          "originalURLTimestampAndDigestUnchanged": true,
+          "fullSourceArchiveRecordNotAnAdditionalRuntimeCopy": true,
+          "existingDeclaredRuntimeUsesPreserved": true,
+          "sourceOnlyNeverRuntimeOrPages": false,
+          "wasPreexistingSourceId": false
+        },
+        "sha256": "e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec",
+        "bytes": 67094,
+        "storage": {
+          "module": "waveshare-sources",
+          "path": "objects/e4/e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec.webp"
+        },
+        "sourceRecord": {
+          "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-intro-8fbcd7a1599d6fd4b1786967d5b77f20.webp",
+          "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-intro-8fbcd7a1599d6fd4b1786967d5b77f20.webp",
+          "fetchedAt": "2026-12-02T05:42:26.912887Z",
+          "archiveName": "current-onboard-resources.webp",
+          "sha256": "e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec",
+          "bytes": 67094
+        },
+        "actualOrigin": {
+          "kind": "next9-owned-original-proposal",
+          "source": "source-payload/e4/e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec.webp",
+          "owner": "waveshare-sources",
+          "storage": {
+            "module": "waveshare-sources",
+            "path": "objects/e4/e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec.webp"
+          },
+          "notAdopted": true
+        },
+        "ownedBody": "source-payload/e4/e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec.webp",
+        "newPhysicalBodyRequired": false,
+        "sourceOnlyAliasAddsNoRuntimeCopy": true,
+        "originalURLUTCUnchanged": true
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85",
+      "sourceId": "caps-cn-front-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/cn-gallery-2.jpg",
+      "logicalOwner": "waveshare-runtime",
+      "existingLogicalOwner": "waveshare-runtime",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "caps-cn-front-photo",
+        "title": "cn-gallery-2.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-2.jpg",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-2.jpg",
+        "kind": "manufacturer-photo",
+        "status": "fetched",
+        "fetchedAt": "2026-12-02T12:45:53.460824Z",
+        "bytes": 94975,
+        "sha256": "f28b7cb787b9094f8e7bd6627a3d159cb60f9f9ea55b8cc6129cc76f26c67ac3",
+        "archiveName": "cn-gallery-2.jpg",
+        "mediaType": "image/jpeg",
+        "httpStatus": 200,
+        "notes": "Unchanged own33966 original photograph retained in fixed material payload. Original UTC precision preserved; manufacturer rights retained, no inferred MIT permission. Shared EN exterior proposal is not independent EN metrology."
+      },
+      "archiveName": "cn-gallery-2.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-2.jpg",
+      "fetchedAt": "2026-12-02T12:45:53.460824Z",
+      "sha256": "f28b7cb787b9094f8e7bd6627a3d159cb60f9f9ea55b8cc6129cc76f26c67ac3",
+      "bytes": 94975,
+      "storedSha256": "f28b7cb787b9094f8e7bd6627a3d159cb60f9f9ea55b8cc6129cc76f26c67ac3",
+      "storedBytes": 94975,
+      "encoding": "identity",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/f2/f28b7cb787b9094f8e7bd6627a3d159cb60f9f9ea55b8cc6129cc76f26c67ac3.jpg"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/cn-gallery-2.jpg",
+        "addedAfterImport": true,
+        "sha256": "f28b7cb787b9094f8e7bd6627a3d159cb60f9f9ea55b8cc6129cc76f26c67ac3",
+        "bytes": 94975,
+        "mode": 420,
+        "updateProvenance": [
+          {
+            "kind": "round09-nine-role-local-data-composition",
+            "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+            "sourceArtifactSha256": "f28b7cb787b9094f8e7bd6627a3d159cb60f9f9ea55b8cc6129cc76f26c67ac3",
+            "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+            "newFirmwareOrElectricalPermissions": false
+          }
+        ],
+        "storage": {
+          "module": "waveshare-runtime",
+          "path": "objects/f2/f28b7cb787b9094f8e7bd6627a3d159cb60f9f9ea55b8cc6129cc76f26c67ac3.jpg"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85",
+      "sourceId": "caps-cn-angle-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/cn-gallery-4.jpg",
+      "logicalOwner": "waveshare-runtime",
+      "existingLogicalOwner": "waveshare-runtime",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "caps-cn-angle-photo",
+        "title": "cn-gallery-4.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-4.jpg",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-4.jpg",
+        "kind": "manufacturer-photo",
+        "status": "fetched",
+        "fetchedAt": "2026-12-02T12:45:53.871055Z",
+        "bytes": 91757,
+        "sha256": "babbe4ada8054731ff6eb418472d914bd2ba99b8bb93ac9f288a3740db5c2600",
+        "archiveName": "cn-gallery-4.jpg",
+        "mediaType": "image/jpeg",
+        "httpStatus": 200,
+        "notes": "Unchanged own33966 original photograph retained in fixed material payload. Original UTC precision preserved; manufacturer rights retained, no inferred MIT permission. Shared EN exterior proposal is not independent EN metrology."
+      },
+      "archiveName": "cn-gallery-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-4.jpg",
+      "fetchedAt": "2026-12-02T12:45:53.871055Z",
+      "sha256": "babbe4ada8054731ff6eb418472d914bd2ba99b8bb93ac9f288a3740db5c2600",
+      "bytes": 91757,
+      "storedSha256": "babbe4ada8054731ff6eb418472d914bd2ba99b8bb93ac9f288a3740db5c2600",
+      "storedBytes": 91757,
+      "encoding": "identity",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/ba/babbe4ada8054731ff6eb418472d914bd2ba99b8bb93ac9f288a3740db5c2600.jpg"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/cn-gallery-4.jpg",
+        "addedAfterImport": true,
+        "sha256": "babbe4ada8054731ff6eb418472d914bd2ba99b8bb93ac9f288a3740db5c2600",
+        "bytes": 91757,
+        "mode": 420,
+        "updateProvenance": [
+          {
+            "kind": "round09-nine-role-local-data-composition",
+            "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+            "sourceArtifactSha256": "babbe4ada8054731ff6eb418472d914bd2ba99b8bb93ac9f288a3740db5c2600",
+            "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+            "newFirmwareOrElectricalPermissions": false
+          }
+        ],
+        "storage": {
+          "module": "waveshare-runtime",
+          "path": "objects/ba/babbe4ada8054731ff6eb418472d914bd2ba99b8bb93ac9f288a3740db5c2600.jpg"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85",
+      "sourceId": "usb-speaker-cn-rear-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/cn-gallery-5.jpg",
+      "logicalOwner": "waveshare-sources",
+      "existingLogicalOwner": "waveshare-sources",
+      "actualAliasDisposition": "CURRENT_BATCH_DATA_AFTER_REFERENCE",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "usb-speaker-cn-rear-photo",
+        "title": "cn-gallery-5.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-5.jpg",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-5.jpg",
+        "kind": "manufacturer-photo",
+        "status": "fetched",
+        "fetchedAt": "2026-12-02T12:45:54.179496Z",
+        "bytes": 150677,
+        "sha256": "6e70ce03019736d6ff101707f18edfa7fa7140abfa6c18a283f4db795a5b9c8c",
+        "archiveName": "cn-gallery-5.jpg",
+        "mediaType": "image/jpeg",
+        "httpStatus": 200,
+        "notes": "Original exactSKU33966 photo5 rawbody captured earlier at original fractional UTC, now adopted in fixed material. No new request or timestamp restamp. Manufacturer rights retained; no permissive licence inferred. SharedEN impact is not independent EN metrology; rear hole/head assembly-state differences remain."
+      },
+      "archiveName": "cn-gallery-5.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-5.jpg",
+      "fetchedAt": "2026-12-02T12:45:54.179496Z",
+      "sha256": "6e70ce03019736d6ff101707f18edfa7fa7140abfa6c18a283f4db795a5b9c8c",
+      "bytes": 150677,
+      "storedSha256": "6e70ce03019736d6ff101707f18edfa7fa7140abfa6c18a283f4db795a5b9c8c",
+      "storedBytes": 150677,
+      "encoding": "identity",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/6e/6e70ce03019736d6ff101707f18edfa7fa7140abfa6c18a283f4db795a5b9c8c.jpg"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/cn-gallery-5.jpg",
+        "expectedSelectedBeforeSha256": null,
+        "expectedBeforeBytes": null,
+        "afterSha256": "6e70ce03019736d6ff101707f18edfa7fa7140abfa6c18a283f4db795a5b9c8c",
+        "bytes": 150677,
+        "mode": 420,
+        "source": "final/web/platform/assets/waveshare-esp32-c6-lcd-0-85/cn-gallery-5.jpg",
+        "logicalOwner": "waveshare-sources",
+        "selectedBeforeManifestOrPriorProposal": null,
+        "storageAfterProposed": {
+          "module": "waveshare-sources",
+          "path": "objects/6e/6e70ce03019736d6ff101707f18edfa7fa7140abfa6c18a283f4db795a5b9c8c.jpg"
+        },
+        "newPhysicalObjectRequired": true,
+        "oldCASNeverOverwrite": true,
+        "sourceOrRuntimeRole": "source-original-or-metadata"
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85-en",
+      "sourceId": "overview",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/overview.html.gz",
+      "logicalOwner": "waveshare-sources",
+      "existingLogicalOwner": "waveshare-sources",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "overview",
+        "title": "overview.html.gz",
+        "url": "https://docs.waveshare.com/ESP32-C6-LCD-0.85",
+        "kind": "manufacturer-source",
+        "status": "fetched",
+        "resolvedUrl": "https://docs.waveshare.com/ESP32-C6-LCD-0.85",
+        "fetchedAt": "2026-11-23T16:31:56Z",
+        "bytes": 43889,
+        "sha256": "f121985b6b0aaf14926c51693ab88cedc8a261c7f8a2f9925b89f47531f926dc",
+        "archiveName": "overview.html.gz",
+        "notes": "Retained at web/platform/assets/waveshare-esp32-c6-lcd-0-85/overview.html.gz"
+      },
+      "archiveName": "overview.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C6-LCD-0.85",
+      "fetchedAt": "2026-11-23T16:31:56Z",
+      "sha256": "f121985b6b0aaf14926c51693ab88cedc8a261c7f8a2f9925b89f47531f926dc",
+      "bytes": 43889,
+      "storedSha256": "dd76dc1121a0c914f3e7cdd43f124ec0f05a11529424ee2fedf977ea74b2b11e",
+      "storedBytes": 10474,
+      "encoding": "gzip",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/dd/dd76dc1121a0c914f3e7cdd43f124ec0f05a11529424ee2fedf977ea74b2b11e.html.gz"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/overview.html.gz",
+        "sha256": "dd76dc1121a0c914f3e7cdd43f124ec0f05a11529424ee2fedf977ea74b2b11e",
+        "bytes": 10474,
+        "mode": 420,
+        "storage": {
+          "module": "waveshare-sources",
+          "path": "objects/dd/dd76dc1121a0c914f3e7cdd43f124ec0f05a11529424ee2fedf977ea74b2b11e.html.gz"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85-en",
+      "sourceId": "resources",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/resources.html.gz",
+      "logicalOwner": "waveshare-sources",
+      "existingLogicalOwner": "waveshare-sources",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "resources",
+        "title": "resources.html.gz",
+        "url": "https://docs.waveshare.com/ESP32-C6-LCD-0.85/Resources-And-Documents",
+        "kind": "manufacturer-source",
+        "status": "fetched",
+        "resolvedUrl": "https://docs.waveshare.com/ESP32-C6-LCD-0.85/Resources-And-Documents",
+        "fetchedAt": "2026-11-23T16:39:12Z",
+        "bytes": 36310,
+        "sha256": "9651ca37414b35fe8ab6ad383e38ca6e1c8011232345c4f3f12ea6b8fce22d45",
+        "archiveName": "resources.html.gz",
+        "notes": "Retained at web/platform/assets/waveshare-esp32-c6-lcd-0-85/resources.html.gz"
+      },
+      "archiveName": "resources.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C6-LCD-0.85/Resources-And-Documents",
+      "fetchedAt": "2026-11-23T16:39:12Z",
+      "sha256": "9651ca37414b35fe8ab6ad383e38ca6e1c8011232345c4f3f12ea6b8fce22d45",
+      "bytes": 36310,
+      "storedSha256": "c2d9bbbb345634e9d2ad7f1bc493b934ae630169caad7fb05d79a822d2f39f3a",
+      "storedBytes": 7053,
+      "encoding": "gzip",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/c2/c2d9bbbb345634e9d2ad7f1bc493b934ae630169caad7fb05d79a822d2f39f3a.html.gz"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/resources.html.gz",
+        "sha256": "c2d9bbbb345634e9d2ad7f1bc493b934ae630169caad7fb05d79a822d2f39f3a",
+        "bytes": 7053,
+        "mode": 420,
+        "storage": {
+          "module": "waveshare-sources",
+          "path": "objects/c2/c2d9bbbb345634e9d2ad7f1bc493b934ae630169caad7fb05d79a822d2f39f3a.html.gz"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85-en",
+      "sourceId": "repository-tree",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/repository-tree.json.gz",
+      "logicalOwner": "waveshare-runtime",
+      "existingLogicalOwner": "waveshare-runtime",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "repository-tree",
+        "title": "repository-tree.json.gz",
+        "url": "https://github.com/waveshareteam/ESP32-C6-LCD-0.85/tree/b73e5629985866bce242931464f24154716fcaeb",
+        "kind": "manufacturer-source",
+        "status": "fetched",
+        "resolvedUrl": "https://github.com/waveshareteam/ESP32-C6-LCD-0.85/tree/b73e5629985866bce242931464f24154716fcaeb",
+        "fetchedAt": "2026-11-23T16:46:37Z",
+        "bytes": 1199123,
+        "sha256": "84ea112be2a48c1ade33320625406039a31e668546c737d0c25fd062b699aca6",
+        "archiveName": "repository-tree.json.gz",
+        "notes": "Derived Git tree, not raw HTTP response. Retained at web/platform/assets/waveshare-esp32-c6-lcd-0-85/repository-tree.json.gz"
+      },
+      "archiveName": "repository-tree.json.gz",
+      "url": "https://github.com/waveshareteam/ESP32-C6-LCD-0.85/tree/b73e5629985866bce242931464f24154716fcaeb",
+      "fetchedAt": "2026-11-23T16:46:37Z",
+      "sha256": "84ea112be2a48c1ade33320625406039a31e668546c737d0c25fd062b699aca6",
+      "bytes": 1199123,
+      "storedSha256": "c907bc7caea1544e03342f9c12115f5bd4b09a44ee33f999dd24a6959d87ae34",
+      "storedBytes": 202976,
+      "encoding": "gzip",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/c9/c907bc7caea1544e03342f9c12115f5bd4b09a44ee33f999dd24a6959d87ae34.json.gz"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/repository-tree.json.gz",
+        "sha256": "c907bc7caea1544e03342f9c12115f5bd4b09a44ee33f999dd24a6959d87ae34",
+        "bytes": 202976,
+        "mode": 420,
+        "storage": {
+          "module": "waveshare-runtime",
+          "path": "objects/c9/c907bc7caea1544e03342f9c12115f5bd4b09a44ee33f999dd24a6959d87ae34.json.gz"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85-en",
+      "sourceId": "dimension-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/dimension-photo.webp",
+      "logicalOwner": "waveshare-runtime",
+      "existingLogicalOwner": "waveshare-runtime",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "dimension-photo",
+        "title": "dimension-photo.webp",
+        "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-size-8259db23c36824cbee71518f0c349a63.webp",
+        "kind": "manufacturer-source",
+        "status": "fetched",
+        "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-size-8259db23c36824cbee71518f0c349a63.webp",
+        "fetchedAt": "2026-11-23T17:37:40Z",
+        "bytes": 23790,
+        "sha256": "125a14f1c5278a8cf04e9305e332622f22cc7d0885ee40a9a37a5723fa748402",
+        "archiveName": "dimension-photo.webp",
+        "notes": "Retained at web/platform/assets/waveshare-esp32-c6-lcd-0-85/dimension-photo.webp"
+      },
+      "archiveName": "dimension-photo.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-size-8259db23c36824cbee71518f0c349a63.webp",
+      "fetchedAt": "2026-11-23T17:37:40Z",
+      "sha256": "125a14f1c5278a8cf04e9305e332622f22cc7d0885ee40a9a37a5723fa748402",
+      "bytes": 23790,
+      "storedSha256": "125a14f1c5278a8cf04e9305e332622f22cc7d0885ee40a9a37a5723fa748402",
+      "storedBytes": 23790,
+      "encoding": "identity",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/12/125a14f1c5278a8cf04e9305e332622f22cc7d0885ee40a9a37a5723fa748402.webp"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/dimension-photo.webp",
+        "sha256": "125a14f1c5278a8cf04e9305e332622f22cc7d0885ee40a9a37a5723fa748402",
+        "bytes": 23790,
+        "mode": 420,
+        "storage": {
+          "module": "waveshare-runtime",
+          "path": "objects/12/125a14f1c5278a8cf04e9305e332622f22cc7d0885ee40a9a37a5723fa748402.webp"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85-en",
+      "sourceId": "front-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/front-photo.jpg",
+      "logicalOwner": "waveshare-runtime",
+      "existingLogicalOwner": "waveshare-runtime",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "front-photo",
+        "title": "front-photo.jpg",
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-0.85-2.jpg",
+        "kind": "manufacturer-source",
+        "status": "fetched",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-0.85-2.jpg",
+        "fetchedAt": "2026-11-23T17:37:36Z",
+        "bytes": 22953,
+        "sha256": "792039b058da12e9825bdf776c809cfcffa1ba0cef9761e97dfd8cf69ca2a58f",
+        "archiveName": "front-photo.jpg",
+        "notes": "Retained at web/platform/assets/waveshare-esp32-c6-lcd-0-85/front-photo.jpg"
+      },
+      "archiveName": "front-photo.jpg",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-0.85-2.jpg",
+      "fetchedAt": "2026-11-23T17:37:36Z",
+      "sha256": "792039b058da12e9825bdf776c809cfcffa1ba0cef9761e97dfd8cf69ca2a58f",
+      "bytes": 22953,
+      "storedSha256": "792039b058da12e9825bdf776c809cfcffa1ba0cef9761e97dfd8cf69ca2a58f",
+      "storedBytes": 22953,
+      "encoding": "identity",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/79/792039b058da12e9825bdf776c809cfcffa1ba0cef9761e97dfd8cf69ca2a58f.jpg"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/front-photo.jpg",
+        "sha256": "792039b058da12e9825bdf776c809cfcffa1ba0cef9761e97dfd8cf69ca2a58f",
+        "bytes": 22953,
+        "mode": 420,
+        "storage": {
+          "module": "waveshare-runtime",
+          "path": "objects/79/792039b058da12e9825bdf776c809cfcffa1ba0cef9761e97dfd8cf69ca2a58f.jpg"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85-en",
+      "sourceId": "back-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/back-photo.jpg",
+      "logicalOwner": "waveshare-runtime",
+      "existingLogicalOwner": "waveshare-runtime",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "back-photo",
+        "title": "back-photo.jpg",
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-0.85-3.jpg",
+        "kind": "manufacturer-source",
+        "status": "fetched",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-0.85-3.jpg",
+        "fetchedAt": "2026-11-23T17:37:37Z",
+        "bytes": 49891,
+        "sha256": "2743d97dcb28e68536ac754901f01b33313e03b69a88e952fe3e589689801b46",
+        "archiveName": "back-photo.jpg",
+        "notes": "Retained at web/platform/assets/waveshare-esp32-c6-lcd-0-85/back-photo.jpg"
+      },
+      "archiveName": "back-photo.jpg",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-0.85-3.jpg",
+      "fetchedAt": "2026-11-23T17:37:37Z",
+      "sha256": "2743d97dcb28e68536ac754901f01b33313e03b69a88e952fe3e589689801b46",
+      "bytes": 49891,
+      "storedSha256": "2743d97dcb28e68536ac754901f01b33313e03b69a88e952fe3e589689801b46",
+      "storedBytes": 49891,
+      "encoding": "identity",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/27/2743d97dcb28e68536ac754901f01b33313e03b69a88e952fe3e589689801b46.jpg"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/back-photo.jpg",
+        "sha256": "2743d97dcb28e68536ac754901f01b33313e03b69a88e952fe3e589689801b46",
+        "bytes": 49891,
+        "mode": 420,
+        "storage": {
+          "module": "waveshare-runtime",
+          "path": "objects/27/2743d97dcb28e68536ac754901f01b33313e03b69a88e952fe3e589689801b46.jpg"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85-en",
+      "sourceId": "angle-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/angle-photo.jpg",
+      "logicalOwner": "waveshare-runtime",
+      "existingLogicalOwner": "waveshare-runtime",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "angle-photo",
+        "title": "angle-photo.jpg",
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-0.85-4.jpg",
+        "kind": "manufacturer-source",
+        "status": "fetched",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-0.85-4.jpg",
+        "fetchedAt": "2026-11-23T17:37:43Z",
+        "bytes": 23917,
+        "sha256": "fba2306e4fa50728bb97c1c93b19543c2a55933a48a6bb6f0fdc00e08a840a21",
+        "archiveName": "angle-photo.jpg",
+        "notes": "Retained at web/platform/assets/waveshare-esp32-c6-lcd-0-85/angle-photo.jpg"
+      },
+      "archiveName": "angle-photo.jpg",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-0.85-4.jpg",
+      "fetchedAt": "2026-11-23T17:37:43Z",
+      "sha256": "fba2306e4fa50728bb97c1c93b19543c2a55933a48a6bb6f0fdc00e08a840a21",
+      "bytes": 23917,
+      "storedSha256": "fba2306e4fa50728bb97c1c93b19543c2a55933a48a6bb6f0fdc00e08a840a21",
+      "storedBytes": 23917,
+      "encoding": "identity",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/fb/fba2306e4fa50728bb97c1c93b19543c2a55933a48a6bb6f0fdc00e08a840a21.jpg"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/angle-photo.jpg",
+        "sha256": "fba2306e4fa50728bb97c1c93b19543c2a55933a48a6bb6f0fdc00e08a840a21",
+        "bytes": 23917,
+        "mode": 420,
+        "storage": {
+          "module": "waveshare-runtime",
+          "path": "objects/fb/fba2306e4fa50728bb97c1c93b19543c2a55933a48a6bb6f0fdc00e08a840a21.jpg"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85-en",
+      "sourceId": "ports-board-photo",
+      "logicalArchiveAlias": "docs/platform/research/sources/waveshare-esp32-c6-lcd-0-85/current-onboard-resources.webp",
+      "logicalOwner": "waveshare-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "PRIOR_REGISTRY_ONLY_LOGICAL_ABSENT",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "ports-board-photo",
+        "title": "ESP32-C6-LCD-0.85 official onboard resource photograph",
+        "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-intro-8fbcd7a1599d6fd4b1786967d5b77f20.webp",
+        "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-intro-8fbcd7a1599d6fd4b1786967d5b77f20.webp",
+        "kind": "manufacturer-hardware-source",
+        "status": "fetched",
+        "fetchedAt": "2026-12-02T05:42:26.912887Z",
+        "bytes": 67094,
+        "sha256": "e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec",
+        "archiveName": "current-onboard-resources.webp",
+        "mediaType": "image/webp",
+        "httpStatus": 200,
+        "notes": "Previously acquired frozen next10 source body; original UTC retained. Supports inventory and handedness only, not hidden layout/Z, matching CAD, connector fit or independently measured EN revision."
+      },
+      "archiveName": "current-onboard-resources.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-intro-8fbcd7a1599d6fd4b1786967d5b77f20.webp",
+      "fetchedAt": "2026-12-02T05:42:26.912887Z",
+      "sha256": "e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec",
+      "bytes": 67094,
+      "storedSha256": "e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec",
+      "storedBytes": 67094,
+      "encoding": "identity",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/e4/e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec.webp"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "recordId": "waveshare-esp32-c6-lcd-0-85",
+        "sourceId": "ports-board-photo",
+        "logicalPath": "docs/platform/research/sources/waveshare-esp32-c6-lcd-0-85/current-onboard-resources.webp",
+        "owner": "waveshare-sources",
+        "operation": "reuse-prior-or-data-proposed-entry-exact",
+        "beforeEntryOrProposal": {
+          "recordId": "waveshare-esp32-c6-lcd-0-85",
+          "sourceId": "ports-board-photo",
+          "owner": "waveshare-sources",
+          "path": "docs/platform/research/sources/waveshare-esp32-c6-lcd-0-85/current-onboard-resources.webp",
+          "beforeManifestEntry": null,
+          "operation": "append-source-alias-after-absence-guard",
+          "rawBodySha256": "e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec",
+          "rawBodyBytes": 67094,
+          "sourceRecord": {
+            "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-intro-8fbcd7a1599d6fd4b1786967d5b77f20.webp",
+            "fetchedAt": "2026-12-02T05:42:26.912887Z",
+            "archiveName": "current-onboard-resources.webp",
+            "sha256": "e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec",
+            "bytes": 67094
+          },
+          "origin": {
+            "kind": "fixed-tar-member",
+            "path": "parallel/waveshare-c6lcd085-tf-window-knowledge/c6lcd085-tf-window-knowledge-v1.tar.gz",
+            "tarSha256": "d75d0e046a11be07a5f5776b130f61f851c365c7b0241681ed2b0ed61fecc30e",
+            "member": "raw/current-onboard-resources.webp",
+            "archiveMode": 420,
+            "receipt": {
+              "targetId": "waveshare-esp32-c6-lcd-0-85",
+              "sourceId": "current-onboard-resources",
+              "archiveName": "current-onboard-resources.webp",
+              "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-intro-8fbcd7a1599d6fd4b1786967d5b77f20.webp",
+              "kind": "manufacturer-hardware-source",
+              "discoveredFrom": "sources/waveshare-esp32-c6-lcd-0-85/current-exact-overview.html",
+              "requestedAt": "2026-12-02T05:42:26.456189Z",
+              "completedAt": "2026-12-02T05:42:26.912887Z",
+              "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-intro-8fbcd7a1599d6fd4b1786967d5b77f20.webp",
+              "httpStatus": 200,
+              "mediaType": "image/webp",
+              "curlExitCode": 0,
+              "status": "fetched",
+              "sha256": "e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec",
+              "bytes": 67094,
+              "bodyPath": "sources/waveshare-esp32-c6-lcd-0-85/current-onboard-resources.webp",
+              "matchesHistoricalSha256": null,
+              "fetchedAt": "2026-12-02T05:42:26.912887Z"
+            }
+          },
+          "originPhysicalOrArchiveMode": 420,
+          "logicalMode": 420,
+          "storagePlan": {
+            "storage": {
+              "module": "waveshare-sources",
+              "path": "objects/e4/e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec.webp"
+            },
+            "bodyDisposition": "NEW_EXACT_ORIGINAL_OBJECT"
+          },
+          "ownedBodySource": "source-payload/e4/e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec.webp",
+          "originalURLTimestampAndDigestUnchanged": true,
+          "fullSourceArchiveRecordNotAnAdditionalRuntimeCopy": true,
+          "existingDeclaredRuntimeUsesPreserved": true,
+          "sourceOnlyNeverRuntimeOrPages": false,
+          "wasPreexistingSourceId": false
+        },
+        "sha256": "e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec",
+        "bytes": 67094,
+        "storage": {
+          "module": "waveshare-sources",
+          "path": "objects/e4/e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec.webp"
+        },
+        "sourceRecord": {
+          "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-intro-8fbcd7a1599d6fd4b1786967d5b77f20.webp",
+          "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-0.85-details-intro-8fbcd7a1599d6fd4b1786967d5b77f20.webp",
+          "fetchedAt": "2026-12-02T05:42:26.912887Z",
+          "archiveName": "current-onboard-resources.webp",
+          "sha256": "e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec",
+          "bytes": 67094
+        },
+        "actualOrigin": {
+          "kind": "next9-owned-original-proposal",
+          "source": "source-payload/e4/e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec.webp",
+          "owner": "waveshare-sources",
+          "storage": {
+            "module": "waveshare-sources",
+            "path": "objects/e4/e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec.webp"
+          },
+          "notAdopted": true
+        },
+        "ownedBody": "source-payload/e4/e4d2bd1de8848a878c4335b942eb7edaa57785c62187d0e9ccbe097d4d97adec.webp",
+        "newPhysicalBodyRequired": false,
+        "sourceOnlyAliasAddsNoRuntimeCopy": true,
+        "originalURLUTCUnchanged": true
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85-en",
+      "sourceId": "caps-cn-front-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/cn-gallery-2.jpg",
+      "logicalOwner": "waveshare-runtime",
+      "existingLogicalOwner": "waveshare-runtime",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "caps-cn-front-photo",
+        "title": "cn-gallery-2.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-2.jpg",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-2.jpg",
+        "kind": "manufacturer-photo",
+        "status": "fetched",
+        "fetchedAt": "2026-12-02T12:45:53.460824Z",
+        "bytes": 94975,
+        "sha256": "f28b7cb787b9094f8e7bd6627a3d159cb60f9f9ea55b8cc6129cc76f26c67ac3",
+        "archiveName": "cn-gallery-2.jpg",
+        "mediaType": "image/jpeg",
+        "httpStatus": 200,
+        "notes": "Unchanged own33966 original photograph retained in fixed material payload. Original UTC precision preserved; manufacturer rights retained, no inferred MIT permission. Shared EN exterior proposal is not independent EN metrology."
+      },
+      "archiveName": "cn-gallery-2.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-2.jpg",
+      "fetchedAt": "2026-12-02T12:45:53.460824Z",
+      "sha256": "f28b7cb787b9094f8e7bd6627a3d159cb60f9f9ea55b8cc6129cc76f26c67ac3",
+      "bytes": 94975,
+      "storedSha256": "f28b7cb787b9094f8e7bd6627a3d159cb60f9f9ea55b8cc6129cc76f26c67ac3",
+      "storedBytes": 94975,
+      "encoding": "identity",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/f2/f28b7cb787b9094f8e7bd6627a3d159cb60f9f9ea55b8cc6129cc76f26c67ac3.jpg"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/cn-gallery-2.jpg",
+        "addedAfterImport": true,
+        "sha256": "f28b7cb787b9094f8e7bd6627a3d159cb60f9f9ea55b8cc6129cc76f26c67ac3",
+        "bytes": 94975,
+        "mode": 420,
+        "updateProvenance": [
+          {
+            "kind": "round09-nine-role-local-data-composition",
+            "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+            "sourceArtifactSha256": "f28b7cb787b9094f8e7bd6627a3d159cb60f9f9ea55b8cc6129cc76f26c67ac3",
+            "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+            "newFirmwareOrElectricalPermissions": false
+          }
+        ],
+        "storage": {
+          "module": "waveshare-runtime",
+          "path": "objects/f2/f28b7cb787b9094f8e7bd6627a3d159cb60f9f9ea55b8cc6129cc76f26c67ac3.jpg"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85-en",
+      "sourceId": "caps-cn-angle-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/cn-gallery-4.jpg",
+      "logicalOwner": "waveshare-runtime",
+      "existingLogicalOwner": "waveshare-runtime",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "caps-cn-angle-photo",
+        "title": "cn-gallery-4.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-4.jpg",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-4.jpg",
+        "kind": "manufacturer-photo",
+        "status": "fetched",
+        "fetchedAt": "2026-12-02T12:45:53.871055Z",
+        "bytes": 91757,
+        "sha256": "babbe4ada8054731ff6eb418472d914bd2ba99b8bb93ac9f288a3740db5c2600",
+        "archiveName": "cn-gallery-4.jpg",
+        "mediaType": "image/jpeg",
+        "httpStatus": 200,
+        "notes": "Unchanged own33966 original photograph retained in fixed material payload. Original UTC precision preserved; manufacturer rights retained, no inferred MIT permission. Shared EN exterior proposal is not independent EN metrology."
+      },
+      "archiveName": "cn-gallery-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-4.jpg",
+      "fetchedAt": "2026-12-02T12:45:53.871055Z",
+      "sha256": "babbe4ada8054731ff6eb418472d914bd2ba99b8bb93ac9f288a3740db5c2600",
+      "bytes": 91757,
+      "storedSha256": "babbe4ada8054731ff6eb418472d914bd2ba99b8bb93ac9f288a3740db5c2600",
+      "storedBytes": 91757,
+      "encoding": "identity",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/ba/babbe4ada8054731ff6eb418472d914bd2ba99b8bb93ac9f288a3740db5c2600.jpg"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/cn-gallery-4.jpg",
+        "addedAfterImport": true,
+        "sha256": "babbe4ada8054731ff6eb418472d914bd2ba99b8bb93ac9f288a3740db5c2600",
+        "bytes": 91757,
+        "mode": 420,
+        "updateProvenance": [
+          {
+            "kind": "round09-nine-role-local-data-composition",
+            "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+            "sourceArtifactSha256": "babbe4ada8054731ff6eb418472d914bd2ba99b8bb93ac9f288a3740db5c2600",
+            "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+            "newFirmwareOrElectricalPermissions": false
+          }
+        ],
+        "storage": {
+          "module": "waveshare-runtime",
+          "path": "objects/ba/babbe4ada8054731ff6eb418472d914bd2ba99b8bb93ac9f288a3740db5c2600.jpg"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "waveshare-esp32-c6-lcd-0-85-en",
+      "sourceId": "usb-speaker-cn-rear-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/cn-gallery-5.jpg",
+      "logicalOwner": "waveshare-sources",
+      "existingLogicalOwner": "waveshare-sources",
+      "actualAliasDisposition": "CURRENT_BATCH_DATA_AFTER_REFERENCE",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "usb-speaker-cn-rear-photo",
+        "title": "cn-gallery-5.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-5.jpg",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-5.jpg",
+        "kind": "manufacturer-photo",
+        "status": "fetched",
+        "fetchedAt": "2026-12-02T12:45:54.179496Z",
+        "bytes": 150677,
+        "sha256": "6e70ce03019736d6ff101707f18edfa7fa7140abfa6c18a283f4db795a5b9c8c",
+        "archiveName": "cn-gallery-5.jpg",
+        "mediaType": "image/jpeg",
+        "httpStatus": 200,
+        "notes": "Original exactSKU33966 photo5 rawbody captured earlier at original fractional UTC, now adopted in fixed material. No new request or timestamp restamp. Manufacturer rights retained; no permissive licence inferred. SharedEN impact is not independent EN metrology; rear hole/head assembly-state differences remain."
+      },
+      "archiveName": "cn-gallery-5.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-5.jpg",
+      "fetchedAt": "2026-12-02T12:45:54.179496Z",
+      "sha256": "6e70ce03019736d6ff101707f18edfa7fa7140abfa6c18a283f4db795a5b9c8c",
+      "bytes": 150677,
+      "storedSha256": "6e70ce03019736d6ff101707f18edfa7fa7140abfa6c18a283f4db795a5b9c8c",
+      "storedBytes": 150677,
+      "encoding": "identity",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/6e/6e70ce03019736d6ff101707f18edfa7fa7140abfa6c18a283f4db795a5b9c8c.jpg"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/cn-gallery-5.jpg",
+        "expectedSelectedBeforeSha256": null,
+        "expectedBeforeBytes": null,
+        "afterSha256": "6e70ce03019736d6ff101707f18edfa7fa7140abfa6c18a283f4db795a5b9c8c",
+        "bytes": 150677,
+        "mode": 420,
+        "source": "final/web/platform/assets/waveshare-esp32-c6-lcd-0-85/cn-gallery-5.jpg",
+        "logicalOwner": "waveshare-sources",
+        "selectedBeforeManifestOrPriorProposal": null,
+        "storageAfterProposed": {
+          "module": "waveshare-sources",
+          "path": "objects/6e/6e70ce03019736d6ff101707f18edfa7fa7140abfa6c18a283f4db795a5b9c8c.jpg"
+        },
+        "newPhysicalObjectRequired": true,
+        "oldCASNeverOverwrite": true,
+        "sourceOrRuntimeRole": "source-original-or-metadata"
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    }
+  ]
+}

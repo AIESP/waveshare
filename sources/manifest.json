@@ -1128,13 +1128,36 @@
       }
     },
     {
+      "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/cn-gallery-5.jpg",
+      "addedAfterImport": true,
+      "sha256": "6e70ce03019736d6ff101707f18edfa7fa7140abfa6c18a283f4db795a5b9c8c",
+      "bytes": 150677,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round11-seven-role-source-bound-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "6e70ce03019736d6ff101707f18edfa7fa7140abfa6c18a283f4db795a5b9c8c",
+          "inputFreezeSha256": "e2fe7c54e91b31d042994c3bcdc484ffd85ebc00939f8c913f670373a570e419",
+          "sourceAliasCompatibilityPlanSha256": "0e1ed9dcf7d15166bc7143649806082b37e55940509ef950470457020aa88f07",
+          "canonicalSourceOwnerCASPlanSha256": "ac56744a2ebd7a559ba9f1d5089ddab7a0fde771335778cd520b7f45700e8faf",
+          "newFirmwareOrElectricalPermissions": false,
+          "actualSourceAliasCompatibilityPlanSha256": "6942a53175eea0bb98b965c51846b723c284e14fe5a928dbca6bd08bf6159bd3"
+        }
+      ],
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/6e/6e70ce03019736d6ff101707f18edfa7fa7140abfa6c18a283f4db795a5b9c8c.jpg"
+      }
+    },
+    {
       "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/model-plan.json",
-      "sha256": "8323e6202e139420fe7a774e51808c0626f4e84c20c6c39ec718b331177f1e92",
-      "bytes": 128230,
+      "sha256": "65613d8e88af980599ef9f28f9054c5df5ec8a6bb5afd52955c15617381f1c6b",
+      "bytes": 159726,
       "mode": 420,
       "storage": {
         "module": "waveshare-sources",
-        "path": "objects/83/8323e6202e139420fe7a774e51808c0626f4e84c20c6c39ec718b331177f1e92.json"
+        "path": "objects/65/65613d8e88af980599ef9f28f9054c5df5ec8a6bb5afd52955c15617381f1c6b.json"
       },
       "migrationSource": {
         "sha256": "c20b668b0bf26e7c8637b5805a4e278fc7506c89e865cb23c0dce094442c49cc",
@@ -1156,6 +1179,16 @@
           "inputFreezeSha256": "f6244b0f7cdd925fdb37b697b70778fb52a53c9abb5e385bc0b22e697587f3f2",
           "sourceSuffixFreezeSha256": "672216d1c55fa7ed3987563090fe1a4d32e35fbeb148f165d96794b41b01a11f",
           "newFirmwareOrElectricalPermissions": false
+        },
+        {
+          "kind": "round11-seven-role-source-bound-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "65613d8e88af980599ef9f28f9054c5df5ec8a6bb5afd52955c15617381f1c6b",
+          "inputFreezeSha256": "e2fe7c54e91b31d042994c3bcdc484ffd85ebc00939f8c913f670373a570e419",
+          "sourceAliasCompatibilityPlanSha256": "0e1ed9dcf7d15166bc7143649806082b37e55940509ef950470457020aa88f07",
+          "canonicalSourceOwnerCASPlanSha256": "ac56744a2ebd7a559ba9f1d5089ddab7a0fde771335778cd520b7f45700e8faf",
+          "newFirmwareOrElectricalPermissions": false,
+          "actualSourceAliasCompatibilityPlanSha256": "6942a53175eea0bb98b965c51846b723c284e14fe5a928dbca6bd08bf6159bd3"
         }
       ]
     },
@@ -1177,6 +1210,29 @@
       "storage": {
         "module": "waveshare-sources",
         "path": "objects/c2/c2d9bbbb345634e9d2ad7f1bc493b934ae630169caad7fb05d79a822d2f39f3a.html.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/usb-speaker-source-manifest.json",
+      "addedAfterImport": true,
+      "sha256": "23f9164b52d0b135c854790e31ae370e73ab6a4f42d8b086e8199a0977aacb00",
+      "bytes": 1080,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round11-seven-role-source-bound-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "23f9164b52d0b135c854790e31ae370e73ab6a4f42d8b086e8199a0977aacb00",
+          "inputFreezeSha256": "e2fe7c54e91b31d042994c3bcdc484ffd85ebc00939f8c913f670373a570e419",
+          "sourceAliasCompatibilityPlanSha256": "0e1ed9dcf7d15166bc7143649806082b37e55940509ef950470457020aa88f07",
+          "canonicalSourceOwnerCASPlanSha256": "ac56744a2ebd7a559ba9f1d5089ddab7a0fde771335778cd520b7f45700e8faf",
+          "newFirmwareOrElectricalPermissions": false,
+          "actualSourceAliasCompatibilityPlanSha256": "6942a53175eea0bb98b965c51846b723c284e14fe5a928dbca6bd08bf6159bd3"
+        }
+      ],
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/23/23f9164b52d0b135c854790e31ae370e73ab6a4f42d8b086e8199a0977aacb00.json"
       }
     },
     {
@@ -13872,13 +13928,13 @@
     },
     {
       "path": "controllers/waveshare-esp32-c6-lcd-0-85-en/index.json",
-      "sha256": "94a2c38fdf2d481a367470c4a5e5b4a19a6e2e01cd6adc3770d3950d3f2926bf",
-      "bytes": 2780
+      "sha256": "2061ac06bd3a9f88d0e0f58286a3cdc0992d29bb74a0e13fa237bac1d6163b89",
+      "bytes": 3344
     },
     {
       "path": "controllers/waveshare-esp32-c6-lcd-0-85/index.json",
-      "sha256": "4d4a6501126edaf5741361d1b42ddbee197d736cd665d89662568381f1c355d5",
-      "bytes": 2771
+      "sha256": "fc814c965ff6f837fcf6176bed59cd9bf3f3cf3afc61af6a4556a861e9c56da0",
+      "bytes": 3335
     },
     {
       "path": "controllers/waveshare-esp32-c6-lcd-1-28-b/index.json",
@@ -15691,6 +15747,11 @@
       "bytes": 60074
     },
     {
+      "path": "shared/source-archives-next10-seven-role.json",
+      "sha256": "93b6e4846cbfbc8dbe1c92fa8a0254733f5bec1f2985952e8f291fb21de9bece",
+      "bytes": 115984
+    },
+    {
       "path": "shared/source-archives-round07-final47.json",
       "sha256": "072e7503b510368006e117cf683d8d9523991c8949a59426c229935fe62d478f",
       "bytes": 38848
@@ -15706,9 +15767,9 @@
       "bytes": 69289
     },
     {
-      "path": "shared/source-archives-next10-seven-role.json",
-      "sha256": "93b6e4846cbfbc8dbe1c92fa8a0254733f5bec1f2985952e8f291fb21de9bece",
-      "bytes": 115984
+      "path": "shared/source-archives-round11-seven-role.json",
+      "sha256": "2933e5b1586554a7e970a6723d3750e6a5e4ba35ed7590949c8047ffab662286",
+      "bytes": 69419
     }
   ]
 }

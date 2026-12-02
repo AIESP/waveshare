@@ -63,6 +63,15 @@
       "notes": "Existing own-SKU archived manufacturer photo, acquisition timestamp retained; binds estimated exterior access opening, not internal receptacle fit.",
       "title": "angle-photo.jpg",
       "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "usb-speaker-cn-rear-photo",
+      "title": "cn-gallery-5.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-0.85/ESP32-C6-LCD-0.85-5.jpg",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T12:45:54.179496Z",
+      "sha256": "6e70ce03019736d6ff101707f18edfa7fa7140abfa6c18a283f4db795a5b9c8c",
+      "notes": "Original captured own33966 photo retained; estimated outer USB/six acoustic case apertures only. EN shares proposed model; no independent EN metrology or internal socket/contact fit."
     }
   ],
   "model": {
