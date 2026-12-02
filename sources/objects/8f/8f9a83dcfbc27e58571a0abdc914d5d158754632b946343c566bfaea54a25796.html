@@ -1,0 +1,2847 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>ESP32-Touch-LCD-3.5 - Waveshare Wiki</title>
+<script>document.documentElement.className="client-js";RLCONF={"wgBreakFrames":!1,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"3d7bc67d4d06c3b0adad86ef","wgCSPNonce":!1,"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":!1,"wgNamespaceNumber":0,"wgPageName":"ESP32-Touch-LCD-3.5","wgTitle":"ESP32-Touch-LCD-3.5","wgCurRevisionId":110905,"wgRevisionId":110905,"wgArticleId":26337,"wgIsArticle":!0,"wgIsRedirect":!1,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["SPI interface","I2C interface"],"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"ESP32-Touch-LCD-3.5","wgRelevantArticleId":26337,"wgIsProbablyEditable":!1,"wgRelevantPageIsProbablyEditable":!1,"wgRestrictionEdit":[],"wgRestrictionMove":[]};RLSTATE={
+"ext.gadget.tabber":"ready","site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"loading","jquery.makeCollapsible.styles":"ready","mediawiki.toc.styles":"ready","skins.tweeki.styles":"ready","skins.tweeki.bootstraptheme.styles":"ready","skins.tweeki.externallinks.styles":"ready","skins.tweeki.awesome.styles":"ready"};RLPAGEMODULES=["site","mediawiki.page.startup","mediawiki.page.ready","jquery.makeCollapsible","mediawiki.toc","ext.FancyBoxThumbs","ext.HighlightjsIntegration","skins.tweeki.messages","skins.tweeki.scripts"];</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.implement("user.options@1hzgi",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});});</script>
+<link rel="stylesheet" href="/w/Uy8Yw0y/aAdkk0o.php?lang=en&amp;modules=jquery.makeCollapsible.styles%7Cmediawiki.toc.styles%7Cskins.tweeki.awesome.styles%7Cskins.tweeki.bootstraptheme.styles%7Cskins.tweeki.externallinks.styles%7Cskins.tweeki.styles&amp;only=styles&amp;skin=tweeki"/>
+<script async="" src="/w/Uy8Yw0y/aAdkk0o.php?lang=en&amp;modules=startup&amp;only=scripts&amp;raw=1&amp;skin=tweeki"></script>
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/w/Uy8Yw0y/aAdkk0o.php?lang=en&amp;modules=ext.gadget.tabber&amp;only=styles&amp;skin=tweeki"/>
+<link rel="stylesheet" href="/w/Uy8Yw0y/aAdkk0o.php?lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=tweeki"/>
+<meta name="generator" content="MediaWiki 1.35.5"/>
+<meta property="og:image" content="https://www.waveshare.com/w/upload/7/74/Esp32-touch-lcd-3.5-1.png"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="shortcut icon" href="/w/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="Waveshare Wiki (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://www.waveshare.com/w/api.php?action=rsd"/>
+<link rel="alternate" type="application/atom+xml" title="Waveshare Wiki Atom feed" href="/w/index.php?title=Special:RecentChanges&amp;feed=atom"/>
+<!--[if lt IE 9]><script src="/w/resources/lib/html5shiv/html5shiv.js"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-ESP32-Touch-LCD-3_5 rootpage-ESP32-Touch-LCD-3_5 skin-tweeki action-view tweeki-animateLayout tweeki-non-advanced tweeki-user-anon">			<!-- navbar -->
+			<div id="mw-navigation" class="navbar navbar-default navbar-fixed-top navbar-expand-lg fixed-top navbar-light bg-light" role="navigation">
+				<h2>Navigation menu</h2>
+				<div id="mw-head" class="navbar-inner">
+					<div class="container">
+
+						<div class="navbar-header">
+							<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+								<span class="sr-only">Toggle navigation</span>
+								<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+							</button>
+
+							<a href="/wiki/Main_Page" class="navbar-brand"><img src="https://www.waveshare.com/w/upload/a/a7/Ws-watermark-en.svg" alt="Waveshare Wiki" /></a>
+						</div>
+
+						<div id="navbar" class="navbar-collapse collapse">
+													<ul class="nav navbar-nav">
+							<li class="nav"><a href="#" id="n-raspberry-pi" class="dropdown-toggle" data-toggle="dropdown">Raspberry Pi <b class="caret"></b></a><ul class="dropdown-menu " role="menu"><li id="n-main_page.2523rpi-boards"><a href="/wiki/Main_Page#RPi-Boards" tabindex="-1">Boards/Kits</a></li><li id="n-main_page.2523rpi-displays"><a href="/wiki/Main_Page#RPi-Displays" tabindex="-1">Displays</a></li><li id="n-main_page.2523rpi-cameras"><a href="/wiki/Main_Page#RPi-Cameras" tabindex="-1">Cameras</a></li><li id="n-main_page.2523rpi-expansions"><a href="/wiki/Main_Page#RPi-Expansions" tabindex="-1">Expansions</a></li><li id="n-main_page.2523rpi-laptops"><a href="/wiki/Main_Page#RPi-Laptops" tabindex="-1">All-in-one</a></li><li id="n-main_page.2523rpi-robots"><a href="/wiki/Main_Page#RPi-Robots" tabindex="-1">Robots</a></li><li id="n-main_page.2523rpi-games"><a href="/wiki/Main_Page#RPi-Games" tabindex="-1">Portable Gaming</a></li><li id="n-main_page.2523rpi-acces"><a href="/wiki/Main_Page#RPi-Acces" tabindex="-1">Accessories</a></li><li id="n-main_page.2523android-linux-boards"><a href="/wiki/Main_Page#Android-Linux-Boards" tabindex="-1">Other Android/Linux Boards</a></li></ul></li><li class="nav"><a href="#" id="n-ai" class="dropdown-toggle" data-toggle="dropdown">AI <b class="caret"></b></a><ul class="dropdown-menu " role="menu"><li id="n-main_page.2523jetson-ai-boards"><a href="/wiki/Main_Page#Jetson-AI-Boards" tabindex="-1">Boards/Kits</a></li><li id="n-main_page.2523jetson-ai-displays"><a href="/wiki/Main_Page#Jetson-AI-Displays" tabindex="-1">Displays</a></li><li id="n-main_page.2523jetson-ai-cameras"><a href="/wiki/Main_Page#Jetson-AI-Cameras" tabindex="-1">Cameras</a></li><li id="n-main_page.2523jetson-ai-hat"><a href="/wiki/Main_Page#Jetson-AI-HAT" tabindex="-1">Expansions</a></li><li id="n-main_page.2523jetson-ai-robots"><a href="/wiki/Main_Page#Jetson-AI-Robots" tabindex="-1">Robots</a></li></ul></li><li class="nav"><a href="#" id="n-displays" class="dropdown-toggle" data-toggle="dropdown">Displays <b class="caret"></b></a><ul class="dropdown-menu " role="menu"><li id="n-main_page.2523display-lcd-oleds"><a href="/wiki/Main_Page#Display-LCD-OLEDs" tabindex="-1">LCD/OLED</a></li><li id="n-main_page.2523display-e-paper"><a href="/wiki/Main_Page#Display-e-Paper" tabindex="-1">e-Paper</a></li></ul></li><li class="nav"><a href="#" id="n-iot" class="dropdown-toggle" data-toggle="dropdown">IoT <b class="caret"></b></a><ul class="dropdown-menu " role="menu"><li id="n-main_page.2523long-range-wireless-comm"><a href="/wiki/Main_Page#Long-range-wireless-comm" tabindex="-1">Long Range Wireless</a></li><li id="n-main_page.2523short-range-wireless-comm"><a href="/wiki/Main_Page#Short-range-wireless-comm" tabindex="-1">Short Range Wireless</a></li><li id="n-main_page.2523wired-communication"><a href="/wiki/Main_Page#Wired-communication" tabindex="-1">Wired Comm / Converter</a></li><li id="n-main_page.2523misc-cameras-av"><a href="/wiki/Main_Page#Misc-cameras-av" tabindex="-1">Cameras / Audio / Video</a></li><li id="n-main_page.2523misc-sensor-modules"><a href="/wiki/Main_Page#Misc-sensor-modules" tabindex="-1">Sensors</a></li><li id="n-main_page.2523misc-servos-motors"><a href="/wiki/Main_Page#Misc-servos-motors" tabindex="-1">Motors / Servos</a></li><li id="n-main_page.2523misc-other-modules"><a href="/wiki/Main_Page#Misc-other-modules" tabindex="-1">others</a></li></ul></li><li class="nav"><a href="#" id="n-robotics" class="dropdown-toggle" data-toggle="dropdown">Robotics <b class="caret"></b></a><ul class="dropdown-menu " role="menu"><li id="n-main_page.2523robotics-cars"><a href="/wiki/Main_Page#Robotics-cars" tabindex="-1">Mobile Robots</a></li><li id="n-main_page.2523dog-like-robots"><a href="/wiki/Main_Page#Dog-like-Robots" tabindex="-1">Dog-like Robots</a></li><li id="n-main_page.2523robotics-drivers-sensors"><a href="/wiki/Main_Page#Robotics-drivers-sensors" tabindex="-1">Drivers / Sensors</a></li><li id="n-main_page.2523robotics-robot-arms"><a href="/wiki/Main_Page#Robotics-robot-arms" tabindex="-1">Robot Arm / Control</a></li></ul></li><li class="nav"><a href="#" id="n-mcu.252Ffpga" class="dropdown-toggle" data-toggle="dropdown">MCU/FPGA <b class="caret"></b></a><ul class="dropdown-menu " role="menu"><li id="n-main_page.2523arduino-main-boards"><a href="/wiki/Main_Page#Arduino-main-boards" tabindex="-1">Arduino</a></li><li id="n-main_page.2523micro.253Abit"><a href="/wiki/Main_Page#micro:bit" tabindex="-1">micro:bit</a></li><li id="n-main_page.2523mcu.2farm" class="LPC"><a href="/wiki/Main_Page#MCU.2FARM" tabindex="-1">STM32</a></li><li id="n-main_page.2523fpga"><a href="/wiki/Main_Page#FPGA" tabindex="-1">FPGA</a></li></ul></li><li class="nav"><a href="https://service.waveshare.com" id="n-https.253A.252F.252Fservice.waveshare.com" rel="nofollow" target="_blank">Support</a></li>							</ul>
+						
+													<ul class="nav navbar-nav navbar-right">
+							</ul>
+				<form class="navbar-form navbar-right" action="/w/index.php" id="searchform">
+					<div class="form-group"><input type="search" name="search" placeholder="Product name search" title="Search Waveshare Wiki [f]" accesskey="f" id="searchInput" class="search-query form-control"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="mw-searchButton" class="searchButton btn hidden"/>
+					</div>
+				</form><ul class="nav navbar-nav navbar-right">							</ul>
+						</div>
+						
+					</div>
+				</div>
+			</div>
+			<!-- /navbar -->
+					<div id="mw-page-base"></div>
+			<div id="mw-head-base"></div>
+			<a id="top"></a>
+
+			<!-- content -->
+			<div id="contentwrapper" class="user-loggedout not-editable container with-navbar with-navbar-fixed">
+
+				
+				<div class="row">
+					<div class="col-md-offset-2 col-md-10" role="main">
+								<div class="mw-body" id="content">
+			<div id="mw-js-message" style="display:none;"></div>
+									<h1 id="firstHeading" class="firstHeading page-header" lang="en"><span dir="auto">ESP32-Touch-LCD-3.5</span></h1>
+									<!-- bodyContent -->
+			<div id="bodyContent">
+								<div id="siteSub">From Waveshare Wiki</div>
+								<div id="contentSub"></div>
+												<div id="jump-to-nav" class="mw-jump">
+					Jump to:					<a href="#mw-navigation">navigation</a>, 					<a href="#p-search">search</a>
+				</div>
+				<div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><p> 
+<meta http-equiv="refresh" content="0; url=https://docs.waveshare.com/ESP32-Touch-LCD-3.5" />
+
+</p>
+<div class="wiki-pages jet-green-color">
+<div class="tabber">
+<table id="infotable" class="a-r at-c roundy bgd-green bl-white" style="margin-left: 5px; margin-bottom: 5px; width: 30%;">
+
+<tbody><tr>
+<td>
+<table class="at-c roundy" style="background: transparent;width:100%;">
+
+<tbody><tr>
+<td class="at-c textwhite"><b>ESP32-Touch-LCD-3.5</b>
+</td></tr>
+<tr>
+<td class="at-c bgwhite" style="margin:5px;"><a href="https://www.waveshare.com/esp32-touch-lcd-3.5.htm" title="ESP32-Touch-LCD-3.5" target="_blank" rel="nofollow noreferrer noopener"><img alt="ESP32-Touch-LCD-3.5" src="/w/upload/7/74/Esp32-touch-lcd-3.5-1.png" decoding="async" loading="lazy" width="609" height="445" /></a><br /><br /><small>3.5inch, 320×480, I2C/SPI</small>
+</td></tr></tbody></table>
+</td></tr>
+<tr style="display:none;">
+<td>
+<table class="roundy" style="background: transparent;width:100%;">
+
+<tbody><tr>
+<td class="at-c textwhite"><b>{{{name2}}}</b>
+</td></tr>
+<tr>
+<td class="at-c bgwhite" style="margin:5px;"><br />
+</td></tr></tbody></table>
+</td></tr>
+<tr style="display:none;">
+<td>
+<table class="roundy" style="background: transparent;width:100%;">
+
+<tbody><tr>
+<td class="at-c textwhite"><b>{{{name3}}}</b>
+</td></tr>
+<tr>
+<td class="at-c bgwhite" style="margin:5px;"><br />
+</td></tr></tbody></table>
+</td></tr>
+<tr style="display:none;">
+<td>
+<table class="roundy" style="background: transparent;width:100%;">
+
+<tbody><tr>
+<td class="at-c textwhite"><b>{{{name4}}}</b>
+</td></tr>
+<tr>
+<td class="at-c bgwhite" style="margin:5px;"><br />
+</td></tr></tbody></table>
+</td></tr>
+<tr style="display:none;">
+<td>
+<table class="roundy" style="background: transparent;width:100%;">
+
+<tbody><tr>
+<td class="at-c textwhite"><b>{{{name5}}}</b>
+</td></tr>
+<tr>
+<td class="at-c bgwhite" style="margin:5px;"><br />
+</td></tr></tbody></table>
+</td></tr>
+<tr style="display:none;">
+<td>
+<table class="roundy" style="background: transparent;width:100%;">
+
+<tbody><tr>
+<td class="at-c textwhite"><b>{{{name6}}}</b>
+</td></tr>
+<tr>
+<td class="at-c bgwhite" style="margin:5px;"><br />
+</td></tr></tbody></table>
+</td></tr>
+<tr>
+<td>
+<table class="roundy" style="display:none;">
+<tbody><tr>
+<td style="width:2%;">
+</td>
+<td style="width:3%;">
+</td>
+<th colspan="2" width="90%" class="at-c roundytop bgl-white">Primary Attribute
+</th>
+<td style="width:3%;">
+</td>
+<td style="width:2%;">
+</td></tr>
+<tr>
+<td colspan="6" width="90px" class="at-c roundytl roundytr bgwhite b-green" style="border-width: 0 0 1px 0;"><b>Category:</b>
+</td></tr>
+<tr style="display:none;">
+<th colspan="3" width="90px" class="at-r bgwhite b-green" style="border-width: 0 0 1px 0;">{{{userDefinedInfo}}}:
+</th>
+<td colspan="3" class="at-l b-green bgwhite" style="border-width: 0 0 1px 0;">{{{userdefinedvalue}}}
+</td></tr>
+<tr style="display:none;">
+<td colspan="6" width="90px" class="at-c roundybl roundybr bgwhite"><b>Brand:</b> Waveshare
+</td></tr></tbody></table>
+</td></tr>
+<tr>
+<td>
+<table class="a-r roundy" style="display:none;">
+<tbody><tr>
+<td style="width:2%;">
+</td>
+<td style="width:3%;">
+</td>
+<th colspan="2" width="90%" class="at-c roundytop bgl-white">Website
+</th>
+<td style="width:3%;">
+</td>
+<td style="width:2%;">
+</td></tr>
+<tr>
+<td colspan="6" width="90px" class="at-c roundytl roundytr bgwhite b-green" style="border-width: 0 0 1px 0;"><b>International:</b> {{{website_en}}}
+</td></tr>
+<tr>
+<td colspan="6" width="90px" class="at-c roundybl roundybr bgwhite"><b>Chinese:</b> {{{website_cn}}}
+</td></tr></tbody></table>
+</td></tr>
+<tr>
+<td>
+<table class="a-r roundy" style="background: transparent; border-collapse:collapse;width:100%;display:none;">
+<tbody><tr>
+<td style="width:2%;">
+</td>
+<td style="width:3%;">
+</td>
+<th colspan="2" width="90%" class="at-c roundytop bgl-white">Onboard Interfaces
+</th>
+<td style="width:3%;">
+</td>
+<td style="width:2%;">
+</td></tr>
+<tr>
+<td colspan="6" width="90px" class="at-l roundy bgwhite b-green" style="border-width: 0 0 1px 0;">
+<table class="roundy bgwhite fulltable" style="text-align:center;">
+
+<tbody><tr>
+<td class="roundy bl-gray bw-1" style="width:25%;;"><small><b><a href="/wiki/Category:SPI_interface" title="Category:SPI interface">SPI</a></b></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;;"><small><b><a href="/wiki/Category:I2C_interface" title="Category:I2C interface">I2C</a></b></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td></tr>
+<tr>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td></tr>
+<tr>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td></tr>
+<tr>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td></tr>
+<tr>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr>
+<tr style="display:none;">
+<td>
+<table class="a-r roundy" style="background: transparent; border-collapse:collapse;width:100%;;display:none;">
+<tbody><tr>
+<td style="width:2%;">
+</td>
+<td style="width:3%;">
+</td>
+<th colspan="2" width="90%" class="at-c roundytop bgl-white">Related Products
+</th>
+<td style="width:3%;">
+</td>
+<td style="width:2%;">
+</td></tr>
+<tr>
+<td colspan="6" width="90px" class="at-l roundy bgwhite b-green" style="border-width: 0 0 1px 0;">
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+<div class="toccolours mw-collapsible mw-collapsed">
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Overview"><span class="tocnumber">1</span> <span class="toctext">Overview</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#Introduction"><span class="tocnumber">1.1</span> <span class="toctext">Introduction</span></a></li>
+<li class="toclevel-2 tocsection-3"><a href="#Features"><span class="tocnumber">1.2</span> <span class="toctext">Features</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#Onboard_Resources"><span class="tocnumber">1.3</span> <span class="toctext">Onboard Resources</span></a>
+<ul>
+<li class="toclevel-3 tocsection-5"><a href="#LCD_.26_Controller"><span class="tocnumber">1.3.1</span> <span class="toctext">LCD &amp; Controller</span></a></li>
+<li class="toclevel-3 tocsection-6"><a href="#SPI_Communication_Protocol"><span class="tocnumber">1.3.2</span> <span class="toctext">SPI Communication Protocol</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-7"><a href="#Pinout_Definition"><span class="tocnumber">1.4</span> <span class="toctext">Pinout Definition</span></a></li>
+<li class="toclevel-2 tocsection-8"><a href="#Outline_Dimensions"><span class="tocnumber">1.5</span> <span class="toctext">Outline Dimensions</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-9"><a href="#Development_Methods"><span class="tocnumber">2</span> <span class="toctext">Development Methods</span></a></li>
+<li class="toclevel-1 tocsection-10"><a href="#Working_with_Arduino"><span class="tocnumber">3</span> <span class="toctext">Working with Arduino</span></a>
+<ul>
+<li class="toclevel-2 tocsection-11"><a href="#Arduino_Get_Started"><span class="tocnumber">3.1</span> <span class="toctext">Arduino Get Started</span></a></li>
+<li class="toclevel-2 tocsection-12"><a href="#Configure_Development_Environment"><span class="tocnumber">3.2</span> <span class="toctext">Configure Development Environment</span></a>
+<ul>
+<li class="toclevel-3 tocsection-13"><a href="#1._Install_and_Configure_Arduino_IDE"><span class="tocnumber">3.2.1</span> <span class="toctext">1. Install and Configure Arduino IDE</span></a></li>
+<li class="toclevel-3 tocsection-14"><a href="#2._Install_Libraries"><span class="tocnumber">3.2.2</span> <span class="toctext">2. Install Libraries</span></a></li>
+<li class="toclevel-3 tocsection-15"><a href="#3._Other_Tips"><span class="tocnumber">3.2.3</span> <span class="toctext">3. Other Tips</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-16"><a href="#Demo"><span class="tocnumber">3.3</span> <span class="toctext">Demo</span></a>
+<ul>
+<li class="toclevel-3 tocsection-17"><a href="#01_i2s_audio"><span class="tocnumber">3.3.1</span> <span class="toctext"><b>01_i2s_audio</b></span></a></li>
+<li class="toclevel-3 tocsection-18"><a href="#02_axp2101_example"><span class="tocnumber">3.3.2</span> <span class="toctext"><b>02_axp2101_example</b></span></a></li>
+<li class="toclevel-3 tocsection-19"><a href="#03_button_example"><span class="tocnumber">3.3.3</span> <span class="toctext"><b>03_button_example</b></span></a></li>
+<li class="toclevel-3 tocsection-20"><a href="#04_es8311_example"><span class="tocnumber">3.3.4</span> <span class="toctext"><b>04_es8311_example</b></span></a></li>
+<li class="toclevel-3 tocsection-21"><a href="#05_pcf85063_example"><span class="tocnumber">3.3.5</span> <span class="toctext"><b>05_pcf85063_example</b></span></a></li>
+<li class="toclevel-3 tocsection-22"><a href="#06_tca9554_example"><span class="tocnumber">3.3.6</span> <span class="toctext"><b>06_tca9554_example</b></span></a></li>
+<li class="toclevel-3 tocsection-23"><a href="#07_sd_card_test"><span class="tocnumber">3.3.7</span> <span class="toctext"><b>07_sd_card_test</b></span></a></li>
+<li class="toclevel-3 tocsection-24"><a href="#08_gfx_helloworld"><span class="tocnumber">3.3.8</span> <span class="toctext"><b>08_gfx_helloworld</b></span></a></li>
+<li class="toclevel-3 tocsection-25"><a href="#09_lvgl_arduino_v8"><span class="tocnumber">3.3.9</span> <span class="toctext"><b>09_lvgl_arduino_v8</b></span></a></li>
+<li class="toclevel-3 tocsection-26"><a href="#10_lvgl_arduino_v9"><span class="tocnumber">3.3.10</span> <span class="toctext"><b>10_lvgl_arduino_v9</b></span></a></li>
+<li class="toclevel-3 tocsection-27"><a href="#11_bt_music_receiver_arduino_i2s"><span class="tocnumber">3.3.11</span> <span class="toctext"><b>11_bt_music_receiver_arduino_i2s</b></span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-28"><a href="#Working_with_ESP-IDF"><span class="tocnumber">4</span> <span class="toctext">Working with ESP-IDF</span></a>
+<ul>
+<li class="toclevel-2 tocsection-29"><a href="#ESP-IDF_Get_Started"><span class="tocnumber">4.1</span> <span class="toctext">ESP-IDF Get Started</span></a></li>
+<li class="toclevel-2 tocsection-30"><a href="#Configure_Development_Environment_2"><span class="tocnumber">4.2</span> <span class="toctext">Configure Development Environment</span></a></li>
+<li class="toclevel-2 tocsection-31"><a href="#Demo_2"><span class="tocnumber">4.3</span> <span class="toctext">Demo</span></a>
+<ul>
+<li class="toclevel-3 tocsection-32"><a href="#01_factory"><span class="tocnumber">4.3.1</span> <span class="toctext"><b>01_factory</b></span></a></li>
+<li class="toclevel-3 tocsection-33"><a href="#02_axp2101_example_2"><span class="tocnumber">4.3.2</span> <span class="toctext"><b>02_axp2101_example</b></span></a></li>
+<li class="toclevel-3 tocsection-34"><a href="#03_button_power_save"><span class="tocnumber">4.3.3</span> <span class="toctext"><b>03_button_power_save</b></span></a></li>
+<li class="toclevel-3 tocsection-35"><a href="#04_pcf85063_example"><span class="tocnumber">4.3.4</span> <span class="toctext"><b>04_pcf85063_example</b></span></a></li>
+<li class="toclevel-3 tocsection-36"><a href="#05_tca9554_example"><span class="tocnumber">4.3.5</span> <span class="toctext"><b>05_tca9554_example</b></span></a></li>
+<li class="toclevel-3 tocsection-37"><a href="#06_sd_card_test"><span class="tocnumber">4.3.6</span> <span class="toctext"><b>06_sd_card_test</b></span></a></li>
+<li class="toclevel-3 tocsection-38"><a href="#07_lvgl_example"><span class="tocnumber">4.3.7</span> <span class="toctext"><b>07_lvgl_example</b></span></a></li>
+<li class="toclevel-3 tocsection-39"><a href="#08_lvgl_audio_play"><span class="tocnumber">4.3.8</span> <span class="toctext"><b>08_lvgl_audio_play</b></span></a></li>
+<li class="toclevel-3 tocsection-40"><a href="#09_lvgl_image"><span class="tocnumber">4.3.9</span> <span class="toctext"><b>09_lvgl_image</b></span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-41"><a href="#Resources"><span class="tocnumber">5</span> <span class="toctext">Resources</span></a>
+<ul>
+<li class="toclevel-2 tocsection-42"><a href="#Hardware_Resources"><span class="tocnumber">5.1</span> <span class="toctext">Hardware Resources</span></a>
+<ul>
+<li class="toclevel-3 tocsection-43"><a href="#Schematic_Diagram"><span class="tocnumber">5.1.1</span> <span class="toctext">Schematic Diagram</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-44"><a href="#Technical_Manuals"><span class="tocnumber">5.2</span> <span class="toctext">Technical Manuals</span></a>
+<ul>
+<li class="toclevel-3 tocsection-45"><a href="#ESP32_Chip_Manuals"><span class="tocnumber">5.2.1</span> <span class="toctext">ESP32 Chip Manuals</span></a></li>
+<li class="toclevel-3 tocsection-46"><a href="#Onboard_Device_Datasheets"><span class="tocnumber">5.2.2</span> <span class="toctext">Onboard Device Datasheets</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-47"><a href="#Demo_3"><span class="tocnumber">5.3</span> <span class="toctext">Demo</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-48"><a href="#Support"><span class="tocnumber">6</span> <span class="toctext">Support</span></a></li>
+</ul>
+</div>
+
+<h1><span class="mw-headline" id="Overview">Overview</span></h1>
+<div class="mw-collapsible-content">
+<h2><span class="mw-headline" id="Introduction">Introduction</span></h2>
+<p>ESP32-Touch-LCD-3.5 is a highly integrated development board designed by Waveshare. It is equipped with a 3.5inch capacitive high-definition IPS screen, highly integrated power management chip, RTC, low-power audio codec chip and other peripherals, which are convenient for development and embedding into the product. No assembly or wiring is required, so it's easy to play with Xiaozhi AI.
+</p>
+<h2><span class="mw-headline" id="Features">Features</span></h2>
+<ul><li>Equipped with ESP32-D0WDR2-V3 high-performance Xtensa 32-bit LX6 dual-core processor, up to 240MHz main frequency</li>
+<li>Supports 2.4 GHz Wi-Fi (802.11 b/g/n) with speeds up to 150 Mbps</li>
+<li>Bluetooth v4.2 complete standard, including traditional Bluetooth (BR/EDR) and Bluetooth LE</li>
+<li>Built-in 520 KB SRAM and 448 KB ROM, stacked with 2 MB PSRAM and external 16MB Flash</li>
+<li>Adopts Type-C interface to improve user convenience and device compatibility</li>
+<li>Built-in 3.5inch capacitive touch high-definition IPS display with a resolution of 320×480, 262K colors for clear color pictures</li>
+<li>Embedded with ST7796 driver chip and FT6336 capacitive touch chip, communicating through SPI and I2C interfaces respectively, minimizes required IO pins</li>
+<li>Onboard PCF85063 RTC chip, maintains timekeeping when powered off after battery insertion</li>
+<li>Onboard programmable PWR and BOOT side buttons for customized function development</li>
+<li>Onboard 3.7V MX1.25 lithium battery recharge/discharge header</li>
+<li>Lead out I2C, UART and multiple GPIOs, for connecting peripherals and debugging, and flexibly configure peripheral functions</li>
+<li>Onboard TF card slot for extended storage and fast data transfer, flexible for data recording and media playback, simplifying circuit design</li>
+<li>The benefits of using AXP2101 include efficient power management, support for multiple output voltages, charging and battery management functions, and optimization for battery life</li></ul>
+<h2><span class="mw-headline" id="Onboard_Resources">Onboard Resources</span></h2>
+<p><a href="/wiki/File:ESP32-Touch-LCD-3.5-details-inter.png" class="image"><img alt="ESP32-Touch-LCD-3.5-details-inter.png" src="/w/upload/thumb/a/af/ESP32-Touch-LCD-3.5-details-inter.png/600px-ESP32-Touch-LCD-3.5-details-inter.png" decoding="async" loading="lazy" width="600" height="421" srcset="/w/upload/a/af/ESP32-Touch-LCD-3.5-details-inter.png 1.5x" /></a><br />
+</p>
+<table style="background-color: #f0f0f0;margin: 0px 30px;width: 90%;">
+<tbody><tr>
+<td style="width:50%;padding: 10px 10px;">
+<p><b>1. ESP32-D0WDR2-V3 (on the back)</b><br />
+&#160;&#160;&#160;Wi-Fi and Bluetooth SoC, 240MHz clock, 2MB PSRAM<br />
+</p><p><b>2. 16MB NOR Flash (on the back)</b> <br />
+</p><p><b>3. IPEX 1 antenna connector</b><br />
+&#160;&#160;&#160;Enabled via resoldering an onboard resistor<br />
+</p><p><b>4. Onboard SMD antenna</b><br />
+</p><p><b>5. TF card slot</b><br />
+</p><p><b>6. MX1.25 Speaker interface</b><br />
+</p><p><b>7. BOOT button</b><br />
+</p><p><b>8. RESET button</b><br />
+</p><p><b>9. PWR button</b><br />
+&#160;&#160;&#160;Long press for 6s to shut down by default, short press to power on<br />
+</p><p><b>10. AXP2101</b><br />
+&#160;&#160;&#160;Highly integrated power management chip<br />
+</p>
+</td>
+<td>
+</td>
+<td style="width:45%;padding: 3px 10px;">
+<p><b>11. Charge indicator</b><br />
+</p><p><b>12. Power indicator</b><br />
+</p><p><b>13. Type-C port</b><br />
+</p><p><b>14. Microphone</b><br />
+</p><p><b>15. PCF85063</b><br />
+</p><p><b>16. RTC clock chip</b><br />
+</p><p><b>17. ES8311</b><br />
+&#160;&#160;&#160;Low power audio codec chip<br />
+</p><p><b>18. 2.54mm pitch GPIO header</b><br />
+&#160;&#160;&#160;Adapting available I/O function pins for easy expansion<br />
+</p><p><b>19. MX1.25 Lithium battery header</b><br />
+&#160;&#160;&#160;MX1.25 2PIN connector for 3.7V Lithium battery, supports charging and discharging
+</p>
+</td></tr></tbody></table>
+<h3><span id="LCD_&amp;_Controller"></span><span class="mw-headline" id="LCD_.26_Controller">LCD &amp; Controller</span></h3>
+<ul><li>This LCD uses an internal controller <b>ST7796S</b>, which is a 320 (H) × 480 (V) (pixels) LCD controller</li>
+<li>It also supports RGB444 (12-bit), RGB565 (16-bit), and RGB666 (18-bit), and it is recommended to continue using the RGB565 format (balancing color performance and transmission efficiency)</li>
+<li>It supports the four-wire SPI interface (SCL clock line, SDA data line, DC data/command line, CS chip select line)</li>
+<li>The ST7796S typically has a rectangular display area (refer to module specifications for details), and this module is designed with rounded corners. It should be noted that the actual display area may be slightly smaller than 320 × 480, and there should be reserved redundancy at the image edges</li></ul>
+<h3><span class="mw-headline" id="SPI_Communication_Protocol">SPI Communication Protocol</span></h3>
+<p><a href="/wiki/File:3.5inch_lcd_module_spi.png" class="image"><img alt="3.5inch lcd module spi.png" src="/w/upload/thumb/f/f3/3.5inch_lcd_module_spi.png/600px-3.5inch_lcd_module_spi.png" decoding="async" loading="lazy" width="600" height="383" srcset="/w/upload/f/f3/3.5inch_lcd_module_spi.png 1.5x" /></a><br />
+Note: The SPI interface here is specifically designed for screen display, therefore the data cable (MISO) from the slave to the host is omitted.
+</p>
+<ul><li>RESX is the reset pin, it is pulled low when the module is powered on, usually set to 1</li>
+<li>CSX is the slave chip select pin, and the chip is enabled only when CS is low</li>
+<li>D/CX is the data/command control pin of the chip, when DC = 0, a command is written; when DC = 1, data is written</li>
+<li>SDA is the data transmitted, that is, RGB data</li>
+<li>SCL is the SPI communication clock pin</li></ul>
+<p>For SPI communication, data has a transmission timing, which is the combination of clock phase (CPHA) and clock polarity (CPOL):
+</p>
+<ul><li>CPHA determines whether data is captured on the first or second clock transition edge in serial synchronization. When CPHA = 0, data is captured on the first clock transition edge</li>
+<li>CPOL determines the idle level of the serial synchronization clock, CPOL = 0 means low<br /></li></ul>
+<p>As you can see from the graph, it can be seen that data transmission starts when the first falling edge of SCL, with 1 bit of data transmitted in one clock cycle. Using SPI0, data is transmitted by bit, with high bit first, and low bit last.
+</p>
+<h2><span class="mw-headline" id="Pinout_Definition">Pinout Definition</span></h2>
+<p>When using the GPIO terminals reserved on the ESP32-Touch-LCD-3.5 board, pay attention to the wire colors and their corresponding functions to avoid burnout of the development board due to wiring habits<br />
+<a href="/wiki/File:ESP32-Touch-LCD-3.5-details-intro.png" class="image"><img alt="ESP32-Touch-LCD-3.5-details-intro.png" src="/w/upload/thumb/3/3f/ESP32-Touch-LCD-3.5-details-intro.png/600px-ESP32-Touch-LCD-3.5-details-intro.png" decoding="async" loading="lazy" width="600" height="463" srcset="/w/upload/3/3f/ESP32-Touch-LCD-3.5-details-intro.png 1.5x" /></a><br />
+</p>
+<h2><span class="mw-headline" id="Outline_Dimensions">Outline Dimensions</span></h2>
+<p><a href="/wiki/File:ESP32-Touch-LCD-3.5-details-size.png" class="image"><img alt="ESP32-Touch-LCD-3.5-details-size.png" src="/w/upload/thumb/6/6b/ESP32-Touch-LCD-3.5-details-size.png/600px-ESP32-Touch-LCD-3.5-details-size.png" decoding="async" loading="lazy" width="600" height="760" srcset="/w/upload/6/6b/ESP32-Touch-LCD-3.5-details-size.png 1.5x" /></a><br />
+</p>
+</div>
+<div class="wiki-pages jet-green-color">
+</div>
+<h1><span class="mw-headline" id="Development_Methods">Development Methods</span></h1>
+<p>ESP32-Touch-LCD-3.5 currently supports two development tools and frameworks, <b>Arduino IDE</b> and <b>ESP-IDF</b>, providing flexible development options, you can choose the right development tool according to your project needs and personal habits.<br />
+Each of these two development approaches has its own advantages, and developers can choose according to their needs and skill levels. Arduino is simple to learn and easy to get started with, suitable for beginners and non-professionals; ESP-IDF provides more advanced development tools and stronger control capabilities, suitable for developers with professional backgrounds or those with higher performance requirements, and is more suitable for complex project development.<br />
+</p>
+<ul><li><b>Arduino IDE</b> is a open source electronic prototyping platform, convenient and flexible, easy to get started. It doesn't require much basic knowledge. After simple learning, you can start to develop quickly. Arduino has a large global user community, providing an abundance of open source code, project examples and tutorials, as well as rich library resources, encapsulating complex functions, allowing developers to quickly implement various functions. You can refer to the <a href="#Working_with_Arduino">Arduino development environment setup tutorial</a> to complete the initial setup, and the tutorial also provides relevant demos for reference.</li></ul>
+<ul><li><b>ESP-IDF</b>, or Espressif IoT Development Framework, is a professional development framework introduced by Espressif Technology for the ESP series chips. It is developed based on the C language, including a compiler, debugger, and flashing tool, etc., and supports command-line or integrated development environment development (such as Visual Studio Code with the Espressif IDF plugin). The plugin offers features such as code navigation, project management, and debugging, etc. We recommend using VS Code for development. You can refer to the <a href="#Working_with_ESP-IDF">ESP-IDF (VS Code) development environment setup tutorial</a> for the specific configuration process. The tutorial also provides relevant demos for reference.</li></ul>
+<h1><span class="mw-headline" id="Working_with_Arduino">Working with Arduino</span></h1>
+<p>This chapter includes the following sections, please read as needed:
+</p>
+<ul><li><a href="#Arduino_Get_Started">Arduino Get Started</a></li>
+<li><a href="#Configure_Development_Environment">Configure Development Environment</a></li>
+<li><a href="#Demo">Demo</a></li></ul>
+<h2><span class="mw-headline" id="Arduino_Get_Started">Arduino Get Started</span></h2>
+<p>We have prepared a general introductory tutorial <a href="#Arduino_Get_Started">Arduino Get Started</a> for you.
+</p>
+<ul><li>Section 0 ESP32 Introduction</li>
+<li>Section 1 Install and Configure Arduino IDE</li>
+<li>Section 2 Arduino Basics</li>
+<li>Section 3 Digital Output/Input</li>
+<li>Section 4 Analog Input</li>
+<li>Section 5 Pulse Width Modulation (PWM)</li>
+<li>Section 6 Serial Communication (UART)</li>
+<li>Section 7 I2C Communication</li>
+<li>Section 8 SPI Communication</li>
+<li>Section 9 Wi-Fi Basic Usage</li>
+<li>Section 10 Web Server</li>
+<li>Section 11 Bluetooth</li>
+<li>Section 12 LVGL Graphic Interface Development</li></ul>
+<p><b>Note</b>: This tutorial uses <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://www.waveshare.com/esp32-s3-zero.htm">ESP32-S3-Zero</a> as a teaching example, and all hardware code is based on its pin layout. Before proceeding with hands-on practice, it is recommended that you refer to the pinout definition of the development board in your hand to confirm that the pin configuration is correct.
+</p>
+<h2><span class="mw-headline" id="Configure_Development_Environment">Configure Development Environment</span></h2>
+<h3><span class="mw-headline" id="1._Install_and_Configure_Arduino_IDE">1. Install and Configure Arduino IDE</span></h3>
+<p>Please refer to the tutorial Install and Configure Arduino IDE to download and install the Arduino IDE and add ESP32 support.
+</p>
+<h3><span class="mw-headline" id="2._Install_Libraries">2. Install Libraries</span></h3>
+<p>You can click <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://github.com/waveshareteam/ESP32-Touch-LCD-3.5/tree/main/examples">this link</a> to download the demo package for the ESP32-Touch-LCD-3.5 development board. The Arduino\libraries directory within the package already includes all the library files required for this tutorial.
+</p>
+<table class="wikitable table table-bordered" style="width:80%">
+<caption>
+<ul><li>ESP32-Touch-LCD-3.5 Library installation instructions</li></ul>
+</caption>
+<tbody><tr>
+<th>Library or file name</th>
+<th>Description</th>
+<th>Version</th>
+<th>Installation method
+</th></tr>
+<tr style="text-align:center;">
+<td>ESP32-audioI2S-master</td>
+<td>Audio processing library</td>
+<td>v3.4.0</td>
+<td>Install through library manager or manually
+</td></tr>
+<tr style="text-align:center;">
+<td>GFX_Library_for_Arduino</td>
+<td>GFX graphics library</td>
+<td>v1.6.0</td>
+<td>Install through library manager or manually
+</td></tr>
+<tr style="text-align:center;">
+<td>lvgl</td>
+<td>LVGL graphics library</td>
+<td>v8.4.0</td>
+<td>Install through library manager or manually
+</td></tr>
+<tr style="text-align:center;">
+<td>OneButton</td>
+<td>Button library</td>
+<td>v2.6.1</td>
+<td>Install through library manager or manually
+</td></tr>
+<tr style="text-align:center;">
+<td>SensorLib</td>
+<td>Sensor driver library</td>
+<td>v0.3.1</td>
+<td>Install through library manager or manually
+</td></tr>
+<tr style="text-align:center;">
+<td>TCA9554</td>
+<td>Extension IO library</td>
+<td>v0.1.2</td>
+<td>Install through library manager or manually
+</td></tr>
+<tr style="text-align:center;">
+<td>XPowersLib</td>
+<td>Power management library</td>
+<td>v0.2.9</td>
+<td>Install through library manager or manually
+</td></tr>
+<tr style="text-align:center;">
+<td>ESP32-A2DP</td>
+<td>Bluetooth audio processing library</td>
+<td>--</td>
+<td>Install manually
+</td></tr></tbody></table>
+<div role="note" class="note note-info"><b>Version Compatibility Description</b>: There is a strong dependency between LVGL and its driver library versions. For example, a driver written for LVGL v8 may not be compatible with LVGL v9. To ensure the examples can be consistently reproduced, it is recommended to use the specific versions listed in the table above. Mixing different versions of libraries may cause compilation failures or runtime exceptions. </div>
+<p><b>Assembly Steps:</b>
+</p>
+<ol><li>Unzip the downloaded <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://github.com/waveshareteam/ESP32-Touch-LCD-3.5/tree/main/examples">demo</a> package.</li>
+<li>Copy all folders (GFX_Library_for_Arduino, ESP32-audioI2S-master, etc.) in the Arduino\libraries directory to the Arduino libraries folder.</li></ol>
+<div role="note" class="note note-info"><b>Information</b>: The path to the Arduino library folder is usually: c:\Users\&lt;username&gt;\Documents\Arduino\libraries.
+You can also locate the <b>Project Folder Location</b> in the Arduino IDE by going to <b>File</b> &gt; <b>Preferencesv. The libraries folder is the libraries folder under this path.</b></div>
+<ol><li>Other installation methods: <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://www.waveshare.com/wiki/Arduino_Library_Manager_Tutorial">Arduino library manager tutorial</a>.</li></ol>
+<h3><span class="mw-headline" id="3._Other_Tips">3. Other Tips</span></h3>
+<p>For ESP32-Touch-LCD-3.5 Arduino project parameter setting, you need to select the ESP32 Dev Module.
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Arduino_1.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Arduino 1.png" src="/w/upload/7/7f/ESP32-S3-Touch-LCD-3.5_Arduino_1.png" decoding="async" loading="lazy" width="800" height="798" /></a>
+</p>
+<h2><span class="mw-headline" id="Demo">Demo</span></h2>
+<p>The Arduino demo is located at the Arduino/examples directory of the <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://github.com/waveshareteam/ESP32-Touch-LCD-3.5/tree/main/examples">demo</a> package.
+</p>
+<table class="wikitable table table-bordered" style="width:80%">
+<caption>
+<ul><li>ESP32-Touch-LCD-3.5 demo instructions</li></ul>
+</caption>
+<tbody><tr>
+<th>Demo</th>
+<th>Demo Description</th>
+<th>Dependency library
+</th></tr>
+<tr style="text-align:center;">
+<td><a href="#01_i2s_audio">01_i2s_audio</a></td>
+<td>Read audio file from TF card and play</td>
+<td>ESP32-audioI2S-master
+</td></tr>
+<tr style="text-align:center;">
+<td><a href="#02_axp2101_example">02_axp2101_example</a></td>
+<td>Print the data of power management chip</td>
+<td>XPowersLib
+</td></tr>
+<tr style="text-align:center;">
+<td><a href="#03_button_example">03_button_example</a></td>
+<td>Button test</td>
+<td>OneButton
+</td></tr>
+<tr style="text-align:center;">
+<td><a href="#04_es8311_example">04_es8311_example</a></td>
+<td>Record for a while and play</td>
+<td>Es8311
+</td></tr>
+<tr style="text-align:center;">
+<td><a href="#05_pcf85063_example">05_pcf85063_example</a></td>
+<td>Print data acquired by RTC</td>
+<td>SensorLib
+</td></tr>
+<tr style="text-align:center;">
+<td><a href="#06_tca9554_example">06_tca9554_example</a></td>
+<td>Expand IO testing</td>
+<td>TCA9554
+</td></tr>
+<tr style="text-align:center;">
+<td><a href="#07_sd_card_test">07_sd_card_test</a></td>
+<td>Test read and write of TF card</td>
+<td>-
+</td></tr>
+<tr style="text-align:center;">
+<td><a href="#08_gfx_helloworld">08_gfx_helloworld</a></td>
+<td>HelloWorld is displayed on the screen</td>
+<td>GFX_Library_for_Arduino, TCA9554
+</td></tr>
+<tr style="text-align:center;">
+<td><a href="#09_lvgl_arduino_v8">09_lvgl_arduino_v8</a></td>
+<td>lvgl v8.4.0 demo</td>
+<td>GFX_Library_for_Arduino, TCA9554, lvgl, SensorLib
+</td></tr>
+<tr style="text-align:center;">
+<td><a href="#10_lvgl_arduino_v9">10_lvgl_arduino_v9</a></td>
+<td>lvgl v9.3.0 demo</td>
+<td>GFX_Library_for_Arduino, TCA9554, lvgl, SensorLib
+</td></tr>
+<tr style="text-align:center;">
+<td><a href="#11_bt_music_receiver_arduino_i2s">11_bt_music_receiver_arduino_i2s</a></td>
+<td>Bluetooth music playback demo</td>
+<td>ESP32-A2DP, GFX_Library_for_Arduino, TCA9554, OneButton
+</td></tr></tbody></table>
+<h4><span class="mw-headline" id="01_i2s_audio"><b>01_i2s_audio</b></span></h4>
+<p>This demo demonstrates how ESP32-Touch-LCD-3.5 reads audio files from a TF card and plays them using a speaker, supporting formats such as MP3, AAC, WAV, etc.
+</p><p><b>Preparation</b>
+</p>
+<ul><li>Insert the TF card into the computer</li>
+<li>Create a folder named music in the root directory of the TF card</li>
+<li>Copy the 1.mp3 file from the data folder of this project to the music folder on the TF card</li>
+<li>Insert the TF card into ESP32-Touch-LCD-3.5</li></ul>
+<p><b>Result Demonstration</b><br />
+The device will play audio directly without showing content on the screen
+</p><p><b>Code</b>
+</p>
+<div class="toccolours mw-collapsible mw-collapsed">
+<p>01_i2s_audio.ino
+</p>
+<div class="mw-collapsible-content">
+<pre>#include "Arduino.h"
+#include "Audio.h"
+#include "SPI.h"
+#include "SD.h"
+#include "FS.h"
+
+#include "es8311.h"
+#include "esp_check.h"
+#include "TCA9554.h"
+#include "Wire.h"
+
+// Digital I/O used
+#define SD_CS 15
+#define SPI_MOSI 23
+#define SPI_MISO 19
+#define SPI_SCK 18
+
+#define I2S_DOUT 12
+#define I2S_BCLK 2
+#define I2S_LRC 4
+
+#define I2C_SDA 21
+#define I2C_SCL 22
+
+#define EXAMPLE_SAMPLE_RATE (16000)
+#define EXAMPLE_MCLK_MULTIPLE (256)  // If not using 24-bit data width, 256 should be enough
+#define EXAMPLE_MCLK_FREQ_HZ (EXAMPLE_SAMPLE_RATE * EXAMPLE_MCLK_MULTIPLE)
+#define EXAMPLE_VOICE_VOLUME (75)
+
+TCA9554 TCA(0x20);
+Audio audio;
+
+
+ static esp_err_t es8311_codec_init(void) {
+
+ es8311_handle_t es_handle = es8311_create(I2C_NUM_0, ES8311_ADDRRES_0);
+ ESP_RETURN_ON_FALSE(es_handle, ESP_FAIL, TAG, "es8311 create failed");
+ const es8311_clock_config_t es_clk = {
+   .mclk_inverted = false,
+   .sclk_inverted = false,
+   .mclk_from_mclk_pin = false,
+   // .mclk_frequency = EXAMPLE_MCLK_FREQ_HZ,
+   .sample_frequency = EXAMPLE_SAMPLE_RATE
+ };
+
+ ESP_ERROR_CHECK(es8311_init(es_handle, &amp;es_clk, ES8311_RESOLUTION_32, ES8311_RESOLUTION_32));
+ // ESP_RETURN_ON_ERROR(es8311_sample_frequency_config(es_handle, EXAMPLE_SAMPLE_RATE * EXAMPLE_MCLK_MULTIPLE, EXAMPLE_SAMPLE_RATE), TAG, "set es8311 sample frequency failed");
+ ESP_RETURN_ON_ERROR(es8311_voice_volume_set(es_handle, EXAMPLE_VOICE_VOLUME, NULL), TAG, "set es8311 volume failed");
+ ESP_RETURN_ON_ERROR(es8311_microphone_config(es_handle, false), TAG, "set es8311 microphone failed");
+ 
+ return ESP_OK;
+}
+ 
+ 
+void setup() {
+ Serial.begin(115200);
+ Wire.begin(I2C_SDA, I2C_SCL);
+ TCA.begin();
+ TCA.pinMode1(2,OUTPUT);
+ TCA.write1(2, 1);
+
+ es8311_codec_init();
+
+ SPI.begin(SPI_SCK, SPI_MISO, SPI_MOSI, SD_CS);
+ if (!SD.begin(SD_CS)) {
+   esp_rom_printf("Card Mount Failed\n");
+   while (1) {
+   };
+ }
+
+ audio.setPinout(I2S_BCLK, I2S_LRC, I2S_DOUT);
+ audio.setVolume(21);  // 0...21
+
+ audio.connecttoFS(SD, "music/1.mp3");
+}
+
+void loop() {
+ vTaskDelay(1);
+ audio.loop();
+ if (Serial.available()) {  // put streamURL in serial monitor
+   audio.stopSong();
+   String r = Serial.readString();
+   r.trim();
+   if (r.length() &gt; 5) audio.connecttohost(r.c_str());
+   log_i("free heap=%i", ESP.getFreeHeap());
+ }
+}
+
+// optional
+void audio_info(const char *info) {
+ Serial.print("info        ");
+ Serial.println(info);
+}
+void audio_id3data(const char *info) {  //id3 metadata
+ Serial.print("id3data     ");
+ Serial.println(info);
+}
+void audio_eof_mp3(const char *info) {  //end of file
+ Serial.print("eof_mp3     ");
+ Serial.println(info);
+}
+void audio_showstation(const char *info) {
+ Serial.print("station     ");
+ Serial.println(info);
+}
+void audio_showstreamtitle(const char *info) {
+ Serial.print("streamtitle ");
+ Serial.println(info);
+}
+void audio_bitrate(const char *info) {
+ Serial.print("bitrate     ");
+ Serial.println(info);
+}
+void audio_commercial(const char *info) {  //duration in sec
+ Serial.print("commercial  ");
+ Serial.println(info);
+}
+void audio_icyurl(const char *info) {  //homepage
+ Serial.print("icyurl      ");
+ Serial.println(info);
+}
+void audio_lasthost(const char *info) {  //stream URL played
+ Serial.print("lasthost    ");
+ Serial.println(info);
+}
+</pre>
+</div>
+<p><b>Code Analysis</b>
+</p>
+<ul><li>Initialize the I2C peripheral, configure the ES8311 decoder, and enable the amplifier pin PA_CTRL:</li></ul>
+<pre>Wire.begin(I2C_SDA, I2C_SCL);
+TCA.begin();
+TCA.pinMode1(2,OUTPUT);
+TCA.write1(2, 1);
+
+es8311_codec_init();
+</pre>
+<ul><li>Initialize the I2S peripheral, mount the TF card, set the playback volume, and play the MP3 file located at music/1.mp3:</li></ul>
+<pre>SPI.begin(SPI_SCK, SPI_MISO, SPI_MOSI, SD_CS);
+if (!SD.begin(SD_CS)) {
+ esp_rom_printf("Card Mount Failed\n");
+ while (1) {
+ };
+}
+
+audio.setPinout(I2S_BCLK, I2S_LRC, I2S_DOUT);
+audio.setVolume(21);  // 0...21
+
+audio.connecttoFS(SD, "music/1.mp3");
+</pre>
+<h4><span class="mw-headline" id="02_axp2101_example"><b>02_axp2101_example</b></span></h4>
+<p>This demo demonstrates using XPowers to drive AXP2101 and print data via serial port.
+</p><p><b>Result Demonstration</b><br />
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Arduino_2.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Arduino 2.png" src="/w/upload/a/a4/ESP32-S3-Touch-LCD-3.5_Arduino_2.png" decoding="async" loading="lazy" width="512" height="360" /></a>
+</p><p><b>Code</b>
+</p>
+<div class="toccolours mw-collapsible mw-collapsed">
+<p>02_axp2101_example.ino
+</p>
+<div class="mw-collapsible-content">
+<pre>/*
+! WARN:
+Please do not run the example without knowing the external load voltage of the PMU,
+it may burn your external load, please check the voltage setting before running the example,
+if there is any loss, please bear it by yourself
+*/
+// #ifndef XPOWERS_NO_ERROR
+// #error "Running this example is known to not damage the device! Please go and uncomment this!"
+// #endif
+// Defined using AXP2102
+#define XPOWERS_CHIP_AXP2101
+
+#include &lt;Wire.h&gt;
+#include &lt;Arduino.h&gt;
+#include "XPowersLib.h"
+
+#ifndef CONFIG_PMU_SDA
+#define CONFIG_PMU_SDA 21
+#endif
+
+#ifndef CONFIG_PMU_SCL
+#define CONFIG_PMU_SCL 22
+#endif
+
+#ifndef CONFIG_PMU_IRQ
+#define CONFIG_PMU_IRQ 35
+#endif
+
+bool  pmu_flag = 0;
+XPowersPMU power;
+
+const uint8_t i2c_sda = CONFIG_PMU_SDA;
+const uint8_t i2c_scl = CONFIG_PMU_SCL;
+const uint8_t pmu_irq_pin = CONFIG_PMU_IRQ;
+
+void setFlag(void)
+{
+    pmu_flag = true;
+}
+
+
+void setup()
+{
+    Serial.begin(115200);
+
+    bool result = power.begin(Wire, AXP2101_SLAVE_ADDRESS, i2c_sda, i2c_scl);
+
+    if (result == false) {
+        Serial.println("power is not online..."); while (1)delay(50);
+    }
+
+    Serial.printf("getID:0x%x\n", power.getChipID());
+
+   // Set the minimum common working voltage of the PMU VBUS input,
+   // below this value will turn off the PMU
+   power.setVbusVoltageLimit(XPOWERS_AXP2101_VBUS_VOL_LIM_4V36);
+
+   // Set the maximum current of the PMU VBUS input,
+   // higher than this value will turn off the PMU
+   power.setVbusCurrentLimit(XPOWERS_AXP2101_VBUS_CUR_LIM_1500MA);
+
+
+   // Get the VSYS shutdown voltage
+   uint16_t vol = power.getSysPowerDownVoltage();
+   Serial.printf("-&gt;  getSysPowerDownVoltage:%u\n", vol);
+
+   // Set VSY off voltage as 2600mV , Adjustment range 2600mV ~ 3300mV
+   power.setSysPowerDownVoltage(2600);
+
+   vol = power.getSysPowerDownVoltage();
+   Serial.printf("-&gt;  getSysPowerDownVoltage:%u\n", vol);
+
+
+   // DC1 IMAX=2A
+   // 1500~3400mV,100mV/step,20steps
+   power.setDC1Voltage(3300);
+   Serial.printf("DC1  : %s   Voltage:%u mV \n",  power.isEnableDC1()  ? "+"&#160;: "-", power.getDC1Voltage());
+
+   // DC2 IMAX=2A
+   // 500~1200mV  10mV/step,71steps
+   // 1220~1540mV 20mV/step,17steps
+   power.setDC2Voltage(1000);
+   Serial.printf("DC2  : %s   Voltage:%u mV \n",  power.isEnableDC2()  ? "+"&#160;: "-", power.getDC2Voltage());
+
+   // DC3 IMAX = 2A
+   // 500~1200mV,10mV/step,71steps
+   // 1220~1540mV,20mV/step,17steps
+   // 1600~3400mV,100mV/step,19steps
+   power.setDC3Voltage(3300);
+   Serial.printf("DC3  : %s   Voltage:%u mV \n",  power.isEnableDC3()  ? "+"&#160;: "-", power.getDC3Voltage());
+
+   // DCDC4 IMAX=1.5A
+   // 500~1200mV,10mV/step,71steps
+   // 1220~1840mV,20mV/step,32steps
+   power.setDC4Voltage(1000);
+   Serial.printf("DC4  : %s   Voltage:%u mV \n",  power.isEnableDC4()  ? "+"&#160;: "-", power.getDC4Voltage());
+
+   // DC5 IMAX=2A
+   // 1200mV
+   // 1400~3700mV,100mV/step,24steps
+   power.setDC5Voltage(3300);
+   Serial.printf("DC5  : %s   Voltage:%u mV \n",  power.isEnableDC5()  ? "+"&#160;: "-", power.getDC5Voltage());
+
+   //ALDO1 IMAX=300mA
+   //500~3500mV, 100mV/step,31steps
+   power.setALDO1Voltage(3300);
+
+   //ALDO2 IMAX=300mA
+   //500~3500mV, 100mV/step,31steps
+   power.setALDO2Voltage(3300);
+
+   //ALDO3 IMAX=300mA
+   //500~3500mV, 100mV/step,31steps
+   power.setALDO3Voltage(3300);
+
+   //ALDO4 IMAX=300mA
+   //500~3500mV, 100mV/step,31steps
+   power.setALDO4Voltage(3300);
+
+   //BLDO1 IMAX=300mA
+   //500~3500mV, 100mV/step,31steps
+   power.setBLDO1Voltage(3300);
+
+   //BLDO2 IMAX=300mA
+   //500~3500mV, 100mV/step,31steps
+   power.setBLDO2Voltage(3300);
+
+   //CPUSLDO IMAX=30mA
+   //500~1400mV,50mV/step,19steps
+   power.setCPUSLDOVoltage(1000);
+
+   //DLDO1 IMAX=300mA
+   //500~3400mV, 100mV/step,29steps
+   power.setDLDO1Voltage(3300);
+
+   //DLDO2 IMAX=300mA
+   //500~1400mV, 50mV/step,2steps
+   power.setDLDO2Voltage(3300);
+
+
+   // power.enableDC1();
+   power.enableDC2();
+   power.enableDC3();
+   power.enableDC4();
+   power.enableDC5();
+   power.enableALDO1();
+   power.enableALDO2();
+   power.enableALDO3();
+   power.enableALDO4();
+   power.enableBLDO1();
+   power.enableBLDO2();
+   power.enableCPUSLDO();
+   power.enableDLDO1();
+   power.enableDLDO2();
+
+
+   Serial.println("DCDC=======================================================================");
+   Serial.printf("DC1  : %s   Voltage:%u mV \n",  power.isEnableDC1()  ? "+"&#160;: "-", power.getDC1Voltage());
+   Serial.printf("DC2  : %s   Voltage:%u mV \n",  power.isEnableDC2()  ? "+"&#160;: "-", power.getDC2Voltage());
+   Serial.printf("DC3  : %s   Voltage:%u mV \n",  power.isEnableDC3()  ? "+"&#160;: "-", power.getDC3Voltage());
+   Serial.printf("DC4  : %s   Voltage:%u mV \n",  power.isEnableDC4()  ? "+"&#160;: "-", power.getDC4Voltage());
+   Serial.printf("DC5  : %s   Voltage:%u mV \n",  power.isEnableDC5()  ? "+"&#160;: "-", power.getDC5Voltage());
+   Serial.println("ALDO=======================================================================");
+   Serial.printf("ALDO1: %s   Voltage:%u mV\n",  power.isEnableALDO1()  ? "+"&#160;: "-", power.getALDO1Voltage());
+   Serial.printf("ALDO2: %s   Voltage:%u mV\n",  power.isEnableALDO2()  ? "+"&#160;: "-", power.getALDO2Voltage());
+   Serial.printf("ALDO3: %s   Voltage:%u mV\n",  power.isEnableALDO3()  ? "+"&#160;: "-", power.getALDO3Voltage());
+   Serial.printf("ALDO4: %s   Voltage:%u mV\n",  power.isEnableALDO4()  ? "+"&#160;: "-", power.getALDO4Voltage());
+   Serial.println("BLDO=======================================================================");
+   Serial.printf("BLDO1: %s   Voltage:%u mV\n",  power.isEnableBLDO1()  ? "+"&#160;: "-", power.getBLDO1Voltage());
+   Serial.printf("BLDO2: %s   Voltage:%u mV\n",  power.isEnableBLDO2()  ? "+"&#160;: "-", power.getBLDO2Voltage());
+   Serial.println("CPUSLDO====================================================================");
+   Serial.printf("CPUSLDO: %s Voltage:%u mV\n",  power.isEnableCPUSLDO()&#160;? "+"&#160;: "-", power.getCPUSLDOVoltage());
+   Serial.println("DLDO=======================================================================");
+   Serial.printf("DLDO1: %s   Voltage:%u mV\n",  power.isEnableDLDO1()  ? "+"&#160;: "-", power.getDLDO1Voltage());
+   Serial.printf("DLDO2: %s   Voltage:%u mV\n",  power.isEnableDLDO2()  ? "+"&#160;: "-", power.getDLDO2Voltage());
+   Serial.println("===========================================================================");
+
+   // Set the time of pressing the button to turn off
+   power.setPowerKeyPressOffTime(XPOWERS_POWEROFF_4S);
+   uint8_t opt = power.getPowerKeyPressOffTime();
+   Serial.print("PowerKeyPressOffTime:");
+   switch (opt) {
+   case XPOWERS_POWEROFF_4S: Serial.println("4 Second");
+       break;
+   case XPOWERS_POWEROFF_6S: Serial.println("6 Second");
+       break;
+   case XPOWERS_POWEROFF_8S: Serial.println("8 Second");
+       break;
+   case XPOWERS_POWEROFF_10S: Serial.println("10 Second");
+       break;
+   default:
+       break;
+   }
+   // Set the button power-on press time
+   power.setPowerKeyPressOnTime(XPOWERS_POWERON_128MS);
+   opt = power.getPowerKeyPressOnTime();
+   Serial.print("PowerKeyPressOnTime:");
+   switch (opt) {
+   case XPOWERS_POWERON_128MS: Serial.println("128 Ms");
+       break;
+   case XPOWERS_POWERON_512MS: Serial.println("512 Ms");
+       break;
+   case XPOWERS_POWERON_1S: Serial.println("1 Second");
+       break;
+   case XPOWERS_POWERON_2S: Serial.println("2 Second");
+       break;
+   default:
+       break;
+   }
+
+   Serial.println("===========================================================================");
+
+   bool en;
+
+   // DCDC 120%(130%) high voltage turn off PMIC function
+   en = power.getDCHighVoltagePowerDownEn();
+   Serial.print("getDCHighVoltagePowerDownEn:");
+   Serial.println(en&#160;? "ENABLE"&#160;: "DISABLE");
+   // DCDC1 85% low voltage turn off PMIC function
+   en = power.getDC1LowVoltagePowerDownEn();
+   Serial.print("getDC1LowVoltagePowerDownEn:");
+   Serial.println(en&#160;? "ENABLE"&#160;: "DISABLE");
+   // DCDC2 85% low voltage turn off PMIC function
+   en = power.getDC2LowVoltagePowerDownEn();
+   Serial.print("getDC2LowVoltagePowerDownEn:");
+   Serial.println(en&#160;? "ENABLE"&#160;: "DISABLE");
+   // DCDC3 85% low voltage turn off PMIC function
+   en = power.getDC3LowVoltagePowerDownEn();
+   Serial.print("getDC3LowVoltagePowerDownEn:");
+   Serial.println(en&#160;? "ENABLE"&#160;: "DISABLE");
+   // DCDC4 85% low voltage turn off PMIC function
+   en = power.getDC4LowVoltagePowerDownEn();
+   Serial.print("getDC4LowVoltagePowerDownEn:");
+   Serial.println(en&#160;? "ENABLE"&#160;: "DISABLE");
+   // DCDC5 85% low voltage turn off PMIC function
+   en = power.getDC5LowVoltagePowerDownEn();
+   Serial.print("getDC5LowVoltagePowerDownEn:");
+   Serial.println(en&#160;? "ENABLE"&#160;: "DISABLE");
+
+   // power.setDCHighVoltagePowerDown(true);
+   // power.setDC1LowVoltagePowerDown(true);
+   // power.setDC2LowVoltagePowerDown(true);
+   // power.setDC3LowVoltagePowerDown(true);
+   // power.setDC4LowVoltagePowerDown(true);
+   // power.setDC5LowVoltagePowerDown(true);
+
+   // It is necessary to disable the detection function of the TS pin on the board
+   // without the battery temperature detection function, otherwise it will cause abnormal charging
+   power.disableTSPinMeasure();
+
+   // power.enableTemperatureMeasure();
+
+   // Enable internal ADC detection
+   power.enableBattDetection();
+   power.enableVbusVoltageMeasure();
+   power.enableBattVoltageMeasure();
+   power.enableSystemVoltageMeasure();
+
+
+   /*
+     The default setting is CHGLED is automatically controlled by the PMU.
+   - XPOWERS_CHG_LED_OFF,
+   - XPOWERS_CHG_LED_BLINK_1HZ,
+   - XPOWERS_CHG_LED_BLINK_4HZ,
+   - XPOWERS_CHG_LED_ON,
+   - XPOWERS_CHG_LED_CTRL_CHG,
+   * */
+   power.setChargingLedMode(XPOWERS_CHG_LED_CTRL_CHG);
+
+
+   // Force add pull-up
+   pinMode(pmu_irq_pin, INPUT_PULLUP);
+   attachInterrupt(pmu_irq_pin, setFlag, FALLING);
+
+
+   // Disable all interrupts
+   power.disableIRQ(XPOWERS_AXP2101_ALL_IRQ);
+   // Clear all interrupt flags
+   power.clearIrqStatus();
+   // Enable the required interrupt function
+   power.enableIRQ(
+       XPOWERS_AXP2101_BAT_INSERT_IRQ    | XPOWERS_AXP2101_BAT_REMOVE_IRQ      |   //BATTERY
+       XPOWERS_AXP2101_VBUS_INSERT_IRQ   | XPOWERS_AXP2101_VBUS_REMOVE_IRQ     |   //VBUS
+       XPOWERS_AXP2101_PKEY_SHORT_IRQ    | XPOWERS_AXP2101_PKEY_LONG_IRQ       |   //POWER KEY
+       XPOWERS_AXP2101_BAT_CHG_DONE_IRQ  | XPOWERS_AXP2101_BAT_CHG_START_IRQ       //CHARGE
+       // XPOWERS_AXP2101_PKEY_NEGATIVE_IRQ | XPOWERS_AXP2101_PKEY_POSITIVE_IRQ   |   //POWER KEY
+   );
+
+   // Set the precharge charging current
+   power.setPrechargeCurr(XPOWERS_AXP2101_PRECHARGE_50MA);
+   // Set constant current charge current limit
+   power.setChargerConstantCurr(XPOWERS_AXP2101_CHG_CUR_200MA);
+   // Set stop charging termination current
+   power.setChargerTerminationCurr(XPOWERS_AXP2101_CHG_ITERM_25MA);
+
+   // Set charge cut-off voltage
+   power.setChargeTargetVoltage(XPOWERS_AXP2101_CHG_VOL_4V1);
+
+   // Set the watchdog trigger event type
+   power.setWatchdogConfig(XPOWERS_AXP2101_WDT_IRQ_TO_PIN);
+   // Set watchdog timeout
+   power.setWatchdogTimeout(XPOWERS_AXP2101_WDT_TIMEOUT_4S);
+   // Enable watchdog to trigger interrupt event
+   power.enableWatchdog();
+
+   // power.disableWatchdog();
+
+   // Enable Button Battery charge
+   power.enableButtonBatteryCharge();
+
+   // Set Button Battery charge voltage
+   power.setButtonBatteryChargeVoltage(3300);
+
+}
+
+void printPMU()
+{
+   Serial.print("isCharging:"); Serial.println(power.isCharging()&#160;? "YES"&#160;: "NO");
+   Serial.print("isDischarge:"); Serial.println(power.isDischarge()&#160;? "YES"&#160;: "NO");
+   Serial.print("isStandby:"); Serial.println(power.isStandby()&#160;? "YES"&#160;: "NO");
+   Serial.print("isVbusIn:"); Serial.println(power.isVbusIn()&#160;? "YES"&#160;: "NO");
+   Serial.print("isVbusGood:"); Serial.println(power.isVbusGood()&#160;? "YES"&#160;: "NO");
+   Serial.print("getChargerStatus:");
+   uint8_t charge_status = power.getChargerStatus();
+   if (charge_status == XPOWERS_AXP2101_CHG_TRI_STATE) {
+       Serial.println("tri_charge");
+   } else if (charge_status == XPOWERS_AXP2101_CHG_PRE_STATE) {
+       Serial.println("pre_charge");
+   } else if (charge_status == XPOWERS_AXP2101_CHG_CC_STATE) {
+       Serial.println("constant charge");
+   } else if (charge_status == XPOWERS_AXP2101_CHG_CV_STATE) {
+        Serial.println("constant voltage");
+    } else if (charge_status == XPOWERS_AXP2101_CHG_DONE_STATE) {
+        Serial.println("charge done");
+    } else if (charge_status == XPOWERS_AXP2101_CHG_STOP_STATE) {
+        Serial.println("not charge");
+    }
+
+    Serial.print("getBattVoltage:"); Serial.print(power.getBattVoltage()); Serial.println("mV");
+    Serial.print("getVbusVoltage:"); Serial.print(power.getVbusVoltage()); Serial.println("mV");
+    Serial.print("getSystemVoltage:"); Serial.print(power.getSystemVoltage()); Serial.println("mV");
+
+    // The battery percentage may be inaccurate at first use, the PMU will automatically
+    // learn the battery curve and will automatically calibrate the battery percentage
+    // after a charge and discharge cycle
+    if (power.isBatteryConnect()) {
+        Serial.print("getBatteryPercent:"); Serial.print(power.getBatteryPercent()); Serial.println("%");
+    }
+
+    Serial.println();
+}
+
+
+
+void enterPmuSleep(void)
+{
+    // Set the wake-up source to PWRKEY
+    power.wakeupControl(XPOWERS_AXP2101_WAKEUP_IRQ_PIN_TO_LOW, true);
+
+    // Set sleep flag
+    power.enableSleep();
+
+    power.disableDC2();
+    power.disableDC3();
+    power.disableDC4();
+    power.disableDC5();
+
+    power.disableALDO1();
+    power.disableALDO2();
+    power.disableALDO3();
+    power.disableALDO4();
+
+    power.disableBLDO1();
+    power.disableBLDO2();
+
+    power.disableCPUSLDO();
+    power.disableDLDO1();
+    power.disableDLDO2();
+
+    // Finally, turn off the power of the control chip
+    power.disableDC1();
+}
+
+void loop()
+{
+
+    if (pmu_flag) {
+
+        pmu_flag = false;
+
+        // Get PMU Interrupt Status Register
+        uint32_t status = power.getIrqStatus();
+        Serial.print("STATUS =&gt; HEX:");
+        Serial.print(status, HEX);
+        Serial.print(" BIN:");
+        Serial.println(status, BIN);
+
+        if (power.isDropWarningLevel2Irq()) {
+            Serial.println("isDropWarningLevel2");
+        }
+        if (power.isDropWarningLevel1Irq()) {
+            Serial.println("isDropWarningLevel1");
+        }
+        if (power.isGaugeWdtTimeoutIrq()) {
+            Serial.println("isWdtTimeout");
+        }
+        if (power.isBatChargerOverTemperatureIrq()) {
+            Serial.println("isBatChargeOverTemperature");
+        }
+        if (power.isBatWorkOverTemperatureIrq()) {
+            Serial.println("isBatWorkOverTemperature");
+        }
+        if (power.isBatWorkUnderTemperatureIrq()) {
+            Serial.println("isBatWorkUnderTemperature");
+        }
+        if (power.isVbusInsertIrq()) {
+            Serial.println("isVbusInsert");
+        }
+        if (power.isVbusRemoveIrq()) {
+            Serial.println("isVbusRemove");
+        }
+        if (power.isBatInsertIrq()) {
+            Serial.println("isBatInsert");
+        }
+        if (power.isBatRemoveIrq()) {
+            Serial.println("isBatRemove");
+        }
+
+        if (power.isPekeyShortPressIrq()) {
+            Serial.println("isPekeyShortPress");
+            // enterPmuSleep();
+
+            Serial.print("Read pmu data buffer .");
+            uint8_t data[4] = {0};
+            power.readDataBuffer(data, XPOWERS_AXP2101_DATA_BUFFER_SIZE);
+            for (int i = 0; i &lt; 4; ++i) {
+                Serial.print(data[i]);
+                Serial.print(",");
+            }
+            Serial.println();
+        }
+
+        if (power.isPekeyLongPressIrq()) {
+            Serial.println("isPekeyLongPress");
+            Serial.println("write pmu data buffer .");
+            uint8_t data[4] = {1, 2, 3, 4};
+            power.writeDataBuffer(data, XPOWERS_AXP2101_DATA_BUFFER_SIZE);
+        }
+
+        if (power.isPekeyNegativeIrq()) {
+            Serial.println("isPekeyNegative");
+        }
+        if (power.isPekeyPositiveIrq()) {
+            Serial.println("isPekeyPositive");
+        }
+        if (power.isWdtExpireIrq()) {
+            Serial.println("isWdtExpire");
+            printPMU();
+        }
+        if (power.isLdoOverCurrentIrq()) {
+            Serial.println("isLdoOverCurrentIrq");
+        }
+        if (power.isBatfetOverCurrentIrq()) {
+            Serial.println("isBatfetOverCurrentIrq");
+        }
+        if (power.isBatChargeDoneIrq()) {
+            Serial.println("isBatChargeDone");
+        }
+        if (power.isBatChargeStartIrq()) {
+            Serial.println("isBatChargeStart");
+        }
+        if (power.isBatDieOverTemperatureIrq()) {
+            Serial.println("isBatDieOverTemperature");
+        }
+        if (power.isChargeOverTimeoutIrq()) {
+            Serial.println("isChargeOverTimeout");
+        }
+        if (power.isBatOverVoltageIrq()) {
+            Serial.println("isBatOverVoltage");
+        }
+
+        // Clear PMU Interrupt Status Register
+        power.clearIrqStatus();
+
+    }
+    delay(10);
+}
+</pre>
+</div></div>
+<p><b>Code Analysis</b>
+</p>
+<ul><li>Initialize I2C peripheral, initialize AXP2101 battery management IC:</li></ul>
+<pre>bool result = power.begin(Wire, AXP2101_SLAVE_ADDRESS, i2c_sda, i2c_scl);
+
+if (result == false) {
+  Serial.println("power is not online...");
+  while (1) delay(50);
+}
+</pre>
+<h4><span class="mw-headline" id="03_button_example"><b>03_button_example</b></span></h4>
+<p>This demo demonstrates how to use the OneButton library to read the click, double-click, and long press states of the BOOT, PWM and PLUS buttons, and print the states through the serial port.<br />
+</p><p><b>Result Demonstration</b><br />
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Arduino_3.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Arduino 3.png" src="/w/upload/4/46/ESP32-S3-Touch-LCD-3.5_Arduino_3.png" decoding="async" loading="lazy" width="529" height="323" /></a><br />
+</p><p><b>Code</b>
+</p>
+<div class="toccolours mw-collapsible mw-collapsed">
+<p>03_button_example.ino
+</p>
+<div class="mw-collapsible-content">
+<pre>#include "OneButton.h"
+
+#define PIN_INPUT1 0
+#define PIN_INPUT2 36
+
+
+// Setup a new OneButton on pin PIN_INPUT2.
+OneButton button1(PIN_INPUT1, true);
+// Setup a new OneButton on pin PIN_INPUT2.
+OneButton button2(PIN_INPUT2, false);
+
+
+// setup code here, to run once:
+void setup() {
+  // Setup the Serial port. see <a target="_blank" rel="nofollow noreferrer noopener" class="external free" href="http://arduino.cc/en/Serial/IfSerial">http://arduino.cc/en/Serial/IfSerial</a>
+  Serial.begin(115200);
+  while (!Serial) {
+    ;  // wait for serial port to connect. Needed for Leonardo only
+  }
+  Serial.println("Starting TwoButtons...");
+
+  // link the button 1 functions.
+  button1.attachClick(click1);
+  button1.attachDoubleClick(doubleclick1);
+  button1.attachLongPressStart(longPressStart1);
+  button1.attachLongPressStop(longPressStop1);
+  button1.attachDuringLongPress(longPress1);
+
+  // link the button 2 functions.
+  button2.attachClick(click2);
+  button2.attachDoubleClick(doubleclick2);
+  button2.attachLongPressStart(longPressStart2);
+  button2.attachLongPressStop(longPressStop2);
+  button2.attachDuringLongPress(longPress2);
+
+}  // setup
+
+
+// main code here, to run repeatedly:
+void loop() {
+  // keep watching the push buttons:
+  button1.tick();
+  button2.tick();
+
+  // You can implement other code in here or just wait a while
+  delay(10);
+}  // loop
+
+
+// ----- button 1 callback functions
+
+// This function will be called when the button1 was pressed 1 time (and no 2. button press followed).
+void click1() {
+  Serial.println("BOOT Button click.");
+}  // click1
+
+
+// This function will be called when the button1 was pressed 2 times in a short timeframe.
+void doubleclick1() {
+  Serial.println("BOOT Button doubleclick.");
+}  // doubleclick1
+
+
+// This function will be called once, when the button1 is pressed for a long time.
+void longPressStart1() {
+  Serial.println("BOOT Button longPress start");
+}  // longPressStart1
+
+
+// This function will be called often, while the button1 is pressed for a long time.
+void longPress1() {
+  Serial.println("BOOT Button longPress...");
+}  // longPress1
+
+
+// This function will be called once, when the button1 is released after beeing pressed for a long time.
+void longPressStop1() {
+  Serial.println("BOOT Button longPress stop");
+}  // longPressStop1
+
+
+// ... and the same for button 2:
+
+void click2() {
+  Serial.println("PWR Button click.");
+}  // click2
+
+
+void doubleclick2() {
+  Serial.println("PWR Button doubleclick.");
+}  // doubleclick2
+
+
+void longPressStart2() {
+  Serial.println("PWR Button longPress start");
+}  // longPressStart2
+
+
+void longPress2() {
+  Serial.println("PWR Button longPress...");
+}  // longPress2
+
+void longPressStop2() {
+  Serial.println("PWR Button longPress stop");
+ }  // longPressStop2
+
+
+// End
+</pre>
+</div>
+<p><b>Code Analysis</b>
+</p>
+<ul><li>Bind button event callback functions:</li></ul>
+<pre>button1.attachClick(click1);
+button1.attachDoubleClick(doubleclick1);
+button1.attachLongPressStart(longPressStart1);
+button1.attachLongPressStop(longPressStop1);
+button1.attachDuringLongPress(longPress1);
+</pre>
+<h4><span class="mw-headline" id="04_es8311_example"><b>04_es8311_example</b></span></h4>
+<p>This demo demonstrates using the ESP32-Touch-LCD-3.5 to drive the ES8311 audio codec to achieve audio recording and playback functions.<br />
+<b>Result Demonstration</b>
+</p>
+<ul><li>Nothing will be shown on the screen</li>
+<li>Press the RST button on the ESP32-Touch-LCD-3.5 to enter audio recording mode, and 5 seconds later, it will play back the recorded content.</li></ul>
+<p><b>Code</b>
+</p>
+<div class="toccolours mw-collapsible mw-collapsed">
+<p>04_es8311_example.ino
+</p>
+<div class="mw-collapsible-content">
+<pre>#include &lt;Arduino.h&gt;
+#include "ESP_I2S.h"
+
+#include "esp_check.h"
+
+#include "Wire.h"
+#include "es8311.h"
+#include "TCA9554.h"
+
+#define I2C_SDA 21
+#define I2C_SCL 22
+
+#define I2S_NUM   I2S_NUM_0  
+
+#define I2S_MCK_PIN -1     
+#define I2S_BCK_PIN 2     
+#define I2S_LRCK_PIN 4    
+#define I2S_DOUT_PIN 12    
+#define I2S_DIN_PIN 34     
+
+#define EXAMPLE_SAMPLE_RATE (48000)
+#define EXAMPLE_MCLK_MULTIPLE (256)  // If not using 24-bit data width, 256 should be enough
+#define EXAMPLE_MCLK_FREQ_HZ (EXAMPLE_SAMPLE_RATE * EXAMPLE_MCLK_MULTIPLE)
+#define EXAMPLE_VOICE_VOLUME (70)
+
+I2SClass i2s;
+TCA9554 TCA(0x20);
+
+void setupI2S() {
+ i2s.setPins(I2S_BCK_PIN, I2S_LRCK_PIN, I2S_DOUT_PIN, I2S_DIN_PIN, I2S_MCK_PIN);
+ // Initialize the I2S bus in standard mode
+ if (!i2s.begin(I2S_MODE_STD, EXAMPLE_SAMPLE_RATE, I2S_DATA_BIT_WIDTH_16BIT, I2S_SLOT_MODE_STEREO, I2S_STD_SLOT_BOTH)) {
+   Serial.println("Failed to initialize I2S bus!");
+   return;
+ }
+}
+
+
+static esp_err_t es8311_codec_init(void) {
+ es8311_handle_t es_handle = es8311_create(I2C_NUM_0, ES8311_ADDRRES_0);
+ ESP_RETURN_ON_FALSE(es_handle, ESP_FAIL, TAG, "es8311 create failed");
+ const es8311_clock_config_t es_clk = {
+   .mclk_inverted = false,
+   .sclk_inverted = false,
+   .mclk_from_mclk_pin = false,
+   // .mclk_frequency = EXAMPLE_MCLK_FREQ_HZ,
+   .sample_frequency = EXAMPLE_SAMPLE_RATE
+ };
+
+ ESP_ERROR_CHECK(es8311_init(es_handle, &amp;es_clk, ES8311_RESOLUTION_32, ES8311_RESOLUTION_32));
+ ESP_RETURN_ON_ERROR(es8311_voice_volume_set(es_handle, EXAMPLE_VOICE_VOLUME, NULL), TAG, "set es8311 volume failed");
+ ESP_RETURN_ON_ERROR(es8311_microphone_config(es_handle, false), TAG, "set es8311 microphone failed");
+
+ return ESP_OK;
+}
+
+void setup() {
+ uint8_t *wav_buffer;
+ size_t wav_size;
+ Serial.begin(115200);
+ Wire.begin(I2C_SDA, I2C_SCL);
+ es8311_codec_init();
+ TCA.begin();
+ TCA.pinMode1(2,OUTPUT);
+ TCA.write1(2, 1);
+
+ setupI2S();
+ Serial.println("I2S Initialized");
+
+ wav_buffer = i2s.recordWAV(5, &amp;wav_size);
+ delay(1000);
+ Serial.println("I2S playWAV");
+ i2s.playWAV(wav_buffer, wav_size);
+}
+
+void loop() {
+ delay(1000);
+}
+</pre>
+</div>
+<p><b>Code Analysis</b>
+</p>
+<ul><li>Initialize I2C, ES8311 and I2S:</li></ul>
+<pre>Wire.begin(I2C_SDA, I2C_SCL);
+es8311_codec_init();
+setupI2S();
+</pre>
+<ul><li>Record audio for 5s and play the recorded content:</li></ul>
+<pre>wav_buffer = i2s.recordWAV(5, &amp;wav_size);
+delay(1000);
+Serial.println("I2S playWAV");
+i2s.playWAV(wav_buffer, wav_size);
+</pre>
+<h4><span class="mw-headline" id="05_pcf85063_example"><b>05_pcf85063_example</b></span></h4>
+<p>This demo demonstrates the ESP32-Touch-LCD-3.5 driving the PCF85063, setting and retrieving the time and date.<br />
+<b>Result Demonstration</b><br />
+</p>
+<ul><li>Nothing will be shown on the screen</li>
+<li>Open the serial port monitor</li></ul>
+<p><a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Arduino_4.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Arduino 4.png" src="/w/upload/3/35/ESP32-S3-Touch-LCD-3.5_Arduino_4.png" decoding="async" loading="lazy" width="516" height="284" /></a>
+</p><p><b>Code</b>
+</p>
+<div class="toccolours mw-collapsible mw-collapsed">
+<p>05_pcf85063_example.ino
+</p>
+<div class="mw-collapsible-content">
+<pre>#include &lt;Wire.h&gt;
+#include &lt;SPI.h&gt;
+#include &lt;Arduino.h&gt;
+#include &lt;SensorPCF85063.hpp&gt;
+
+#ifndef SENSOR_SDA
+#define SENSOR_SDA  21
+#endif
+
+#ifndef SENSOR_SCL
+#define SENSOR_SCL  22
+#endif
+
+#ifndef SENSOR_IRQ
+#define SENSOR_IRQ  39
+#endif
+
+SensorPCF85063 rtc;
+uint32_t interval = 0;
+uint32_t loopCount = 0;
+
+void printInt(int val)
+{
+   if (val &lt; 10) {
+       Serial.print("0");
+   }
+   Serial.print(val);
+}
+
+
+void setup()
+{
+   Serial.begin(115200);
+   // Wait for the serial port to be ready
+   while (!Serial);
+
+   // Try to initialize the RTC module using I2C with specified SDA and SCL pins
+   if (!rtc.begin(Wire, SENSOR_SDA, SENSOR_SCL)) {
+       Serial.println("Failed to find PCF85063 - check your wiring!");
+       // Enter an infinite loop to halt the program
+       while (1) {
+           delay(1000);
+       }
+   }
+
+   uint16_t year = 2025;
+   uint8_t month = 1;
+   uint8_t day = 1;
+   uint8_t hour = 12;
+   uint8_t minute = 00;
+   uint8_t second = 00;
+
+   // Set the defined date and time on the RTC
+   rtc.setDateTime(year, month, day, hour, minute, second);
+
+   if (!rtc.isClockIntegrityGuaranteed()) {
+       Serial.println("[ERROR]:Clock integrity is not guaranteed; oscillator has stopped or has been interrupted");
+   }
+}
+
+void loop()
+{
+   // Check if one second has passed since the last update
+   if (millis() &gt; interval) {
+
+       // Update the interval to the current time
+       interval = millis() + 1000;
+
+       // Retrieve the current date and time from the RTC
+       RTC_DateTime datetime = rtc.getDateTime();
+
+       Serial.print("[RTC ]:");
+       Serial.print(" Year&#160;:");  printInt(datetime.getYear());
+       Serial.print(" Month:");  printInt(datetime.getMonth());
+       Serial.print(" Day&#160;:");   printInt(datetime.getDay());
+       Serial.print(" Hour:");   printInt(datetime.getHour());
+       Serial.print(" Minute:"); printInt(datetime.getMinute());
+       Serial.print(" Sec&#160;:");   printInt(datetime.getSecond());
+       Serial.println();
+
+       // Convert the RTC date and time to Unix time
+       struct tm info = datetime.toUnixTime();
+       Serial.print("[UNIX]:");
+       Serial.print(" Year&#160;:");  printInt(info.tm_year + 1900); // tm_year starts counting from 1900
+       Serial.print(" Month:");  printInt(info.tm_mon + 1);     // tm_mon range is 0 - 11, 0 means January
+       Serial.print(" Day&#160;:");   printInt(info.tm_mday);
+       Serial.print(" Hour:");   printInt(info.tm_hour);
+       Serial.print(" Minute:"); printInt(info.tm_min);
+       Serial.print(" Sec&#160;:");   printInt(info.tm_sec);
+       Serial.println();
+
+       // Set a new Unix time at the 10th loop iteration
+       if (loopCount == 10) {
+           Serial.print("Set Unix Time:");
+           Serial.println();
+           Serial.println();
+           struct tm utc_tm;
+           utc_tm.tm_year = 2025 - 1900; // tm_year starts counting from 1900
+           utc_tm.tm_mon = 0;            // tm_mon range is 0 - 11, 0 means January
+           utc_tm.tm_mday = 23;
+           utc_tm.tm_hour = 7;
+           utc_tm.tm_min = 1;
+           utc_tm.tm_sec = 28;
+           rtc.setDateTime(utc_tm);
+       }
+
+       // Set a UTC time with a time zone offset of 8 hours at the 20th loop iteration
+       if (loopCount == 20) {
+           Serial.print("Set UTC time to time zone offset 8 hours:");
+           Serial.println();
+           Serial.println();
+           struct tm utc_tm;
+           utc_tm.tm_year = 2025 - 1900; // tm_year starts counting from 1900
+           utc_tm.tm_mon = 0;            // tm_mon range is 0 - 11, 0 means January
+           utc_tm.tm_mday = 23;
+           utc_tm.tm_hour = 7;
+           utc_tm.tm_min = 1;
+           utc_tm.tm_sec = 28;
+           rtc.convertUtcToTimezone(utc_tm, 8 * 3600);
+           rtc.setDateTime(utc_tm);
+       }
+
+       if (loopCount &gt; 30) {
+
+           char buf[64];
+
+           struct tm timeinfo;
+           // Get the time C library structure
+           rtc.getDateTime(&amp;timeinfo);
+
+           // Format the output using the strftime function
+           // For more formats, please refer to&#160;:
+           // <a target="_blank" rel="nofollow noreferrer noopener" class="external free" href="https://man7.org/linux/man-pages/man3/strftime.3.html">https://man7.org/linux/man-pages/man3/strftime.3.html</a>
+
+           size_t written = strftime(buf, 64, "%A, %B %d %Y %H:%M:%S", &amp;timeinfo);
+
+           if (written&#160;!= 0) {
+               Serial.println(buf);
+           }
+
+           written = strftime(buf, 64, "%b %d %Y %H:%M:%S", &amp;timeinfo);
+           if (written&#160;!= 0) {
+               Serial.println(buf);
+           }
+
+           written = strftime(buf, 64, "%A, %d. %B %Y %I:%M%p", &amp;timeinfo);
+           if (written&#160;!= 0) {
+               Serial.println(buf);
+           }
+       }
+
+       ++loopCount;
+   }
+}
+</pre>
+</div>
+<p><b>Code Analysis</b>
+</p>
+<ul><li>Initialize:</li></ul>
+<pre>// Try to initialize the RTC module using I2C with specified SDA and SCL pins
+ if (!rtc.begin(Wire, SENSOR_SDA, SENSOR_SCL)) {
+     Serial.println("Failed to find PCF85063 - check your wiring!");
+     // Enter an infinite loop to halt the program
+     while (1) {
+         delay(1000);
+     }
+ }
+</pre>
+<p><br />
+</p>
+<ul><li>Set the time and date:</li></ul>
+<pre>rtc.setDateTime(year, month, day, hour, minute, second);
+</pre>
+<ul><li>Get the time and date:</li></ul>
+<pre>RTC_DateTime datetime = rtc.getDateTime();
+</pre>
+<h4><span class="mw-headline" id="06_tca9554_example"><b>06_tca9554_example</b></span></h4>
+<p>This example demonstrates driving the TCA9554 with ESP32-Touch-LCD-3.5 to perform read and write operations on the pins of the extended IO.<br />
+<b>Result Demonstration</b><br />
+</p>
+<ul><li>Nothing will be shown on the screen</li>
+<li>Open the serial port monitor</li></ul>
+<p><a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Arduino_5.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Arduino 5.png" src="/w/upload/6/61/ESP32-S3-Touch-LCD-3.5_Arduino_5.png" decoding="async" loading="lazy" width="532" height="353" /></a>
+</p><p><b>Code</b><br />
+</p>
+<div class="toccolours mw-collapsible mw-collapsed">
+<p>06_tca9554_example.ino
+</p>
+<div class="mw-collapsible-content">
+<pre>#include "TCA9554.h"
+
+
+TCA9554 TCA(0x20);
+
+
+void setup()
+{
+ Serial.begin(115200);
+ Serial.println(__FILE__);
+ Serial.print("TCA9554_LIB_VERSION: ");
+ Serial.println(TCA9554_LIB_VERSION);
+ Serial.println();
+
+ Wire.begin(21, 22);
+ TCA.begin();
+
+
+ Serial.println("Set pinMode8 OUTPUT");
+ for (int pin = 0; pin &lt; 8; pin++)
+ {
+   TCA.pinMode1(pin, OUTPUT);
+ }
+
+ for (int pin = 0; pin &lt; 8; pin++)
+ {
+   TCA.write1(pin, LOW);
+ }
+ delay(1000);
+ Serial.println("Set pinMode8 INPUT");
+ for (int pin = 0; pin &lt; 8; pin++)
+ {
+   TCA.pinMode1(pin, INPUT);
+ }
+}
+
+
+void loop()
+{
+ Serial.print("INPUT-&gt;");
+ for (int pin = 0; pin &lt; 8; pin++)
+ {
+   int val = TCA.read1(pin);
+   Serial.printf("pin%d: %d\t", pin, val);
+ }
+ Serial.println();
+ Serial.println("\ndone...");
+ delay(1000);
+}
+</pre>
+</div>
+<p><b>Code Analysis</b>
+</p>
+<ul><li>Set pin mode:</li></ul>
+<pre>TCA.pinMode1(pin, OUTPUT);
+</pre>
+<ul><li>Set pin level:</li></ul>
+<pre>TCA.write1(pin, LOW);
+</pre>
+<ul><li>Read pin level:</li></ul>
+<pre>int val = TCA.read1(pin);
+</pre>
+<h4><span class="mw-headline" id="07_sd_card_test"><b>07_sd_card_test</b></span></h4>
+<p>This demo demonstrates how to use ESP32-Touch-LCD-3.5 to test the read and write functions of the TF card<br />
+<b>Hardware Connection</b>
+</p>
+<ul><li>Connect the board to the computer</li>
+<li>Insert the TF card into the card slot (TF card needs to be formatted as FAT32)</li></ul>
+<p><b>Result Demonstration</b>
+</p>
+<ul><li>Nothing will be shown on the screen</li>
+<li>Open the serial port monitor</li></ul>
+<p><a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Arduino_6.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Arduino 6.png" src="/w/upload/f/f5/ESP32-S3-Touch-LCD-3.5_Arduino_6.png" decoding="async" loading="lazy" width="516" height="408" /></a>
+</p><p><b>Code</b>
+</p>
+<div class="toccolours mw-collapsible mw-collapsed">
+<p>07_sd_card_test.ino
+</p>
+<div class="mw-collapsible-content">
+<pre>#include "FS.h"
+#include "SD.h"
+#include "SPI.h"
+
+
+#define REASSIGN_PINS
+int sck = 18;
+int miso = 19;
+int mosi = 23;
+int cs = 15;
+
+void listDir(fs::FS &amp;fs, const char *dirname, uint8_t levels) {
+ Serial.printf("Listing directory: %s\n", dirname);
+
+ File root = fs.open(dirname);
+ if (!root) {
+   Serial.println("Failed to open directory");
+   return;
+ }
+ if (!root.isDirectory()) {
+   Serial.println("Not a directory");
+   return;
+ }
+
+ File file = root.openNextFile();
+ while (file) {
+   if (file.isDirectory()) {
+     Serial.print("  DIR&#160;: ");
+     Serial.println(file.name());
+     if (levels) {
+       listDir(fs, file.path(), levels - 1);
+     }
+   } else {
+     Serial.print("  FILE: ");
+     Serial.print(file.name());
+     Serial.print("  SIZE: ");
+     Serial.println(file.size());
+   }
+   file = root.openNextFile();
+ }
+}
+
+void createDir(fs::FS &amp;fs, const char *path) {
+ Serial.printf("Creating Dir: %s\n", path);
+ if (fs.mkdir(path)) {
+   Serial.println("Dir created");
+ } else {
+   Serial.println("mkdir failed");
+ }
+}
+
+void removeDir(fs::FS &amp;fs, const char *path) {
+ Serial.printf("Removing Dir: %s\n", path);
+ if (fs.rmdir(path)) {
+   Serial.println("Dir removed");
+ } else {
+   Serial.println("rmdir failed");
+ }
+}
+
+void readFile(fs::FS &amp;fs, const char *path) {
+ Serial.printf("Reading file: %s\n", path);
+
+ File file = fs.open(path);
+ if (!file) {
+   Serial.println("Failed to open file for reading");
+   return;
+ }
+
+ Serial.print("Read from file: ");
+ while (file.available()) {
+   Serial.write(file.read());
+ }
+ file.close();
+}
+
+void writeFile(fs::FS &amp;fs, const char *path, const char *message) {
+ Serial.printf("Writing file: %s\n", path);
+
+ File file = fs.open(path, FILE_WRITE);
+ if (!file) {
+   Serial.println("Failed to open file for writing");
+   return;
+ }
+ if (file.print(message)) {
+   Serial.println("File written");
+ } else {
+   Serial.println("Write failed");
+ }
+ file.close();
+}
+
+void appendFile(fs::FS &amp;fs, const char *path, const char *message) {
+ Serial.printf("Appending to file: %s\n", path);
+
+ File file = fs.open(path, FILE_APPEND);
+ if (!file) {
+   Serial.println("Failed to open file for appending");
+   return;
+ }
+ if (file.print(message)) {
+   Serial.println("Message appended");
+ } else {
+   Serial.println("Append failed");
+ }
+ file.close();
+}
+
+void renameFile(fs::FS &amp;fs, const char *path1, const char *path2) {
+ Serial.printf("Renaming file %s to %s\n", path1, path2);
+ if (fs.rename(path1, path2)) {
+   Serial.println("File renamed");
+ } else {
+   Serial.println("Rename failed");
+ }
+}
+
+void deleteFile(fs::FS &amp;fs, const char *path) {
+ Serial.printf("Deleting file: %s\n", path);
+ if (fs.remove(path)) {
+   Serial.println("File deleted");
+ } else {
+   Serial.println("Delete failed");
+ }
+}
+
+void testFileIO(fs::FS &amp;fs, const char *path) {
+ File file = fs.open(path);
+ static uint8_t buf[512];
+ size_t len = 0;
+ uint32_t start = millis();
+ uint32_t end = start;
+ if (file) {
+   len = file.size();
+   size_t flen = len;
+   start = millis();
+   while (len) {
+     size_t toRead = len;
+     if (toRead &gt; 512) {
+       toRead = 512;
+     }
+     file.read(buf, toRead);
+     len -= toRead;
+   }
+   end = millis() - start;
+   Serial.printf("%u bytes read for %lu ms\n", flen, end);
+   file.close();
+ } else {
+   Serial.println("Failed to open file for reading");
+ }
+
+ file = fs.open(path, FILE_WRITE);
+ if (!file) {
+   Serial.println("Failed to open file for writing");
+   return;
+ }
+
+ size_t i;
+ start = millis();
+ for (i = 0; i &lt; 2048; i++) {
+   file.write(buf, 512);
+ }
+ end = millis() - start;
+ Serial.printf("%u bytes written for %lu ms\n", 2048 * 512, end);
+ file.close();
+}
+
+void setup() {
+ Serial.begin(115200);
+
+#ifdef REASSIGN_PINS
+ SPI.begin(sck, miso, mosi, cs);
+ if (!SD.begin(cs)) {
+#else
+ if (!SD.begin()) {
+#endif
+   Serial.println("Card Mount Failed");
+   return;
+ }
+ uint8_t cardType = SD.cardType();
+
+ if (cardType == CARD_NONE) {
+   Serial.println("No SD card attached");
+   return;
+ }
+
+ Serial.print("SD Card Type: ");
+ if (cardType == CARD_MMC) {
+   Serial.println("MMC");
+ } else if (cardType == CARD_SD) {
+   Serial.println("SDSC");
+ } else if (cardType == CARD_SDHC) {
+   Serial.println("SDHC");
+ } else {
+   Serial.println("UNKNOWN");
+ }
+
+ uint64_t cardSize = SD.cardSize() / (1024 * 1024);
+ Serial.printf("SD Card Size: %lluMB\n", cardSize);
+
+ listDir(SD, "/", 0);
+ createDir(SD, "/mydir");
+ listDir(SD, "/", 0);
+ removeDir(SD, "/mydir");
+ listDir(SD, "/", 2);
+ writeFile(SD, "/hello.txt", "Hello ");
+ appendFile(SD, "/hello.txt", "World!\n");
+ readFile(SD, "/hello.txt");
+ deleteFile(SD, "/foo.txt");
+ renameFile(SD, "/hello.txt", "/foo.txt");
+ readFile(SD, "/foo.txt");
+ testFileIO(SD, "/test.txt");
+ Serial.printf("Total space: %lluMB\n", SD.totalBytes() / (1024 * 1024));
+ Serial.printf("Used space: %lluMB\n", SD.usedBytes() / (1024 * 1024));
+}
+
+void loop() {}
+</pre>
+</div>
+<p><br />
+<b>Code Analysis</b>
+</p>
+<ul><li>Initialize:</li></ul>
+<pre>if(!SD_MMC.setPins(clk, cmd, d0)){
+ Serial.println("Pin change failed!");
+ return;
+}
+
+if (!SD_MMC.begin( "/sdcard", true)) {
+ Serial.println("Card Mount Failed");
+ return;
+}
+</pre>
+<h4><span class="mw-headline" id="08_gfx_helloworld"><b>08_gfx_helloworld</b></span></h4>
+<p>This demo demonstrates the ESP32-Touch-LCD-3.5 using the GFX_Library_for_Arduino library to drive the screen and display HelloWorld on the screen.<br />
+<b>Result Demonstration</b><br />
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Arduino_7.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Arduino 7.png" src="/w/upload/0/0a/ESP32-S3-Touch-LCD-3.5_Arduino_7.png" decoding="async" loading="lazy" width="498" height="665" /></a>
+</p><p><b>Code</b>
+</p>
+<div class="toccolours mw-collapsible mw-collapsed">
+<p>08_gfx_helloworld.ino
+</p>
+<div class="mw-collapsible-content">
+<pre>#include &lt;Arduino_GFX_Library.h&gt;
+#include "TCA9554.h"
+
+
+#define GFX_BL 25 // default backlight pin, you may replace DF_GFX_BL to actual backlight pin
+
+TCA9554 TCA(0x20);
+
+Arduino_DataBus *bus = new Arduino_ESP32SPI(27 /* DC */, 5 /* CS */, 18 /* SCK */, 23 /* MOSI */, 19 /* MISO */);
+
+Arduino_GFX *gfx = new Arduino_ST7796(bus, GFX_NOT_DEFINED  /* RST */, 0 /* rotation */, true /* IPS */);
+
+
+
+void setup(void)
+{
+#ifdef DEV_DEVICE_INIT
+ DEV_DEVICE_INIT();
+#endif
+ Wire.begin(21, 22);
+ TCA.begin();
+ TCA.pinMode1(0,OUTPUT);
+ TCA.write1(0, 1);
+ delay(10);
+ TCA.write1(0, 0);
+ delay(10);
+ TCA.write1(0, 1);
+ delay(200);
+
+ Serial.begin(115200);
+ // Serial.setDebugOutput(true);
+ // while(!Serial);
+ Serial.println("Arduino_GFX Hello World example");
+
+ // Init Display
+ if (!gfx-&gt;begin())
+ {
+   Serial.println("gfx-&gt;begin() failed!");
+ }
+ gfx-&gt;fillScreen(RGB565_BLACK);
+
+#ifdef GFX_BL
+ pinMode(GFX_BL, OUTPUT);
+ digitalWrite(GFX_BL, HIGH);
+#endif
+
+ gfx-&gt;setCursor(10, 10);
+ gfx-&gt;setTextColor(RGB565_RED);
+ gfx-&gt;println("Hello World!");
+
+ delay(5000); // 5 seconds
+}
+
+void loop()
+{
+ gfx-&gt;setCursor(random(gfx-&gt;width()), random(gfx-&gt;height()));
+ gfx-&gt;setTextColor(random(0xffff), random(0xffff));
+ gfx-&gt;setTextSize(random(6) /* x scale */, random(6) /* y scale */, random(2) /* pixel_margin */);
+ gfx-&gt;println("Hello World!");
+
+ delay(1000); // 1 second
+}
+</pre>
+</div>
+<p><b>Code Analysis</b>
+</p>
+<ul><li>Configure the screen interface and screen resolution, etc.</li></ul>
+<pre>Arduino_DataBus *bus = new Arduino_ESP32SPI(27 /* DC */, 5 /* CS */, 18 /* SCK */, 23 /* MOSI */, 19 /* MISO */);
+
+Arduino_GFX *gfx = new Arduino_ST7796(bus, GFX_NOT_DEFINED  /* RST */, 0 /* rotation */, true /* IPS */);
+</pre>
+<p><br />
+</p>
+<h4><span class="mw-headline" id="09_lvgl_arduino_v8"><b>09_lvgl_arduino_v8</b></span></h4>
+<p>This demo demonstrates how to use ESP32-Touch-LCD-3.5 to run the lvgl (v8.4.0) demos.<br />
+<b>It is required to install lvgl v8.4.0 version. If you have installed other version, please reinstall.</b> ​<br />
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Arduino_8.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Arduino 8.png" src="/w/upload/c/c6/ESP32-S3-Touch-LCD-3.5_Arduino_8.png" decoding="async" loading="lazy" width="381" height="437" /></a>
+</p><p><b>Result Demonstration</b><br />
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Arduino_9.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Arduino 9.png" src="/w/upload/0/07/ESP32-S3-Touch-LCD-3.5_Arduino_9.png" decoding="async" loading="lazy" width="488" height="656" /></a>
+</p><p><b>Code</b>
+</p>
+<div class="toccolours mw-collapsible mw-collapsed">
+<p>09_lvgl_example_v8.ino
+</p>
+<div class="mw-collapsible-content">
+<pre>#include &lt;lvgl.h&gt;
+
+/*To use the built-in examples and Demos of LVGL uncomment the includes below respectively.
+ *You also need to copy `lvgl/examples` to `lvgl/src/examples`. Similarly for the Demos `lvgl/Demos` to `lvgl/src/Demos`.
+ Note that the `lv_examples` library is for LVGL v7 and you shouldn't install it for this version (since LVGL v8)
+ as the examples and Demos are now part of the main LVGL library. */
+
+// #include &lt;examples/lv_examples.h&gt;
+// #include &lt;Demos/lv_Demos.h&gt;
+
+// #define DIRECT_RENDER_MODE // Uncomment to enable full frame buffer
+
+#include &lt;Arduino_GFX_Library.h&gt;
+
+#include "TCA9554.h"
+
+#include "TouchDrvFT6X36.hpp"
+#include &lt;Wire.h&gt;
+
+
+#define GFX_BL 25  // default backlight pin, you may replace DF_GFX_BL to actual backlight pin
+
+TCA9554 TCA(0x20);
+
+Arduino_DataBus *bus = new Arduino_ESP32SPI(27 /* DC */, 5 /* CS */, 18 /* SCK */, 23 /* MOSI */, 19 /* MISO */);
+
+Arduino_GFX *gfx = new Arduino_ST7796(bus, GFX_NOT_DEFINED /* RST */, 0 /* rotation */, true /* IPS */);
+
+TouchDrvFT6X36 touch;
+
+
+uint32_t screenWidth;
+uint32_t screenHeight;
+uint32_t bufSize;
+lv_disp_draw_buf_t draw_buf;
+lv_color_t *disp_draw_buf1;
+lv_color_t *disp_draw_buf2;
+lv_disp_drv_t disp_drv;
+
+#if LV_USE_LOG&#160;!= 0
+/* Serial debugging */
+void my_print(const char *buf) {
+ Serial.printf(buf);
+ Serial.flush();
+}
+#endif
+
+/* Display flushing */
+void my_disp_flush(lv_disp_drv_t *disp_drv, const lv_area_t *area, lv_color_t *color_p) {
+ uint32_t w = (area-&gt;x2 - area-&gt;x1 + 1);
+ uint32_t h = (area-&gt;y2 - area-&gt;y1 + 1);
+
+#if (LV_COLOR_16_SWAP&#160;!= 0)
+ gfx-&gt;draw16bitBeRGBBitmap(area-&gt;x1, area-&gt;y1, (uint16_t *)&amp;color_p-&gt;full, w, h);
+#else
+ gfx-&gt;draw16bitRGBBitmap(area-&gt;x1, area-&gt;y1, (uint16_t *)&amp;color_p-&gt;full, w, h);
+#endif
+
+ lv_disp_flush_ready(disp_drv);
+}
+
+/*Read the touchpad*/
+void my_touchpad_read(lv_indev_drv_t *indev_drv, lv_indev_data_t *data) {
+ int16_t x[1], y[1];
+ uint8_t touched = touch.getPoint(x, y, 1);
+
+ if (touched) {
+   data-&gt;state = LV_INDEV_STATE_PR;
+
+   /*Set the coordinates*/
+   data-&gt;point.x = x[0];
+   data-&gt;point.y = y[0];
+ } else {
+   data-&gt;state = LV_INDEV_STATE_REL;
+ }
+}
+
+void setup() {
+#ifdef DEV_DEVICE_INIT
+ DEV_DEVICE_INIT();
+#endif
+
+ Wire.begin(21, 22);
+ TCA.begin();
+ TCA.pinMode1(0, OUTPUT);
+ TCA.pinMode1(1, OUTPUT);
+ TCA.write1(0, 1);
+ TCA.write1(1, 1);
+ delay(10);
+ TCA.write1(0, 0);
+ TCA.write1(1, 0);
+ delay(10);
+ TCA.write1(0, 1);
+ TCA.write1(1, 1);
+ delay(200);
+
+ Serial.begin(115200);
+ // Serial.setDebugOutput(true);
+ // while(!Serial);
+ Serial.println("Arduino_GFX LVGL_Arduino_v8 example ");
+ String LVGL_Arduino = String('V') + lv_version_major() + "." + lv_version_minor() + "." + lv_version_patch();
+ Serial.println(LVGL_Arduino);
+
+ // Init Display
+ if (!gfx-&gt;begin()) {
+   Serial.println("gfx-&gt;begin() failed!");
+ }
+ gfx-&gt;fillScreen(RGB565_BLACK);
+
+#ifdef GFX_BL
+ pinMode(GFX_BL, OUTPUT);
+ digitalWrite(GFX_BL, HIGH);
+#endif
+
+ // Init touch device
+ if (!touch.begin(Wire, FT6X36_SLAVE_ADDRESS)) {
+   Serial.println("Failed to find FT6X36 - check your wiring!");
+   while (1) {
+     delay(1000);
+   }
+ }
+
+ lv_init();
+
+#if LV_USE_LOG&#160;!= 0
+ lv_log_register_print_cb(my_print); /* register print function for debugging */
+#endif
+
+ screenWidth = gfx-&gt;width();
+ screenHeight = gfx-&gt;height();
+
+#ifdef DIRECT_RENDER_MODE
+ bufSize = screenWidth * screenHeight;
+#else
+ bufSize = screenWidth * 80;
+#endif
+
+ disp_draw_buf1 = (lv_color_t *)heap_caps_malloc(bufSize * 2, MALLOC_CAP_8BIT);
+ disp_draw_buf2 = (lv_color_t *)heap_caps_malloc(bufSize * 2, MALLOC_CAP_8BIT);
+
+ if (!disp_draw_buf1 || !disp_draw_buf2) {
+   Serial.println("LVGL disp_draw_buf allocate failed!");
+ } else {
+   lv_disp_draw_buf_init(&amp;draw_buf, disp_draw_buf1, disp_draw_buf2, bufSize);
+   /* Initialize the display */
+   lv_disp_drv_init(&amp;disp_drv);
+   /* Change the following line to your display resolution */
+   disp_drv.hor_res = screenWidth;
+   disp_drv.ver_res = screenHeight;
+   disp_drv.flush_cb = my_disp_flush;
+   disp_drv.draw_buf = &amp;draw_buf;
+#ifdef DIRECT_RENDER_MODE
+   disp_drv.direct_mode = true;
+#endif
+   lv_disp_drv_register(&amp;disp_drv);
+
+   /* Initialize the (dummy) input device driver */
+   static lv_indev_drv_t indev_drv;
+   lv_indev_drv_init(&amp;indev_drv);
+   indev_drv.type = LV_INDEV_TYPE_POINTER;
+   indev_drv.read_cb = my_touchpad_read;
+   lv_indev_drv_register(&amp;indev_drv);
+
+   /* Option 1: Create simple label */
+   lv_obj_t *label = lv_label_create(lv_scr_act());
+   lv_label_set_text(label, "Hello Arduino! (V" GFX_STR(LVGL_VERSION_MAJOR) "." GFX_STR(LVGL_VERSION_MINOR) "." GFX_STR(LVGL_VERSION_PATCH) ")");
+   lv_obj_align(label, LV_ALIGN_CENTER, 0, 0);
+
+   lv_obj_t *sw = lv_switch_create(lv_scr_act());
+   lv_obj_align(sw, LV_ALIGN_TOP_MID, 0, 50);
+
+   sw = lv_switch_create(lv_scr_act());
+   lv_obj_align(sw, LV_ALIGN_BOTTOM_MID, 0, -50);
+
+   /* Option 2: Try an example. See all the examples
+    * online: <a target="_blank" rel="nofollow noreferrer noopener" class="external free" href="https://docs.lvgl.io/master/examples.html">https://docs.lvgl.io/master/examples.html</a>
+    * source codes: <a target="_blank" rel="nofollow noreferrer noopener" class="external free" href="https://github.com/lvgl/lvgl/tree/e7f88efa5853128bf871dde335c0ca8da9eb7731/examples">https://github.com/lvgl/lvgl/tree/e7f88efa5853128bf871dde335c0ca8da9eb7731/examples</a> */
+   // lv_example_btn_1();
+
+   /* Option 3: Or try out a Demo. Don't forget to enable the Demos in lv_conf.h. E.g. LV_USE_DEMOS_WIDGETS*/
+   // lv_Demo_widgets();
+   // lv_Demo_benchmark();
+   // lv_Demo_keypad_encoder();
+   // lv_Demo_music();
+   // lv_Demo_stress();
+ }
+
+ Serial.println("Setup done");
+}
+
+void loop() {
+ lv_timer_handler(); /* let the GUI do its work */
+
+// #ifdef DIRECT_RENDER_MODE
+// #if (LV_COLOR_16_SWAP&#160;!= 0)
+//   gfx-&gt;draw16bitBeRGBBitmap(0, 0, (uint16_t *)disp_draw_buf, screenWidth, screenHeight);
+// #else
+//   gfx-&gt;draw16bitRGBBitmap(0, 0, (uint16_t *)disp_draw_buf, screenWidth, screenHeight);
+// #endif
+// #endif  // !DIRECT_RENDER_MODE
+
+ delay(5);
+}
+</pre>
+</div>
+<p><b>Code Analysis</b>
+</p>
+<ul><li><code>setup()</code>:
+<ul><li>Initialize the screen and LVGL</li></ul></li>
+<li><code>loop()</code>:
+<ul><li>Call lv_timer_handler to let LVGL handle handle graphical interface tasks<br /></li></ul></li></ul>
+<h4><span class="mw-headline" id="10_lvgl_arduino_v9"><b>10_lvgl_arduino_v9</b></span></h4>
+<p>This demo demonstrates how to use ESP32-Touch-LCD-3.5 to run the lvgl (v9.3.0) demo.<br />
+<b>It is required to install lvgl v9.3.0 version. If you have installed other version, please reinstall.</b> ​<br />
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Arduino_10.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Arduino 10.png" src="/w/upload/d/dc/ESP32-S3-Touch-LCD-3.5_Arduino_10.png" decoding="async" loading="lazy" width="389" height="438" /></a>
+</p><p><b>Result Demonstration</b><br />
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Arduino_11.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Arduino 11.png" src="/w/upload/d/d5/ESP32-S3-Touch-LCD-3.5_Arduino_11.png" decoding="async" loading="lazy" width="461" height="658" /></a><br />
+</p><p><b>Code</b>
+</p>
+<div class="toccolours mw-collapsible mw-collapsed">
+<p>10_lvgl_example_v9.ino
+</p>
+<div class="mw-collapsible-content">
+<pre>/*Using LVGL with Arduino requires some extra steps:
+ *Be sure to read the docs here: <a target="_blank" rel="nofollow noreferrer noopener" class="external free" href="https://docs.lvgl.io/master/get-started/platforms/arduino.html">https://docs.lvgl.io/master/get-started/platforms/arduino.html</a>  */
+
+#include &lt;lvgl.h&gt;
+
+/*To use the built-in examples and Demos of LVGL uncomment the includes below respectively.
+ *You also need to copy `lvgl/examples` to `lvgl/src/examples`. Similarly for the Demos `lvgl/Demos` to `lvgl/src/Demos`.
+ *Note that the `lv_examples` library is for LVGL v7 and you shouldn't install it for this version (since LVGL v8)
+ *as the examples and Demos are now part of the main LVGL library. */
+
+// #include &lt;examples/lv_examples.h&gt;
+// #include &lt;Demos/lv_Demos.h&gt;
+
+// #define DIRECT_RENDER_MODE // Uncomment to enable full frame buffer
+
+
+#include &lt;Arduino_GFX_Library.h&gt;
+
+#include "TCA9554.h"
+
+#include "TouchDrvFT6X36.hpp"
+#include &lt;Wire.h&gt;
+
+
+#define GFX_BL 25  // default backlight pin, you may replace DF_GFX_BL to actual backlight pin
+
+TCA9554 TCA(0x20);
+
+Arduino_DataBus *bus = new Arduino_ESP32SPI(27 /* DC */, 5 /* CS */, 18 /* SCK */, 23 /* MOSI */, 19 /* MISO */);
+
+Arduino_GFX *gfx = new Arduino_ST7796(bus, GFX_NOT_DEFINED /* RST */, 0 /* rotation */, true /* IPS */);
+
+TouchDrvFT6X36 touch;
+
+
+uint32_t screenWidth;
+uint32_t screenHeight;
+uint32_t bufSize;
+lv_display_t *disp;
+lv_color_t *disp_draw_buf1;
+lv_color_t *disp_draw_buf2;
+
+#if LV_USE_LOG&#160;!= 0
+void my_print(lv_log_level_t level, const char *buf)
+{
+ LV_UNUSED(level);
+ Serial.println(buf);
+ Serial.flush();
+}
+#endif
+
+uint32_t millis_cb(void)
+{
+ return millis();
+}
+
+/* LVGL calls it when a rendered image needs to copied to the display*/
+void my_disp_flush(lv_display_t *disp, const lv_area_t *area, uint8_t *px_map)
+{
+ uint32_t w = lv_area_get_width(area);
+ uint32_t h = lv_area_get_height(area);
+
+ gfx-&gt;draw16bitRGBBitmap(area-&gt;x1, area-&gt;y1, (uint16_t *)px_map, w, h);
+
+ /*Call it to tell LVGL you are ready*/
+ lv_disp_flush_ready(disp);
+}
+
+/*Read the touchpad*/
+void my_touchpad_read(lv_indev_t *indev, lv_indev_data_t *data)
+{
+ int16_t x[1], y[1];
+ uint8_t touched = touch.getPoint(x, y, 1);
+
+ if (touched) {
+   data-&gt;state = LV_INDEV_STATE_PR;
+
+   /*Set the coordinates*/
+   data-&gt;point.x = x[0];
+   data-&gt;point.y = y[0];
+ } else {
+   data-&gt;state = LV_INDEV_STATE_REL;
+ }
+}
+
+void setup()
+{
+#ifdef DEV_DEVICE_INIT
+ DEV_DEVICE_INIT();
+#endif
+ Wire.begin(21, 22);
+ TCA.begin();
+ TCA.pinMode1(0, OUTPUT);
+ TCA.pinMode1(1, OUTPUT);
+ TCA.write1(0, 1);
+ TCA.write1(1, 1);
+ delay(10);
+ TCA.write1(0, 0);
+ TCA.write1(1, 0);
+ delay(10);
+ TCA.write1(0, 1);
+ TCA.write1(1, 1);
+ delay(200);
+
+ Serial.begin(115200);
+ // Serial.setDebugOutput(true);
+ // while(!Serial);
+ Serial.println("Arduino_GFX LVGL_Arduino_v9 example ");
+ String LVGL_Arduino = String('V') + lv_version_major() + "." + lv_version_minor() + "." + lv_version_patch();
+ Serial.println(LVGL_Arduino);
+
+ // Init Display
+ if (!gfx-&gt;begin())
+ {
+   Serial.println("gfx-&gt;begin() failed!");
+ }
+ gfx-&gt;fillScreen(RGB565_BLACK);
+
+#ifdef GFX_BL
+ pinMode(GFX_BL, OUTPUT);
+ digitalWrite(GFX_BL, HIGH);
+#endif
+
+ // Init touch device
+ if (!touch.begin(Wire, FT6X36_SLAVE_ADDRESS)) {
+   Serial.println("Failed to find FT6X36 - check your wiring!");
+   while (1) {
+     delay(1000);
+   }
+ }
+
+ lv_init();
+
+ /*Set a tick source so that LVGL will know how much time elapsed. */
+ lv_tick_set_cb(millis_cb);
+
+ /* register print function for debugging */
+#if LV_USE_LOG&#160;!= 0
+ lv_log_register_print_cb(my_print);
+#endif
+
+ screenWidth = gfx-&gt;width();
+ screenHeight = gfx-&gt;height();
+
+#ifdef DIRECT_RENDER_MODE
+ bufSize = screenWidth * screenHeight;
+ disp_draw_buf1 = (lv_color_t *)heap_caps_malloc(bufSize * 2, MALLOC_CAP_SPIRAM | MALLOC_CAP_8BIT);
+ disp_draw_buf2 = (lv_color_t *)heap_caps_malloc(bufSize * 2, MALLOC_CAP_SPIRAM | MALLOC_CAP_8BIT);
+#else
+ bufSize = screenWidth * 40;
+ disp_draw_buf1 = (lv_color_t *)heap_caps_malloc(bufSize * 2, MALLOC_CAP_INTERNAL | MALLOC_CAP_8BIT);
+ disp_draw_buf2 = (lv_color_t *)heap_caps_malloc(bufSize * 2, MALLOC_CAP_INTERNAL | MALLOC_CAP_8BIT);
+#endif
+ if (!disp_draw_buf1 || !disp_draw_buf2)
+ {
+   Serial.println("LVGL disp_draw_buf allocate failed!");
+ }
+ else
+ {
+   disp = lv_display_create(screenWidth, screenHeight);
+   lv_display_set_flush_cb(disp, my_disp_flush);
+#ifdef DIRECT_RENDER_MODE
+   lv_display_set_buffers(disp, disp_draw_buf1, disp_draw_buf2, bufSize * 2, LV_DISPLAY_RENDER_MODE_DIRECT);
+#else
+   lv_display_set_buffers(disp, disp_draw_buf1, disp_draw_buf2, bufSize * 2, LV_DISPLAY_RENDER_MODE_PARTIAL);
+#endif
+
+   /*Initialize the (dummy) input device driver*/
+   lv_indev_t *indev = lv_indev_create();
+   lv_indev_set_type(indev, LV_INDEV_TYPE_POINTER); /*Touchpad should have POINTER type*/
+   lv_indev_set_read_cb(indev, my_touchpad_read);
+
+   /* Option 1: Create a simple label
+    * ---------------------
+    */
+   lv_obj_t *label = lv_label_create(lv_scr_act());
+   lv_label_set_text(label, "Hello Arduino, I'm LVGL!(V" GFX_STR(LVGL_VERSION_MAJOR) "." GFX_STR(LVGL_VERSION_MINOR) "." GFX_STR(LVGL_VERSION_PATCH) ")");
+   lv_obj_align(label, LV_ALIGN_CENTER, 0, 0);
+
+   lv_obj_t *sw = lv_switch_create(lv_scr_act());
+   lv_obj_align(sw, LV_ALIGN_TOP_MID, 0, 50);
+
+   sw = lv_switch_create(lv_scr_act());
+   lv_obj_align(sw, LV_ALIGN_BOTTOM_MID, 0, -50);
+
+   /* Option 2: Try an example. See all the examples
+    *  - Online: <a target="_blank" rel="nofollow noreferrer noopener" class="external free" href="https://docs.lvgl.io/master/examples.html">https://docs.lvgl.io/master/examples.html</a>
+    *  - Source codes: <a target="_blank" rel="nofollow noreferrer noopener" class="external free" href="https://github.com/lvgl/lvgl/tree/master/examples">https://github.com/lvgl/lvgl/tree/master/examples</a>
+    * ----------------------------------------------------------------
+    */
+   // lv_example_btn_1();
+
+   /* Option 3: Or try out a Demo. Don't forget to enable the Demos in lv_conf.h. E.g. LV_USE_DEMOS_WIDGETS
+    * -------------------------------------------------------------------------------------------
+    */
+   // lv_Demo_widgets();
+   // lv_Demo_benchmark();
+   // lv_Demo_keypad_encoder();
+   // lv_Demo_music();
+   // lv_Demo_stress();
+ }
+
+ Serial.println("Setup done");
+}
+
+void loop()
+{
+ lv_task_handler(); /* let the GUI do its work */
+ delay(5);
+}
+</pre>
+</div>
+<p><b>Code Analysis</b>
+</p>
+<ul><li><code>my_disp_flush()</code>:
+<ul><li>This function is the refresh function of the LVGL display driver. It is responsible for refreshing the LVGL drawing buffer content to the display screen;</li>
+<li>Based on different color formats, call the corresponding functions of the <code>gfx</code> object to draw the bitmap to a specific area;</li>
+<li>Finally, LVGL is notified that the refresh of the display has been completed.</li></ul></li>
+<li><code>loop()</code>:
+<ul><li>Call <code>lv_timer_handler</code> to let LVGL handle handle graphical interface tasks<br /></li>
+<li>Increase the frequency of data polling with <code>delay(5)</code> to ensure that sensor data is captured in a timely manner and the display is updated.</li></ul></li></ul>
+<h4><span class="mw-headline" id="11_bt_music_receiver_arduino_i2s"><b>11_bt_music_receiver_arduino_i2s</b></span></h4>
+<p>This demo demonstrates that how to use ESP32-Touch-LCD-3.5 to display axp2101 data using lvgl<br />
+<b>Set Partition Scheme to "Custom" </b><br />
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Arduino_12.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Arduino 12.png" src="/w/upload/4/48/ESP32-S3-Touch-LCD-3.5_Arduino_12.png" decoding="async" loading="lazy" width="372" height="783" /></a>
+</p>
+<ul><li>QQ Music: Settings -&gt;Lyrics -&gt;Car Bluetooth Lyrics</li>
+<li>NetEase Cloud Music: Settings - &gt; Universal - &gt; External Devices - &gt; External Devices Bluetooth Lyrics</li></ul>
+<p><b>Result Demonstration</b>
+</p>
+<ul><li>Connect your phone or tablet to Bluetooth. (Model: ESP32-Touch-LCD-3.5)</li>
+<li>The song information is displayed on the screen</li></ul>
+<p><a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Arduino_13.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Arduino 13.png" src="/w/upload/7/78/ESP32-S3-Touch-LCD-3.5_Arduino_13.png" decoding="async" loading="lazy" width="501" height="374" /></a>
+</p>
+<h1><span class="mw-headline" id="Working_with_ESP-IDF">Working with ESP-IDF</span></h1>
+<p>This chapter includes the following two sections, please read as needed:
+</p>
+<ul><li><a href="#ESP-IDF_Get_Started">ESP-IDF Get Started</a></li>
+<li><a href="#Configure_Development_Environment">Configure Development Environment</a></li>
+<li><a href="#Demo">Demo</a></li></ul>
+<h2><span class="mw-headline" id="ESP-IDF_Get_Started">ESP-IDF Get Started</span></h2>
+<p>We have prepared a general introductory tutorial <a href="#ESP-IDF_Get_Started">ESP-IDF Get Started</a> for you.
+</p>
+<ul><li>Section 0 ESP32 Introduction</li>
+<li>Section 1  Set Up Environment</li>
+<li>Section 2  Run Demo</li>
+<li>Section 3  Create Project</li>
+<li>Section 4  Use Component</li>
+<li>Section 5  Debug Demo</li>
+<li>Section 6  FreeRTOS</li>
+<li>Section 7  Drive Peripheral</li>
+<li>Section 8  Wi-Fi Programming</li>
+<li>Section 9  BLE Programming</li></ul>
+<p><b>Note</b>: This tutorial uses <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://www.waveshare.com/esp32-s3-zero.htm">ESP32 S3 Zero</a> as a teaching example, and all hardware code is based on its pin layout. Before proceeding with hands-on practice, it is recommended that you refer to the pinout definition of the development board in your hand to confirm that the pin configuration is correct.
+</p>
+<h2><span class="mw-headline" id="Configure_Development_Environment_2">Configure Development Environment</span></h2>
+<div role="note" class="note note-info"><b>Note</b>: The following environment settings are applicable to Windows 10/11 systems. For Mac/Linux users, please refer to the <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html"><b>Official instructions</b></a> </div>
+<p>1. Download and install <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://code.visualstudio.com/">Visual Studio Code</a>.<br />
+</p><p>2. In VS Code, open the <b>Extensions</b> view by clicking the <a href="/wiki/File:Extensions_icon.jpg" class="image"><img alt="Extensions icon.jpg" src="/w/upload/6/6f/Extensions_icon.jpg" decoding="async" loading="lazy" width="35" height="35" /></a> icon in the VS Code sidebar or using the shortcut (Ctrl+Shift+X). Then, search for the <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://marketplace.visualstudio.com/items?itemName=espressif.esp-idf-extension">ESP-IDF</a> extension and install it.<br />
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_ESP-IDF_1.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 ESP-IDF 1.png" src="/w/upload/thumb/d/d4/ESP32-S3-Touch-LCD-3.5_ESP-IDF_1.png/450px-ESP32-S3-Touch-LCD-3.5_ESP-IDF_1.png" decoding="async" loading="lazy" width="450" height="372" srcset="/w/upload/d/d4/ESP32-S3-Touch-LCD-3.5_ESP-IDF_1.png 1.5x" /></a>
+</p><p>3. After installing the extension, an Espressif icon <a href="/wiki/File:Label2.jpg" class="image"><img alt="Label2.jpg" src="/w/upload/2/2c/Label2.jpg" decoding="async" loading="lazy" width="37" height="38" /></a> will appear in the activity bar on the left side of VS Code. Clicking this icon will display the basic command list for the ESP-IDF extension. Select <b>Configure ESP-IDF extension</b> under <b>Advanced</b>.<br />
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_ESP-IDF_2.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 ESP-IDF 2.png" src="/w/upload/2/2c/ESP32-S3-Touch-LCD-3.5_ESP-IDF_2.png" decoding="async" loading="lazy" width="450" height="880" /></a>
+</p><p>4. Choose <b>Express</b> to enter quick configuration mode:<br />
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_ESP-IDF_3.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 ESP-IDF 3.png" src="/w/upload/6/6c/ESP32-S3-Touch-LCD-3.5_ESP-IDF_3.png" decoding="async" loading="lazy" width="800" height="533" /></a>
+</p><p>5. Modify the following options as needed:
+</p>
+<ul><li><b>Select download server</b>:
+<ul><li>Espressif: Use Espressif's China server for faster download speeds.</li>
+<li>Github: Use the official GitHub release link.</li></ul></li>
+<li><b>ESP-IDF version</b>: The corresponding version is usually selected according to the requirements of the development board, and it is recommended to use the latest official version if there are no special requirements. For <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://www.waveshare.com/esp32-s3-touch-lcd-1.69.htm">ESP32-S3-Touch-LCD-1.69</a>, it is recommended to use the Espressif IDF version ≥ v5.3.1.</li>
+<li><b>ESP-IDF container directory</b>: It is recommended to use the default address, or use a purely English path that does not contain spaces.</li>
+<li><b>ESP-IDF tools directory</b>: It is recommended to use the default address, or use a path that is purely in English and does not contain spaces.</li></ul>
+<p><a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_ESP-IDF_4.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 ESP-IDF 4.png" src="/w/upload/7/70/ESP32-S3-Touch-LCD-3.5_ESP-IDF_4.png" decoding="async" loading="lazy" width="900" height="597" /></a>
+</p><p>6. Click <b>Install</b> to begin installation. You will see a page displaying the installation progress, including the progress status of ESP-IDF download, ESP-IDF tool download and installation, as well as the creation of the Python virtual environment.
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_ESP-IDF_5.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 ESP-IDF 5.png" src="/w/upload/8/89/ESP32-S3-Touch-LCD-3.5_ESP-IDF_5.png" decoding="async" loading="lazy" width="800" height="534" /></a>
+</p><p>7. If installed correctly, you will see a prompt indicating that all settings are configured, and you can then start using the extension.
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_ESP-IDF_6.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 ESP-IDF 6.png" src="/w/upload/9/9f/ESP32-S3-Touch-LCD-3.5_ESP-IDF_6.png" decoding="async" loading="lazy" width="800" height="538" /></a>
+</p>
+<div role="note" class="note note-info">Note: If ESP-IDF installation fails or needs to be reinstalled, you can try deleting the <code>C:\Users\%Username%\esp</code> and <code>C:\Users\%Username%\.espressif</code> folders and then retry.</div>
+<h2><span class="mw-headline" id="Demo_2">Demo</span></h2>
+<p>The ESP-IDF demo is located in the ESP-IDF directory of the <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://github.com/waveshareteam/ESP32-Touch-LCD-3.5/tree/main/examples">demo</a> package.
+</p>
+<h4><span class="mw-headline" id="01_factory"><b>01_factory</b></span></h4>
+<p>This demo is a comprehensive demo of ESP32-Touch-LCD-3.5, which is also the default demo flashed at factory
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Demo_1.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Demo 1.png" src="/w/upload/thumb/8/8f/ESP32-S3-Touch-LCD-3.5_Demo_1.png/200px-ESP32-S3-Touch-LCD-3.5_Demo_1.png" decoding="async" loading="lazy" width="200" height="151" srcset="/w/upload/thumb/8/8f/ESP32-S3-Touch-LCD-3.5_Demo_1.png/300px-ESP32-S3-Touch-LCD-3.5_Demo_1.png 1.5x, /w/upload/thumb/8/8f/ESP32-S3-Touch-LCD-3.5_Demo_1.png/400px-ESP32-S3-Touch-LCD-3.5_Demo_1.png 2x" /></a><a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Demo_2.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Demo 2.png" src="/w/upload/thumb/9/90/ESP32-S3-Touch-LCD-3.5_Demo_2.png/200px-ESP32-S3-Touch-LCD-3.5_Demo_2.png" decoding="async" loading="lazy" width="200" height="151" srcset="/w/upload/thumb/9/90/ESP32-S3-Touch-LCD-3.5_Demo_2.png/300px-ESP32-S3-Touch-LCD-3.5_Demo_2.png 1.5x, /w/upload/thumb/9/90/ESP32-S3-Touch-LCD-3.5_Demo_2.png/400px-ESP32-S3-Touch-LCD-3.5_Demo_2.png 2x" /></a><a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Demo_3.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Demo 3.png" src="/w/upload/thumb/3/37/ESP32-S3-Touch-LCD-3.5_Demo_3.png/200px-ESP32-S3-Touch-LCD-3.5_Demo_3.png" decoding="async" loading="lazy" width="200" height="150" srcset="/w/upload/thumb/3/37/ESP32-S3-Touch-LCD-3.5_Demo_3.png/300px-ESP32-S3-Touch-LCD-3.5_Demo_3.png 1.5x, /w/upload/thumb/3/37/ESP32-S3-Touch-LCD-3.5_Demo_3.png/400px-ESP32-S3-Touch-LCD-3.5_Demo_3.png 2x" /></a><a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Demo_4.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Demo 4.png" src="/w/upload/thumb/e/eb/ESP32-S3-Touch-LCD-3.5_Demo_4.png/200px-ESP32-S3-Touch-LCD-3.5_Demo_4.png" decoding="async" loading="lazy" width="200" height="150" srcset="/w/upload/thumb/e/eb/ESP32-S3-Touch-LCD-3.5_Demo_4.png/300px-ESP32-S3-Touch-LCD-3.5_Demo_4.png 1.5x, /w/upload/thumb/e/eb/ESP32-S3-Touch-LCD-3.5_Demo_4.png/400px-ESP32-S3-Touch-LCD-3.5_Demo_4.png 2x" /></a><a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Demo_5.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Demo 5.png" src="/w/upload/thumb/f/f8/ESP32-S3-Touch-LCD-3.5_Demo_5.png/200px-ESP32-S3-Touch-LCD-3.5_Demo_5.png" decoding="async" loading="lazy" width="200" height="151" srcset="/w/upload/thumb/f/f8/ESP32-S3-Touch-LCD-3.5_Demo_5.png/300px-ESP32-S3-Touch-LCD-3.5_Demo_5.png 1.5x, /w/upload/thumb/f/f8/ESP32-S3-Touch-LCD-3.5_Demo_5.png/400px-ESP32-S3-Touch-LCD-3.5_Demo_5.png 2x" /></a>
+</p><p><br />
+<b>Code analysis</b>
+</p><p>It initializes various peripherals of the system, loads the LVGL display demo
+</p>
+<pre> esp_i2c_port_init(&amp;i2c_bus_handle);
+ esp_spi_port_init(LCD_BUFFER_SIZE);
+ esp_sdcard_port_init();
+ io_expander_init();
+ esp_3inch5_display_port_init(&amp;io_handle, &amp;panel_handle, LCD_BUFFER_SIZE);
+ esp_3inch5_touch_port_init(&amp;touch_handle, i2c_bus_handle, EXAMPLE_LCD_H_RES, EXAMPLE_LCD_V_RES, EXAMPLE_DISPLAY_ROTATION);
+ esp_axp2101_port_init(i2c_bus_handle);
+ vTaskDelay(pdMS_TO_TICKS(200));
+ esp_es8311_port_init(i2c_bus_handle);
+ esp_pcf85063_port_init(i2c_bus_handle);
+ esp_wifi_port_init("WSTEST", "waveshare0755");
+ esp_3inch5_brightness_port_init();
+ esp_3inch5_brightness_port_set(80);
+ lv_port_init();
+</pre>
+<p><br />
+</p>
+<h4><span class="mw-headline" id="02_axp2101_example_2"><b>02_axp2101_example</b></span></h4>
+<p>This demo demonstrates how ESP32-Touch-LDC-3.5 uses XPowersLib library to drive AXP2101 and print data through serial port<br />
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Demo_6.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Demo 6.png" src="/w/upload/f/f7/ESP32-S3-Touch-LCD-3.5_Demo_6.png" decoding="async" loading="lazy" width="600" height="398" /></a>
+</p>
+<h4><span class="mw-headline" id="03_button_power_save"><b>03_button_power_save</b></span></h4>
+<p>This demo demonstrates how ESP32-Touch-LCD-3.5 uses espressif/button library to drive buttons and wake up from sleep mode using the BOOT button<br />
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Demo_7.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Demo 7.png" src="/w/upload/7/7f/ESP32-S3-Touch-LCD-3.5_Demo_7.png" decoding="async" loading="lazy" width="747" height="360" /></a>
+</p>
+<h4><span class="mw-headline" id="04_pcf85063_example"><b>04_pcf85063_example</b></span></h4>
+<p>This demo demonstrates how ESP32-Touch-LDC-3.5 uses sensorlib library to drive pcf85063 and print data through serial port
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Demo_8.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Demo 8.png" src="/w/upload/f/f5/ESP32-S3-Touch-LCD-3.5_Demo_8.png" decoding="async" loading="lazy" width="803" height="311" /></a>
+</p>
+<h4><span class="mw-headline" id="05_tca9554_example"><b>05_tca9554_example</b></span></h4>
+<p>This demo demonstrates how ESP32-Touch-LCD-3.5 uses espressif/esp_io_expander_tca9554 library to drive tca9554 and perform input/output operations on the extended IO
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Demo_9.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Demo 9.png" src="/w/upload/6/63/ESP32-S3-Touch-LCD-3.5_Demo_9.png" decoding="async" loading="lazy" width="794" height="501" /></a>
+</p>
+<h4><span class="mw-headline" id="06_sd_card_test"><b>06_sd_card_test</b></span></h4>
+<p>This demo demonstrates that ESP32-Touch-LCD-3.5 tests the read and write functions of the TF card
+</p><p><b>Hardware Connection</b>
+</p>
+<ul><li>Connect the board to the computer</li>
+<li>Insert the TF card into the card slot (TF card needs to be formatted as FAT32)</li></ul>
+<p><a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Demo_10.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Demo 10.png" src="/w/upload/f/fa/ESP32-S3-Touch-LCD-3.5_Demo_10.png" decoding="async" loading="lazy" width="721" height="447" /></a>
+</p><p><b>Code analysis</b>
+</p>
+<ul><li>SPI initialization:</li></ul>
+<pre> spi_bus_config_t bus_cfg = {
+     .mosi_io_num = PIN_NUM_MOSI,
+     .miso_io_num = PIN_NUM_MISO,
+     .sclk_io_num = PIN_NUM_CLK,
+     .quadwp_io_num = -1,
+     .quadhd_io_num = -1,
+     .max_transfer_sz = 4000,
+ };
+
+ ret = spi_bus_initialize(host.slot, &amp;bus_cfg, SDSPI_DEFAULT_DMA);
+ if (ret&#160;!= ESP_OK) {
+     ESP_LOGE(TAG, "Failed to initialize bus.");
+     return;
+ }
+</pre>
+<ul><li>TF card initialization and mounting:</li></ul>
+<pre> sdspi_device_config_t slot_config = SDSPI_DEVICE_CONFIG_DEFAULT();
+ slot_config.gpio_cs = PIN_NUM_CS;
+ slot_config.host_id = host.slot;
+
+ ESP_LOGI(TAG, "Mounting filesystem");
+ ret = esp_vfs_fat_sdspi_mount(mount_point, &amp;host, &amp;slot_config, &amp;mount_config, &amp;card);
+</pre>
+<h4><span class="mw-headline" id="07_lvgl_example"><b>07_lvgl_example</b></span></h4>
+<p>This demo demonstrates that ESP32-Touch-LCD-3.5 runs the lvgl demos
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Demo_11.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Demo 11.png" src="/w/upload/d/d4/ESP32-S3-Touch-LCD-3.5_Demo_11.png" decoding="async" loading="lazy" width="793" height="597" /></a>
+</p><p><b>Code Analysis</b>
+</p>
+<ul><li>Initialize LCD, screen touch, and LVGL:</li></ul>
+<pre> app_i2c_init();
+ app_io_expander_init();
+
+ /* LCD HW initialization */
+ ESP_ERROR_CHECK(app_lcd_init());
+
+ /* Touch initialization */
+ ESP_ERROR_CHECK(app_touch_init());
+
+ /* LVGL initialization */
+ ESP_ERROR_CHECK(app_lvgl_init());
+</pre>
+<h4><span class="mw-headline" id="08_lvgl_audio_play"><b>08_lvgl_audio_play</b></span></h4>
+<p>This demo uses lvgl to display images, and you can switch between images by swiping left and right
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Demo_12.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Demo 12.png" src="/w/upload/6/6f/ESP32-S3-Touch-LCD-3.5_Demo_12.png" decoding="async" loading="lazy" width="725" height="448" /></a>
+</p>
+<h4><span class="mw-headline" id="09_lvgl_image"><b>09_lvgl_image</b></span></h4>
+<p>This demo uses lvgl to display images, and you can switch between images by swiping left and right
+<a href="/wiki/File:ESP32-S3-Touch-LCD-3.5_Demo_13.png" class="image"><img alt="ESP32-S3-Touch-LCD-3.5 Demo 13.png" src="/w/upload/1/16/ESP32-S3-Touch-LCD-3.5_Demo_13.png" decoding="async" loading="lazy" width="723" height="447" /></a>
+</p>
+<h1><span class="mw-headline" id="Resources">Resources</span></h1>
+<h2><span class="mw-headline" id="Hardware_Resources">Hardware Resources</span></h2>
+<h3><span class="mw-headline" id="Schematic_Diagram">Schematic Diagram</span></h3>
+<ul><li>Schematic diagram: <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/ESP32-Touch-LCD-3.5/ESP32-Touch-LCD-3.5_Rev1.1.pdf">Schematic</a></li></ul>
+<h2><span class="mw-headline" id="Technical_Manuals">Technical Manuals</span></h2>
+<h3><span class="mw-headline" id="ESP32_Chip_Manuals">ESP32 Chip Manuals</span></h3>
+<ul><li>Datasheet: <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://documentation.espressif.com/esp32_datasheet_en.pdf">ESP32 datasheet</a></li>
+<li>Technical Manual: <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://documentation.espressif.com/esp32_technical_reference_manual_en.pdf">ESP32 technical manual</a></li></ul>
+<h3><span class="mw-headline" id="Onboard_Device_Datasheets">Onboard Device Datasheets</span></h3>
+<ul><li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/common/PCF85063A.pdf">PCF85063A datasheet</a></li>
+<li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/common/ST7796S_Datasheet.pdf">ST7796S datasheet</a></li>
+<li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/common/FT6336U_Datasheet.pdf">FT6336U datasheet</a></li>
+<li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/common/ES8311.DS.pdf">ES8311 datasheet</a></li>
+<li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/common/ES8311.user.Guide.pdf">ES8311 user guide</a></li>
+<li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/common/X-power-AXP2101_SWcharge_V1.0.pdf">AXP2101 datasheet</a></li></ul>
+<h2><span class="mw-headline" id="Demo_3">Demo</span></h2>
+<p>• Demo (ESP-IDF and Arduino): <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://github.com/waveshareteam/ESP32-Touch-LCD-3.5/tree/main/examples">ESP32-Touch-LCD-3.5 Demo</a>
+</p>
+<h1><span class="mw-headline" id="Support">Support</span></h1>
+<p><br />
+<br />
+</p>
+<div style="background:linear-gradient(to bottom right,#91C942,#7DB036); border-radius:15px; width:100%;min-width:750px;">
+<div style="display:flex;flex-direction: row;align-items: flex-start;">
+<div style="flex:l; font-size:15px; width:70%; margin-top:20px; margin-bottom:20px; margin-right:40px;padding-left:40px;">
+<p style="font-size:20px; font-weight:bold;">
+Technical Support
+</p>
+<p>
+If you need technical support or have any feedback/review, please click the <b>Submit Now</b> button to submit a ticket, Our support team will check and reply to you within 1 to 2 working days. Please be patient as we make every effort to help you to resolve the issue. 
+<br /> 
+Working Time: 9 AM - 6 PM GMT+8 (Monday to Friday)
+</p>
+</div>
+<div style="margin-top:94px;">
+<div id="service" style="display:flex; flex:r; background-color:#393939; color:white; text-align:center; font-size:20px; border-radius:20px;">
+<p><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://service.waveshare.com/">Submit Now</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></div></div></div></div></div></div></div></div></div></div>
+<!-- 
+NewPP limit report
+Cached time: 20261123181809
+Cache expiry: 0
+Dynamic content: true
+Complications: []
+CPU time usage: 0.311 seconds
+Real time usage: 0.474 seconds
+Preprocessor visited node count: 711/1000000
+Post‐expand include size: 10806/2097152 bytes
+Template argument size: 3778/2097152 bytes
+Highest expansion depth: 5/40
+Expensive parser function count: 0/100
+Unstrip recursion depth: 0/20
+Unstrip post‐expand size: 94/5000000 bytes
+-->
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%   55.332      1 -total
+ 41.69%   23.066      1 Template:Infobox_item
+ 32.06%   17.737      1 Template:Servicebox1
+ 22.49%   12.447      4 Template:Note
+-->
+</div></div>								<div class="printfooter">
+				Retrieved from "<a dir="ltr" href="https://www.waveshare.com/w/index.php?title=ESP32-Touch-LCD-3.5&amp;oldid=110905">https://www.waveshare.com/w/index.php?title=ESP32-Touch-LCD-3.5&amp;oldid=110905</a>"				</div>
+												<div id="catlinks" class="catlinks catlinks-allhidden" data-mw="interface"><div id="mw-hidden-catlinks" class="mw-hidden-catlinks mw-hidden-cats-hidden">Hidden categories: <ul><li><a href="/wiki/Category:SPI_interface" title="Category:SPI interface">SPI interface</a></li><li><a href="/wiki/Category:I2C_interface" title="Category:I2C interface">I2C interface</a></li></ul></div></div>												<div class="visualClear"></div>
+							</div>
+			<!-- /bodyContent -->
+		</div>
+						</div>
+				</div>
+			</div>
+			<!-- /content -->
+
+			<!-- sidebar-left -->
+			<div class="sidebar-wrapper sidebar-left-wrapper">
+				<div class="sidebar-container container">
+					<div class="row">
+						<div id="sidebar-left" class="col-md-2 col-md-offset-0">
+							<div id="tweekiTOC"></div>						</div>
+					</div>
+				</div>
+			</div>
+			<!-- /sidebar-left -->
+					<!-- footer -->
+			<div id="footer" role="contentinfo" class="footer container footer-sticky bg-light">
+			<ul id="footer-custom"><li class="dropup"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=ESP32-Touch-LCD-3.5" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Login / Create Account</a></li></ul><div style="clear:both"></div>			</div>
+			<!-- /footer -->
+		
+<script>
+var fbtFancyBoxOptions = {};
+</script>
+
+<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"limitreport":{"cputime":"0.311","walltime":"0.474","ppvisitednodes":{"value":711,"limit":1000000},"postexpandincludesize":{"value":10806,"limit":2097152},"templateargumentsize":{"value":3778,"limit":2097152},"expansiondepth":{"value":5,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":94,"limit":5000000},"timingprofile":["100.00%   55.332      1 -total"," 41.69%   23.066      1 Template:Infobox_item"," 32.06%   17.737      1 Template:Servicebox1"," 22.49%   12.447      4 Template:Note"]},"cachereport":{"timestamp":"20261123181809","ttl":0,"transientcontent":true}}});mw.config.set({"wgBackendResponseTime":955});});</script>	</body>
+</html>

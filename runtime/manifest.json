@@ -2509,12 +2509,12 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/model.json",
-      "sha256": "4dd4a7ee27feb37fa229c4e77b17ba712964b277bc55163797fd0a3171b48931",
-      "bytes": 117723,
+      "sha256": "8ec68341f09690172044cac0f5098dd59963521ab39614f6148647ecb0e2b952",
+      "bytes": 128939,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "objects/4d/4dd4a7ee27feb37fa229c4e77b17ba712964b277bc55163797fd0a3171b48931.json"
+        "path": "objects/8e/8ec68341f09690172044cac0f5098dd59963521ab39614f6148647ecb0e2b952.json"
       },
       "migrationSource": {
         "sha256": "186eee8019ddef1aa900cbd2e9612f6d55c4a0d56205f2c2c419491de8e1a3dc",
@@ -2527,6 +2527,14 @@
           "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
           "sourceArtifactSha256": "4dd4a7ee27feb37fa229c4e77b17ba712964b277bc55163797fd0a3171b48931",
           "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
+        },
+        {
+          "kind": "next10-seven-role-atomic-data-and-source-suffix",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "8ec68341f09690172044cac0f5098dd59963521ab39614f6148647ecb0e2b952",
+          "inputFreezeSha256": "f6244b0f7cdd925fdb37b697b70778fb52a53c9abb5e385bc0b22e697587f3f2",
+          "sourceSuffixFreezeSha256": "672216d1c55fa7ed3987563090fe1a4d32e35fbeb148f165d96794b41b01a11f",
           "newFirmwareOrElectricalPermissions": false
         }
       ]
@@ -9217,13 +9225,28 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-s3-lcd-1-28-b/SOURCE-RIGHTS.txt",
-      "sha256": "43191eff45f7a306045ec863a8b465a946be1589bc05fec630038831edccca22",
-      "bytes": 222,
+      "sha256": "eaaed49d43e79f9fea8f973e2f3ca47a0381d317018b807f0770ceb8a696ab8c",
+      "bytes": 462,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "models/waveshare-esp32-c3-lcd-0-71-case/SOURCE-RIGHTS.txt"
-      }
+        "path": "objects/ea/eaaed49d43e79f9fea8f973e2f3ca47a0381d317018b807f0770ceb8a696ab8c.txt"
+      },
+      "migrationSource": {
+        "sha256": "43191eff45f7a306045ec863a8b465a946be1589bc05fec630038831edccca22",
+        "bytes": 222,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "next10-seven-role-atomic-data-and-source-suffix",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "eaaed49d43e79f9fea8f973e2f3ca47a0381d317018b807f0770ceb8a696ab8c",
+          "inputFreezeSha256": "f6244b0f7cdd925fdb37b697b70778fb52a53c9abb5e385bc0b22e697587f3f2",
+          "sourceSuffixFreezeSha256": "672216d1c55fa7ed3987563090fe1a4d32e35fbeb148f165d96794b41b01a11f",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-s3-lcd-1-28-b/build-check.json",
@@ -9486,13 +9509,28 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-s3-lcd-1-28-b/source-manifest.json",
-      "sha256": "f002531e954d8a92f096b90c4dcd1911f0c4f39546b2d17c79959b3986daf3b1",
-      "bytes": 10792,
+      "sha256": "3c09c2a15ab892d094a6163b3c2ef7e37f4ee534be8c3a71b8491113d9da0688",
+      "bytes": 15202,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "models/waveshare-esp32-s3-lcd-1-28-b/source-manifest.json"
-      }
+        "path": "objects/3c/3c09c2a15ab892d094a6163b3c2ef7e37f4ee534be8c3a71b8491113d9da0688.json"
+      },
+      "migrationSource": {
+        "sha256": "f002531e954d8a92f096b90c4dcd1911f0c4f39546b2d17c79959b3986daf3b1",
+        "bytes": 10792,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "next10-seven-role-atomic-data-and-source-suffix",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "3c09c2a15ab892d094a6163b3c2ef7e37f4ee534be8c3a71b8491113d9da0688",
+          "inputFreezeSha256": "f6244b0f7cdd925fdb37b697b70778fb52a53c9abb5e385bc0b22e697587f3f2",
+          "sourceSuffixFreezeSha256": "672216d1c55fa7ed3987563090fe1a4d32e35fbeb148f165d96794b41b01a11f",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-s3-lcd-1-28/SOURCE-RIGHTS.txt",
@@ -16301,13 +16339,28 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-touch-lcd-3-5/model.json",
-      "sha256": "a91909c1fae9eb51dca0061941adfac60e29d265a73fc6258daa0d595e473fe3",
+      "sha256": "708819f16728d680a046428174a7bbecad71ee53bb9eb8f635fa08e7e22b0a06",
       "bytes": 40189,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "models/waveshare-esp32-touch-lcd-3-5/model.json"
-      }
+        "path": "objects/70/708819f16728d680a046428174a7bbecad71ee53bb9eb8f635fa08e7e22b0a06.json"
+      },
+      "migrationSource": {
+        "sha256": "a91909c1fae9eb51dca0061941adfac60e29d265a73fc6258daa0d595e473fe3",
+        "bytes": 40189,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "next10-seven-role-atomic-data-and-source-suffix",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "708819f16728d680a046428174a7bbecad71ee53bb9eb8f635fa08e7e22b0a06",
+          "inputFreezeSha256": "f6244b0f7cdd925fdb37b697b70778fb52a53c9abb5e385bc0b22e697587f3f2",
+          "sourceSuffixFreezeSha256": "672216d1c55fa7ed3987563090fe1a4d32e35fbeb148f165d96794b41b01a11f",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-touch-lcd-3-5/pcb-photo.jpg",
@@ -21159,12 +21212,12 @@
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-c6-lcd-0-85-en.json",
-      "sha256": "8ec89488e8ff09943a6c8eabaa5bc92e9e0b4846ce26b5d8245ba35043b1af9b",
-      "bytes": 98354,
+      "sha256": "ff557f8ad40514eb85470bf5cd47002a7c7165c7ccb1fbd9cd71563137531bd3",
+      "bytes": 120675,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "objects/8e/8ec89488e8ff09943a6c8eabaa5bc92e9e0b4846ce26b5d8245ba35043b1af9b.json"
+        "path": "objects/ff/ff557f8ad40514eb85470bf5cd47002a7c7165c7ccb1fbd9cd71563137531bd3.json"
       },
       "migrationSource": {
         "sha256": "23e3d9c4a2a04e7c189e38f4ae36830bebb1e14fb05fe6c4693c5195cfd47bc8",
@@ -21178,17 +21231,25 @@
           "sourceArtifactSha256": "8ec89488e8ff09943a6c8eabaa5bc92e9e0b4846ce26b5d8245ba35043b1af9b",
           "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
           "newFirmwareOrElectricalPermissions": false
+        },
+        {
+          "kind": "next10-seven-role-atomic-data-and-source-suffix",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "ff557f8ad40514eb85470bf5cd47002a7c7165c7ccb1fbd9cd71563137531bd3",
+          "inputFreezeSha256": "f6244b0f7cdd925fdb37b697b70778fb52a53c9abb5e385bc0b22e697587f3f2",
+          "sourceSuffixFreezeSha256": "672216d1c55fa7ed3987563090fe1a4d32e35fbeb148f165d96794b41b01a11f",
+          "newFirmwareOrElectricalPermissions": false
         }
       ]
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-c6-lcd-0-85.json",
-      "sha256": "e49a73ce07e7f505e49c83dcb54087b0f0a9f9173919926026ad90803d52a2ee",
-      "bytes": 98341,
+      "sha256": "51318787c48360cfd3115fb6c239f03c920f994552aa0db7e86d209f1b43f683",
+      "bytes": 120662,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "objects/e4/e49a73ce07e7f505e49c83dcb54087b0f0a9f9173919926026ad90803d52a2ee.json"
+        "path": "objects/51/51318787c48360cfd3115fb6c239f03c920f994552aa0db7e86d209f1b43f683.json"
       },
       "migrationSource": {
         "sha256": "e3650b3fe87d6a836cf8593c82923ca76db9d12627167c4c9e646307a341c24d",
@@ -21201,6 +21262,14 @@
           "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
           "sourceArtifactSha256": "e49a73ce07e7f505e49c83dcb54087b0f0a9f9173919926026ad90803d52a2ee",
           "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
+        },
+        {
+          "kind": "next10-seven-role-atomic-data-and-source-suffix",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "51318787c48360cfd3115fb6c239f03c920f994552aa0db7e86d209f1b43f683",
+          "inputFreezeSha256": "f6244b0f7cdd925fdb37b697b70778fb52a53c9abb5e385bc0b22e697587f3f2",
+          "sourceSuffixFreezeSha256": "672216d1c55fa7ed3987563090fe1a4d32e35fbeb148f165d96794b41b01a11f",
           "newFirmwareOrElectricalPermissions": false
         }
       ]
@@ -23322,13 +23391,28 @@
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-s3-lcd-1-28-b.json",
-      "sha256": "97e53c8c9cabbd0df5de354654dd9f1a986b0ca9bec1e996e0d24b254253af9f",
-      "bytes": 29216,
+      "sha256": "c99563d5f207692e7f33eb409ba93b1246a2dc280299ab7ea4e7a42b1b1337d0",
+      "bytes": 81315,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "knowledge/waveshare-esp32-s3-lcd-1-28-b.json"
-      }
+        "path": "objects/c9/c99563d5f207692e7f33eb409ba93b1246a2dc280299ab7ea4e7a42b1b1337d0.json"
+      },
+      "migrationSource": {
+        "sha256": "97e53c8c9cabbd0df5de354654dd9f1a986b0ca9bec1e996e0d24b254253af9f",
+        "bytes": 29216,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "next10-seven-role-atomic-data-and-source-suffix",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "c99563d5f207692e7f33eb409ba93b1246a2dc280299ab7ea4e7a42b1b1337d0",
+          "inputFreezeSha256": "f6244b0f7cdd925fdb37b697b70778fb52a53c9abb5e385bc0b22e697587f3f2",
+          "sourceSuffixFreezeSha256": "672216d1c55fa7ed3987563090fe1a4d32e35fbeb148f165d96794b41b01a11f",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-s3-lcd-1-28.json",
@@ -25055,23 +25139,53 @@
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-touch-lcd-3-5-no-battery.json",
-      "sha256": "d9395995fd149b10222dd738d1309dfee5758ca9288fb91b4330e0894cca46f4",
-      "bytes": 45102,
+      "sha256": "efb1c15a3297b1b5380a97a2ad2dcd94d96bced8a4206b2176ea7f030b868c85",
+      "bytes": 57999,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "knowledge/waveshare-esp32-touch-lcd-3-5-no-battery.json"
-      }
+        "path": "objects/ef/efb1c15a3297b1b5380a97a2ad2dcd94d96bced8a4206b2176ea7f030b868c85.json"
+      },
+      "migrationSource": {
+        "sha256": "d9395995fd149b10222dd738d1309dfee5758ca9288fb91b4330e0894cca46f4",
+        "bytes": 45102,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "next10-seven-role-atomic-data-and-source-suffix",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "efb1c15a3297b1b5380a97a2ad2dcd94d96bced8a4206b2176ea7f030b868c85",
+          "inputFreezeSha256": "f6244b0f7cdd925fdb37b697b70778fb52a53c9abb5e385bc0b22e697587f3f2",
+          "sourceSuffixFreezeSha256": "672216d1c55fa7ed3987563090fe1a4d32e35fbeb148f165d96794b41b01a11f",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-touch-lcd-3-5.json",
-      "sha256": "1c6025091144cc8dd65722ec6768e6cdc83562c7bae64aa29d0be7b9133bc749",
-      "bytes": 45073,
+      "sha256": "128ea05cd4981c26d38dd8504da20982d7446de38b31a1c54d02951554c80f5e",
+      "bytes": 57970,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "knowledge/waveshare-esp32-touch-lcd-3-5.json"
-      }
+        "path": "objects/12/128ea05cd4981c26d38dd8504da20982d7446de38b31a1c54d02951554c80f5e.json"
+      },
+      "migrationSource": {
+        "sha256": "1c6025091144cc8dd65722ec6768e6cdc83562c7bae64aa29d0be7b9133bc749",
+        "bytes": 45073,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "next10-seven-role-atomic-data-and-source-suffix",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "128ea05cd4981c26d38dd8504da20982d7446de38b31a1c54d02951554c80f5e",
+          "inputFreezeSha256": "f6244b0f7cdd925fdb37b697b70778fb52a53c9abb5e385bc0b22e697587f3f2",
+          "sourceSuffixFreezeSha256": "672216d1c55fa7ed3987563090fe1a4d32e35fbeb148f165d96794b41b01a11f",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/waveshare-general-driver-for-robots.json",

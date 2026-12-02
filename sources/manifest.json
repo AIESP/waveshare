@@ -1129,12 +1129,12 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-c6-lcd-0-85/model-plan.json",
-      "sha256": "57909bab279e66a0b1a3459542ddf91fe717c753d7f896c92feec1a590bd99cc",
-      "bytes": 117038,
+      "sha256": "8323e6202e139420fe7a774e51808c0626f4e84c20c6c39ec718b331177f1e92",
+      "bytes": 128230,
       "mode": 420,
       "storage": {
         "module": "waveshare-sources",
-        "path": "objects/57/57909bab279e66a0b1a3459542ddf91fe717c753d7f896c92feec1a590bd99cc.json"
+        "path": "objects/83/8323e6202e139420fe7a774e51808c0626f4e84c20c6c39ec718b331177f1e92.json"
       },
       "migrationSource": {
         "sha256": "c20b668b0bf26e7c8637b5805a4e278fc7506c89e865cb23c0dce094442c49cc",
@@ -1147,6 +1147,14 @@
           "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
           "sourceArtifactSha256": "57909bab279e66a0b1a3459542ddf91fe717c753d7f896c92feec1a590bd99cc",
           "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
+        },
+        {
+          "kind": "next10-seven-role-atomic-data-and-source-suffix",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "8323e6202e139420fe7a774e51808c0626f4e84c20c6c39ec718b331177f1e92",
+          "inputFreezeSha256": "f6244b0f7cdd925fdb37b697b70778fb52a53c9abb5e385bc0b22e697587f3f2",
+          "sourceSuffixFreezeSha256": "672216d1c55fa7ed3987563090fe1a4d32e35fbeb148f165d96794b41b01a11f",
           "newFirmwareOrElectricalPermissions": false
         }
       ]
@@ -15696,6 +15704,11 @@
       "path": "shared/source-archives-round09-nine-role.json",
       "sha256": "7dd5a75713a97ca59b67c98fb77f48c3142bfcf302a98c315fb52baedd329aa2",
       "bytes": 69289
+    },
+    {
+      "path": "shared/source-archives-next10-seven-role.json",
+      "sha256": "93b6e4846cbfbc8dbe1c92fa8a0254733f5bec1f2985952e8f291fb21de9bece",
+      "bytes": 115984
     }
   ]
 }
