@@ -16,11 +16,11 @@
       "positionMm": [
         0,
         0,
-        4.72
+        4.658
       ],
       "physicalBasis": "active-area",
       "activeAreaKnown": true,
-      "basis": "Exact manufacturer sources: curved AA53.48/VA54.08; flat display53.28 from the dimensioned photograph, separately from CAD VA53.88. Native glass top+0.02mm plane; physical calibration remains unverified."
+      "basis": "Own exact native cover component1 central planar viewing face 4.65mm +0.008mm estimated visual separation; not outer rim 4.7mm. Original AA unchanged. Source optics/refraction/per-pixel calibration and physical fit remain unverified."
     },
     "inspectionGroups": [
       {
@@ -1282,7 +1282,7 @@
     "reference-0.webp": "222627dcae091305215fd8970ff4fc5db139fd47bdfd94229d1756470195c124",
     "reference-1.webp": "c3ec204367275b9dd6cf58dea2108e52426564818ce90fda35064f594ba1b888",
     "geometry.bin.gz": "ce1380a4a0f8788af886dc40d7f966fca842253144f15fdfcabb61d8ff60a8eb",
-    "model-plan.json": "1224b1b1184e92c2aca1070a74f4f3cb637b31416de032939a60e63049d94e1c",
+    "model-plan.json": "5a33a7f2ce2a7544cd7e7f321bbb713ad14ff4465af2703ff3ce6e21065ac4e7",
     "source-manifest.json": "be63b8bd5d7ad535048c0821d2a3732cb82333c05a3844775ebb508e02b07729",
     "SOURCE-RIGHTS.txt": "db98217f94e667b7d645dc775aa799db31bc28184d2ddac0f3da670756cc722b"
   },
@@ -1381,7 +1381,81 @@
       "angleRadians": 0.4
     },
     "licenseFile": "SOURCE-RIGHTS.txt",
-    "materialBasis": "Native CAD colors where available; optical black follows the retained exact-family photograph. Grey means source material/color is unknown, not a measured finish."
+    "materialBasis": "Native CAD colors where available; optical black follows the retained exact-family photograph. Grey means source material/color is unknown, not a measured finish.",
+    "screenViewingFaceDepthCorrection": {
+      "tool": "tools/fix-waveshare-s3touch21-view-depth-20261202.py",
+      "toolSha256": "f5e3a895aba9a08ec8d8c3a52d8c05c41dbf8de5368ceb14f6cc4963a324d2d3",
+      "sourceProofSha256": "52f2ae41444442db957df4e03a85344e0d1662c08b01fd9e8987a50c18bceaf6",
+      "sourcePart": "native-cover-glass",
+      "sourceComponent": 1,
+      "beforeScreen": {
+        "shape": "circle",
+        "sizeMm": [
+          53.48,
+          53.48
+        ],
+        "positionMm": [
+          0,
+          0,
+          4.72
+        ],
+        "physicalBasis": "active-area",
+        "activeAreaKnown": true,
+        "basis": "Exact manufacturer sources: curved AA53.48/VA54.08; flat display53.28 from the dimensioned photograph, separately from CAD VA53.88. Native glass top+0.02mm plane; physical calibration remains unverified."
+      },
+      "afterScreen": {
+        "shape": "circle",
+        "sizeMm": [
+          53.48,
+          53.48
+        ],
+        "positionMm": [
+          0,
+          0,
+          4.658
+        ],
+        "physicalBasis": "active-area",
+        "activeAreaKnown": true,
+        "basis": "Own exact native cover component1 central planar viewing face 4.65mm +0.008mm estimated visual separation; not outer rim 4.7mm. Original AA unchanged. Source optics/refraction/per-pixel calibration and physical fit remain unverified."
+      },
+      "sourceOriginalSha256": "b659e05682fb845e5061816ef9b789af7a8b9bd98086873e4fe33947fe1b7f88",
+      "sourceStoredSha256": "f01fbced5f569ec10f8e4f7f37f2412821c1813701adbfdfa3f83359516f3056",
+      "actualViewingFace": {
+        "faceIndex": 12,
+        "zMm": 4.65,
+        "surfaceNormal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "faceOrientation": "TopAbs_Orientation.TopAbs_FORWARD",
+        "centralPointState": "TopAbs_State.TopAbs_IN",
+        "coversCentre": true,
+        "circleEdges": [
+          {
+            "radiusMm": 27.04,
+            "centreMm": [
+              0.0,
+              0.0,
+              4.65
+            ]
+          },
+          {
+            "radiusMm": 27.04,
+            "centreMm": [
+              0.0,
+              0.0,
+              4.65
+            ]
+          }
+        ]
+      },
+      "sourceRimMaxZmm": 4.7,
+      "visualSeparationEstimateMm": 0.008,
+      "sourceGeometryAndColoursRolesAaAndAllPortsUnchanged": true,
+      "sourceCadNotScaledOrHidden": true,
+      "notIndependentOpticalOrProductionCalibration": true
+    }
   },
   "sourceTransform": {
     "matrixRows": [

@@ -1,0 +1,1 @@
+Espressif official ESP32-C5-WROOM-1U STEP/GLB/datasheet and resource-page responses retain their original manufacturer rights. Public download alone does not establish an MIT redistribution licence. Source files are unchanged references; model geometry extraction/rigid placement and qualitative face materials are separately documented.

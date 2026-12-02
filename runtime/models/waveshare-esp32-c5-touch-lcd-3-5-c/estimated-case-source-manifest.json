@@ -1,0 +1,134 @@
+{
+  "sources": [
+    {
+      "id": "case-camera-gallery-4",
+      "captureKind": "raw-http-response",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c5-touch-lcd-3.5-c-4.jpg",
+      "finalUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c5-touch-lcd-3.5-c-4.jpg",
+      "fetchedAt": "2026-12-02T00:59:42.105224Z",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 83870,
+      "sha256": "260dafbeee6f64fab0b1bb7fc6a6680b6287dba42fd81a251f3ee71ccf45f7a3",
+      "file": "camera-gallery-4.jpg",
+      "role": "reference-only",
+      "rights": "Manufacturer source rights retained; public download does not establish an MIT redistribution licence.",
+      "captureTimestampDefinition": "Actual HTTP request start; originalprecision retained.",
+      "imagePixels": [
+        800,
+        800
+      ]
+    },
+    {
+      "id": "case-camera-gallery-5",
+      "captureKind": "raw-http-response",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c5-touch-lcd-3.5-c-5.jpg",
+      "finalUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c5-touch-lcd-3.5-c-5.jpg",
+      "fetchedAt": "2026-12-02T00:59:42.105299Z",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 16296,
+      "sha256": "9225175467d62aab7b0549393ee70442e5aa8bc7de4c7d9cab232b54c9a2946c",
+      "file": "camera-gallery-5.jpg",
+      "role": "reference-only",
+      "rights": "Manufacturer source rights retained; public download does not establish an MIT redistribution licence.",
+      "captureTimestampDefinition": "Actual HTTP request start; originalprecision retained.",
+      "imagePixels": [
+        800,
+        800
+      ]
+    },
+    {
+      "id": "case-camera-product",
+      "captureKind": "raw-http-response",
+      "url": "https://www.waveshare.com/esp32-c5-touch-lcd-3.5.htm?sku=35419",
+      "finalUrl": "https://www.waveshare.com/esp32-c5-touch-lcd-3.5.htm?sku=35419",
+      "fetchedAt": "2026-12-02T00:57:11.767652Z",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 283634,
+      "sha256": "16ce11a81d16ba5b2dadf461eba5f54d227ca707fd5f83d6ae5f6b1314f78a87",
+      "file": "camera-product.html.gz",
+      "role": "reference-only",
+      "rights": "Manufacturer source rights retained; public download does not establish an MIT redistribution licence.",
+      "captureTimestampDefinition": "Actual HTTP request start; original precision retained.",
+      "retained": {
+        "encoding": "gzip",
+        "bytes": 40043,
+        "sha256": "0f95b5f2cf6cd8fc57452ad505295bb5ea4fff3b14bc6e353cd5238f45dfc7fa"
+      }
+    },
+    {
+      "id": "case-product-sku35418",
+      "captureKind": "raw-http-response",
+      "url": "https://www.waveshare.com/esp32-c5-touch-lcd-3.5.htm?sku=35418",
+      "finalUrl": "https://www.waveshare.com/esp32-c5-touch-lcd-3.5.htm?sku=35418",
+      "fetchedAt": "2026-12-02T00:59:42.105357Z",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 283683,
+      "sha256": "26d78349109ee128f309802310a3d4764c2c21b9fd479623f6a3360c160e611a",
+      "file": "product-sku35418.html.gz",
+      "role": "reference-only",
+      "rights": "Manufacturer source rights retained; public download does not establish an MIT redistribution licence.",
+      "captureTimestampDefinition": "Actual HTTP request start; originalprecision retained.",
+      "retained": {
+        "encoding": "gzip",
+        "bytes": 40062,
+        "sha256": "84aa11d60da5d0be26b5e2c78cec5b9ba0cb3ea8e89e27926581f0f8cc3f8fd5"
+      },
+      "actualSelectedAttributes": [
+        "With built-in camera",
+        "Without Lithium Batt"
+      ],
+      "observed800ImageUrls": [
+        "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c5-touch-lcd-3.5-c-1_1.jpg",
+        "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c5-touch-lcd-3.5-c-2_1.jpg",
+        "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c5-touch-lcd-3.5-c-3_1.jpg",
+        "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c5-touch-lcd-3.5-c-4_1.jpg",
+        "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c5-touch-lcd-3.5-c-5_1.jpg"
+      ]
+    },
+    {
+      "id": "case-sku35418-gallery-4_1",
+      "captureKind": "raw-http-response",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c5-touch-lcd-3.5-c-4_1.jpg",
+      "finalUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c5-touch-lcd-3.5-c-4_1.jpg",
+      "fetchedAt": "2026-12-02T01:04:54.123694Z",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 83870,
+      "sha256": "260dafbeee6f64fab0b1bb7fc6a6680b6287dba42fd81a251f3ee71ccf45f7a3",
+      "file": "sku35418-gallery-4_1.jpg",
+      "role": "reference-only",
+      "rights": "Manufacturer source rights retained; public download does not establish an MIT redistribution licence.",
+      "captureTimestampDefinition": "Actual HTTP request start; original precision retained.",
+      "imagePixels": [
+        800,
+        800
+      ]
+    },
+    {
+      "id": "case-sku35418-gallery-5_1",
+      "captureKind": "raw-http-response",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c5-touch-lcd-3.5-c-5_1.jpg",
+      "finalUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c5-touch-lcd-3.5-c-5_1.jpg",
+      "fetchedAt": "2026-12-02T01:04:54.124320Z",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "bytes": 16296,
+      "sha256": "9225175467d62aab7b0549393ee70442e5aa8bc7de4c7d9cab232b54c9a2946c",
+      "file": "sku35418-gallery-5_1.jpg",
+      "role": "reference-only",
+      "rights": "Manufacturer source rights retained; public download does not establish an MIT redistribution licence.",
+      "captureTimestampDefinition": "Actual HTTP request start; original precision retained.",
+      "imagePixels": [
+        800,
+        800
+      ]
+    }
+  ],
+  "originalSourceManifestUnchanged": true,
+  "originalSourceManifestSha256": "a01a38ffb76a6a33f67139bfece8a15d16d1a5a00130a70a5244bdc477815dde",
+  "sameSkuVariantGalleryBytesVerified": true
+}

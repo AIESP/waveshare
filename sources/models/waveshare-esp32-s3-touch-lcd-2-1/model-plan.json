@@ -1407,11 +1407,11 @@
       "positionMm": [
         0,
         0,
-        3.42
+        3.358
       ],
       "physicalBasis": "active-area",
       "activeAreaKnown": true,
-      "basis": "Exact manufacturer sources: curved AA53.48/VA54.08; flat display53.28 from the dimensioned photograph, separately from CAD VA53.88. Native glass top+0.02mm plane; physical calibration remains unverified."
+      "basis": "Own exact native cover component1 central planar viewing face 3.35mm +0.008mm estimated visual separation; not outer rim 3.4mm. Original AA unchanged. Source optics/refraction/per-pixel calibration and physical fit remain unverified."
     },
     "inspectionGroups": [
       {
@@ -1500,5 +1500,79 @@
   "tessellation": {
     "deflectionMm": 0.05,
     "angleRadians": 0.4
+  },
+  "screenViewingFaceDepthCorrection": {
+    "tool": "tools/fix-waveshare-s3touch21-view-depth-20261202.py",
+    "toolSha256": "f5e3a895aba9a08ec8d8c3a52d8c05c41dbf8de5368ceb14f6cc4963a324d2d3",
+    "sourceProofSha256": "52f2ae41444442db957df4e03a85344e0d1662c08b01fd9e8987a50c18bceaf6",
+    "sourcePart": "native-cover-glass",
+    "sourceComponent": 1,
+    "beforeScreen": {
+      "shape": "circle",
+      "sizeMm": [
+        53.28,
+        53.28
+      ],
+      "positionMm": [
+        0,
+        0,
+        3.42
+      ],
+      "physicalBasis": "active-area",
+      "activeAreaKnown": true,
+      "basis": "Exact manufacturer sources: curved AA53.48/VA54.08; flat display53.28 from the dimensioned photograph, separately from CAD VA53.88. Native glass top+0.02mm plane; physical calibration remains unverified."
+    },
+    "afterScreen": {
+      "shape": "circle",
+      "sizeMm": [
+        53.28,
+        53.28
+      ],
+      "positionMm": [
+        0,
+        0,
+        3.358
+      ],
+      "physicalBasis": "active-area",
+      "activeAreaKnown": true,
+      "basis": "Own exact native cover component1 central planar viewing face 3.35mm +0.008mm estimated visual separation; not outer rim 3.4mm. Original AA unchanged. Source optics/refraction/per-pixel calibration and physical fit remain unverified."
+    },
+    "sourceOriginalSha256": "83d15687a4833156e48982af60263cfba0e0356eff743d5d4f419b7bf399632a",
+    "sourceStoredSha256": "eb78a096ddb1a6cba32661cd41cc027379deb2c020fffff8680d6bb9078f4010",
+    "actualViewingFace": {
+      "faceIndex": 15,
+      "zMm": 3.35,
+      "surfaceNormal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "faceOrientation": "TopAbs_Orientation.TopAbs_FORWARD",
+      "centralPointState": "TopAbs_State.TopAbs_IN",
+      "coversCentre": true,
+      "circleEdges": [
+        {
+          "radiusMm": 26.94,
+          "centreMm": [
+            0.0,
+            0.0,
+            3.35
+          ]
+        },
+        {
+          "radiusMm": 26.94,
+          "centreMm": [
+            0.0,
+            0.0,
+            3.35
+          ]
+        }
+      ]
+    },
+    "sourceRimMaxZmm": 3.4,
+    "visualSeparationEstimateMm": 0.008,
+    "sourceGeometryAndColoursRolesAaAndAllPortsUnchanged": true,
+    "sourceCadNotScaledOrHidden": true,
+    "notIndependentOpticalOrProductionCalibration": true
   }
 }

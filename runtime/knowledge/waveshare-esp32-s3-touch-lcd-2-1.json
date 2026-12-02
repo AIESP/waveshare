@@ -9,7 +9,7 @@
     "overview",
     "schematic"
   ],
-  "updatedAt": "2026-11-23T23:41:28Z",
+  "updatedAt": "2026-12-02T06:05:47.682150Z",
   "hardwareRevision": "unspecified",
   "facts": [
     {
@@ -201,6 +201,254 @@
       "method": "Preserve every original native component and millimetre coordinate. Exact flat/curved sources remain separate; optical assembly and live display form one rigid inspection group.",
       "notes": "Separate exact flat and curved manufacturer CAD files are used; all native solids/free shells/faces and original millimetre transforms remain intact. Flat source CAD visible window is53.88mm; the retained exact official dimensioned photograph labels53.28mm display area. The live framebuffer uses53.28mm and does not fill the larger VA. Native CAD lacks the upper rear square IC body visible in the family photo; source-component completeness does not certify a complete physical BOM. No inferred external case, antenna behaviour, battery chemistry, power-switch electronics or connector mating calibration. Uncolored native components remain neutral grey. Photographic PCB comparison is a visible mechanical reference, not proof of every electrical revision.",
       "uncertainty": "No hardware fit, PCB pose, key travel, connector mating, curved refraction or browser/WebGL acceptance."
+    },
+    {
+      "id": "touch21-own-native-view-depth-20261202",
+      "label": "本型号盖板可视面与帧缓冲深度修正",
+      "group": "mechanical",
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "model-official-cad",
+        "model-mechanical-drawing",
+        "model-dimension-photo"
+      ],
+      "value": {
+        "artifactKind": "Derived own-source framebuffer viewing-face depth correction only",
+        "materialCommit": "a1a3bca0fafb33fafc49701fb1f4040d2d9bdd4b",
+        "finalModel": {
+          "commit": "a1a3bca0fafb33fafc49701fb1f4040d2d9bdd4b",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd21-view-depth/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-2-1/model.json",
+          "sha256": "e75a2bacab19b7f1906c8e77cc1beb631740c0580ad8e1218bd8ca7da6ca2a92",
+          "bytes": 40733
+        },
+        "finalModelPlan": {
+          "commit": "a1a3bca0fafb33fafc49701fb1f4040d2d9bdd4b",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd21-view-depth/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-2-1/model-plan.json",
+          "sha256": "50111d1b694fb06dbdd1fdd10b7caa556c5e7633d280b57b4ca7b633e1150b34",
+          "bytes": 32162
+        },
+        "storedGeometrySha256": "8dafbb71817453947f50b30346724b64251c30a395f17def688b5fe34d1a5d8b",
+        "sameBeforeAfterActualBinaryBytes": true,
+        "beforeModelSha256": "693e89b487689b599fce498873643320619de96533614ced3c5c9b84e6e39d4d",
+        "beforeScreen": {
+          "shape": "circle",
+          "sizeMm": [
+            53.28,
+            53.28
+          ],
+          "positionMm": [
+            0,
+            0,
+            3.42
+          ],
+          "physicalBasis": "active-area",
+          "activeAreaKnown": true,
+          "basis": "Exact manufacturer sources: curved AA53.48/VA54.08; flat display53.28 from the dimensioned photograph, separately from CAD VA53.88. Native glass top+0.02mm plane; physical calibration remains unverified."
+        },
+        "afterScreen": {
+          "shape": "circle",
+          "sizeMm": [
+            53.28,
+            53.28
+          ],
+          "positionMm": [
+            0,
+            0,
+            3.358
+          ],
+          "physicalBasis": "active-area",
+          "activeAreaKnown": true,
+          "basis": "Own exact native cover component1 central planar viewing face 3.35mm +0.008mm estimated visual separation; not outer rim 3.4mm. Original AA unchanged. Source optics/refraction/per-pixel calibration and physical fit remain unverified."
+        },
+        "sourceFaceCorrection": {
+          "tool": "tools/fix-waveshare-s3touch21-view-depth-20261202.py",
+          "toolSha256": "f5e3a895aba9a08ec8d8c3a52d8c05c41dbf8de5368ceb14f6cc4963a324d2d3",
+          "sourceProofSha256": "52f2ae41444442db957df4e03a85344e0d1662c08b01fd9e8987a50c18bceaf6",
+          "sourcePart": "native-cover-glass",
+          "sourceComponent": 1,
+          "beforeScreen": {
+            "shape": "circle",
+            "sizeMm": [
+              53.28,
+              53.28
+            ],
+            "positionMm": [
+              0,
+              0,
+              3.42
+            ],
+            "physicalBasis": "active-area",
+            "activeAreaKnown": true,
+            "basis": "Exact manufacturer sources: curved AA53.48/VA54.08; flat display53.28 from the dimensioned photograph, separately from CAD VA53.88. Native glass top+0.02mm plane; physical calibration remains unverified."
+          },
+          "afterScreen": {
+            "shape": "circle",
+            "sizeMm": [
+              53.28,
+              53.28
+            ],
+            "positionMm": [
+              0,
+              0,
+              3.358
+            ],
+            "physicalBasis": "active-area",
+            "activeAreaKnown": true,
+            "basis": "Own exact native cover component1 central planar viewing face 3.35mm +0.008mm estimated visual separation; not outer rim 3.4mm. Original AA unchanged. Source optics/refraction/per-pixel calibration and physical fit remain unverified."
+          },
+          "sourceOriginalSha256": "83d15687a4833156e48982af60263cfba0e0356eff743d5d4f419b7bf399632a",
+          "sourceStoredSha256": "eb78a096ddb1a6cba32661cd41cc027379deb2c020fffff8680d6bb9078f4010",
+          "actualViewingFace": {
+            "faceIndex": 15,
+            "zMm": 3.35,
+            "surfaceNormal": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "faceOrientation": "TopAbs_Orientation.TopAbs_FORWARD",
+            "centralPointState": "TopAbs_State.TopAbs_IN",
+            "coversCentre": true,
+            "circleEdges": [
+              {
+                "radiusMm": 26.94,
+                "centreMm": [
+                  0.0,
+                  0.0,
+                  3.35
+                ]
+              },
+              {
+                "radiusMm": 26.94,
+                "centreMm": [
+                  0.0,
+                  0.0,
+                  3.35
+                ]
+              }
+            ]
+          },
+          "sourceRimMaxZmm": 3.4,
+          "visualSeparationEstimateMm": 0.008,
+          "sourceGeometryAndColoursRolesAaAndAllPortsUnchanged": true,
+          "sourceCadNotScaledOrHidden": true,
+          "notIndependentOpticalOrProductionCalibration": true
+        },
+        "sourceIdentityBindings": [
+          {
+            "modelSourceId": "official-cad",
+            "knowledgeSourceId": "model-official-cad",
+            "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.1/ESP32-S3-Touch-LCD-2.1_structure.zip",
+            "archiveName": "source.stp",
+            "bytes": 24630814,
+            "sha256": "83d15687a4833156e48982af60263cfba0e0356eff743d5d4f419b7bf399632a",
+            "originalFetchedAtExact": "2026-11-23T09:28:48Z"
+          },
+          {
+            "modelSourceId": "mechanical-drawing",
+            "knowledgeSourceId": "model-mechanical-drawing",
+            "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.1/ESP32-S3-Touch-LCD-2.1_structure.zip",
+            "archiveName": "mechanical-drawing.pdf",
+            "bytes": 295219,
+            "sha256": "e99e7bc0644f2af2eda680529b63a97ec857352613b32805b401fe5f9b61f3af",
+            "originalFetchedAtExact": "2026-11-23T09:28:48Z"
+          },
+          {
+            "modelSourceId": "photo-2",
+            "knowledgeSourceId": "model-dimension-photo",
+            "url": "https://www.waveshare.com/img/devkit/ESP32-S3-Touch-LCD-2.1/ESP32-S3-Touch-LCD-2.1-details-size-2.jpg",
+            "archiveName": "dimension-photo.jpg",
+            "bytes": 52673,
+            "sha256": "e2b474bb6c74fcfb1045c5b178f42fcdcaa8996b2f88da3c15ab6a22537e6c91",
+            "originalFetchedAtExact": "2026-11-23T09:32:08Z"
+          }
+        ],
+        "actualBrowserSummary": {
+          "id": "waveshare-esp32-s3-touch-lcd-2-1",
+          "modelSha256": "e75a2bacab19b7f1906c8e77cc1beb631740c0580ad8e1218bd8ca7da6ca2a92",
+          "beforeFbZmm": 3.42,
+          "afterFbZmm": 3.358,
+          "actualViewZmm": 3.35,
+          "rimZmm": 3.4,
+          "AAmm": [
+            53.28,
+            53.28
+          ],
+          "sameBeforeAfterActualQueryBinarySha256": "8dafbb71817453947f50b30346724b64251c30a395f17def688b5fe34d1a5d8b",
+          "poses": 8,
+          "normalAndObliqueGpuSamples": 648,
+          "normalAndObliqueFirstScreen": 648,
+          "grazingPhysicalCoverOccludedSamples": 24,
+          "portMouthPositionNormalReviewStillPending": true,
+          "actualCommonHttpHashes": {
+            "manufacturer-model.js": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036",
+            "assembly-preview.js": "254f4815026d17e3d00d2d6aa6253d6735ee5816943392143b31387b44dc7028",
+            "geometry-transport.js": "0f3174ef0cc464ddeb5b556931a1b85007da6b19218af1709a2484bf0bcffea2",
+            "scene-interaction.js": "a3ad6c5898c1236f645120e044e9e54ebc51c61af78c1aed57a7c42d650d7651"
+          }
+        },
+        "evidence": {
+          "asset-change-plan.json": {
+            "commit": "a1a3bca0fafb33fafc49701fb1f4040d2d9bdd4b",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd21-view-depth/asset-change-plan.json",
+            "sha256": "b6a36df45e1e391d9e39e58683239ab57e4b874e0bc6992a6e67474a5ec236ff",
+            "bytes": 2243
+          },
+          "source-checks.json": {
+            "commit": "a1a3bca0fafb33fafc49701fb1f4040d2d9bdd4b",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd21-view-depth/source-checks.json",
+            "sha256": "465fc58dfd90f59739c7bd54f55a9307a0d944917820631a95678f00a12bcac9",
+            "bytes": 8567
+          },
+          "own-step-view-face-proof.json": {
+            "commit": "a1a3bca0fafb33fafc49701fb1f4040d2d9bdd4b",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd21-view-depth/own-step-view-face-proof.json",
+            "sha256": "52f2ae41444442db957df4e03a85344e0d1662c08b01fd9e8987a50c18bceaf6",
+            "bytes": 26191
+          },
+          "browser-checks.json": {
+            "commit": "a1a3bca0fafb33fafc49701fb1f4040d2d9bdd4b",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd21-view-depth/browser-checks.json",
+            "sha256": "bd4f76e03eb63e9c0a0fdbfc09bcc6a6fe01f08cf0bc8cc9fe55a469900e2bf2",
+            "bytes": 322053
+          },
+          "browser-summary.json": {
+            "commit": "a1a3bca0fafb33fafc49701fb1f4040d2d9bdd4b",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd21-view-depth/browser-summary.json",
+            "sha256": "6059e8b6ca87042a0278150fa7d7b0ae3ea2df94f3e8b5a0c86aed232c4db376",
+            "bytes": 2335
+          },
+          "workbench-checks.json": {
+            "commit": "a1a3bca0fafb33fafc49701fb1f4040d2d9bdd4b",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd21-view-depth/workbench-checks.json",
+            "sha256": "59930db8bbf3c98ca48cf7ddbe50f414376cc3d4a1a8a94dd12cb3350b6e14fe",
+            "bytes": 2269
+          },
+          "negative-initial-ray-seam.json": {
+            "commit": "a1a3bca0fafb33fafc49701fb1f4040d2d9bdd4b",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd21-view-depth/negative-initial-ray-seam.json",
+            "sha256": "ce932d3ab3ed1504010192269189b63af5bd0ff6ef6a013338e1e150087ff6c9",
+            "bytes": 820
+          },
+          "public-evidence-manifest.json": {
+            "commit": "a1a3bca0fafb33fafc49701fb1f4040d2d9bdd4b",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd21-view-depth/public-evidence-manifest.json",
+            "sha256": "70b69e254c9c1cac547675bff252fadf1d8b193badf2beb95e1724eaa3d79518",
+            "bytes": 4920
+          }
+        },
+        "nativeAaGeometryMaterialsControlsInterfacesSourcesAndCoverageUnchanged": true,
+        "newSourceCaptures": 0,
+        "allPortsAndWholeProductAccepted": false,
+        "scopeLimits": [
+          "Only true viewing-face depth corrected; no optical refraction/per-pixel physical calibration or manufacturing fit accepted.0.008mm is estimated visual separation.",
+          "Only currentTF catalog row retained. DualUSB/TF/UART/I2C/multifunction/BAT/RTC/RF/occupiedFPC still require detailed carrier/mouth/normal review; no position or connection permission inferred.",
+          "Photo-visible missing upper rear IC/revision correspondence remains partial. SourceCAD completeness does not certify physical BOM.",
+          "Initial exact fan-seam ray missed screen and hit glass behind intended point; negative coordinates retained, final offset uniformsamples and GPU pass without changing geometry or AA. Grazing rim occlusion preserved."
+        ]
+      },
+      "method": "分别固定平面款与B自身原STEP，核盖板component1平面、圆边与中心点分类；FB从真实view面加0.008mm视觉分离，保留原AA和全部原几何。实际浏览器分别核原query字节、展开/旋转、正斜极低视角及普通工作台。",
+      "notes": "仅屏深度派生事实，不外推全机、全部端口或固件完成。原事实、来源、raw、采集UTC和历史模型哈希均保留。"
     }
   ],
   "revisions": [],
