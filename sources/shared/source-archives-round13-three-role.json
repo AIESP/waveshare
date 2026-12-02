@@ -1,0 +1,1536 @@
+{
+  "schemaVersion": 1,
+  "scope": "round13 three roles, original source associations only, no runtime mirrors",
+  "baselineCore": "eeb010ba2816c0976df8b3da1fc318e8847bb619",
+  "next11FreezeSha256": "e2fe7c54e91b31d042994c3bcdc484ffd85ebc00939f8c913f670373a570e419",
+  "next11CompatibilityMappingSha256": "6942a53175eea0bb98b965c51846b723c284e14fe5a928dbca6bd08bf6159bd3",
+  "next12FreezeSha256": "ea63bf44ba74b4f962808b619cec699c6adca009f1c27f9bdb7986aa0a66ff1a",
+  "entries": [
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "overview",
+      "logicalArchiveAlias": "docs/platform/research/sources/waveshare-esp32-s3-lcd-2-8c/ESP32-S3-LCD-2.8C-overview.html",
+      "sourceRecord": {
+        "url": "https://docs.waveshare.com/ESP32-S3-LCD-2.8C",
+        "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-LCD-2.8C",
+        "fetchedAt": "2026-11-23T08:03:48Z",
+        "archiveName": "ESP32-S3-LCD-2.8C-overview.html",
+        "sha256": "bea2178246ff6cdac7a4add8533536a8092b8cb4cef30ac131651bf1d9121268",
+        "bytes": 67472
+      },
+      "rawSha256": "bea2178246ff6cdac7a4add8533536a8092b8cb4cef30ac131651bf1d9121268",
+      "rawBytes": 67472,
+      "storedSha256": "54453ea7e18a19d50bd7ee21aaf18c424f6fcba571d0f022cffb2125ade05aca",
+      "storedBytes": 10792,
+      "encoding": "gzip",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/54/54453ea7e18a19d50bd7ee21aaf18c424f6fcba571d0f022cffb2125ade05aca.html.gz"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "lossless-decoded-original-source",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/overview.html.gz",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 10792,
+          "sha256": "54453ea7e18a19d50bd7ee21aaf18c424f6fcba571d0f022cffb2125ade05aca"
+        }
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "model-mechanical-archive-1",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/mechanical-archive-1.zip",
+      "sourceRecord": {
+        "url": "https://files.waveshare.com/wiki/ESP32-S3-LCD-2.8C/ESP32-S3-LCD-2_8C.zip",
+        "resolvedUrl": "https://files.waveshare.com/wiki/ESP32-S3-LCD-2.8C/ESP32-S3-LCD-2_8C.zip",
+        "fetchedAt": "2026-11-23T09:28:55Z",
+        "archiveName": "mechanical-archive-1.zip",
+        "sha256": "a13b9b247702507dc9dbeaeb1efdd5c8c3296b682fae106c799dea8a74393c12",
+        "bytes": 5804567
+      },
+      "rawSha256": "a13b9b247702507dc9dbeaeb1efdd5c8c3296b682fae106c799dea8a74393c12",
+      "rawBytes": 5804567,
+      "storedSha256": "a13b9b247702507dc9dbeaeb1efdd5c8c3296b682fae106c799dea8a74393c12",
+      "storedBytes": 5804567,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/a1/a13b9b247702507dc9dbeaeb1efdd5c8c3296b682fae106c799dea8a74393c12.zip"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/mechanical-archive-1.zip"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "model-official-cad",
+      "logicalArchiveAlias": "docs/platform/research/sources/waveshare-esp32-s3-lcd-2-8c/source.stp",
+      "sourceRecord": {
+        "url": "https://files.waveshare.com/wiki/ESP32-S3-LCD-2.8C/ESP32-S3-LCD-2_8C.zip",
+        "resolvedUrl": "https://files.waveshare.com/wiki/ESP32-S3-LCD-2.8C/ESP32-S3-LCD-2_8C.zip",
+        "fetchedAt": "2026-11-23T09:28:55Z",
+        "archiveName": "source.stp",
+        "sha256": "dd7106a33c9feb17ed17f6f23ed7397ad9c1814735bb96afb4852ad847eb2434",
+        "bytes": 22210739
+      },
+      "rawSha256": "dd7106a33c9feb17ed17f6f23ed7397ad9c1814735bb96afb4852ad847eb2434",
+      "rawBytes": 22210739,
+      "storedSha256": "28de68da06be8fcf8ba25b4e5cb107c9957232cdd0d8b11ccb35b88f425a8036",
+      "storedBytes": 4083222,
+      "encoding": "gzip",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/28/28de68da06be8fcf8ba25b4e5cb107c9957232cdd0d8b11ccb35b88f425a8036.stp.gz"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "lossless-decoded-original-source",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/source.stp.gz",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 4083222,
+          "sha256": "28de68da06be8fcf8ba25b4e5cb107c9957232cdd0d8b11ccb35b88f425a8036"
+        }
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "model-mechanical-drawing",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/mechanical-drawing.pdf",
+      "sourceRecord": {
+        "url": "https://files.waveshare.com/wiki/ESP32-S3-LCD-2.8C/ESP32-S3-LCD-2_8C.zip",
+        "resolvedUrl": "https://files.waveshare.com/wiki/ESP32-S3-LCD-2.8C/ESP32-S3-LCD-2_8C.zip",
+        "fetchedAt": "2026-11-23T09:28:55Z",
+        "archiveName": "mechanical-drawing.pdf",
+        "sha256": "3f5e568a1c1c0f8b80d2900e06aec87657f8726e258a8b667df75743aeb3ef90",
+        "bytes": 115465
+      },
+      "rawSha256": "3f5e568a1c1c0f8b80d2900e06aec87657f8726e258a8b667df75743aeb3ef90",
+      "rawBytes": 115465,
+      "storedSha256": "3f5e568a1c1c0f8b80d2900e06aec87657f8726e258a8b667df75743aeb3ef90",
+      "storedBytes": 115465,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/3f/3f5e568a1c1c0f8b80d2900e06aec87657f8726e258a8b667df75743aeb3ef90.pdf"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/mechanical-drawing.pdf"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "model-overview",
+      "logicalArchiveAlias": "docs/platform/research/sources/waveshare-esp32-s3-lcd-2-8c/overview.html",
+      "sourceRecord": {
+        "url": "https://docs.waveshare.com/ESP32-S3-LCD-2.8C",
+        "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-LCD-2.8C",
+        "fetchedAt": "2026-11-23T08:03:48Z",
+        "archiveName": "overview.html",
+        "sha256": "bea2178246ff6cdac7a4add8533536a8092b8cb4cef30ac131651bf1d9121268",
+        "bytes": 67472
+      },
+      "rawSha256": "bea2178246ff6cdac7a4add8533536a8092b8cb4cef30ac131651bf1d9121268",
+      "rawBytes": 67472,
+      "storedSha256": "54453ea7e18a19d50bd7ee21aaf18c424f6fcba571d0f022cffb2125ade05aca",
+      "storedBytes": 10792,
+      "encoding": "gzip",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/54/54453ea7e18a19d50bd7ee21aaf18c424f6fcba571d0f022cffb2125ade05aca.html.gz"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "lossless-decoded-original-source",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/overview.html.gz",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 10792,
+          "sha256": "54453ea7e18a19d50bd7ee21aaf18c424f6fcba571d0f022cffb2125ade05aca"
+        }
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "model-resources",
+      "logicalArchiveAlias": "docs/platform/research/sources/waveshare-esp32-s3-lcd-2-8c/resources.html",
+      "sourceRecord": {
+        "url": "https://docs.waveshare.com/ESP32-S3-LCD-2.8C/Resources-And-Documents",
+        "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-LCD-2.8C/Resources-And-Documents",
+        "fetchedAt": "2026-11-23T08:03:48Z",
+        "archiveName": "resources.html",
+        "sha256": "bf325cd578fea967f87f103fba42c2c9621ffe018dd08c97b2ada91eae5df35d",
+        "bytes": 65968
+      },
+      "rawSha256": "bf325cd578fea967f87f103fba42c2c9621ffe018dd08c97b2ada91eae5df35d",
+      "rawBytes": 65968,
+      "storedSha256": "0664b5bb2324fa4777b3966b9c0234354da01b743bfdabfd4e52eca34a8d32cf",
+      "storedBytes": 9468,
+      "encoding": "gzip",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/06/0664b5bb2324fa4777b3966b9c0234354da01b743bfdabfd4e52eca34a8d32cf.html.gz"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "lossless-decoded-original-source",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/resources.html.gz",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 9468,
+          "sha256": "0664b5bb2324fa4777b3966b9c0234354da01b743bfdabfd4e52eca34a8d32cf"
+        }
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "model-product",
+      "logicalArchiveAlias": "docs/platform/research/sources/waveshare-esp32-s3-lcd-2-8c/product.html",
+      "sourceRecord": {
+        "url": "https://www.waveshare.com/esp32-s3-touch-lcd-2.8c.htm?sku=30254",
+        "resolvedUrl": "https://www.waveshare.com/esp32-s3-touch-lcd-2.8c.htm?sku=30254",
+        "fetchedAt": "2026-11-23T09:31:55Z",
+        "archiveName": "product.html",
+        "sha256": "3f463b1030a510a7e4e2c02c293e6d19bbdbe8bce3ad9a61fd18220e21f79529",
+        "bytes": 333986
+      },
+      "rawSha256": "3f463b1030a510a7e4e2c02c293e6d19bbdbe8bce3ad9a61fd18220e21f79529",
+      "rawBytes": 333986,
+      "storedSha256": "76a27db8630e48fb59b646e6efbae57d245aa723a6203916404f7bcc4dbe47ba",
+      "storedBytes": 40853,
+      "encoding": "gzip",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/76/76a27db8630e48fb59b646e6efbae57d245aa723a6203916404f7bcc4dbe47ba.html.gz"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "lossless-decoded-original-source",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/product.html.gz",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 40853,
+          "sha256": "76a27db8630e48fb59b646e6efbae57d245aa723a6203916404f7bcc4dbe47ba"
+        }
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "model-front-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/front-photo.jpg",
+      "sourceRecord": {
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-lcd-2.8c-2.jpg",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-lcd-2.8c-2.jpg",
+        "fetchedAt": "2026-11-23T09:32:59Z",
+        "archiveName": "front-photo.jpg",
+        "sha256": "f517790cb756a342f9657529a023fa4902345da78377f11176c169bca94d4df0",
+        "bytes": 20222
+      },
+      "rawSha256": "f517790cb756a342f9657529a023fa4902345da78377f11176c169bca94d4df0",
+      "rawBytes": 20222,
+      "storedSha256": "f517790cb756a342f9657529a023fa4902345da78377f11176c169bca94d4df0",
+      "storedBytes": 20222,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-runtime",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/f5/f517790cb756a342f9657529a023fa4902345da78377f11176c169bca94d4df0.jpg"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/front-photo.jpg"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "model-back-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/back-photo.jpg",
+      "sourceRecord": {
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-lcd-2.8c-3.jpg",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-lcd-2.8c-3.jpg",
+        "fetchedAt": "2026-11-23T09:32:59Z",
+        "archiveName": "back-photo.jpg",
+        "sha256": "9b702c3c84c6215e7fd9be2b6b8e6ecfbd9a2d9a54f3d41ef748dff68cb56e2b",
+        "bytes": 73872
+      },
+      "rawSha256": "9b702c3c84c6215e7fd9be2b6b8e6ecfbd9a2d9a54f3d41ef748dff68cb56e2b",
+      "rawBytes": 73872,
+      "storedSha256": "9b702c3c84c6215e7fd9be2b6b8e6ecfbd9a2d9a54f3d41ef748dff68cb56e2b",
+      "storedBytes": 73872,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-runtime",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/9b/9b702c3c84c6215e7fd9be2b6b8e6ecfbd9a2d9a54f3d41ef748dff68cb56e2b.jpg"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/back-photo.jpg"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "model-angle-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/angle-photo.jpg",
+      "sourceRecord": {
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-lcd-2.8c-4.jpg",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-lcd-2.8c-4.jpg",
+        "fetchedAt": "2026-11-23T09:32:59Z",
+        "archiveName": "angle-photo.jpg",
+        "sha256": "a28df40a46dd2a96233ac7c87e0df4e65fb48985b40bfc16eb8fa167402fd8d9",
+        "bytes": 23725
+      },
+      "rawSha256": "a28df40a46dd2a96233ac7c87e0df4e65fb48985b40bfc16eb8fa167402fd8d9",
+      "rawBytes": 23725,
+      "storedSha256": "a28df40a46dd2a96233ac7c87e0df4e65fb48985b40bfc16eb8fa167402fd8d9",
+      "storedBytes": 23725,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-runtime",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/a2/a28df40a46dd2a96233ac7c87e0df4e65fb48985b40bfc16eb8fa167402fd8d9.jpg"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/angle-photo.jpg"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "model-dimension-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/dimension-photo.jpg",
+      "sourceRecord": {
+        "url": "https://www.waveshare.com/img/devkit/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-details-size-1.jpg",
+        "resolvedUrl": "https://www.waveshare.com/img/devkit/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-details-size-1.jpg",
+        "fetchedAt": "2026-11-23T09:33:05Z",
+        "archiveName": "dimension-photo.jpg",
+        "sha256": "fa2e5d55f52ab603e316515496a9330407fe25b3e49271086c140ee9ae343c98",
+        "bytes": 43827
+      },
+      "rawSha256": "fa2e5d55f52ab603e316515496a9330407fe25b3e49271086c140ee9ae343c98",
+      "rawBytes": 43827,
+      "storedSha256": "fa2e5d55f52ab603e316515496a9330407fe25b3e49271086c140ee9ae343c98",
+      "storedBytes": 43827,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-runtime",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/fa/fa2e5d55f52ab603e316515496a9330407fe25b3e49271086c140ee9ae343c98.jpg"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/dimension-photo.jpg"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "ecosystem-http-6",
+      "logicalArchiveAlias": "docs/platform/research/sources/waveshare-esp32-s3-lcd-2-8c/xiaozhi-assets-page-3.json.gz",
+      "sourceRecord": {
+        "url": "https://api.github.com/repos/78/xiaozhi-esp32/releases/444647826/assets?per_page=100&page=3",
+        "resolvedUrl": "https://api.github.com/repos/78/xiaozhi-esp32/releases/444647826/assets?per_page=100&page=3",
+        "fetchedAt": "2026-11-23T18:57:23Z",
+        "archiveName": "xiaozhi-assets-page-3.json.gz",
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "bytes": 2
+      },
+      "rawSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rawBytes": 2,
+      "storedSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "storedBytes": 2,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/4f/4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945.gz"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "fixed-eeb010-exact-CAS-object",
+        "logicalPath": "web/platform/assets/m5stack-unit-mq5-u199/firmware-releases.json",
+        "owner": "m5stack-runtime",
+        "storage": {
+          "module": "m5stack-runtime",
+          "path": "models/m5stack-unit-mq5-u199/firmware-releases.json"
+        }
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "model-source-0",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/mechanical-archive-1.zip",
+      "sourceRecord": {
+        "url": "https://files.waveshare.com/wiki/ESP32-S3-LCD-2.8C/ESP32-S3-LCD-2_8C.zip",
+        "resolvedUrl": "https://files.waveshare.com/wiki/ESP32-S3-LCD-2.8C/ESP32-S3-LCD-2_8C.zip",
+        "fetchedAt": "2026-11-23T09:28:55Z",
+        "archiveName": "mechanical-archive-1.zip",
+        "sha256": "a13b9b247702507dc9dbeaeb1efdd5c8c3296b682fae106c799dea8a74393c12",
+        "bytes": 5804567
+      },
+      "rawSha256": "a13b9b247702507dc9dbeaeb1efdd5c8c3296b682fae106c799dea8a74393c12",
+      "rawBytes": 5804567,
+      "storedSha256": "a13b9b247702507dc9dbeaeb1efdd5c8c3296b682fae106c799dea8a74393c12",
+      "storedBytes": 5804567,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/a1/a13b9b247702507dc9dbeaeb1efdd5c8c3296b682fae106c799dea8a74393c12.zip"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/mechanical-archive-1.zip"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "model-source-1",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/source.stp.gz",
+      "sourceRecord": {
+        "url": "https://files.waveshare.com/wiki/ESP32-S3-LCD-2.8C/ESP32-S3-LCD-2_8C.zip",
+        "resolvedUrl": "https://files.waveshare.com/wiki/ESP32-S3-LCD-2.8C/ESP32-S3-LCD-2_8C.zip",
+        "fetchedAt": "2026-11-23T09:28:55Z",
+        "archiveName": "source.stp.gz",
+        "sha256": "dd7106a33c9feb17ed17f6f23ed7397ad9c1814735bb96afb4852ad847eb2434",
+        "bytes": 22210739
+      },
+      "rawSha256": "dd7106a33c9feb17ed17f6f23ed7397ad9c1814735bb96afb4852ad847eb2434",
+      "rawBytes": 22210739,
+      "storedSha256": "28de68da06be8fcf8ba25b4e5cb107c9957232cdd0d8b11ccb35b88f425a8036",
+      "storedBytes": 4083222,
+      "encoding": "gzip",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/28/28de68da06be8fcf8ba25b4e5cb107c9957232cdd0d8b11ccb35b88f425a8036.stp.gz"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "lossless-decoded-original-source",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/source.stp.gz",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 4083222,
+          "sha256": "28de68da06be8fcf8ba25b4e5cb107c9957232cdd0d8b11ccb35b88f425a8036"
+        }
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "model-source-2",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/mechanical-drawing.pdf",
+      "sourceRecord": {
+        "url": "https://files.waveshare.com/wiki/ESP32-S3-LCD-2.8C/ESP32-S3-LCD-2_8C.zip",
+        "resolvedUrl": "https://files.waveshare.com/wiki/ESP32-S3-LCD-2.8C/ESP32-S3-LCD-2_8C.zip",
+        "fetchedAt": "2026-11-23T09:28:55Z",
+        "archiveName": "mechanical-drawing.pdf",
+        "sha256": "3f5e568a1c1c0f8b80d2900e06aec87657f8726e258a8b667df75743aeb3ef90",
+        "bytes": 115465
+      },
+      "rawSha256": "3f5e568a1c1c0f8b80d2900e06aec87657f8726e258a8b667df75743aeb3ef90",
+      "rawBytes": 115465,
+      "storedSha256": "3f5e568a1c1c0f8b80d2900e06aec87657f8726e258a8b667df75743aeb3ef90",
+      "storedBytes": 115465,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/3f/3f5e568a1c1c0f8b80d2900e06aec87657f8726e258a8b667df75743aeb3ef90.pdf"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/mechanical-drawing.pdf"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "model-source-3",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/overview.html.gz",
+      "sourceRecord": {
+        "url": "https://docs.waveshare.com/ESP32-S3-LCD-2.8C",
+        "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-LCD-2.8C",
+        "fetchedAt": "2026-11-23T08:03:48Z",
+        "archiveName": "overview.html.gz",
+        "sha256": "bea2178246ff6cdac7a4add8533536a8092b8cb4cef30ac131651bf1d9121268",
+        "bytes": 67472
+      },
+      "rawSha256": "bea2178246ff6cdac7a4add8533536a8092b8cb4cef30ac131651bf1d9121268",
+      "rawBytes": 67472,
+      "storedSha256": "54453ea7e18a19d50bd7ee21aaf18c424f6fcba571d0f022cffb2125ade05aca",
+      "storedBytes": 10792,
+      "encoding": "gzip",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/54/54453ea7e18a19d50bd7ee21aaf18c424f6fcba571d0f022cffb2125ade05aca.html.gz"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "lossless-decoded-original-source",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/overview.html.gz",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 10792,
+          "sha256": "54453ea7e18a19d50bd7ee21aaf18c424f6fcba571d0f022cffb2125ade05aca"
+        }
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "model-source-4",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/resources.html.gz",
+      "sourceRecord": {
+        "url": "https://docs.waveshare.com/ESP32-S3-LCD-2.8C/Resources-And-Documents",
+        "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-LCD-2.8C/Resources-And-Documents",
+        "fetchedAt": "2026-11-23T08:03:48Z",
+        "archiveName": "resources.html.gz",
+        "sha256": "bf325cd578fea967f87f103fba42c2c9621ffe018dd08c97b2ada91eae5df35d",
+        "bytes": 65968
+      },
+      "rawSha256": "bf325cd578fea967f87f103fba42c2c9621ffe018dd08c97b2ada91eae5df35d",
+      "rawBytes": 65968,
+      "storedSha256": "0664b5bb2324fa4777b3966b9c0234354da01b743bfdabfd4e52eca34a8d32cf",
+      "storedBytes": 9468,
+      "encoding": "gzip",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/06/0664b5bb2324fa4777b3966b9c0234354da01b743bfdabfd4e52eca34a8d32cf.html.gz"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "lossless-decoded-original-source",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/resources.html.gz",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 9468,
+          "sha256": "0664b5bb2324fa4777b3966b9c0234354da01b743bfdabfd4e52eca34a8d32cf"
+        }
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "model-source-5",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/product.html.gz",
+      "sourceRecord": {
+        "url": "https://www.waveshare.com/esp32-s3-touch-lcd-2.8c.htm?sku=30254",
+        "resolvedUrl": "https://www.waveshare.com/esp32-s3-touch-lcd-2.8c.htm?sku=30254",
+        "fetchedAt": "2026-11-23T09:31:55Z",
+        "archiveName": "product.html.gz",
+        "sha256": "3f463b1030a510a7e4e2c02c293e6d19bbdbe8bce3ad9a61fd18220e21f79529",
+        "bytes": 333986
+      },
+      "rawSha256": "3f463b1030a510a7e4e2c02c293e6d19bbdbe8bce3ad9a61fd18220e21f79529",
+      "rawBytes": 333986,
+      "storedSha256": "76a27db8630e48fb59b646e6efbae57d245aa723a6203916404f7bcc4dbe47ba",
+      "storedBytes": 40853,
+      "encoding": "gzip",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/76/76a27db8630e48fb59b646e6efbae57d245aa723a6203916404f7bcc4dbe47ba.html.gz"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "lossless-decoded-original-source",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/product.html.gz",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 40853,
+          "sha256": "76a27db8630e48fb59b646e6efbae57d245aa723a6203916404f7bcc4dbe47ba"
+        }
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "model-source-6",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/front-photo.jpg",
+      "sourceRecord": {
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-lcd-2.8c-2.jpg",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-lcd-2.8c-2.jpg",
+        "fetchedAt": "2026-11-23T09:32:59Z",
+        "archiveName": "front-photo.jpg",
+        "sha256": "f517790cb756a342f9657529a023fa4902345da78377f11176c169bca94d4df0",
+        "bytes": 20222
+      },
+      "rawSha256": "f517790cb756a342f9657529a023fa4902345da78377f11176c169bca94d4df0",
+      "rawBytes": 20222,
+      "storedSha256": "f517790cb756a342f9657529a023fa4902345da78377f11176c169bca94d4df0",
+      "storedBytes": 20222,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-runtime",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/f5/f517790cb756a342f9657529a023fa4902345da78377f11176c169bca94d4df0.jpg"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/front-photo.jpg"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "model-source-7",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/back-photo.jpg",
+      "sourceRecord": {
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-lcd-2.8c-3.jpg",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-lcd-2.8c-3.jpg",
+        "fetchedAt": "2026-11-23T09:32:59Z",
+        "archiveName": "back-photo.jpg",
+        "sha256": "9b702c3c84c6215e7fd9be2b6b8e6ecfbd9a2d9a54f3d41ef748dff68cb56e2b",
+        "bytes": 73872
+      },
+      "rawSha256": "9b702c3c84c6215e7fd9be2b6b8e6ecfbd9a2d9a54f3d41ef748dff68cb56e2b",
+      "rawBytes": 73872,
+      "storedSha256": "9b702c3c84c6215e7fd9be2b6b8e6ecfbd9a2d9a54f3d41ef748dff68cb56e2b",
+      "storedBytes": 73872,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-runtime",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/9b/9b702c3c84c6215e7fd9be2b6b8e6ecfbd9a2d9a54f3d41ef748dff68cb56e2b.jpg"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/back-photo.jpg"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "model-source-8",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/angle-photo.jpg",
+      "sourceRecord": {
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-lcd-2.8c-4.jpg",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-lcd-2.8c-4.jpg",
+        "fetchedAt": "2026-11-23T09:32:59Z",
+        "archiveName": "angle-photo.jpg",
+        "sha256": "a28df40a46dd2a96233ac7c87e0df4e65fb48985b40bfc16eb8fa167402fd8d9",
+        "bytes": 23725
+      },
+      "rawSha256": "a28df40a46dd2a96233ac7c87e0df4e65fb48985b40bfc16eb8fa167402fd8d9",
+      "rawBytes": 23725,
+      "storedSha256": "a28df40a46dd2a96233ac7c87e0df4e65fb48985b40bfc16eb8fa167402fd8d9",
+      "storedBytes": 23725,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-runtime",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/a2/a28df40a46dd2a96233ac7c87e0df4e65fb48985b40bfc16eb8fa167402fd8d9.jpg"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/angle-photo.jpg"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-lcd-2-8c",
+      "sourceId": "model-source-9",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/dimension-photo.jpg",
+      "sourceRecord": {
+        "url": "https://www.waveshare.com/img/devkit/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-details-size-1.jpg",
+        "resolvedUrl": "https://www.waveshare.com/img/devkit/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-details-size-1.jpg",
+        "fetchedAt": "2026-11-23T09:33:05Z",
+        "archiveName": "dimension-photo.jpg",
+        "sha256": "fa2e5d55f52ab603e316515496a9330407fe25b3e49271086c140ee9ae343c98",
+        "bytes": 43827
+      },
+      "rawSha256": "fa2e5d55f52ab603e316515496a9330407fe25b3e49271086c140ee9ae343c98",
+      "rawBytes": 43827,
+      "storedSha256": "fa2e5d55f52ab603e316515496a9330407fe25b3e49271086c140ee9ae343c98",
+      "storedBytes": 43827,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-runtime",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/fa/fa2e5d55f52ab603e316515496a9330407fe25b3e49271086c140ee9ae343c98.jpg"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8c/dimension-photo.jpg"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "overview",
+      "logicalArchiveAlias": "docs/platform/research/sources/waveshare-esp32-s3-touch-lcd-2-8c/ESP32-S3-Touch-LCD-2.8C-overview.html",
+      "sourceRecord": {
+        "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-2.8C",
+        "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-2.8C",
+        "fetchedAt": "2026-11-23T08:05:22Z",
+        "archiveName": "ESP32-S3-Touch-LCD-2.8C-overview.html",
+        "sha256": "37c661486cf4a1c59228eb231b9f1b6c116ad5d194e2ba7d95961dbb78d88e59",
+        "bytes": 67833
+      },
+      "rawSha256": "37c661486cf4a1c59228eb231b9f1b6c116ad5d194e2ba7d95961dbb78d88e59",
+      "rawBytes": 67833,
+      "storedSha256": "7781a9dccf8d320ee5119e2ef7aca940e909bbda3c4d176e847e705a7adc88ac",
+      "storedBytes": 10802,
+      "encoding": "gzip",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/77/7781a9dccf8d320ee5119e2ef7aca940e909bbda3c4d176e847e705a7adc88ac.html.gz"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "lossless-decoded-original-source",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/overview.html.gz",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 10802,
+          "sha256": "7781a9dccf8d320ee5119e2ef7aca940e909bbda3c4d176e847e705a7adc88ac"
+        }
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-mechanical-archive-1",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/mechanical-archive-1.zip",
+      "sourceRecord": {
+        "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-20241226.zip",
+        "resolvedUrl": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-20241226.zip",
+        "fetchedAt": "2026-11-23T09:29:01Z",
+        "archiveName": "mechanical-archive-1.zip",
+        "sha256": "2c4d421e5758559ddc5357c263f4b19677e350bf17dab5efc31d73244f316ded",
+        "bytes": 2803010
+      },
+      "rawSha256": "2c4d421e5758559ddc5357c263f4b19677e350bf17dab5efc31d73244f316ded",
+      "rawBytes": 2803010,
+      "storedSha256": "2c4d421e5758559ddc5357c263f4b19677e350bf17dab5efc31d73244f316ded",
+      "storedBytes": 2803010,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/2c/2c4d421e5758559ddc5357c263f4b19677e350bf17dab5efc31d73244f316ded.zip"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/mechanical-archive-1.zip"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-mechanical-archive-2",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/mechanical-archive-2.zip",
+      "sourceRecord": {
+        "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-structure.zip",
+        "resolvedUrl": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-structure.zip",
+        "fetchedAt": "2026-11-23T09:28:55Z",
+        "archiveName": "mechanical-archive-2.zip",
+        "sha256": "9ff2068171a3691a358f370ea37c0642fb937c1c8dcb2591930de25b86284bff",
+        "bytes": 1633332
+      },
+      "rawSha256": "9ff2068171a3691a358f370ea37c0642fb937c1c8dcb2591930de25b86284bff",
+      "rawBytes": 1633332,
+      "storedSha256": "9ff2068171a3691a358f370ea37c0642fb937c1c8dcb2591930de25b86284bff",
+      "storedBytes": 1633332,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/9f/9ff2068171a3691a358f370ea37c0642fb937c1c8dcb2591930de25b86284bff.zip"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/mechanical-archive-2.zip"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-official-cad",
+      "logicalArchiveAlias": "docs/platform/research/sources/waveshare-esp32-s3-touch-lcd-2-8c/source.stp",
+      "sourceRecord": {
+        "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-20241226.zip",
+        "resolvedUrl": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-20241226.zip",
+        "fetchedAt": "2026-11-23T09:29:01Z",
+        "archiveName": "source.stp",
+        "sha256": "05337d88c127057dc6745db3b3a24cf91ef317bd214779476de3910371e6310b",
+        "bytes": 17788114
+      },
+      "rawSha256": "05337d88c127057dc6745db3b3a24cf91ef317bd214779476de3910371e6310b",
+      "rawBytes": 17788114,
+      "storedSha256": "38a6159350fb26e203c0f20b8e377e43d571aef3b07987d5c9c3876cbdaaf4cf",
+      "storedBytes": 2792964,
+      "encoding": "gzip",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/38/38a6159350fb26e203c0f20b8e377e43d571aef3b07987d5c9c3876cbdaaf4cf.stp.gz"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "lossless-decoded-original-source",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/source.stp.gz",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 2792964,
+          "sha256": "38a6159350fb26e203c0f20b8e377e43d571aef3b07987d5c9c3876cbdaaf4cf"
+        }
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-mechanical-drawing",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/mechanical-drawing.pdf",
+      "sourceRecord": {
+        "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-structure.zip",
+        "resolvedUrl": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-structure.zip",
+        "fetchedAt": "2026-11-23T09:28:55Z",
+        "archiveName": "mechanical-drawing.pdf",
+        "sha256": "583fff1c0b88c8221aba4f3dbafcfab1fe22964111409b82987807eeb245d7ae",
+        "bytes": 287731
+      },
+      "rawSha256": "583fff1c0b88c8221aba4f3dbafcfab1fe22964111409b82987807eeb245d7ae",
+      "rawBytes": 287731,
+      "storedSha256": "583fff1c0b88c8221aba4f3dbafcfab1fe22964111409b82987807eeb245d7ae",
+      "storedBytes": 287731,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/58/583fff1c0b88c8221aba4f3dbafcfab1fe22964111409b82987807eeb245d7ae.pdf"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/mechanical-drawing.pdf"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-overview",
+      "logicalArchiveAlias": "docs/platform/research/sources/waveshare-esp32-s3-touch-lcd-2-8c/overview.html",
+      "sourceRecord": {
+        "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-2.8C",
+        "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-2.8C",
+        "fetchedAt": "2026-11-23T08:05:22Z",
+        "archiveName": "overview.html",
+        "sha256": "37c661486cf4a1c59228eb231b9f1b6c116ad5d194e2ba7d95961dbb78d88e59",
+        "bytes": 67833
+      },
+      "rawSha256": "37c661486cf4a1c59228eb231b9f1b6c116ad5d194e2ba7d95961dbb78d88e59",
+      "rawBytes": 67833,
+      "storedSha256": "7781a9dccf8d320ee5119e2ef7aca940e909bbda3c4d176e847e705a7adc88ac",
+      "storedBytes": 10802,
+      "encoding": "gzip",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/77/7781a9dccf8d320ee5119e2ef7aca940e909bbda3c4d176e847e705a7adc88ac.html.gz"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "lossless-decoded-original-source",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/overview.html.gz",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 10802,
+          "sha256": "7781a9dccf8d320ee5119e2ef7aca940e909bbda3c4d176e847e705a7adc88ac"
+        }
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-resources",
+      "logicalArchiveAlias": "docs/platform/research/sources/waveshare-esp32-s3-touch-lcd-2-8c/resources.html",
+      "sourceRecord": {
+        "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-2.8C/Resources-And-Documents",
+        "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-2.8C/Resources-And-Documents",
+        "fetchedAt": "2026-11-23T08:05:22Z",
+        "archiveName": "resources.html",
+        "sha256": "1971b520ade12e62dbc9849c0941e0b380f0c84affcb8ace33dffba2c52260b4",
+        "bytes": 68806
+      },
+      "rawSha256": "1971b520ade12e62dbc9849c0941e0b380f0c84affcb8ace33dffba2c52260b4",
+      "rawBytes": 68806,
+      "storedSha256": "d75ef615da27c89096d93c619ad90083918c173b88c4c2a62555937b5f2794b9",
+      "storedBytes": 9830,
+      "encoding": "gzip",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/d7/d75ef615da27c89096d93c619ad90083918c173b88c4c2a62555937b5f2794b9.html.gz"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "lossless-decoded-original-source",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/resources.html.gz",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 9830,
+          "sha256": "d75ef615da27c89096d93c619ad90083918c173b88c4c2a62555937b5f2794b9"
+        }
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-product",
+      "logicalArchiveAlias": "docs/platform/research/sources/waveshare-esp32-s3-touch-lcd-2-8c/product.html",
+      "sourceRecord": {
+        "url": "https://www.waveshare.com/esp32-s3-touch-lcd-2.8c.htm?sku=29086",
+        "resolvedUrl": "https://www.waveshare.com/esp32-s3-touch-lcd-2.8c.htm?sku=29086",
+        "fetchedAt": "2026-11-23T09:31:55Z",
+        "archiveName": "product.html",
+        "sha256": "a74bdae8ec140ce567dd0010bdd604ea1818b1c64b1754bc6b6e48e52c9793e6",
+        "bytes": 334222
+      },
+      "rawSha256": "a74bdae8ec140ce567dd0010bdd604ea1818b1c64b1754bc6b6e48e52c9793e6",
+      "rawBytes": 334222,
+      "storedSha256": "eae182760658cf483ffeb5255777f34e1bacb1e9230a38d8db17216658188e6a",
+      "storedBytes": 40866,
+      "encoding": "gzip",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/ea/eae182760658cf483ffeb5255777f34e1bacb1e9230a38d8db17216658188e6a.html.gz"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "lossless-decoded-original-source",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/product.html.gz",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 40866,
+          "sha256": "eae182760658cf483ffeb5255777f34e1bacb1e9230a38d8db17216658188e6a"
+        }
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-front-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/front-photo.jpg",
+      "sourceRecord": {
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-touch-lcd-2.8c-2.jpg",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-touch-lcd-2.8c-2.jpg",
+        "fetchedAt": "2026-11-23T09:33:11Z",
+        "archiveName": "front-photo.jpg",
+        "sha256": "b9e21f8c556ea15929e292b4d746702359089fd16444445b1a151db606b14260",
+        "bytes": 20907
+      },
+      "rawSha256": "b9e21f8c556ea15929e292b4d746702359089fd16444445b1a151db606b14260",
+      "rawBytes": 20907,
+      "storedSha256": "b9e21f8c556ea15929e292b4d746702359089fd16444445b1a151db606b14260",
+      "storedBytes": 20907,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-runtime",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/b9/b9e21f8c556ea15929e292b4d746702359089fd16444445b1a151db606b14260.jpg"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/front-photo.jpg"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-back-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/back-photo.jpg",
+      "sourceRecord": {
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-touch-lcd-2.8c-3.jpg",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-touch-lcd-2.8c-3.jpg",
+        "fetchedAt": "2026-11-23T09:33:11Z",
+        "archiveName": "back-photo.jpg",
+        "sha256": "8a1449619f72ed64dd7f2b6db07375103d5e28f92324caa4588aa42d3e288f16",
+        "bytes": 81219
+      },
+      "rawSha256": "8a1449619f72ed64dd7f2b6db07375103d5e28f92324caa4588aa42d3e288f16",
+      "rawBytes": 81219,
+      "storedSha256": "8a1449619f72ed64dd7f2b6db07375103d5e28f92324caa4588aa42d3e288f16",
+      "storedBytes": 81219,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-runtime",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/8a/8a1449619f72ed64dd7f2b6db07375103d5e28f92324caa4588aa42d3e288f16.jpg"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/back-photo.jpg"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-angle-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/angle-photo.jpg",
+      "sourceRecord": {
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-touch-lcd-2.8c-4.jpg",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-touch-lcd-2.8c-4.jpg",
+        "fetchedAt": "2026-11-23T09:33:11Z",
+        "archiveName": "angle-photo.jpg",
+        "sha256": "0c800869b81fa8fe865d4ffdd0640e43ecd3b358dda8c8ba2c25008e233b303b",
+        "bytes": 82973
+      },
+      "rawSha256": "0c800869b81fa8fe865d4ffdd0640e43ecd3b358dda8c8ba2c25008e233b303b",
+      "rawBytes": 82973,
+      "storedSha256": "0c800869b81fa8fe865d4ffdd0640e43ecd3b358dda8c8ba2c25008e233b303b",
+      "storedBytes": 82973,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-runtime",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/0c/0c800869b81fa8fe865d4ffdd0640e43ecd3b358dda8c8ba2c25008e233b303b.jpg"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/angle-photo.jpg"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-dimension-photo",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/dimension-photo.jpg",
+      "sourceRecord": {
+        "url": "https://www.waveshare.com/img/devkit/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-details-size.jpg",
+        "resolvedUrl": "https://www.waveshare.com/img/devkit/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-details-size.jpg",
+        "fetchedAt": "2026-11-23T09:33:17Z",
+        "archiveName": "dimension-photo.jpg",
+        "sha256": "e0c1681f0df2afa1cc7e67a030cbc884668efc42d23762e960f0c8c76c57bd63",
+        "bytes": 288527
+      },
+      "rawSha256": "e0c1681f0df2afa1cc7e67a030cbc884668efc42d23762e960f0c8c76c57bd63",
+      "rawBytes": 288527,
+      "storedSha256": "e0c1681f0df2afa1cc7e67a030cbc884668efc42d23762e960f0c8c76c57bd63",
+      "storedBytes": 288527,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-runtime",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/e0/e0c1681f0df2afa1cc7e67a030cbc884668efc42d23762e960f0c8c76c57bd63.jpg"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/dimension-photo.jpg"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "ecosystem-http-6",
+      "logicalArchiveAlias": "docs/platform/research/sources/waveshare-esp32-s3-lcd-2-8c/xiaozhi-assets-page-3.json.gz",
+      "sourceRecord": {
+        "url": "https://api.github.com/repos/78/xiaozhi-esp32/releases/444647826/assets?per_page=100&page=3",
+        "resolvedUrl": "https://api.github.com/repos/78/xiaozhi-esp32/releases/444647826/assets?per_page=100&page=3",
+        "fetchedAt": "2026-11-23T18:57:23Z",
+        "archiveName": "xiaozhi-assets-page-3.json.gz",
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "bytes": 2
+      },
+      "rawSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rawBytes": 2,
+      "storedSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "storedBytes": 2,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/4f/4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945.gz"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "fixed-eeb010-exact-CAS-object",
+        "logicalPath": "web/platform/assets/m5stack-unit-mq5-u199/firmware-releases.json",
+        "owner": "m5stack-runtime",
+        "storage": {
+          "module": "m5stack-runtime",
+          "path": "models/m5stack-unit-mq5-u199/firmware-releases.json"
+        }
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-source-0",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/mechanical-archive-1.zip",
+      "sourceRecord": {
+        "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-20241226.zip",
+        "resolvedUrl": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-20241226.zip",
+        "fetchedAt": "2026-11-23T09:29:01Z",
+        "archiveName": "mechanical-archive-1.zip",
+        "sha256": "2c4d421e5758559ddc5357c263f4b19677e350bf17dab5efc31d73244f316ded",
+        "bytes": 2803010
+      },
+      "rawSha256": "2c4d421e5758559ddc5357c263f4b19677e350bf17dab5efc31d73244f316ded",
+      "rawBytes": 2803010,
+      "storedSha256": "2c4d421e5758559ddc5357c263f4b19677e350bf17dab5efc31d73244f316ded",
+      "storedBytes": 2803010,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/2c/2c4d421e5758559ddc5357c263f4b19677e350bf17dab5efc31d73244f316ded.zip"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/mechanical-archive-1.zip"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-source-1",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/mechanical-archive-2.zip",
+      "sourceRecord": {
+        "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-structure.zip",
+        "resolvedUrl": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-structure.zip",
+        "fetchedAt": "2026-11-23T09:28:55Z",
+        "archiveName": "mechanical-archive-2.zip",
+        "sha256": "9ff2068171a3691a358f370ea37c0642fb937c1c8dcb2591930de25b86284bff",
+        "bytes": 1633332
+      },
+      "rawSha256": "9ff2068171a3691a358f370ea37c0642fb937c1c8dcb2591930de25b86284bff",
+      "rawBytes": 1633332,
+      "storedSha256": "9ff2068171a3691a358f370ea37c0642fb937c1c8dcb2591930de25b86284bff",
+      "storedBytes": 1633332,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/9f/9ff2068171a3691a358f370ea37c0642fb937c1c8dcb2591930de25b86284bff.zip"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/mechanical-archive-2.zip"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-source-2",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/source.stp.gz",
+      "sourceRecord": {
+        "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-20241226.zip",
+        "resolvedUrl": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-20241226.zip",
+        "fetchedAt": "2026-11-23T09:29:01Z",
+        "archiveName": "source.stp.gz",
+        "sha256": "05337d88c127057dc6745db3b3a24cf91ef317bd214779476de3910371e6310b",
+        "bytes": 17788114
+      },
+      "rawSha256": "05337d88c127057dc6745db3b3a24cf91ef317bd214779476de3910371e6310b",
+      "rawBytes": 17788114,
+      "storedSha256": "38a6159350fb26e203c0f20b8e377e43d571aef3b07987d5c9c3876cbdaaf4cf",
+      "storedBytes": 2792964,
+      "encoding": "gzip",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/38/38a6159350fb26e203c0f20b8e377e43d571aef3b07987d5c9c3876cbdaaf4cf.stp.gz"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "lossless-decoded-original-source",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/source.stp.gz",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 2792964,
+          "sha256": "38a6159350fb26e203c0f20b8e377e43d571aef3b07987d5c9c3876cbdaaf4cf"
+        }
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-source-3",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/mechanical-drawing.pdf",
+      "sourceRecord": {
+        "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-structure.zip",
+        "resolvedUrl": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-structure.zip",
+        "fetchedAt": "2026-11-23T09:28:55Z",
+        "archiveName": "mechanical-drawing.pdf",
+        "sha256": "583fff1c0b88c8221aba4f3dbafcfab1fe22964111409b82987807eeb245d7ae",
+        "bytes": 287731
+      },
+      "rawSha256": "583fff1c0b88c8221aba4f3dbafcfab1fe22964111409b82987807eeb245d7ae",
+      "rawBytes": 287731,
+      "storedSha256": "583fff1c0b88c8221aba4f3dbafcfab1fe22964111409b82987807eeb245d7ae",
+      "storedBytes": 287731,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/58/583fff1c0b88c8221aba4f3dbafcfab1fe22964111409b82987807eeb245d7ae.pdf"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/mechanical-drawing.pdf"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-source-4",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/overview.html.gz",
+      "sourceRecord": {
+        "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-2.8C",
+        "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-2.8C",
+        "fetchedAt": "2026-11-23T08:05:22Z",
+        "archiveName": "overview.html.gz",
+        "sha256": "37c661486cf4a1c59228eb231b9f1b6c116ad5d194e2ba7d95961dbb78d88e59",
+        "bytes": 67833
+      },
+      "rawSha256": "37c661486cf4a1c59228eb231b9f1b6c116ad5d194e2ba7d95961dbb78d88e59",
+      "rawBytes": 67833,
+      "storedSha256": "7781a9dccf8d320ee5119e2ef7aca940e909bbda3c4d176e847e705a7adc88ac",
+      "storedBytes": 10802,
+      "encoding": "gzip",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/77/7781a9dccf8d320ee5119e2ef7aca940e909bbda3c4d176e847e705a7adc88ac.html.gz"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "lossless-decoded-original-source",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/overview.html.gz",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 10802,
+          "sha256": "7781a9dccf8d320ee5119e2ef7aca940e909bbda3c4d176e847e705a7adc88ac"
+        }
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-source-5",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/resources.html.gz",
+      "sourceRecord": {
+        "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-2.8C/Resources-And-Documents",
+        "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-2.8C/Resources-And-Documents",
+        "fetchedAt": "2026-11-23T08:05:22Z",
+        "archiveName": "resources.html.gz",
+        "sha256": "1971b520ade12e62dbc9849c0941e0b380f0c84affcb8ace33dffba2c52260b4",
+        "bytes": 68806
+      },
+      "rawSha256": "1971b520ade12e62dbc9849c0941e0b380f0c84affcb8ace33dffba2c52260b4",
+      "rawBytes": 68806,
+      "storedSha256": "d75ef615da27c89096d93c619ad90083918c173b88c4c2a62555937b5f2794b9",
+      "storedBytes": 9830,
+      "encoding": "gzip",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/d7/d75ef615da27c89096d93c619ad90083918c173b88c4c2a62555937b5f2794b9.html.gz"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "lossless-decoded-original-source",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/resources.html.gz",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 9830,
+          "sha256": "d75ef615da27c89096d93c619ad90083918c173b88c4c2a62555937b5f2794b9"
+        }
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-source-6",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/product.html.gz",
+      "sourceRecord": {
+        "url": "https://www.waveshare.com/esp32-s3-touch-lcd-2.8c.htm?sku=29086",
+        "resolvedUrl": "https://www.waveshare.com/esp32-s3-touch-lcd-2.8c.htm?sku=29086",
+        "fetchedAt": "2026-11-23T09:31:55Z",
+        "archiveName": "product.html.gz",
+        "sha256": "a74bdae8ec140ce567dd0010bdd604ea1818b1c64b1754bc6b6e48e52c9793e6",
+        "bytes": 334222
+      },
+      "rawSha256": "a74bdae8ec140ce567dd0010bdd604ea1818b1c64b1754bc6b6e48e52c9793e6",
+      "rawBytes": 334222,
+      "storedSha256": "eae182760658cf483ffeb5255777f34e1bacb1e9230a38d8db17216658188e6a",
+      "storedBytes": 40866,
+      "encoding": "gzip",
+      "logicalOwner": "waveshare-sources",
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/ea/eae182760658cf483ffeb5255777f34e1bacb1e9230a38d8db17216658188e6a.html.gz"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "lossless-decoded-original-source",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/product.html.gz",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 40866,
+          "sha256": "eae182760658cf483ffeb5255777f34e1bacb1e9230a38d8db17216658188e6a"
+        }
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-source-7",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/front-photo.jpg",
+      "sourceRecord": {
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-touch-lcd-2.8c-2.jpg",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-touch-lcd-2.8c-2.jpg",
+        "fetchedAt": "2026-11-23T09:33:11Z",
+        "archiveName": "front-photo.jpg",
+        "sha256": "b9e21f8c556ea15929e292b4d746702359089fd16444445b1a151db606b14260",
+        "bytes": 20907
+      },
+      "rawSha256": "b9e21f8c556ea15929e292b4d746702359089fd16444445b1a151db606b14260",
+      "rawBytes": 20907,
+      "storedSha256": "b9e21f8c556ea15929e292b4d746702359089fd16444445b1a151db606b14260",
+      "storedBytes": 20907,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-runtime",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/b9/b9e21f8c556ea15929e292b4d746702359089fd16444445b1a151db606b14260.jpg"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/front-photo.jpg"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-source-8",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/back-photo.jpg",
+      "sourceRecord": {
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-touch-lcd-2.8c-3.jpg",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-touch-lcd-2.8c-3.jpg",
+        "fetchedAt": "2026-11-23T09:33:11Z",
+        "archiveName": "back-photo.jpg",
+        "sha256": "8a1449619f72ed64dd7f2b6db07375103d5e28f92324caa4588aa42d3e288f16",
+        "bytes": 81219
+      },
+      "rawSha256": "8a1449619f72ed64dd7f2b6db07375103d5e28f92324caa4588aa42d3e288f16",
+      "rawBytes": 81219,
+      "storedSha256": "8a1449619f72ed64dd7f2b6db07375103d5e28f92324caa4588aa42d3e288f16",
+      "storedBytes": 81219,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-runtime",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/8a/8a1449619f72ed64dd7f2b6db07375103d5e28f92324caa4588aa42d3e288f16.jpg"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/back-photo.jpg"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-source-9",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/angle-photo.jpg",
+      "sourceRecord": {
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-touch-lcd-2.8c-4.jpg",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-touch-lcd-2.8c-4.jpg",
+        "fetchedAt": "2026-11-23T09:33:11Z",
+        "archiveName": "angle-photo.jpg",
+        "sha256": "0c800869b81fa8fe865d4ffdd0640e43ecd3b358dda8c8ba2c25008e233b303b",
+        "bytes": 82973
+      },
+      "rawSha256": "0c800869b81fa8fe865d4ffdd0640e43ecd3b358dda8c8ba2c25008e233b303b",
+      "rawBytes": 82973,
+      "storedSha256": "0c800869b81fa8fe865d4ffdd0640e43ecd3b358dda8c8ba2c25008e233b303b",
+      "storedBytes": 82973,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-runtime",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/0c/0c800869b81fa8fe865d4ffdd0640e43ecd3b358dda8c8ba2c25008e233b303b.jpg"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/angle-photo.jpg"
+      },
+      "originalFrozenReceipt": null
+    },
+    {
+      "productId": "waveshare-esp32-s3-touch-lcd-2-8c",
+      "sourceId": "model-source-10",
+      "logicalArchiveAlias": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/dimension-photo.jpg",
+      "sourceRecord": {
+        "url": "https://www.waveshare.com/img/devkit/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-details-size.jpg",
+        "resolvedUrl": "https://www.waveshare.com/img/devkit/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-details-size.jpg",
+        "fetchedAt": "2026-11-23T09:33:17Z",
+        "archiveName": "dimension-photo.jpg",
+        "sha256": "e0c1681f0df2afa1cc7e67a030cbc884668efc42d23762e960f0c8c76c57bd63",
+        "bytes": 288527
+      },
+      "rawSha256": "e0c1681f0df2afa1cc7e67a030cbc884668efc42d23762e960f0c8c76c57bd63",
+      "rawBytes": 288527,
+      "storedSha256": "e0c1681f0df2afa1cc7e67a030cbc884668efc42d23762e960f0c8c76c57bd63",
+      "storedBytes": 288527,
+      "encoding": "identity",
+      "logicalOwner": "waveshare-runtime",
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/e0/e0c1681f0df2afa1cc7e67a030cbc884668efc42d23762e960f0c8c76c57bd63.jpg"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "metadataOnlyNotMaterialManifestFile": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "actualOrigin": {
+        "kind": "exact-model-or-knowledge-dependency",
+        "logicalPath": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8c/dimension-photo.jpg"
+      },
+      "originalFrozenReceipt": null
+    }
+  ]
+}

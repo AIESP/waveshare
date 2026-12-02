@@ -411,6 +411,24 @@
       "title": "固定原始来源：official-resources/ESP32-S3-Touch-LCD-2.8C_schematic_diagram.pdf",
       "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C_schematic_diagram.pdf",
       "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "ports-native-cad",
+      "title": "Official CAD archive for this exact SKU",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-20241226.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "ports-back-photo",
+      "title": "Official rear photograph for this exact SKU",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-touch-lcd-2.8c-3.jpg",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "ports-dimension-photo",
+      "title": "Official dimensions for this exact SKU",
+      "url": "https://www.waveshare.com/img/devkit/ESP32-S3-Touch-LCD-2.8C/ESP32-S3-Touch-LCD-2.8C-details-size.jpg",
+      "checkedAt": "2026-11-23"
     }
   ],
   "model": {
