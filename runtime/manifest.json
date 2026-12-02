@@ -9861,13 +9861,26 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-s3-lcd-2-8/model.json",
-      "sha256": "8b7173e075d5bcf110a77c472dbdac398b0e8e96718f23b3fd0bb5a0de1da328",
-      "bytes": 39756,
+      "sha256": "3a99d6716a7017930d86a7477b0dbdada2d99f3d1b4b26268e217667e99cc955",
+      "bytes": 91624,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "models/waveshare-esp32-s3-lcd-2-8/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "8b7173e075d5bcf110a77c472dbdac398b0e8e96718f23b3fd0bb5a0de1da328",
+        "bytes": 39756,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-s3-lcd-2-8/photo-0.webp",
@@ -10001,13 +10014,26 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-s3-lcd-2-8b/model.json",
-      "sha256": "c3d19694df5282cd4e9affd83fb446030f144d8ce070d51f6af6ff5c654d6525",
-      "bytes": 95818,
+      "sha256": "0c0c679d4558bd58f3aae8387e125571458dd6c77b32a188a63013429bcf66ea",
+      "bytes": 128047,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "models/waveshare-esp32-s3-lcd-2-8b/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "c3d19694df5282cd4e9affd83fb446030f144d8ce070d51f6af6ff5c654d6525",
+        "bytes": 95818,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-s3-lcd-2-8b/source-manifest.json",
@@ -13907,13 +13933,26 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8-v1/model.json",
-      "sha256": "072ac76676d88626460b1756992f0c0bd1d1a108301c2f19f8c1ed99e266851f",
-      "bytes": 39538,
+      "sha256": "1af2d1eb40e029249d8e9de5b50a77b0471ba07e6783df13ba9ffbdd96f760b5",
+      "bytes": 91406,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "models/waveshare-esp32-s3-touch-lcd-2-8-v1/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "072ac76676d88626460b1756992f0c0bd1d1a108301c2f19f8c1ed99e266851f",
+        "bytes": 39538,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8-v1/photo-0.webp",
@@ -14017,13 +14056,26 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8-v2/model.json",
-      "sha256": "d3f5b6010897fd86f2736197cf4bc48ab23b6661b42cd52326ce882bf6e13a5c",
-      "bytes": 39539,
+      "sha256": "fe99be0c3ba1b54e54cabc53f1694208e1a12919eadcf644ed79d55261de2729",
+      "bytes": 91407,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "models/waveshare-esp32-s3-touch-lcd-2-8-v2/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "d3f5b6010897fd86f2736197cf4bc48ab23b6661b42cd52326ce882bf6e13a5c",
+        "bytes": 39539,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8-v2/photo-0.webp",
@@ -14157,13 +14209,26 @@
     },
     {
       "path": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8b/model.json",
-      "sha256": "5a76bc4c02ad9103962d355a2cd0f04707df3ebd2232cc6a26224065fa25ef6a",
-      "bytes": 96862,
+      "sha256": "c66f12d346be4828e382219365c9952355d07df9fcd13a938740a86e97bd0965",
+      "bytes": 129091,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "models/waveshare-esp32-s3-touch-lcd-2-8b/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "5a76bc4c02ad9103962d355a2cd0f04707df3ebd2232cc6a26224065fa25ef6a",
+        "bytes": 96862,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/waveshare-esp32-s3-touch-lcd-2-8b/source-manifest.json",
@@ -22986,23 +23051,49 @@
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-s3-lcd-2-8.json",
-      "sha256": "e523c625507a2f18fdcc3ae70daa880085f38e609ea325d1a89ce837dd058cca",
-      "bytes": 133252,
+      "sha256": "6962d16d64a02babd36f4e2eb4a3d52fff0c77d51904fd896057cdb44396f621",
+      "bytes": 189262,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "knowledge/waveshare-esp32-s3-lcd-2-8.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "e523c625507a2f18fdcc3ae70daa880085f38e609ea325d1a89ce837dd058cca",
+        "bytes": 133252,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-s3-lcd-2-8b.json",
-      "sha256": "312fbaf3dff6820d5c5d110db46fd26b8d38a9ab853351a65a6c28cf87655627",
-      "bytes": 196970,
+      "sha256": "1cf51f50453a6d145b3efb27770188bbb32f5e98fcdbca18f3062764d5bc5343",
+      "bytes": 253656,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "knowledge/waveshare-esp32-s3-lcd-2-8b.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "312fbaf3dff6820d5c5d110db46fd26b8d38a9ab853351a65a6c28cf87655627",
+        "bytes": 196970,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-s3-lcd-2-8c.json",
@@ -24039,33 +24130,72 @@
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-s3-touch-lcd-2-8-v1.json",
-      "sha256": "e7dae6a624570ce7f9ba774674395f19684a277580d63a292a0752c54338ad59",
-      "bytes": 132849,
+      "sha256": "3c00e9bf9845e48ee3debbe8a461cc873ad55f9ae693a609b91482ce0711d241",
+      "bytes": 188940,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "knowledge/waveshare-esp32-s3-touch-lcd-2-8-v1.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "e7dae6a624570ce7f9ba774674395f19684a277580d63a292a0752c54338ad59",
+        "bytes": 132849,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-s3-touch-lcd-2-8-v2.json",
-      "sha256": "9faa3477c0101a2821021b50695830daba9cfca666ed389b514a1c9bbe302703",
-      "bytes": 133093,
+      "sha256": "3cef8e752ac16c46b16523b2e96a7c129c6820d09e7998acdd7ab4f47d6e9ffc",
+      "bytes": 189184,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "knowledge/waveshare-esp32-s3-touch-lcd-2-8-v2.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "9faa3477c0101a2821021b50695830daba9cfca666ed389b514a1c9bbe302703",
+        "bytes": 133093,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-s3-touch-lcd-2-8b.json",
-      "sha256": "de422082e0c1057fcc70891464bfa5413d89655105dcd3c2a548cfa623fd0ee7",
-      "bytes": 198906,
+      "sha256": "1a7810b4eac03c88a77bd729daa3a556adccc2914d09e250b1c124dcfadd2cdc",
+      "bytes": 255790,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
         "path": "knowledge/waveshare-esp32-s3-touch-lcd-2-8b.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "de422082e0c1057fcc70891464bfa5413d89655105dcd3c2a548cfa623fd0ee7",
+        "bytes": 198906,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-s3-touch-lcd-2-8c.json",
@@ -24862,13 +24992,13 @@
     },
     {
       "path": "controllers/waveshare-esp32-c6-touch-amoled-1-64-m/index.json",
-      "sha256": "7916654cd5050f11bfde5bebd58fd85be6eab131b33a42734df5f66e909143cd",
-      "bytes": 1786
+      "sha256": "11bb8bd1da6c6f86837fd7490c118eae0146718abf8d801af10376c6899d34fa",
+      "bytes": 2121
     },
     {
       "path": "controllers/waveshare-esp32-c6-touch-amoled-1-64/index.json",
-      "sha256": "0b2697ccb75948ba025241dc0a89fc1234f2e97eba40c345bc67fb45c9f3bf34",
-      "bytes": 1776
+      "sha256": "fe650ed97bbddb9fc2163b41b67bf0f237aeb498c77d7033551dc46d081b93b4",
+      "bytes": 2111
     },
     {
       "path": "controllers/waveshare-esp32-c6-touch-amoled-1-8-en-v1/index.json",

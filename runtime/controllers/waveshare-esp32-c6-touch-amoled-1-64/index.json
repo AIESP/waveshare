@@ -45,6 +45,12 @@
       "title": "firmware/ESP32-C6-Touch-AMOLED-1.64_FactoryOnly_20260317.bin",
       "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-AMOLED-1.64/1ffd13e28f4ef8f4a49f9bf25bd62acaa7f94e5a/firmware/ESP32-C6-Touch-AMOLED-1.64_FactoryOnly_20260317.bin",
       "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "gpio-schematic",
+      "title": "Pinned official schematic · P1/P2 ten positions",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-AMOLED-1.64/1ffd13e28f4ef8f4a49f9bf25bd62acaa7f94e5a/hardware/schematics/ESP32-C6-Touch-AMOLED-1.64-schematic.pdf",
+      "checkedAt": "2026-11-23"
     }
   ],
   "model": {

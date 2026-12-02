@@ -824,16 +824,36 @@
       "role": "component"
     },
     {
-      "name": "native-material-c3cfcd",
+      "name": "battery-power-switch-package",
       "sourceFile": "source.stp.gz",
       "sourceComponents": [
-        437,
-        438,
-        439
+        437
+      ],
+      "sourceTopology": "solid-or-shell",
+      "color": "#c3cfcd",
+      "role": "component",
+      "controlId": "power"
+    },
+    {
+      "name": "reset-switch-package",
+      "sourceFile": "source.stp.gz",
+      "sourceComponents": [
+        438
       ],
       "sourceTopology": "solid-or-shell",
       "color": "#c3cfcd",
       "role": "component"
+    },
+    {
+      "name": "boot-switch-package",
+      "sourceFile": "source.stp.gz",
+      "sourceComponents": [
+        439
+      ],
+      "sourceTopology": "solid-or-shell",
+      "color": "#c3cfcd",
+      "role": "component",
+      "controlId": "boot"
     },
     {
       "name": "native-material-e1e1e1",
@@ -905,9 +925,9 @@
       "positionMm": [
         0,
         0,
-        0.708
+        0.658
       ],
-      "basis": "Published active/window XY mapped above retained original optical stack; rigid registration only. No source geometry rescaled."
+      "basis": "Projection onto actual native viewing face plus estimated0.008mm visual separation, below surrounding native rim. This is not laminate thickness, cover transparency, mechanical fit or production revision certification."
     },
     "inspectionGroups": [
       {
@@ -1474,5 +1494,1628 @@
       ],
       "basis": "Published landscape front cover image endpoints; portrait model axes rotated in photo registration. This overlay verifies the cover silhouette only."
     }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-shell",
+      "positionMm": [
+        -0.05996537208557166,
+        -38.27834325327801,
+        -6.969521522521973
+      ],
+      "normal": [
+        -1.1766087745438395e-08,
+        -1.0,
+        0.0
+      ],
+      "tangent": [
+        1.0,
+        -1.1766087745438395e-08,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -3.0599653720855717,
+          -38.278343217979746,
+          -7.7695215225219725
+        ],
+        [
+          -3.0599653720855717,
+          -38.278343217979746,
+          -6.969521522521973
+        ],
+        [
+          -3.0599653720855717,
+          -38.278343217979746,
+          -6.169521522521973
+        ],
+        [
+          -0.05996537208557166,
+          -38.27834325327801,
+          -7.7695215225219725
+        ],
+        [
+          -0.05996537208557166,
+          -38.27834325327801,
+          -6.969521522521973
+        ],
+        [
+          -0.05996537208557166,
+          -38.27834325327801,
+          -6.169521522521973
+        ],
+        [
+          2.9400346279144283,
+          -38.27834328857627,
+          -7.7695215225219725
+        ],
+        [
+          2.9400346279144283,
+          -38.27834328857627,
+          -6.969521522521973
+        ],
+        [
+          2.9400346279144283,
+          -38.27834328857627,
+          -6.169521522521973
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "photo-2"
+      ],
+      "allowConnections": false,
+      "basis": "native-source202-751-lip-inward-cavity-plus-fixed-two-photo-asymmetric-register",
+      "notes": "Source nativeUSB lip, excluding0.5mm highwholebboxcenter. Nineabsolute localvoidsamples. Source453topologies/22materialgroups are retainedoldTouch mechanical reference: V1/V2touchICproductionplacement andnonTouchsensorpopulation are NOT established by this sharedCAD. NonTouchhas no touchscreenendpoint; no newtouchcontrol/geometry is invented. TFandothermouths/physicalpinorder/insertionfit/currentrevision unaccepted."
+    },
+    {
+      "id": "tf",
+      "type": "microSD",
+      "parentPart": "native-material-dfdfdf",
+      "positionMm": [
+        22.6119159708428,
+        -7.237586976796506,
+        -5.959981441497803
+      ],
+      "normal": [
+        0.9999999999999962,
+        -8.742277657347553e-08,
+        0.0
+      ],
+      "tangent": [
+        8.742277657347553e-08,
+        0.9999999999999962,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          22.611915505330067,
+          -12.562431976796486,
+          -6.259981441497803
+        ],
+        [
+          22.611915738086434,
+          -9.900009476796496,
+          -6.259981441497803
+        ],
+        [
+          22.6119159708428,
+          -7.237586976796506,
+          -6.259981441497803
+        ],
+        [
+          22.61191620359917,
+          -4.575164476796516,
+          -6.259981441497803
+        ],
+        [
+          22.611916436355536,
+          -1.9127419767965257,
+          -6.259981441497803
+        ],
+        [
+          22.611915505330067,
+          -12.562431976796486,
+          -5.959981441497803
+        ],
+        [
+          22.611915738086434,
+          -9.900009476796496,
+          -5.959981441497803
+        ],
+        [
+          22.6119159708428,
+          -7.237586976796506,
+          -5.959981441497803
+        ],
+        [
+          22.61191620359917,
+          -4.575164476796516,
+          -5.959981441497803
+        ],
+        [
+          22.611916436355536,
+          -1.9127419767965257,
+          -5.959981441497803
+        ],
+        [
+          22.611915505330067,
+          -12.562431976796486,
+          -5.659981441497803
+        ],
+        [
+          22.611915738086434,
+          -9.900009476796496,
+          -5.659981441497803
+        ],
+        [
+          22.6119159708428,
+          -7.237586976796506,
+          -5.659981441497803
+        ],
+        [
+          22.61191620359917,
+          -4.575164476796516,
+          -5.659981441497803
+        ],
+        [
+          22.611916436355536,
+          -1.9127419767965257,
+          -5.659981441497803
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "dimension-photo",
+        "photo-2"
+      ],
+      "allowConnections": false,
+      "basis": "actual-uncut17178-source-TF-subset591-front-support-two47-vertex-rails-and2mm-cavity-depth-with-fixed-photo-register",
+      "notes": "TFbody is intact contiguous parentvertices[5544,22722), not partialcut or recreatedmesh. Parentalso contains othermaterialcomponents; wholecarrier remains in everyraycast/no visibilityexemption. MouthnormalpositiveX, actualtiny sourceplanerotation retained,15absolute parentlocalvoidpoints. Centralprofile2mmbehindlip independentlyconfirmsroof/floor center. SameoldTouchCAD mechanicalreference sharedV1/V2/nonTouch; currentIC/sensorpopulation, contact/cardtravel/mating/electricalfirmware unaccepted."
+    },
+    {
+      "id": "i2c-header",
+      "type": "4P-keyed-header",
+      "parentPart": "native-material-ececec",
+      "positionMm": [
+        11.499192799242508,
+        -37.40225324277823,
+        -6.78573
+      ],
+      "normal": [
+        -0.00018013319348638232,
+        -0.9999999837760161,
+        0.0
+      ],
+      "tangent": [
+        0.9999999837760161,
+        -0.00018013319348638232,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          9.319192834610792,
+          -37.40186055241643,
+          -7.6
+        ],
+        [
+          10.40919281692665,
+          -37.402056897597326,
+          -7.6
+        ],
+        [
+          11.499192799242508,
+          -37.40225324277823,
+          -7.6
+        ],
+        [
+          12.589192781558365,
+          -37.402449587959126,
+          -7.6
+        ],
+        [
+          13.679192763874223,
+          -37.40264593314003,
+          -7.6
+        ],
+        [
+          8.869192841911586,
+          -37.401779492479356,
+          -7.0
+        ],
+        [
+          10.184192820577048,
+          -37.402016367628796,
+          -7.0
+        ],
+        [
+          11.499192799242508,
+          -37.40225324277823,
+          -7.0
+        ],
+        [
+          12.81419277790797,
+          -37.40249011792766,
+          -7.0
+        ],
+        [
+          14.129192756573431,
+          -37.402726993077096,
+          -7.0
+        ],
+        [
+          9.319192834610792,
+          -37.40186055241643,
+          -6.2
+        ],
+        [
+          10.40919281692665,
+          -37.402056897597326,
+          -6.2
+        ],
+        [
+          11.499192799242508,
+          -37.40225324277823,
+          -6.2
+        ],
+        [
+          12.589192781558365,
+          -37.402449587959126,
+          -6.2
+        ],
+        [
+          13.679192763874223,
+          -37.40264593314003,
+          -6.2
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "overview",
+        "photo-2",
+        "dimension-photo"
+      ],
+      "allowConnections": false,
+      "basis": "actual-native-uncut2412vertex-keyed-socket-mouth-plus-independent-labelled-photo-register",
+      "notes": "Actual I2C/UART function comes from independent source labels, not symmetric hole fit. One common keyed aperture with15voidsamples; not15separateholes. No manufacturer connectorfamily/pitch/pin1/order/mating/card/contact/productionpopulation or electrical/firmware acceptance; fullmaterialcarrier retained."
+    },
+    {
+      "id": "uart-header",
+      "type": "4P-keyed-header",
+      "parentPart": "native-material-ececec",
+      "positionMm": [
+        -11.500807573909112,
+        -37.40225324271101,
+        -6.78573
+      ],
+      "normal": [
+        -0.00018013319348638232,
+        -0.9999999837760161,
+        0.0
+      ],
+      "tangent": [
+        0.9999999837760161,
+        -0.00018013319348638232,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -13.680807538540828,
+          -37.40186055234921,
+          -7.6
+        ],
+        [
+          -12.59080755622497,
+          -37.40205689753011,
+          -7.6
+        ],
+        [
+          -11.500807573909112,
+          -37.40225324271101,
+          -7.6
+        ],
+        [
+          -10.410807591593255,
+          -37.40244958789191,
+          -7.6
+        ],
+        [
+          -9.320807609277397,
+          -37.40264593307281,
+          -7.6
+        ],
+        [
+          -14.130807531240034,
+          -37.40177949241214,
+          -7.0
+        ],
+        [
+          -12.815807552574572,
+          -37.40201636756158,
+          -7.0
+        ],
+        [
+          -11.500807573909112,
+          -37.40225324271101,
+          -7.0
+        ],
+        [
+          -10.18580759524365,
+          -37.402490117860445,
+          -7.0
+        ],
+        [
+          -8.870807616578189,
+          -37.40272699300988,
+          -7.0
+        ],
+        [
+          -13.680807538540828,
+          -37.40186055234921,
+          -6.2
+        ],
+        [
+          -12.59080755622497,
+          -37.40205689753011,
+          -6.2
+        ],
+        [
+          -11.500807573909112,
+          -37.40225324271101,
+          -6.2
+        ],
+        [
+          -10.410807591593255,
+          -37.40244958789191,
+          -6.2
+        ],
+        [
+          -9.320807609277397,
+          -37.40264593307281,
+          -6.2
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "overview",
+        "photo-2",
+        "dimension-photo"
+      ],
+      "allowConnections": false,
+      "basis": "actual-native-uncut2412vertex-keyed-socket-mouth-plus-independent-labelled-photo-register",
+      "notes": "Actual I2C/UART function comes from independent source labels, not symmetric hole fit. One common keyed aperture with15voidsamples; not15separateholes. No manufacturer connectorfamily/pitch/pin1/order/mating/card/contact/productionpopulation or electrical/firmware acceptance; fullmaterialcarrier retained."
+    },
+    {
+      "id": "battery",
+      "type": "MX1.25-2P",
+      "parentPart": "native-material-eae9c7",
+      "positionMm": [
+        -17.50706076090613,
+        -24.226150512849514,
+        -7.0
+      ],
+      "normal": [
+        0.9999999917076258,
+        -0.00012878178570265307,
+        0.0
+      ],
+      "tangent": [
+        0.00012878178570265307,
+        0.9999999917076258,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -17.50726101723936,
+          -25.781155597450425,
+          -7.9
+        ],
+        [
+          -17.50716088907902,
+          -25.003653103897765,
+          -7.9
+        ],
+        [
+          -17.507060760918684,
+          -24.22615061034511,
+          -7.9
+        ],
+        [
+          -17.506960632758346,
+          -23.448648116792448,
+          -7.9
+        ],
+        [
+          -17.50686050459801,
+          -22.671145623239788,
+          -7.9
+        ],
+        [
+          -17.507263592875073,
+          -25.80115559728458,
+          -7.0
+        ],
+        [
+          -17.50716217689688,
+          -25.013653103814843,
+          -7.0
+        ],
+        [
+          -17.507060760918684,
+          -24.226150610345112,
+          -7.0
+        ],
+        [
+          -17.50695934494049,
+          -23.438648116875374,
+          -7.0
+        ],
+        [
+          -17.506857928962294,
+          -22.651145623405636,
+          -7.0
+        ],
+        [
+          -17.50726101723936,
+          -25.781155597450425,
+          -6.1
+        ],
+        [
+          -17.50716088907902,
+          -25.003653103897765,
+          -6.1
+        ],
+        [
+          -17.507060760918684,
+          -24.22615061034511,
+          -6.1
+        ],
+        [
+          -17.506960632758346,
+          -23.448648116792448,
+          -6.1
+        ],
+        [
+          -17.50686050459801,
+          -22.671145623239788,
+          -6.1
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "overview",
+        "photo-2",
+        "dimension-photo"
+      ],
+      "allowConnections": false,
+      "basis": "actual-native447-two-sidewall-entry-not-rear-soldertails-plus-independent-labelled-photo-register",
+      "notes": "Inward+X entry; opposite-X two0.32x0.30mm rectangles are1.25pitch soldertail ends, not mouth. Fifteen actualcommonentry voidpoints and .119mm local rays clear; complete outside-model normal rays have remote othercomponent blockers explicitlyretained. Do not ignorecarrier/change normal toclaim finitecamera clearance. OfficialMX1.25-2P description not polarity/pin1/mating/currentproduction/charging/firmware acceptance."
+    },
+    {
+      "id": "rtc-battery",
+      "type": "2P-keyed-header",
+      "parentPart": "native-material-ececec",
+      "positionMm": [
+        -17.506114577630193,
+        -16.87593567124555,
+        -6.78573
+      ],
+      "normal": [
+        0.9999999917076258,
+        -0.00012878178570265307,
+        0.0
+      ],
+      "tangent": [
+        0.00012878178570265307,
+        0.9999999917076258,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -17.50632449194089,
+          -18.505935657728983,
+          -7.43573
+        ],
+        [
+          -17.506219534785544,
+          -17.690935664487267,
+          -7.43573
+        ],
+        [
+          -17.506114577630193,
+          -16.875935671245553,
+          -7.43573
+        ],
+        [
+          -17.506009620474845,
+          -16.060935678003837,
+          -7.43573
+        ],
+        [
+          -17.505904663319498,
+          -15.245935684762122,
+          -7.43573
+        ],
+        [
+          -17.506266540137325,
+          -18.05593566146055,
+          -6.78573
+        ],
+        [
+          -17.50619055888376,
+          -17.465935666353047,
+          -6.78573
+        ],
+        [
+          -17.506114577630193,
+          -16.87593567124555,
+          -6.78573
+        ],
+        [
+          -17.50603859637663,
+          -16.28593567613805,
+          -6.78573
+        ],
+        [
+          -17.505962615123064,
+          -15.695935681030553,
+          -6.78573
+        ],
+        [
+          -17.506266540137325,
+          -18.05593566146055,
+          -6.13573
+        ],
+        [
+          -17.50619055888376,
+          -17.465935666353047,
+          -6.13573
+        ],
+        [
+          -17.506114577630193,
+          -16.87593567124555,
+          -6.13573
+        ],
+        [
+          -17.50603859637663,
+          -16.28593567613805,
+          -6.13573
+        ],
+        [
+          -17.505962615123064,
+          -15.695935681030553,
+          -6.13573
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "overview",
+        "photo-2",
+        "dimension-photo"
+      ],
+      "allowConnections": false,
+      "basis": "uncut-native-keyed-entry-and-opposite-rejected-soldertail-contactlanes-with-independent-labelled-photo-register",
+      "notes": "One commonkeyedentry, not separateholes. ActualSPK/12PIN contactlanepositions used without respace; geometriclanes notpin1/electricalorder. Entirematerialcarrier retained; shortmouth clearance and completeoutside-model normalblockers recordedseparately. Connectorfamily/pinorder/mating/currentV2/nonTouchpopulation/RTCpower/audio/firmware unaccepted."
+    },
+    {
+      "id": "speaker",
+      "type": "4P-keyed-header",
+      "parentPart": "native-material-cad1ee",
+      "positionMm": [
+        -17.504916628559652,
+        -7.576149940557201,
+        -7.0
+      ],
+      "normal": [
+        0.9999999917076258,
+        -0.00012878178570265307,
+        0.0
+      ],
+      "tangent": [
+        0.00012878178570265307,
+        0.9999999917076258,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -17.50515809386797,
+          -9.451145732854101,
+          -7.9
+        ],
+        [
+          -17.50499776054477,
+          -8.206145743178107,
+          -7.9
+        ],
+        [
+          -17.504836139403714,
+          -6.951145753585037,
+          -7.9
+        ],
+        [
+          -17.504675162171583,
+          -5.701145763950505,
+          -7.9
+        ],
+        [
+          -17.50515809386797,
+          -9.451145732854101,
+          -7.0
+        ],
+        [
+          -17.50499776054477,
+          -8.206145743178107,
+          -7.0
+        ],
+        [
+          -17.504836139403714,
+          -6.951145753585037,
+          -7.0
+        ],
+        [
+          -17.504675162171583,
+          -5.701145763950505,
+          -7.0
+        ],
+        [
+          -17.50515809386797,
+          -9.451145732854101,
+          -6.1
+        ],
+        [
+          -17.50499776054477,
+          -8.206145743178107,
+          -6.1
+        ],
+        [
+          -17.504836139403714,
+          -6.951145753585037,
+          -6.1
+        ],
+        [
+          -17.504675162171583,
+          -5.701145763950505,
+          -6.1
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "overview",
+        "photo-2",
+        "dimension-photo"
+      ],
+      "allowConnections": false,
+      "basis": "uncut-native-keyed-entry-and-opposite-rejected-soldertail-contactlanes-with-independent-labelled-photo-register",
+      "notes": "One commonkeyedentry, not separateholes. ActualSPK/12PIN contactlanepositions used without respace; geometriclanes notpin1/electricalorder. Entirematerialcarrier retained; shortmouth clearance and completeoutside-model normalblockers recordedseparately. Connectorfamily/pinorder/mating/currentV2/nonTouchpopulation/RTCpower/audio/firmware unaccepted."
+    },
+    {
+      "id": "io-expansion",
+      "type": "12P-keyed-header",
+      "parentPart": "native-material-ececec",
+      "positionMm": [
+        14.478436578797588,
+        -21.700238876099892,
+        -6.788145
+      ],
+      "normal": [
+        -0.9999999985070296,
+        -5.4643765825221786e-05,
+        0.0
+      ],
+      "tangent": [
+        5.4643765825221786e-05,
+        -0.9999999985070296,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          14.47813603808555,
+          -16.20023888431123,
+          -7.4381450000000005
+        ],
+        [
+          14.478190681851375,
+          -17.20023888281826,
+          -7.4381450000000005
+        ],
+        [
+          14.4782453256172,
+          -18.20023888132529,
+          -7.4381450000000005
+        ],
+        [
+          14.478299969383025,
+          -19.20023887983232,
+          -7.4381450000000005
+        ],
+        [
+          14.47835461314885,
+          -20.20023887833935,
+          -7.4381450000000005
+        ],
+        [
+          14.478409256914675,
+          -21.200238876846377,
+          -7.4381450000000005
+        ],
+        [
+          14.4784639006805,
+          -22.20023887535341,
+          -7.4381450000000005
+        ],
+        [
+          14.478518544446326,
+          -23.20023887386044,
+          -7.4381450000000005
+        ],
+        [
+          14.478573188212152,
+          -24.200238872367468,
+          -7.4381450000000005
+        ],
+        [
+          14.478627831977978,
+          -25.200238870874497,
+          -7.4381450000000005
+        ],
+        [
+          14.478682475743803,
+          -26.200238869381526,
+          -7.4381450000000005
+        ],
+        [
+          14.478737119509628,
+          -27.200238867888554,
+          -7.4381450000000005
+        ],
+        [
+          14.47813603808555,
+          -16.20023888431123,
+          -6.788145
+        ],
+        [
+          14.478190681851375,
+          -17.20023888281826,
+          -6.788145
+        ],
+        [
+          14.4782453256172,
+          -18.20023888132529,
+          -6.788145
+        ],
+        [
+          14.478299969383025,
+          -19.20023887983232,
+          -6.788145
+        ],
+        [
+          14.47835461314885,
+          -20.20023887833935,
+          -6.788145
+        ],
+        [
+          14.478409256914675,
+          -21.200238876846377,
+          -6.788145
+        ],
+        [
+          14.4784639006805,
+          -22.20023887535341,
+          -6.788145
+        ],
+        [
+          14.478518544446326,
+          -23.20023887386044,
+          -6.788145
+        ],
+        [
+          14.478573188212152,
+          -24.200238872367468,
+          -6.788145
+        ],
+        [
+          14.478627831977978,
+          -25.200238870874497,
+          -6.788145
+        ],
+        [
+          14.478682475743803,
+          -26.200238869381526,
+          -6.788145
+        ],
+        [
+          14.478737119509628,
+          -27.200238867888554,
+          -6.788145
+        ],
+        [
+          14.47813603808555,
+          -16.20023888431123,
+          -6.138145
+        ],
+        [
+          14.478190681851375,
+          -17.20023888281826,
+          -6.138145
+        ],
+        [
+          14.4782453256172,
+          -18.20023888132529,
+          -6.138145
+        ],
+        [
+          14.478299969383025,
+          -19.20023887983232,
+          -6.138145
+        ],
+        [
+          14.47835461314885,
+          -20.20023887833935,
+          -6.138145
+        ],
+        [
+          14.478409256914675,
+          -21.200238876846377,
+          -6.138145
+        ],
+        [
+          14.4784639006805,
+          -22.20023887535341,
+          -6.138145
+        ],
+        [
+          14.478518544446326,
+          -23.20023887386044,
+          -6.138145
+        ],
+        [
+          14.478573188212152,
+          -24.200238872367468,
+          -6.138145
+        ],
+        [
+          14.478627831977978,
+          -25.200238870874497,
+          -6.138145
+        ],
+        [
+          14.478682475743803,
+          -26.200238869381526,
+          -6.138145
+        ],
+        [
+          14.478737119509628,
+          -27.200238867888554,
+          -6.138145
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "overview",
+        "photo-2",
+        "dimension-photo"
+      ],
+      "allowConnections": false,
+      "basis": "uncut-native-keyed-entry-and-opposite-rejected-soldertail-contactlanes-with-independent-labelled-photo-register",
+      "notes": "One commonkeyedentry, not separateholes. ActualSPK/12PIN contactlanepositions used without respace; geometriclanes notpin1/electricalorder. Entirematerialcarrier retained; shortmouth clearance and completeoutside-model normalblockers recordedseparately. Connectorfamily/pinorder/mating/currentV2/nonTouchpopulation/RTCpower/audio/firmware unaccepted."
+    },
+    {
+      "id": "ipex",
+      "type": "IPEX1",
+      "parentPart": "native-material-cad1ee",
+      "positionMm": [
+        12.236519999999999,
+        28.91947,
+        -6.550000190734863
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          12.636519999999999,
+          28.91947,
+          -6.550000190734863
+        ],
+        [
+          12.582930161513774,
+          29.11947,
+          -6.550000190734863
+        ],
+        [
+          12.436519999999998,
+          29.265880161513778,
+          -6.550000190734863
+        ],
+        [
+          12.236519999999999,
+          29.31947,
+          -6.550000190734863
+        ],
+        [
+          12.03652,
+          29.265880161513778,
+          -6.550000190734863
+        ],
+        [
+          11.890109838486223,
+          29.11947,
+          -6.550000190734863
+        ],
+        [
+          11.836519999999998,
+          28.91947,
+          -6.550000190734863
+        ],
+        [
+          11.890109838486223,
+          28.71947,
+          -6.550000190734863
+        ],
+        [
+          12.03652,
+          28.573059838486223,
+          -6.550000190734863
+        ],
+        [
+          12.236519999999999,
+          28.519470000000002,
+          -6.550000190734863
+        ],
+        [
+          12.436519999999998,
+          28.573059838486223,
+          -6.550000190734863
+        ],
+        [
+          12.582930161513774,
+          28.71947,
+          -6.550000190734863
+        ],
+        [
+          12.936519999999998,
+          28.91947,
+          -6.550000190734863
+        ],
+        [
+          12.842737782649106,
+          29.269470000000002,
+          -6.550000190734863
+        ],
+        [
+          12.586519999999998,
+          29.525687782649108,
+          -6.550000190734863
+        ],
+        [
+          12.236519999999999,
+          29.61947,
+          -6.550000190734863
+        ],
+        [
+          11.886519999999999,
+          29.525687782649108,
+          -6.550000190734863
+        ],
+        [
+          11.630302217350891,
+          29.269470000000002,
+          -6.550000190734863
+        ],
+        [
+          11.53652,
+          28.91947,
+          -6.550000190734863
+        ],
+        [
+          11.630302217350891,
+          28.56947,
+          -6.550000190734863
+        ],
+        [
+          11.886519999999999,
+          28.313252217350893,
+          -6.550000190734863
+        ],
+        [
+          12.236519999999999,
+          28.21947,
+          -6.550000190734863
+        ],
+        [
+          12.586519999999998,
+          28.313252217350893,
+          -6.550000190734863
+        ],
+        [
+          12.842737782649106,
+          28.56947,
+          -6.550000190734863
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "overview",
+        "photo-2",
+        "dimension-photo"
+      ],
+      "allowConnections": false,
+      "basis": "actual-native52vertex-inner-and-outer-annular-lip-plus24-real-cavity-points-centerpin-preserved",
+      "notes": "Annularlip outer1.86/inner1.72mm atnegativeZ6.55; nativecenterpin tip is.1mmbehindlip, notremoved orusedassolemouthsample. Two12point radialrings(.4/.7mm) lie in actualcavity. Entirematerialcarrierwithspeakerbody retained. OfficialIPEX1 needsresolderingselectionresistor for externalantenna; no RFconnection/performance/mating/pin/currentV2/nonTouchpopulation/firmware acceptance."
+    }
+  ],
+  "usbPostprocess": {
+    "builder": "tools/add-waveshare-s3lcd28-usb-20261202.py",
+    "inputModelSha256": "072ac76676d88626460b1756992f0c0bd1d1a108301c2f19f8c1ed99e266851f",
+    "geometryUnchanged": true
+  },
+  "tfPostprocess": {
+    "builder": "tools/add-waveshare-s3lcd28-tf-20261202.py",
+    "inputModelSha256": "e2cb227e6960d0ac3d8f26ab51be4927f0154beaad92ce655e579966b9b661c4",
+    "geometryUnchanged": true
+  },
+  "viewingDepthCorrection": {
+    "inputCommit": "c88bc46efb44ca9b070941da0c7b5ae05ceb54a6",
+    "inputModelSha256": "b14a580e06cf93f7ef7e28e75a851979bc39f8703f3c87ba21efbac0c0d092bf",
+    "nativeViewingFaceZmm": 0.65,
+    "nativeSurroundingRimZmm": 0.7,
+    "visualSeparationEstimateMm": 0.008,
+    "builder": "tools/correct-waveshare-s3lcd28-viewing-depth-20261202.py",
+    "geometryUnchanged": true,
+    "priorRimBasedProjectionIncorrect": true
+  },
+  "uartI2cPostprocess": {
+    "builder": "tools/add-waveshare-s3lcd28-uart-i2c-20261202.py",
+    "inputModelSha256": "78aa38d586e02fced27274b66e3445150541b1f478a62eb4148b833ecb954905",
+    "geometryUnchanged": true
+  },
+  "batteryPostprocess": {
+    "builder": "tools/add-waveshare-s3lcd28-battery-20261202.py",
+    "inputModelSha256": "534d4c39e1b06b22176111ac5d08a5d1c4c9d058efd121fe31a75c34f17807f0",
+    "geometryUnchanged": true
+  },
+  "rtcSpkExpansionPostprocess": {
+    "builder": "tools/add-waveshare-s3lcd28-rtc-spk-expansion-20261202.py",
+    "inputModelSha256": "1f3a09ab34c885db6979cf8855aa57d0e44298a37e5068afd9e1a3605a6197e1",
+    "geometryUnchanged": true
+  },
+  "ipexPostprocess": {
+    "builder": "tools/add-waveshare-s3lcd28-ipex-20261202.py",
+    "inputModelSha256": "db07fec729c614915298f5d0310f0bee2dbe5b37e32b6361297393a2a7170a5f",
+    "geometryUnchanged": true
+  },
+  "physicalSwitchRegistration": {
+    "builder": "tools/bind-waveshare-s3lcd28-switches-20261202.py",
+    "builderSha256": "296cf4813e97425b4da0e22a3a5f03da25bec16f5d196f627b22598343758617",
+    "inputModelSha256": "0d42ed4e4abd1b0d912aec0e246e529459d27faa10dece5fa15f50aaec6c7634",
+    "nativeStepProofSha256": "1013d3bcdfd3e14d6e99fa900ea0c3e1c1a17bb9a788a89f74df10c5676240aa",
+    "sourceGroupRawVertexBytesSha256": "76ae8fcd0f4d461c089ee775ab3427069eb4f4e6fbc9d68a20218052245d2d8d",
+    "mappings": [
+      {
+        "sourceComponent": 437,
+        "nativePart": "battery-power-switch-package",
+        "originalGroup": "native-material-c3cfcd",
+        "rawRangeInOriginalGroup": [
+          0,
+          5964
+        ],
+        "sourceRawVertexBytesSha256": "9c833d1d40f60d188933343f516db7be371f2edc8fbedb6d2dfc876fc74deab2",
+        "controlId": "power",
+        "existingCatalogControl": {
+          "id": "power",
+          "name": "PWR digital input",
+          "type": "button",
+          "pin": 6,
+          "activeLow": true,
+          "defaultKeyCode": "KeyP"
+        },
+        "independentTwoPhotoLabelRegister": {
+          "photo-2": {
+            "sourceSha256": "034f09a0d9a0b3635f5d3db115f9fd25d8073260464684a2c276ac77486b17a4",
+            "fixedPriorMatrix": [
+              [
+                -6.878048780487805,
+                3.2355330043310517e-15,
+                461.99999999999994
+              ],
+              [
+                0.024390243902440063,
+                -6.816666666666661,
+                333.2316666666667
+              ]
+            ],
+            "independentlyObservedActuatorEndPixel": [
+              296,
+              311
+            ],
+            "predictedSourceFrontCapCenterPixel": [
+              291.5848257483505,
+              309.13684465609924
+            ],
+            "residualMm": 0.6976885296222418,
+            "uncertaintyMm": 1.2,
+            "mirrorXPredictedPixel": [
+              632.4151742516494,
+              307.92822639899526
+            ],
+            "mirrorXResidualMm": 48.913501813511935,
+            "independentPriorAsymmetricBody": {
+              "sourcePart": "native-material-eae9c7",
+              "sourceComponent": 447,
+              "nativeBodyCenterMm": [
+                -20.106975555419922,
+                -24.225879669189453,
+                -7.0
+              ],
+              "observedPixel": [
+                597,
+                500
+              ],
+              "predictedPixel": [
+                600.2967586982539,
+                497.88099904037085
+              ],
+              "residualMm": 0.5712914796124341,
+              "mirrorXPixel": [
+                323.7032413017458,
+                498.8618271162451
+              ],
+              "mirrorXResidualMm": 39.73498593478879,
+              "mirrorYPixel": [
+                600.296758698254,
+                167.60150621708829
+              ],
+              "mirrorYResidualMm": 48.76465878627623,
+              "uncertaintyMm": 1.5,
+              "officialPhotoLabel": "BAT connector region; body reference only, mouthstillpending"
+            }
+          },
+          "dimension-photo": {
+            "sourceSha256": "add44c291ef74c55b84f5662347123a42b888c74ff222d322a20161a4bd31b3d",
+            "fixedPriorMatrix": [
+              [
+                -0.012195121951220205,
+                -8.875000000000004,
+                448.51249999999993
+              ],
+              [
+                8.939024390243905,
+                -0.008333333333313056,
+                953.2258333333334
+              ]
+            ],
+            "independentlyObservedActuatorEndPixel": [
+              417,
+              1175
+            ],
+            "predictedSourceFrontCapCenterPixel": [
+              416.0531636959168,
+              1174.6749344107777
+            ],
+            "residualMm": 0.11271304209782994,
+            "uncertaintyMm": 1.2,
+            "mirrorXPredictedPixel": [
+              416.65747282446875,
+              731.7163431821995
+            ],
+            "mirrorXResidualMm": 49.58970678393944,
+            "independentPriorAsymmetricBody": {
+              "sourcePart": "native-material-eae9c7",
+              "sourceComponent": 447,
+              "nativeBodyCenterMm": [
+                -20.106975555419922,
+                -24.225879669189453,
+                -7.0
+              ],
+              "observedPixel": [
+                662,
+                778
+              ],
+              "predictedPixel": [
+                663.762389083025,
+                773.6909707599729
+              ],
+              "residualMm": 0.5213469127336583,
+              "mirrorXPixel": [
+                663.2719750450879,
+                1133.1644605678462
+              ],
+              "mirrorXResidualMm": 39.73214541173789,
+              "mirrorYPixel": [
+                233.753024954912,
+                773.2872060988207
+              ],
+              "mirrorYResidualMm": 48.25601483375376,
+              "uncertaintyMm": 1.5,
+              "officialPhotoLabel": "BAT connector region; body reference only, mouthstillpending"
+            }
+          }
+        },
+        "sourceCapSupport": {
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "supportXmm": 24.776674270629883,
+          "supportVertices": 334,
+          "representativeCapCenterMm": [
+            24.776674270629883,
+            3.6233444213867188,
+            -6.199999809265137
+          ],
+          "scope": "Native wholepackage pick reference; not independent movingactuator/contacttravel."
+        },
+        "representativeActualOpaqueCapHitMm": [
+          24.776674270629883,
+          3.642344421386719,
+          -6.182999809265136
+        ],
+        "wholeNativePackagePickingNotIndependentMovingActuator": true,
+        "resetUnboundPlatformResetAction": false
+      },
+      {
+        "sourceComponent": 438,
+        "nativePart": "reset-switch-package",
+        "originalGroup": "native-material-c3cfcd",
+        "rawRangeInOriginalGroup": [
+          5964,
+          11928
+        ],
+        "sourceRawVertexBytesSha256": "44115991aad6611a81ebaa5a82bc0a073b87b6ed6db448c2ef079d7e96979eee",
+        "controlId": null,
+        "existingCatalogControl": null,
+        "independentTwoPhotoLabelRegister": {
+          "photo-2": {
+            "sourceSha256": "034f09a0d9a0b3635f5d3db115f9fd25d8073260464684a2c276ac77486b17a4",
+            "fixedPriorMatrix": [
+              [
+                -6.878048780487805,
+                3.2355330043310517e-15,
+                461.99999999999994
+              ],
+              [
+                0.024390243902440063,
+                -6.816666666666661,
+                333.2316666666667
+              ]
+            ],
+            "independentlyObservedActuatorEndPixel": [
+              296,
+              259
+            ],
+            "predictedSourceFrontCapCenterPixel": [
+              291.58482574835057,
+              255.841434881319
+            ],
+            "residualMm": 0.7916839518485171,
+            "uncertaintyMm": 1.2,
+            "mirrorXPredictedPixel": [
+              632.4151742516494,
+              254.63281662421502
+            ],
+            "mirrorXResidualMm": 48.91562164519713,
+            "independentPriorAsymmetricBody": {
+              "sourcePart": "native-material-eae9c7",
+              "sourceComponent": 447,
+              "nativeBodyCenterMm": [
+                -20.106975555419922,
+                -24.225879669189453,
+                -7.0
+              ],
+              "observedPixel": [
+                597,
+                500
+              ],
+              "predictedPixel": [
+                600.2967586982539,
+                497.88099904037085
+              ],
+              "residualMm": 0.5712914796124341,
+              "mirrorXPixel": [
+                323.7032413017458,
+                498.8618271162451
+              ],
+              "mirrorXResidualMm": 39.73498593478879,
+              "mirrorYPixel": [
+                600.296758698254,
+                167.60150621708829
+              ],
+              "mirrorYResidualMm": 48.76465878627623,
+              "uncertaintyMm": 1.5,
+              "officialPhotoLabel": "BAT connector region; body reference only, mouthstillpending"
+            }
+          },
+          "dimension-photo": {
+            "sourceSha256": "add44c291ef74c55b84f5662347123a42b888c74ff222d322a20161a4bd31b3d",
+            "fixedPriorMatrix": [
+              [
+                -0.012195121951220205,
+                -8.875000000000004,
+                448.51249999999993
+              ],
+              [
+                8.939024390243905,
+                -0.008333333333313056,
+                953.2258333333334
+              ]
+            ],
+            "independentlyObservedActuatorEndPixel": [
+              347,
+              1175
+            ],
+            "predictedSourceFrontCapCenterPixel": [
+              346.6648856884094,
+              1174.6097810980948
+            ],
+            "residualMm": 0.05771815228563078,
+            "uncertaintyMm": 1.2,
+            "mirrorXPredictedPixel": [
+              347.26919481696143,
+              731.6511898695165
+            ],
+            "mirrorXResidualMm": 49.596989675026265,
+            "independentPriorAsymmetricBody": {
+              "sourcePart": "native-material-eae9c7",
+              "sourceComponent": 447,
+              "nativeBodyCenterMm": [
+                -20.106975555419922,
+                -24.225879669189453,
+                -7.0
+              ],
+              "observedPixel": [
+                662,
+                778
+              ],
+              "predictedPixel": [
+                663.762389083025,
+                773.6909707599729
+              ],
+              "residualMm": 0.5213469127336583,
+              "mirrorXPixel": [
+                663.2719750450879,
+                1133.1644605678462
+              ],
+              "mirrorXResidualMm": 39.73214541173789,
+              "mirrorYPixel": [
+                233.753024954912,
+                773.2872060988207
+              ],
+              "mirrorYResidualMm": 48.25601483375376,
+              "uncertaintyMm": 1.5,
+              "officialPhotoLabel": "BAT connector region; body reference only, mouthstillpending"
+            }
+          }
+        },
+        "sourceCapSupport": {
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "supportXmm": 24.776674270629883,
+          "supportVertices": 334,
+          "representativeCapCenterMm": [
+            24.776674270629883,
+            11.441741943359375,
+            -6.199999809265137
+          ],
+          "scope": "Native wholepackage pick reference; not independent movingactuator/contacttravel."
+        },
+        "representativeActualOpaqueCapHitMm": [
+          24.776674270629883,
+          11.460741943359375,
+          -6.182999809265136
+        ],
+        "wholeNativePackagePickingNotIndependentMovingActuator": true,
+        "resetUnboundPlatformResetAction": true
+      },
+      {
+        "sourceComponent": 439,
+        "nativePart": "boot-switch-package",
+        "originalGroup": "native-material-c3cfcd",
+        "rawRangeInOriginalGroup": [
+          11928,
+          17892
+        ],
+        "sourceRawVertexBytesSha256": "5542873c92baaa1a745a3f28126ab6832a389d3b24578f1cbbe9da05c8e20ac6",
+        "controlId": "boot",
+        "existingCatalogControl": {
+          "id": "boot",
+          "name": "BOOT",
+          "type": "button",
+          "pin": 0,
+          "activeLow": true,
+          "defaultKeyCode": "Space"
+        },
+        "independentTwoPhotoLabelRegister": {
+          "photo-2": {
+            "sourceSha256": "034f09a0d9a0b3635f5d3db115f9fd25d8073260464684a2c276ac77486b17a4",
+            "fixedPriorMatrix": [
+              [
+                -6.878048780487805,
+                3.2355330043310517e-15,
+                461.99999999999994
+              ],
+              [
+                0.024390243902440063,
+                -6.816666666666661,
+                333.2316666666667
+              ]
+            ],
+            "independentlyObservedActuatorEndPixel": [
+              296,
+              203
+            ],
+            "predictedSourceFrontCapCenterPixel": [
+              291.58482574835057,
+              202.54602510653874
+            ],
+            "residualMm": 0.6453678803107078,
+            "uncertaintyMm": 1.2,
+            "mirrorXPredictedPixel": [
+              632.4151742516494,
+              201.3374068494348
+            ],
+            "mirrorXResidualMm": 48.91203414966521,
+            "independentPriorAsymmetricBody": {
+              "sourcePart": "native-material-eae9c7",
+              "sourceComponent": 447,
+              "nativeBodyCenterMm": [
+                -20.106975555419922,
+                -24.225879669189453,
+                -7.0
+              ],
+              "observedPixel": [
+                597,
+                500
+              ],
+              "predictedPixel": [
+                600.2967586982539,
+                497.88099904037085
+              ],
+              "residualMm": 0.5712914796124341,
+              "mirrorXPixel": [
+                323.7032413017458,
+                498.8618271162451
+              ],
+              "mirrorXResidualMm": 39.73498593478879,
+              "mirrorYPixel": [
+                600.296758698254,
+                167.60150621708829
+              ],
+              "mirrorYResidualMm": 48.76465878627623,
+              "uncertaintyMm": 1.5,
+              "officialPhotoLabel": "BAT connector region; body reference only, mouthstillpending"
+            }
+          },
+          "dimension-photo": {
+            "sourceSha256": "add44c291ef74c55b84f5662347123a42b888c74ff222d322a20161a4bd31b3d",
+            "fixedPriorMatrix": [
+              [
+                -0.012195121951220205,
+                -8.875000000000004,
+                448.51249999999993
+              ],
+              [
+                8.939024390243905,
+                -0.008333333333313056,
+                953.2258333333334
+              ]
+            ],
+            "independentlyObservedActuatorEndPixel": [
+              277,
+              1175
+            ],
+            "predictedSourceFrontCapCenterPixel": [
+              277.2766076809021,
+              1174.5446277854119
+            ],
+            "residualMm": 0.05971996329284786,
+            "uncertaintyMm": 1.2,
+            "mirrorXPredictedPixel": [
+              277.8809168094541,
+              731.5860365568335
+            ],
+            "mirrorXResidualMm": 49.60436834257548,
+            "independentPriorAsymmetricBody": {
+              "sourcePart": "native-material-eae9c7",
+              "sourceComponent": 447,
+              "nativeBodyCenterMm": [
+                -20.106975555419922,
+                -24.225879669189453,
+                -7.0
+              ],
+              "observedPixel": [
+                662,
+                778
+              ],
+              "predictedPixel": [
+                663.762389083025,
+                773.6909707599729
+              ],
+              "residualMm": 0.5213469127336583,
+              "mirrorXPixel": [
+                663.2719750450879,
+                1133.1644605678462
+              ],
+              "mirrorXResidualMm": 39.73214541173789,
+              "mirrorYPixel": [
+                233.753024954912,
+                773.2872060988207
+              ],
+              "mirrorYResidualMm": 48.25601483375376,
+              "uncertaintyMm": 1.5,
+              "officialPhotoLabel": "BAT connector region; body reference only, mouthstillpending"
+            }
+          }
+        },
+        "sourceCapSupport": {
+          "normal": [
+            1,
+            0,
+            0
+          ],
+          "supportXmm": 24.776674270629883,
+          "supportVertices": 334,
+          "representativeCapCenterMm": [
+            24.776674270629883,
+            19.26013946533203,
+            -6.199999809265137
+          ],
+          "scope": "Native wholepackage pick reference; not independent movingactuator/contacttravel."
+        },
+        "representativeActualOpaqueCapHitMm": [
+          24.776674270629883,
+          19.27913946533203,
+          -6.182999809265136
+        ],
+        "wholeNativePackagePickingNotIndependentMovingActuator": true,
+        "resetUnboundPlatformResetAction": false
+      }
+    ],
+    "primaryDigitalInputBindings": [
+      {
+        "existingKnowledgeSourceId": "electrical-65",
+        "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-LCD-2.8/da25c9420dbd0be8c6a05fc156b87316efd8c370/examples/esp-idf/ESP32-S3-LCD-2.8-Test/main/Button_Driver/Button_Driver.h",
+        "originalSha256": "f7d163d3d5e0357bff7cb67fffed0cc1ce2eaa9a59bb753863b136a3955995aa",
+        "originalBytes": 342,
+        "originalFetchedAtPrecisionExact": "2026-11-23T22:22:20Z",
+        "retainedPath": "docs/platform/research/waveshare-s3-tail-first-five-sources/ESP32-S3-LCD-2.8_files_examples_esp-idf_ESP32-S3-LCD-2.8-Test_main_Button_Driver_Button_Driver.h.gz",
+        "storedSha256": "40d12d0001ecdd3825b7bc67fbfdf96779ef6dfa2c71c35eeb3c471366210c8b",
+        "macroFacts": {
+          "BOOT_KEY_PIN": 0
+        },
+        "manufacturerSourceAcquisitionUnchanged": true
+      },
+      {
+        "existingKnowledgeSourceId": "electrical-21",
+        "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8/ESP32-S3-Touch-LCD-2.8-Demo.zip",
+        "originalSha256": "d02cfff46cb07f3bb90a15829f71f7b196c1a68f96953c8c567f9c17374b12fb",
+        "originalBytes": 315,
+        "originalFetchedAtPrecisionExact": "2026-11-23T22:20:47Z",
+        "retainedPath": "docs/platform/research/waveshare-s3-tail-first-five-sources/ESP32-S3-Touch-LCD-2.8_files_archive-members_ESP32-S3-Touch-LCD-2.8-Demo_ESP-IDF_ESP32-S3-Touch-LCD-2.8-Test_main_PWR_Key_PWR_Key.h.gz",
+        "storedSha256": "ec189153cb7fe6b1c6680a4decef6fcc487c27623135ca8b66521f57f032fddd",
+        "macroFacts": {
+          "PWR_KEY_Input_PIN": 6,
+          "PWR_Control_PIN": 7
+        },
+        "manufacturerSourceAcquisitionUnchanged": true
+      }
+    ],
+    "allOriginalVertexByteRangesStillCoveredExactlyOnce": true,
+    "geometryBinaryAndMaterialsUnchanged": true,
+    "noNativeRetessellationAdopted": true,
+    "powerInputGPIO6NotOutputRailGPIO7": true
   }
 }

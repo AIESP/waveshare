@@ -90,7 +90,7 @@
     "electrical-89",
     "electrical-90"
   ],
-  "updatedAt": "2026-11-23T23:07:08Z",
+  "updatedAt": "2026-12-01T23:11:56.669424Z",
   "hardwareRevision": "non-touch",
   "facts": [
     {
@@ -499,6 +499,1562 @@
         "firmware"
       ],
       "notes": "Runtimeobservation is simulator-derived, not manufacturercompatibility assurance."
+    },
+    {
+      "id": "source-model-ports-derived-phase06-20261202",
+      "label": "第六批原生模型、端口与原始来源的精确派生绑定",
+      "group": "mechanical",
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "cad-archive",
+        "dimension-photo",
+        "official-cad",
+        "overview",
+        "photo-2",
+        "electrical-65",
+        "electrical-79"
+      ],
+      "value": {
+        "modelUrl": "./assets/waveshare-esp32-s3-lcd-2-8/model.json",
+        "artifactKind": "derivedruntime model/model-plan/geometry, not manufacturer download",
+        "finalModel": {
+          "commit": "4d0b9a38b5e1497d4cc70ca858d3a21975e78a4e",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-switches/payload/web/platform/assets/waveshare-esp32-s3-lcd-2-8/model.json",
+          "sha256": "3a99d6716a7017930d86a7477b0dbdada2d99f3d1b4b26268e217667e99cc955",
+          "bytes": 91624
+        },
+        "finalModelPlan": {
+          "commit": "4d0b9a38b5e1497d4cc70ca858d3a21975e78a4e",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-switches/payload/web/platform/assets/waveshare-esp32-s3-lcd-2-8/model-plan.json",
+          "sha256": "7df1c264a5d28208325e9b777382100d9d2074c91b48144995bfb56722c2a985",
+          "bytes": 77888
+        },
+        "storedGeometry": {
+          "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8/geometry.bin.gz",
+          "materialGitlink": "894b7ec89b26217d8498abf68826b86b70a3c682",
+          "gitPath": "runtime/objects/b4/b46d73f60dc8d29032bf7fc97596d3c752fa10a48fdacb7f347d23cfcf606b7c.bin.gz",
+          "sha256": "b46d73f60dc8d29032bf7fc97596d3c752fa10a48fdacb7f347d23cfcf606b7c",
+          "bytes": 6415485
+        },
+        "storedGeometrySha256": "b46d73f60dc8d29032bf7fc97596d3c752fa10a48fdacb7f347d23cfcf606b7c",
+        "decodedGeometrySha256": "a2aa91a0fac1e36cdcdf3ba097fa5fde947bd835f5628b57c82c232725e62510",
+        "storedGeometryBytes": 6415485,
+        "decodedGeometryBytes": 29435040,
+        "geometryBytePreservedFromOriginalMaterial": true,
+        "sourceMeshChanges": "Native switchgroup split intooriginalthree5964vertex byte slices only; geometry/normals/materialbinary unchanged.",
+        "materialStages": [
+          {
+            "commit": "a5a498690be3be60c5c5bfc2b8a725d6640128ce",
+            "stage": "s3lcd28-usb",
+            "assetPlan": {
+              "commit": "a5a498690be3be60c5c5bfc2b8a725d6640128ce",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-usb/asset-change-plan.json",
+              "sha256": "374492754e646e54b7d8db113fac1fc07dac95ff86fa567de8cc2dfcbe7fe678",
+              "bytes": 3279
+            },
+            "catalogPlan": {
+              "commit": "a5a498690be3be60c5c5bfc2b8a725d6640128ce",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-usb/catalog-change-plan.json",
+              "sha256": "2d45be6f8206312ad59d5c12b91f3b47ac534129cb7d87a5d6a9467cc29999f4",
+              "bytes": 10218
+            },
+            "sourceChecks": {
+              "commit": "a5a498690be3be60c5c5bfc2b8a725d6640128ce",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-usb/source-checks.json",
+              "sha256": "7d5277c53d0f57525c853a1bad3f6b5872b2da51e848246e27f074bb764ecc73",
+              "bytes": 69358
+            }
+          },
+          {
+            "commit": "c88bc46efb44ca9b070941da0c7b5ae05ceb54a6",
+            "stage": "s3lcd28-tf",
+            "assetPlan": {
+              "commit": "c88bc46efb44ca9b070941da0c7b5ae05ceb54a6",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-tf/asset-change-plan.json",
+              "sha256": "35f3148631db696f85de838daae017aca29abc1d5ca9e415e73ecd6eecf6ca2e",
+              "bytes": 3315
+            },
+            "catalogPlan": {
+              "commit": "c88bc46efb44ca9b070941da0c7b5ae05ceb54a6",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-tf/catalog-change-plan.json",
+              "sha256": "d8442f753cb4885c648afd4bdd2346b7900df23bc22b98328920d6fd4651cf16",
+              "bytes": 13657
+            },
+            "sourceChecks": {
+              "commit": "c88bc46efb44ca9b070941da0c7b5ae05ceb54a6",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-tf/source-checks.json",
+              "sha256": "83303e58c62b77b8f0aa9b78efee8b7adf873423da3ed636396c0621cb87342d",
+              "bytes": 61626
+            }
+          },
+          {
+            "commit": "2c4796ca928179722547ab7f19a8d95beb3ba987",
+            "stage": "s3lcd28-viewing-depth",
+            "assetPlan": {
+              "commit": "2c4796ca928179722547ab7f19a8d95beb3ba987",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-viewing-depth/asset-change-plan.json",
+              "sha256": "79656b06ed50bcb281357df6f0bc5c2b98e119a6d001b70258c2b38b1d763fa5",
+              "bytes": 3887
+            },
+            "catalogPlan": {
+              "commit": "2c4796ca928179722547ab7f19a8d95beb3ba987",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-viewing-depth/catalog-change-plan.json",
+              "sha256": "6c39b8b8a55f9a56130827d2fd1b29117688f73895694b3424faa2bd2c9ace78",
+              "bytes": 4189
+            },
+            "sourceChecks": {
+              "commit": "2c4796ca928179722547ab7f19a8d95beb3ba987",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-viewing-depth/source-checks.json",
+              "sha256": "dad120327af2338a15c9f549cd1e008d6d333af349f07847a05a98d2f82a2f49",
+              "bytes": 5466
+            }
+          },
+          {
+            "commit": "bbb52ffebc673a0ca9443541a1f65a39cddb6a1a",
+            "stage": "s3lcd28-uart-i2c",
+            "assetPlan": {
+              "commit": "bbb52ffebc673a0ca9443541a1f65a39cddb6a1a",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-uart-i2c/asset-change-plan.json",
+              "sha256": "c386463b07ccb7f8bc3d66c6ecbe3fcf84de69602715a6a972ac745ff352fa86",
+              "bytes": 3305
+            },
+            "catalogPlan": {
+              "commit": "bbb52ffebc673a0ca9443541a1f65a39cddb6a1a",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-uart-i2c/catalog-change-plan.json",
+              "sha256": "6a8269b8c9ba7033fefb96db76f3ce1df6306f1cb4d2b00f4965ca5c24f84322",
+              "bytes": 21174
+            },
+            "sourceChecks": {
+              "commit": "bbb52ffebc673a0ca9443541a1f65a39cddb6a1a",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-uart-i2c/source-checks.json",
+              "sha256": "eb99c668a64ff2935e9c0d9ddd2f2456b02f813f7a5b45c7339c69430d6f5c9e",
+              "bytes": 105057
+            }
+          },
+          {
+            "commit": "d9fd31683483aa68597941a57a9699448a8579c5",
+            "stage": "s3lcd28-battery",
+            "assetPlan": {
+              "commit": "d9fd31683483aa68597941a57a9699448a8579c5",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-battery/asset-change-plan.json",
+              "sha256": "64daa27a1fe854be50407911d8b44f002248ea33f3a6c00d6b56b51ce0e7d3ce",
+              "bytes": 3359
+            },
+            "catalogPlan": {
+              "commit": "d9fd31683483aa68597941a57a9699448a8579c5",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-battery/catalog-change-plan.json",
+              "sha256": "3e0cfb6adb4bb30e0d5fec4838e858674d421fbda48e0443d4dc89053ee422c3",
+              "bytes": 27983
+            },
+            "sourceChecks": {
+              "commit": "d9fd31683483aa68597941a57a9699448a8579c5",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-battery/source-checks.json",
+              "sha256": "b0671d8058fcc6f6ac4e583508eea9be88c5126220be0bf5a004cc2be4369a02",
+              "bytes": 64011
+            }
+          },
+          {
+            "commit": "b6a12288242eb3b2e07b9a6d3d2cdd8bc3aeb83d",
+            "stage": "s3lcd28-rtc-spk-expansion",
+            "assetPlan": {
+              "commit": "b6a12288242eb3b2e07b9a6d3d2cdd8bc3aeb83d",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-rtc-spk-expansion/asset-change-plan.json",
+              "sha256": "8ff8c6709701aa3781c11c8405f7008e83d89f2e9790d9374b0584a784816c2a",
+              "bytes": 3314
+            },
+            "catalogPlan": {
+              "commit": "b6a12288242eb3b2e07b9a6d3d2cdd8bc3aeb83d",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-rtc-spk-expansion/catalog-change-plan.json",
+              "sha256": "a9499f80076d449089398843ff06475e2d1d4bdce184050a9f2a1a03ed2b9094",
+              "bytes": 40138
+            },
+            "sourceChecks": {
+              "commit": "b6a12288242eb3b2e07b9a6d3d2cdd8bc3aeb83d",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-rtc-spk-expansion/source-checks.json",
+              "sha256": "9855711d6a15d1f9a68ed5c7790094576a7645750d748dd7e7c14ff466f8facf",
+              "bytes": 297423
+            }
+          },
+          {
+            "commit": "3d77ced0d743ff70b575bcf8a34571a1019174ce",
+            "stage": "s3lcd28-ipex",
+            "assetPlan": {
+              "commit": "3d77ced0d743ff70b575bcf8a34571a1019174ce",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-ipex/asset-change-plan.json",
+              "sha256": "7b47ddfea710838664c70151f9e7726d0c307ac2e366bba00fe6609f23dd62b6",
+              "bytes": 3306
+            },
+            "catalogPlan": {
+              "commit": "3d77ced0d743ff70b575bcf8a34571a1019174ce",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-ipex/catalog-change-plan.json",
+              "sha256": "3bb79afff7dfc05958cdae7e5a63dc78e1d6b461fa21e9298fa7b48c2a82eb33",
+              "bytes": 48683
+            },
+            "sourceChecks": {
+              "commit": "3d77ced0d743ff70b575bcf8a34571a1019174ce",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-ipex/source-checks.json",
+              "sha256": "451880a8de7c7c422b08b7b5cb9f7cbdced8302f4e1af6e5eb2b68aa78ccdb33",
+              "bytes": 71754
+            }
+          },
+          {
+            "commit": "4d0b9a38b5e1497d4cc70ca858d3a21975e78a4e",
+            "stage": "s3lcd28-switches",
+            "assetPlan": {
+              "commit": "4d0b9a38b5e1497d4cc70ca858d3a21975e78a4e",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-switches/asset-change-plan.json",
+              "sha256": "7e5e436caf80cd6b3e66de156404fc47aae9cbb6bcbf2ddb4904e87d44659510",
+              "bytes": 3455
+            },
+            "catalogPlan": {
+              "commit": "4d0b9a38b5e1497d4cc70ca858d3a21975e78a4e",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-switches/catalog-change-plan.json",
+              "sha256": "ec627ecae17958fceccc66d9670663711abefb86a735cbe41b49da692eed2f52",
+              "bytes": 15799
+            },
+            "sourceChecks": {
+              "commit": "4d0b9a38b5e1497d4cc70ca858d3a21975e78a4e",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-switches/source-checks.json",
+              "sha256": "f8c20154b5ef3ef9f866f841bccdba9b72d98b62c0ea9f7fa64f34bb1ee21672",
+              "bytes": 66380
+            }
+          }
+        ],
+        "readonlyEvidenceCorrectionsNotMaterialStages": [],
+        "portBindings": [
+          {
+            "catalogPortId": "tf",
+            "modelAnchorId": "tf",
+            "mechanicalType": "microSD",
+            "parentPart": "native-material-dfdfdf",
+            "positionMm": [
+              22.6119159708428,
+              -7.237586976796506,
+              -5.959981441497803
+            ],
+            "normal": [
+              0.9999999999999962,
+              -8.742277657347553e-08,
+              0.0
+            ],
+            "tangent": [
+              8.742277657347553e-08,
+              0.9999999999999962,
+              0.0
+            ],
+            "mouthViewSampleCount": 15,
+            "absoluteCarrierLocalSamplesMm": [
+              [
+                22.611915505330067,
+                -12.562431976796486,
+                -6.259981441497803
+              ],
+              [
+                22.611915738086434,
+                -9.900009476796496,
+                -6.259981441497803
+              ],
+              [
+                22.6119159708428,
+                -7.237586976796506,
+                -6.259981441497803
+              ],
+              [
+                22.61191620359917,
+                -4.575164476796516,
+                -6.259981441497803
+              ],
+              [
+                22.611916436355536,
+                -1.9127419767965257,
+                -6.259981441497803
+              ],
+              [
+                22.611915505330067,
+                -12.562431976796486,
+                -5.959981441497803
+              ],
+              [
+                22.611915738086434,
+                -9.900009476796496,
+                -5.959981441497803
+              ],
+              [
+                22.6119159708428,
+                -7.237586976796506,
+                -5.959981441497803
+              ],
+              [
+                22.61191620359917,
+                -4.575164476796516,
+                -5.959981441497803
+              ],
+              [
+                22.611916436355536,
+                -1.9127419767965257,
+                -5.959981441497803
+              ],
+              [
+                22.611915505330067,
+                -12.562431976796486,
+                -5.659981441497803
+              ],
+              [
+                22.611915738086434,
+                -9.900009476796496,
+                -5.659981441497803
+              ],
+              [
+                22.6119159708428,
+                -7.237586976796506,
+                -5.659981441497803
+              ],
+              [
+                22.61191620359917,
+                -4.575164476796516,
+                -5.659981441497803
+              ],
+              [
+                22.611916436355536,
+                -1.9127419767965257,
+                -5.659981441497803
+              ]
+            ],
+            "knowledgeSourceIds": [
+              "official-cad",
+              "dimension-photo",
+              "photo-2"
+            ],
+            "allowConnections": false
+          },
+          {
+            "catalogPortId": "usb-c",
+            "modelAnchorId": "usb-c",
+            "mechanicalType": "USB-C",
+            "parentPart": "usb-shell",
+            "positionMm": [
+              -0.05996537208557166,
+              -38.27834325327801,
+              -6.969521522521973
+            ],
+            "normal": [
+              -1.1766087745438395e-08,
+              -1.0,
+              0.0
+            ],
+            "tangent": [
+              1.0,
+              -1.1766087745438395e-08,
+              0.0
+            ],
+            "mouthViewSampleCount": 9,
+            "absoluteCarrierLocalSamplesMm": [
+              [
+                -3.0599653720855717,
+                -38.278343217979746,
+                -7.7695215225219725
+              ],
+              [
+                -3.0599653720855717,
+                -38.278343217979746,
+                -6.969521522521973
+              ],
+              [
+                -3.0599653720855717,
+                -38.278343217979746,
+                -6.169521522521973
+              ],
+              [
+                -0.05996537208557166,
+                -38.27834325327801,
+                -7.7695215225219725
+              ],
+              [
+                -0.05996537208557166,
+                -38.27834325327801,
+                -6.969521522521973
+              ],
+              [
+                -0.05996537208557166,
+                -38.27834325327801,
+                -6.169521522521973
+              ],
+              [
+                2.9400346279144283,
+                -38.27834328857627,
+                -7.7695215225219725
+              ],
+              [
+                2.9400346279144283,
+                -38.27834328857627,
+                -6.969521522521973
+              ],
+              [
+                2.9400346279144283,
+                -38.27834328857627,
+                -6.169521522521973
+              ]
+            ],
+            "knowledgeSourceIds": [
+              "official-cad",
+              "dimension-photo",
+              "photo-2"
+            ],
+            "allowConnections": false
+          },
+          {
+            "catalogPortId": "i2c-header",
+            "modelAnchorId": "i2c-header",
+            "mechanicalType": "4P-keyed-header",
+            "parentPart": "native-material-ececec",
+            "positionMm": [
+              11.499192799242508,
+              -37.40225324277823,
+              -6.78573
+            ],
+            "normal": [
+              -0.00018013319348638232,
+              -0.9999999837760161,
+              0.0
+            ],
+            "tangent": [
+              0.9999999837760161,
+              -0.00018013319348638232,
+              0.0
+            ],
+            "mouthViewSampleCount": 15,
+            "absoluteCarrierLocalSamplesMm": [
+              [
+                9.319192834610792,
+                -37.40186055241643,
+                -7.6
+              ],
+              [
+                10.40919281692665,
+                -37.402056897597326,
+                -7.6
+              ],
+              [
+                11.499192799242508,
+                -37.40225324277823,
+                -7.6
+              ],
+              [
+                12.589192781558365,
+                -37.402449587959126,
+                -7.6
+              ],
+              [
+                13.679192763874223,
+                -37.40264593314003,
+                -7.6
+              ],
+              [
+                8.869192841911586,
+                -37.401779492479356,
+                -7.0
+              ],
+              [
+                10.184192820577048,
+                -37.402016367628796,
+                -7.0
+              ],
+              [
+                11.499192799242508,
+                -37.40225324277823,
+                -7.0
+              ],
+              [
+                12.81419277790797,
+                -37.40249011792766,
+                -7.0
+              ],
+              [
+                14.129192756573431,
+                -37.402726993077096,
+                -7.0
+              ],
+              [
+                9.319192834610792,
+                -37.40186055241643,
+                -6.2
+              ],
+              [
+                10.40919281692665,
+                -37.402056897597326,
+                -6.2
+              ],
+              [
+                11.499192799242508,
+                -37.40225324277823,
+                -6.2
+              ],
+              [
+                12.589192781558365,
+                -37.402449587959126,
+                -6.2
+              ],
+              [
+                13.679192763874223,
+                -37.40264593314003,
+                -6.2
+              ]
+            ],
+            "knowledgeSourceIds": [
+              "official-cad",
+              "overview",
+              "photo-2",
+              "dimension-photo"
+            ],
+            "allowConnections": false
+          },
+          {
+            "catalogPortId": "uart-header",
+            "modelAnchorId": "uart-header",
+            "mechanicalType": "4P-keyed-header",
+            "parentPart": "native-material-ececec",
+            "positionMm": [
+              -11.500807573909112,
+              -37.40225324271101,
+              -6.78573
+            ],
+            "normal": [
+              -0.00018013319348638232,
+              -0.9999999837760161,
+              0.0
+            ],
+            "tangent": [
+              0.9999999837760161,
+              -0.00018013319348638232,
+              0.0
+            ],
+            "mouthViewSampleCount": 15,
+            "absoluteCarrierLocalSamplesMm": [
+              [
+                -13.680807538540828,
+                -37.40186055234921,
+                -7.6
+              ],
+              [
+                -12.59080755622497,
+                -37.40205689753011,
+                -7.6
+              ],
+              [
+                -11.500807573909112,
+                -37.40225324271101,
+                -7.6
+              ],
+              [
+                -10.410807591593255,
+                -37.40244958789191,
+                -7.6
+              ],
+              [
+                -9.320807609277397,
+                -37.40264593307281,
+                -7.6
+              ],
+              [
+                -14.130807531240034,
+                -37.40177949241214,
+                -7.0
+              ],
+              [
+                -12.815807552574572,
+                -37.40201636756158,
+                -7.0
+              ],
+              [
+                -11.500807573909112,
+                -37.40225324271101,
+                -7.0
+              ],
+              [
+                -10.18580759524365,
+                -37.402490117860445,
+                -7.0
+              ],
+              [
+                -8.870807616578189,
+                -37.40272699300988,
+                -7.0
+              ],
+              [
+                -13.680807538540828,
+                -37.40186055234921,
+                -6.2
+              ],
+              [
+                -12.59080755622497,
+                -37.40205689753011,
+                -6.2
+              ],
+              [
+                -11.500807573909112,
+                -37.40225324271101,
+                -6.2
+              ],
+              [
+                -10.410807591593255,
+                -37.40244958789191,
+                -6.2
+              ],
+              [
+                -9.320807609277397,
+                -37.40264593307281,
+                -6.2
+              ]
+            ],
+            "knowledgeSourceIds": [
+              "official-cad",
+              "overview",
+              "photo-2",
+              "dimension-photo"
+            ],
+            "allowConnections": false
+          },
+          {
+            "catalogPortId": "battery",
+            "modelAnchorId": "battery",
+            "mechanicalType": "MX1.25-2P",
+            "parentPart": "native-material-eae9c7",
+            "positionMm": [
+              -17.50706076090613,
+              -24.226150512849514,
+              -7.0
+            ],
+            "normal": [
+              0.9999999917076258,
+              -0.00012878178570265307,
+              0.0
+            ],
+            "tangent": [
+              0.00012878178570265307,
+              0.9999999917076258,
+              0.0
+            ],
+            "mouthViewSampleCount": 15,
+            "absoluteCarrierLocalSamplesMm": [
+              [
+                -17.50726101723936,
+                -25.781155597450425,
+                -7.9
+              ],
+              [
+                -17.50716088907902,
+                -25.003653103897765,
+                -7.9
+              ],
+              [
+                -17.507060760918684,
+                -24.22615061034511,
+                -7.9
+              ],
+              [
+                -17.506960632758346,
+                -23.448648116792448,
+                -7.9
+              ],
+              [
+                -17.50686050459801,
+                -22.671145623239788,
+                -7.9
+              ],
+              [
+                -17.507263592875073,
+                -25.80115559728458,
+                -7.0
+              ],
+              [
+                -17.50716217689688,
+                -25.013653103814843,
+                -7.0
+              ],
+              [
+                -17.507060760918684,
+                -24.226150610345112,
+                -7.0
+              ],
+              [
+                -17.50695934494049,
+                -23.438648116875374,
+                -7.0
+              ],
+              [
+                -17.506857928962294,
+                -22.651145623405636,
+                -7.0
+              ],
+              [
+                -17.50726101723936,
+                -25.781155597450425,
+                -6.1
+              ],
+              [
+                -17.50716088907902,
+                -25.003653103897765,
+                -6.1
+              ],
+              [
+                -17.507060760918684,
+                -24.22615061034511,
+                -6.1
+              ],
+              [
+                -17.506960632758346,
+                -23.448648116792448,
+                -6.1
+              ],
+              [
+                -17.50686050459801,
+                -22.671145623239788,
+                -6.1
+              ]
+            ],
+            "knowledgeSourceIds": [
+              "official-cad",
+              "overview",
+              "photo-2",
+              "dimension-photo"
+            ],
+            "allowConnections": false
+          },
+          {
+            "catalogPortId": "rtc-battery",
+            "modelAnchorId": "rtc-battery",
+            "mechanicalType": "2P-keyed-header",
+            "parentPart": "native-material-ececec",
+            "positionMm": [
+              -17.506114577630193,
+              -16.87593567124555,
+              -6.78573
+            ],
+            "normal": [
+              0.9999999917076258,
+              -0.00012878178570265307,
+              0.0
+            ],
+            "tangent": [
+              0.00012878178570265307,
+              0.9999999917076258,
+              0.0
+            ],
+            "mouthViewSampleCount": 15,
+            "absoluteCarrierLocalSamplesMm": [
+              [
+                -17.50632449194089,
+                -18.505935657728983,
+                -7.43573
+              ],
+              [
+                -17.506219534785544,
+                -17.690935664487267,
+                -7.43573
+              ],
+              [
+                -17.506114577630193,
+                -16.875935671245553,
+                -7.43573
+              ],
+              [
+                -17.506009620474845,
+                -16.060935678003837,
+                -7.43573
+              ],
+              [
+                -17.505904663319498,
+                -15.245935684762122,
+                -7.43573
+              ],
+              [
+                -17.506266540137325,
+                -18.05593566146055,
+                -6.78573
+              ],
+              [
+                -17.50619055888376,
+                -17.465935666353047,
+                -6.78573
+              ],
+              [
+                -17.506114577630193,
+                -16.87593567124555,
+                -6.78573
+              ],
+              [
+                -17.50603859637663,
+                -16.28593567613805,
+                -6.78573
+              ],
+              [
+                -17.505962615123064,
+                -15.695935681030553,
+                -6.78573
+              ],
+              [
+                -17.506266540137325,
+                -18.05593566146055,
+                -6.13573
+              ],
+              [
+                -17.50619055888376,
+                -17.465935666353047,
+                -6.13573
+              ],
+              [
+                -17.506114577630193,
+                -16.87593567124555,
+                -6.13573
+              ],
+              [
+                -17.50603859637663,
+                -16.28593567613805,
+                -6.13573
+              ],
+              [
+                -17.505962615123064,
+                -15.695935681030553,
+                -6.13573
+              ]
+            ],
+            "knowledgeSourceIds": [
+              "official-cad",
+              "overview",
+              "photo-2",
+              "dimension-photo"
+            ],
+            "allowConnections": false
+          },
+          {
+            "catalogPortId": "speaker",
+            "modelAnchorId": "speaker",
+            "mechanicalType": "4P-keyed-header",
+            "parentPart": "native-material-cad1ee",
+            "positionMm": [
+              -17.504916628559652,
+              -7.576149940557201,
+              -7.0
+            ],
+            "normal": [
+              0.9999999917076258,
+              -0.00012878178570265307,
+              0.0
+            ],
+            "tangent": [
+              0.00012878178570265307,
+              0.9999999917076258,
+              0.0
+            ],
+            "mouthViewSampleCount": 12,
+            "absoluteCarrierLocalSamplesMm": [
+              [
+                -17.50515809386797,
+                -9.451145732854101,
+                -7.9
+              ],
+              [
+                -17.50499776054477,
+                -8.206145743178107,
+                -7.9
+              ],
+              [
+                -17.504836139403714,
+                -6.951145753585037,
+                -7.9
+              ],
+              [
+                -17.504675162171583,
+                -5.701145763950505,
+                -7.9
+              ],
+              [
+                -17.50515809386797,
+                -9.451145732854101,
+                -7.0
+              ],
+              [
+                -17.50499776054477,
+                -8.206145743178107,
+                -7.0
+              ],
+              [
+                -17.504836139403714,
+                -6.951145753585037,
+                -7.0
+              ],
+              [
+                -17.504675162171583,
+                -5.701145763950505,
+                -7.0
+              ],
+              [
+                -17.50515809386797,
+                -9.451145732854101,
+                -6.1
+              ],
+              [
+                -17.50499776054477,
+                -8.206145743178107,
+                -6.1
+              ],
+              [
+                -17.504836139403714,
+                -6.951145753585037,
+                -6.1
+              ],
+              [
+                -17.504675162171583,
+                -5.701145763950505,
+                -6.1
+              ]
+            ],
+            "knowledgeSourceIds": [
+              "official-cad",
+              "overview",
+              "photo-2",
+              "dimension-photo"
+            ],
+            "allowConnections": false
+          },
+          {
+            "catalogPortId": "io-expansion",
+            "modelAnchorId": "io-expansion",
+            "mechanicalType": "12P-keyed-header",
+            "parentPart": "native-material-ececec",
+            "positionMm": [
+              14.478436578797588,
+              -21.700238876099892,
+              -6.788145
+            ],
+            "normal": [
+              -0.9999999985070296,
+              -5.4643765825221786e-05,
+              0.0
+            ],
+            "tangent": [
+              5.4643765825221786e-05,
+              -0.9999999985070296,
+              0.0
+            ],
+            "mouthViewSampleCount": 36,
+            "absoluteCarrierLocalSamplesMm": [
+              [
+                14.47813603808555,
+                -16.20023888431123,
+                -7.4381450000000005
+              ],
+              [
+                14.478190681851375,
+                -17.20023888281826,
+                -7.4381450000000005
+              ],
+              [
+                14.4782453256172,
+                -18.20023888132529,
+                -7.4381450000000005
+              ],
+              [
+                14.478299969383025,
+                -19.20023887983232,
+                -7.4381450000000005
+              ],
+              [
+                14.47835461314885,
+                -20.20023887833935,
+                -7.4381450000000005
+              ],
+              [
+                14.478409256914675,
+                -21.200238876846377,
+                -7.4381450000000005
+              ],
+              [
+                14.4784639006805,
+                -22.20023887535341,
+                -7.4381450000000005
+              ],
+              [
+                14.478518544446326,
+                -23.20023887386044,
+                -7.4381450000000005
+              ],
+              [
+                14.478573188212152,
+                -24.200238872367468,
+                -7.4381450000000005
+              ],
+              [
+                14.478627831977978,
+                -25.200238870874497,
+                -7.4381450000000005
+              ],
+              [
+                14.478682475743803,
+                -26.200238869381526,
+                -7.4381450000000005
+              ],
+              [
+                14.478737119509628,
+                -27.200238867888554,
+                -7.4381450000000005
+              ],
+              [
+                14.47813603808555,
+                -16.20023888431123,
+                -6.788145
+              ],
+              [
+                14.478190681851375,
+                -17.20023888281826,
+                -6.788145
+              ],
+              [
+                14.4782453256172,
+                -18.20023888132529,
+                -6.788145
+              ],
+              [
+                14.478299969383025,
+                -19.20023887983232,
+                -6.788145
+              ],
+              [
+                14.47835461314885,
+                -20.20023887833935,
+                -6.788145
+              ],
+              [
+                14.478409256914675,
+                -21.200238876846377,
+                -6.788145
+              ],
+              [
+                14.4784639006805,
+                -22.20023887535341,
+                -6.788145
+              ],
+              [
+                14.478518544446326,
+                -23.20023887386044,
+                -6.788145
+              ],
+              [
+                14.478573188212152,
+                -24.200238872367468,
+                -6.788145
+              ],
+              [
+                14.478627831977978,
+                -25.200238870874497,
+                -6.788145
+              ],
+              [
+                14.478682475743803,
+                -26.200238869381526,
+                -6.788145
+              ],
+              [
+                14.478737119509628,
+                -27.200238867888554,
+                -6.788145
+              ],
+              [
+                14.47813603808555,
+                -16.20023888431123,
+                -6.138145
+              ],
+              [
+                14.478190681851375,
+                -17.20023888281826,
+                -6.138145
+              ],
+              [
+                14.4782453256172,
+                -18.20023888132529,
+                -6.138145
+              ],
+              [
+                14.478299969383025,
+                -19.20023887983232,
+                -6.138145
+              ],
+              [
+                14.47835461314885,
+                -20.20023887833935,
+                -6.138145
+              ],
+              [
+                14.478409256914675,
+                -21.200238876846377,
+                -6.138145
+              ],
+              [
+                14.4784639006805,
+                -22.20023887535341,
+                -6.138145
+              ],
+              [
+                14.478518544446326,
+                -23.20023887386044,
+                -6.138145
+              ],
+              [
+                14.478573188212152,
+                -24.200238872367468,
+                -6.138145
+              ],
+              [
+                14.478627831977978,
+                -25.200238870874497,
+                -6.138145
+              ],
+              [
+                14.478682475743803,
+                -26.200238869381526,
+                -6.138145
+              ],
+              [
+                14.478737119509628,
+                -27.200238867888554,
+                -6.138145
+              ]
+            ],
+            "knowledgeSourceIds": [
+              "official-cad",
+              "overview",
+              "photo-2",
+              "dimension-photo"
+            ],
+            "allowConnections": false
+          },
+          {
+            "catalogPortId": "ipex",
+            "modelAnchorId": "ipex",
+            "mechanicalType": "IPEX1",
+            "parentPart": "native-material-cad1ee",
+            "positionMm": [
+              12.236519999999999,
+              28.91947,
+              -6.550000190734863
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "mouthViewSampleCount": 24,
+            "absoluteCarrierLocalSamplesMm": [
+              [
+                12.636519999999999,
+                28.91947,
+                -6.550000190734863
+              ],
+              [
+                12.582930161513774,
+                29.11947,
+                -6.550000190734863
+              ],
+              [
+                12.436519999999998,
+                29.265880161513778,
+                -6.550000190734863
+              ],
+              [
+                12.236519999999999,
+                29.31947,
+                -6.550000190734863
+              ],
+              [
+                12.03652,
+                29.265880161513778,
+                -6.550000190734863
+              ],
+              [
+                11.890109838486223,
+                29.11947,
+                -6.550000190734863
+              ],
+              [
+                11.836519999999998,
+                28.91947,
+                -6.550000190734863
+              ],
+              [
+                11.890109838486223,
+                28.71947,
+                -6.550000190734863
+              ],
+              [
+                12.03652,
+                28.573059838486223,
+                -6.550000190734863
+              ],
+              [
+                12.236519999999999,
+                28.519470000000002,
+                -6.550000190734863
+              ],
+              [
+                12.436519999999998,
+                28.573059838486223,
+                -6.550000190734863
+              ],
+              [
+                12.582930161513774,
+                28.71947,
+                -6.550000190734863
+              ],
+              [
+                12.936519999999998,
+                28.91947,
+                -6.550000190734863
+              ],
+              [
+                12.842737782649106,
+                29.269470000000002,
+                -6.550000190734863
+              ],
+              [
+                12.586519999999998,
+                29.525687782649108,
+                -6.550000190734863
+              ],
+              [
+                12.236519999999999,
+                29.61947,
+                -6.550000190734863
+              ],
+              [
+                11.886519999999999,
+                29.525687782649108,
+                -6.550000190734863
+              ],
+              [
+                11.630302217350891,
+                29.269470000000002,
+                -6.550000190734863
+              ],
+              [
+                11.53652,
+                28.91947,
+                -6.550000190734863
+              ],
+              [
+                11.630302217350891,
+                28.56947,
+                -6.550000190734863
+              ],
+              [
+                11.886519999999999,
+                28.313252217350893,
+                -6.550000190734863
+              ],
+              [
+                12.236519999999999,
+                28.21947,
+                -6.550000190734863
+              ],
+              [
+                12.586519999999998,
+                28.313252217350893,
+                -6.550000190734863
+              ],
+              [
+                12.842737782649106,
+                28.56947,
+                -6.550000190734863
+              ]
+            ],
+            "knowledgeSourceIds": [
+              "official-cad",
+              "overview",
+              "photo-2",
+              "dimension-photo"
+            ],
+            "allowConnections": false
+          }
+        ],
+        "nativePackageControls": [
+          {
+            "nativePart": "battery-power-switch-package",
+            "sourceComponents": [
+              437
+            ],
+            "controlId": "power",
+            "existingCatalogControl": {
+              "id": "power",
+              "name": "PWR digital input",
+              "type": "button",
+              "pin": 6,
+              "activeLow": true,
+              "defaultKeyCode": "KeyP"
+            },
+            "wholeNativePackageOnly": true,
+            "guestOrAnalogPowerOrContactTravelAcceptance": false
+          },
+          {
+            "nativePart": "boot-switch-package",
+            "sourceComponents": [
+              439
+            ],
+            "controlId": "boot",
+            "existingCatalogControl": {
+              "id": "boot",
+              "name": "BOOT",
+              "type": "button",
+              "pin": 0,
+              "activeLow": true,
+              "defaultKeyCode": "Space"
+            },
+            "wholeNativePackageOnly": true,
+            "guestOrAnalogPowerOrContactTravelAcceptance": false
+          }
+        ],
+        "finalScreenProjection": {
+          "shape": "rectangle",
+          "sizeMm": [
+            43.2,
+            57.6
+          ],
+          "positionMm": [
+            0,
+            0,
+            0.658
+          ],
+          "basis": "Projection onto actual native viewing face plus estimated0.008mm visual separation, below surrounding native rim. This is not laminate thickness, cover transparency, mechanical fit or production revision certification."
+        },
+        "sourceIdentityBindings": [
+          {
+            "modelSourceId": "cad-archive",
+            "knowledgeSourceId": "cad-archive",
+            "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8/ESP32-S3-Touch-LCD-2.8_3D.zip",
+            "originalSha256": "50121d632f656296f2050b171e6b794eef737117a9cd590f13272a7099baf3fa",
+            "originalBytes": 3706787,
+            "originalArchiveName": "source-archive.zip",
+            "originalFetchedAtExact": "2026-11-23T22:20:52Z",
+            "originalAdditionalAcquisitionFields": {},
+            "retainedBytes": {
+              "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8/source-archive.zip",
+              "materialGitlink": "894b7ec89b26217d8498abf68826b86b70a3c682",
+              "gitPath": "sources/objects/50/50121d632f656296f2050b171e6b794eef737117a9cd590f13272a7099baf3fa.zip",
+              "sha256": "50121d632f656296f2050b171e6b794eef737117a9cd590f13272a7099baf3fa",
+              "bytes": 3706787
+            },
+            "modelSourceOrigin": null,
+            "originalArchiveMemberAndContainerMetadata": {},
+            "sourceRecordModified": false
+          },
+          {
+            "modelSourceId": "dimension-photo",
+            "knowledgeSourceId": "dimension-photo",
+            "url": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-LCD-2.8-introduction-03-d0ba2f9f1b4e9e7c740633f970b7858b.webp",
+            "originalSha256": "add44c291ef74c55b84f5662347123a42b888c74ff222d322a20161a4bd31b3d",
+            "originalBytes": 68950,
+            "originalArchiveName": "dimension-photo.webp",
+            "originalFetchedAtExact": "2026-11-23T22:34:18Z",
+            "originalAdditionalAcquisitionFields": {},
+            "retainedBytes": {
+              "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8/dimension-photo.webp",
+              "materialGitlink": "894b7ec89b26217d8498abf68826b86b70a3c682",
+              "gitPath": "runtime/objects/ad/add44c291ef74c55b84f5662347123a42b888c74ff222d322a20161a4bd31b3d.webp",
+              "sha256": "add44c291ef74c55b84f5662347123a42b888c74ff222d322a20161a4bd31b3d",
+              "bytes": 68950
+            },
+            "modelSourceOrigin": null,
+            "originalArchiveMemberAndContainerMetadata": {},
+            "sourceRecordModified": false
+          },
+          {
+            "modelSourceId": "official-cad",
+            "knowledgeSourceId": "official-cad",
+            "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8/ESP32-S3-Touch-LCD-2.8_3D.zip",
+            "originalSha256": "3292041482d0bf24d9c0f3ccf9ee306ce637df57c73970c397bc6fcea42b4e36",
+            "originalBytes": 20381615,
+            "originalArchiveName": "source.stp.gz",
+            "originalFetchedAtExact": "2026-11-23T22:20:52Z",
+            "originalAdditionalAcquisitionFields": {},
+            "retainedBytes": {
+              "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8/source.stp.gz",
+              "materialGitlink": "894b7ec89b26217d8498abf68826b86b70a3c682",
+              "gitPath": "sources/objects/6e/6e7613613d07abd05e4a01db088933d4b6ec43ea29daa49dbf00bb5b59db643a.stp.gz",
+              "sha256": "6e7613613d07abd05e4a01db088933d4b6ec43ea29daa49dbf00bb5b59db643a",
+              "bytes": 3576179
+            },
+            "modelSourceOrigin": "zip-member",
+            "originalArchiveMemberAndContainerMetadata": {
+              "archive": {
+                "entry": "esp32-s3-touch-lcd-2_8.stp",
+                "containerSha256": "50121d632f656296f2050b171e6b794eef737117a9cd590f13272a7099baf3fa"
+              },
+              "containerSourceId": "cad-archive"
+            },
+            "sourceRecordModified": false
+          },
+          {
+            "modelSourceId": "overview",
+            "knowledgeSourceId": "overview",
+            "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-2.8",
+            "originalSha256": "8d6a592de396901d0f5dc1fef8be8c764b632caea765b9d60703048c8360c8bb",
+            "originalBytes": 68580,
+            "originalArchiveName": "overview.html.gz",
+            "originalFetchedAtExact": "2026-11-23T16:33:48Z",
+            "originalAdditionalAcquisitionFields": {},
+            "retainedBytes": {
+              "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8/overview.html.gz",
+              "materialGitlink": "894b7ec89b26217d8498abf68826b86b70a3c682",
+              "gitPath": "sources/objects/f8/f81aa952049da66afa415e9903dd10fe25eb97b5f9e2607c3dcedd9cfbdc94f4.html.gz",
+              "sha256": "f81aa952049da66afa415e9903dd10fe25eb97b5f9e2607c3dcedd9cfbdc94f4",
+              "bytes": 11124
+            },
+            "modelSourceOrigin": null,
+            "originalArchiveMemberAndContainerMetadata": {},
+            "sourceRecordModified": false
+          },
+          {
+            "modelSourceId": "photo-2",
+            "knowledgeSourceId": "photo-2",
+            "url": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-LCD-2.8-product3-a13f74c846f21926eeba2fe6750d4654.webp",
+            "originalSha256": "034f09a0d9a0b3635f5d3db115f9fd25d8073260464684a2c276ac77486b17a4",
+            "originalBytes": 54670,
+            "originalArchiveName": "photo-2.webp",
+            "originalFetchedAtExact": "2026-11-23T22:34:15Z",
+            "originalAdditionalAcquisitionFields": {},
+            "retainedBytes": {
+              "logicalPath": "web/platform/assets/waveshare-esp32-s3-lcd-2-8/photo-2.webp",
+              "materialGitlink": "894b7ec89b26217d8498abf68826b86b70a3c682",
+              "gitPath": "runtime/objects/03/034f09a0d9a0b3635f5d3db115f9fd25d8073260464684a2c276ac77486b17a4.webp",
+              "sha256": "034f09a0d9a0b3635f5d3db115f9fd25d8073260464684a2c276ac77486b17a4",
+              "bytes": 54670
+            },
+            "modelSourceOrigin": null,
+            "originalArchiveMemberAndContainerMetadata": {},
+            "sourceRecordModified": false
+          },
+          {
+            "modelSourceId": "existing-runtime-control-header",
+            "knowledgeSourceId": "electrical-65",
+            "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-LCD-2.8/da25c9420dbd0be8c6a05fc156b87316efd8c370/examples/esp-idf/ESP32-S3-LCD-2.8-Test/main/Button_Driver/Button_Driver.h",
+            "originalSha256": "f7d163d3d5e0357bff7cb67fffed0cc1ce2eaa9a59bb753863b136a3955995aa",
+            "originalBytes": 342,
+            "originalArchiveName": "ESP32-S3-LCD-2.8_files_examples_esp-idf_ESP32-S3-LCD-2.8-Test_main_Button_Driver_Button_Driver.h.gz",
+            "originalFetchedAtExact": "2026-11-23T22:22:20Z",
+            "originalAdditionalAcquisitionFields": {},
+            "retainedBytes": {
+              "logicalPath": "docs/platform/research/waveshare-s3-tail-first-five-sources/ESP32-S3-LCD-2.8_files_examples_esp-idf_ESP32-S3-LCD-2.8-Test_main_Button_Driver_Button_Driver.h.gz",
+              "actualRetainedStoredSha256": "40d12d0001ecdd3825b7bc67fbfdf96779ef6dfa2c71c35eeb3c471366210c8b",
+              "actualRetainedStoredBytes": 204,
+              "identityBasis": "Original507KB sourcehash, actual retainedbytes rehashed. Not claiming currentresearchmanifest is507 snapshot."
+            },
+            "modelSourceOrigin": "existingKB retainedoriginal",
+            "originalArchiveMemberAndContainerMetadata": {},
+            "sourceRecordModified": false
+          },
+          {
+            "modelSourceId": "existing-runtime-control-header",
+            "knowledgeSourceId": "electrical-79",
+            "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-LCD-2.8/da25c9420dbd0be8c6a05fc156b87316efd8c370/examples/esp-idf/ESP32-S3-LCD-2.8-Test/main/PWR_Key/PWR_Key.h",
+            "originalSha256": "f354d2acdfc1d267e2030f86e1c0b6a0d580521dafc6a651675d7a0a6fa1f289",
+            "originalBytes": 197,
+            "originalArchiveName": "ESP32-S3-LCD-2.8_files_examples_esp-idf_ESP32-S3-LCD-2.8-Test_main_PWR_Key_PWR_Key.h.gz",
+            "originalFetchedAtExact": "2026-11-23T22:33:29Z",
+            "originalAdditionalAcquisitionFields": {},
+            "retainedBytes": {
+              "logicalPath": "docs/platform/research/waveshare-s3-tail-first-five-sources/ESP32-S3-LCD-2.8_files_examples_esp-idf_ESP32-S3-LCD-2.8-Test_main_PWR_Key_PWR_Key.h.gz",
+              "actualRetainedStoredSha256": "a6b9cc27dcf9edce97b5c5bac7231c3f182c1db05370a76bec3b2b22c037cd4e",
+              "actualRetainedStoredBytes": 153,
+              "identityBasis": "Original507KB sourcehash, actual retainedbytes rehashed. Not claiming currentresearchmanifest is507 snapshot."
+            },
+            "modelSourceOrigin": "existingKB retainedoriginal",
+            "originalArchiveMemberAndContainerMetadata": {},
+            "sourceRecordModified": false
+          }
+        ],
+        "archiveMemberByteChecks": [
+          {
+            "modelSourceId": "official-cad",
+            "originalMemberName": "esp32-s3-touch-lcd-2_8.stp",
+            "memberOriginalSha256": "3292041482d0bf24d9c0f3ccf9ee306ce637df57c73970c397bc6fcea42b4e36",
+            "memberOriginalBytes": 20381615,
+            "containerOriginalSha256": "50121d632f656296f2050b171e6b794eef737117a9cd590f13272a7099baf3fa",
+            "containerOriginalBytes": 3706787,
+            "memberExactlyMatchesOriginalContainerEntry": true
+          }
+        ],
+        "historicalNegativeEvidence": [
+          {
+            "scope": "a5a initial regex missedunquotednonTouchCAD href; samearchive correctedlink, initialnegative retained.",
+            "receipt": {
+              "commit": "a5a498690be3be60c5c5bfc2b8a725d6640128ce",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-usb/source-link-correction.json",
+              "sha256": "3f99cd6b8fdcd68a28a74d122251d2d2d7668970b2fbbf5848b5cc2523ef42ce",
+              "bytes": 1273
+            }
+          },
+          {
+            "scope": "USB/TF initialFB.708 above rim.7; separate2c47 actualview.65→FB.658 corrects projection without rewritingoldGPU.",
+            "receipt": {
+              "commit": "2c4796ca928179722547ab7f19a8d95beb3ba987",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-viewing-depth/source-checks.json",
+              "sha256": "dad120327af2338a15c9f549cd1e008d6d333af349f07847a05a98d2f82a2f49",
+              "bytes": 5466
+            }
+          },
+          {
+            "scope": "9eaa rejectedunadoptedprivacy candidate nevermaterialstage; bbb52 isfullyrerun correctstage.",
+            "receipt": {
+              "commit": "bbb52ffebc673a0ca9443541a1f65a39cddb6a1a",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-uart-i2c/rejected-candidate-receipt.json",
+              "sha256": "89811aa87c1449e907f828237b3eaabc4972433e5aa00987ddd6b972be228b49",
+              "bytes": 1224
+            }
+          },
+          {
+            "scope": "BAT/RTC/SPK/12PIN shortnormalclear doesnoterase remotecomplete-normal blockers; finitecamera independentlyclear.",
+            "receipts": [
+              {
+                "commit": "d9fd31683483aa68597941a57a9699448a8579c5",
+                "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-battery/source-checks.json",
+                "sha256": "b0671d8058fcc6f6ac4e583508eea9be88c5126220be0bf5a004cc2be4369a02",
+                "bytes": 64011
+              },
+              {
+                "commit": "b6a12288242eb3b2e07b9a6d3d2cdd8bc3aeb83d",
+                "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-rtc-spk-expansion/source-checks.json",
+                "sha256": "9855711d6a15d1f9a68ed5c7790094576a7645750d748dd7e7c14ff466f8facf",
+                "bytes": 297423
+              }
+            ]
+          },
+          {
+            "scope": "FreshswitchCADretessellation notbyteequal; originalrawslices retained, vertices checkedagainstanalyticSTEPfaces, not wholetriangleHausdorff orfullfit.",
+            "receipt": {
+              "commit": "4d0b9a38b5e1497d4cc70ca858d3a21975e78a4e",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3lcd28-switches/source-checks.json",
+              "sha256": "f8c20154b5ef3ef9f866f841bccdba9b72d98b62c0ea9f7fa64f34bb1ee21672",
+              "bytes": 66380
+            }
+          }
+        ],
+        "scopeLimits": [
+          "V1/V2/nonTouch runtimeelectricalprofiles do notcertify currentCST328/CST3530 ornonTouchproductionpopulation; samearchive linkidentity isnot BOMidentity.",
+          "Only nativecamera-independentreferencegeometry/9mouths/BOOT0 andPWR6 package mapping aredocumented. RESET/analogvolume remainunbound; PWRinput6 isnot PWRControl7 rail/latch/charging/PMIC simulation.",
+          "IPEX1 sourcecenterpin preserved andexternalRFrequiresresolderingselectionresistor, no RFroute/performance/mating acceptance.",
+          "Source contacts/polarity/insertion/travel/hiddenstack/currentproduction/wholefit/firmware remainpartial."
+        ],
+        "manufacturerAcquisitionsAdded": false,
+        "newManufacturerSourceRecordsAdded": [],
+        "existingFactsSourcesAssetsUnknownsRevisionsRuntimeRawUnchanged": true,
+        "electricalRuntimeOrGuestFirmwareChanged": false,
+        "wholeProductOrMatingAccepted": false
+      },
+      "method": "只读main507 KB与固定品牌Git物料链；逐项计算model/plan/存储与解压geometry SHA，核厂家原CAD/照片/代码/原理图字节及原采集UTC。派生字段仅放本独立fact，不写回原厂下载来源。",
+      "notes": "原facts、sources、raw assets、revisions、unknowns及电气/固件事实保留。历史错误、版次与遮挡负例不追认；此条只绑定最终派生材料和机械适配，不代表整机/插合/固件接受。updatedAt是知识更新时间，不是来源获取瞬时。"
     }
   ],
   "revisions": [],

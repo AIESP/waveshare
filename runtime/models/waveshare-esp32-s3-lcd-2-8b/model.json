@@ -74,7 +74,13 @@
     "Source photographs remain unchanged references. Approximate rear registration is a mechanical placement review, not calibration of factory text orientation relative to USB, hardware fit, or browser/WebGL acceptance.",
     "External batteries, cables and other accessories are not included in the native assembly and have not been invented.",
     "The rectangle AA43.20×57.60 mm is native LCD component face0 (2488.32 mm²) and corresponds to480×640 portrait pixels. The overall LCD source includes flex tails, and its bounds are not the same quantity as the65.20 mm main-body drawing annotation.",
-    "Non-touch SKU30241 has no touch cover. Its rear photograph and official STEP retain a touch-labelled connector/PMMA family part, which does not turn the non-touch SKU into a touch-enabled board."
+    "Non-touch SKU30241 has no touch cover. Its rear photograph and official STEP retain a touch-labelled connector/PMMA family part, which does not turn the non-touch SKU into a touch-enabled board.",
+    "2026-12-02 exactnamed2.8B native751USB lip and9voidpoints calibrated; fullbodycenter.5mmaboveactualmouth rejected, innerbody notmouth. Independent sourcehole+off-axispackage photo handedness check; ownCAD/ownphoto perSKU. Realview+.008 preserved, allsourcegeometry/BOOTcontrol unchanged. TF/2xGPIOheader/I2C/UART/BAT/RTC/IPEX/slide-switch/currentPCBproductionversion/contactmating/fullfit/firmware remainpartial.",
+    "2026-12-02 own2.8B TF entry CADframe/15voidpoints locatedbetweenPCB/LCD. Actualwidefrontmetalplane excludes.7mmprotrudinglatch; inwardentryZ-3.24 differs wholebboxcenter. Rearphotos hide entry, no independentphoto slot-depth/mating/currentPCBversion claim. Allsourcegeometry/USB9/BOOT/trueview untouched; GPIOheader/I2C/UART/BAT/RTC/IPEX/slide-switch/productionrevision/firmware/fullfitpartial.",
+    "2026-12-02 own2.8B actual2x12femaleheader:24separate1.2mm-squareliploops, .8mm inwardbores,120actualvoidsamples. Datumoncenterbridge isnot a visibilitysample. Overview/photo2.54mm arrangement not an electricalroutingcontract; PSRAM33-37/internalI2C/USB/BAT/voltage restrictions retained. Contactsprings/plating/pin1/mating/PCBproductionversion/fullfit/firmware unaccepted; allnativegeometry/priorUSB+TF/BOOT/trueview unchanged.",
+    "2026-12-02 own2.8B I2C/UART actualkeyed4P/1mm rear-tailpitch/15voidpoints each, native-XY->ownrearphoto fixedasymmetricregister. Allgeometry/USB/TF/24GPIOholes/BOOT/trueview unchanged. OnboardsharedI2C15/7/UART43/44 facts notnew electricalrouting, contactorder/mating/currentPCBversion/remainingports/slide-switch/fullfit/firmware partial.",
+    "2026-12-02 own2.8B BAT/RTC actual2Pentry/15voidpoints each, native-XY->ownrearphoto fixedasymmetricregister. Batteryfrontcentralcolumnopen, no inventedroof. Originalgeometry/USB/TF/GPIO24/I2C/UART/BOOT/trueview preserved. Oppositetails rejected; normalfullremoteCAD blockers distinctfrom local/finiteclear. Polarity/electricalbatteryroute/charging/RTCfirmware/contactorder/mating/currentPCBversion/IPEX/slide-switch/fullfit partial.",
+    "2026-12-02 own2.8B IPEX1 native52vertex-inner/outerlip and24annularcavitypoints located; sourcecenterpin .1mmbehindlip preserved. All8sourceCADreference mouthframes nowpresent, notwholeproductacceptance: RFselectionrequiresresolderedresistor, currentPCBpopulation/slide-switch/contactmating/RFperformance/firmware/fullstackfit partial. Binary/nativeparts/materials/old7anchors/owntrueview unchanged."
   ],
   "referencePhotos": [
     {
@@ -3810,7 +3816,7 @@
     "angle-photo.jpg": "0be54ac4ce6a11af7e4c526ae7ad75107b9e60804b9184168be0ab076dda3173",
     "dimension-photo.jpg": "e40dec5cc27e1c37ef79b743d8ce27ebb51d17d73eb3cb3fd2250f39598379f3",
     "geometry.bin.gz": "5b6c7da2294a9b39c34dc7e0bffb52a5fea69c7f8b3126bcd3f4ea34438c5ce5",
-    "model-plan.json": "0e5f8ecc468b18ca056c5e95cc6c4229242e9602325572a455b736008c9bbe00",
+    "model-plan.json": "daf93607281ae0bdabb4ecd3f8a898975214f168fe18ad0c53ec9afa036ffbda",
     "source-manifest.json": "49c8749e5137be9240ca290b28731b1219c6ebd4955397801e2000589721e5d6",
     "SOURCE-RIGHTS.txt": "af00be6f179421b77822965845bc9145cfd4981d12a89b87ef178272b29106b7"
   },
@@ -4036,7 +4042,43 @@
       "angleRadians": 0.25
     },
     "licenseFile": "SOURCE-RIGHTS.txt",
-    "materialBasis": "Native sRGB colors where specified, optical surfaces darkened and PCB/brass categories photo-supported. Missing colors neutral or explicitly illustrative. No static UI used as framebuffer."
+    "materialBasis": "Native sRGB colors where specified, optical surfaces darkened and PCB/brass categories photo-supported. Missing colors neutral or explicitly illustrative. No static UI used as framebuffer.",
+    "usbMouthRegistration": {
+      "builder": "tools/add-waveshare-s3lcd28b-usb-20261202.py",
+      "builderSha256": "d0539acaf28b9125f22f0e2d7a757a98b6d14a529059a3a8eac1a88f61bfb351",
+      "inputModelSha256": "c3d19694df5282cd4e9affd83fb446030f144d8ce070d51f6af6ff5c654d6525",
+      "geometryUnchanged": true
+    },
+    "tfMouthRegistration": {
+      "builder": "tools/add-waveshare-s3lcd28b-tf-20261202.py",
+      "builderSha256": "ac1e7b8f4211a1564e4e1cd199d984b359e379abb1dbdb36f6657acc36f55d04",
+      "inputModelSha256": "1afd0e58750a01ca2c3e25e33fc1eb8098d3b4cd6a6949e30dfdd13f7dad77df",
+      "geometryUnchanged": true
+    },
+    "gpioMouthRegistration": {
+      "builder": "tools/add-waveshare-s3lcd28b-gpio-20261202.py",
+      "builderSha256": "a9030bd10562bbb2cab7b21e2edec85b74be17f04218d408a5f6764b9fe81dbd",
+      "inputModelSha256": "f03e78942e9bae92a1f8be9a8544ed16fc2218a2f5045bd75670115c824ac151",
+      "geometryUnchanged": true
+    },
+    "uartI2cMouthRegistration": {
+      "builder": "tools/add-waveshare-s3lcd28b-uart-i2c-20261202.py",
+      "builderSha256": "73cbad2f1ebf80cbf575a6c402e6284afc4dcb4432eae9a604b2f57674c85aee",
+      "inputModelSha256": "b64444b1e2e005e11512b300b51fb8d1ea68bd0a8eba65b370ddb560aefcb2b7",
+      "geometryUnchanged": true
+    },
+    "batteryRtcMouthRegistration": {
+      "builder": "tools/add-waveshare-s3lcd28b-battery-rtc-20261202.py",
+      "builderSha256": "212735501082583edc877f27f35407c9b12ab79891f9e1bc728fb724f1c5c48b",
+      "inputModelSha256": "efe87bb4b7ad56fef9192c8f14d57912014081e27fba11b547d21b3f95532578",
+      "geometryUnchanged": true
+    },
+    "ipexPostprocess": {
+      "builder": "tools/add-waveshare-s3lcd28b-ipex-20261202.py",
+      "sha256": "61c2b2ce0dfa0736a563a3e8ba562dc0bd75c8ddc41d6a11db463ca11f1abde4",
+      "inputModelSha256": "a19d839b79712c4332f5a8e5083b973fa9bffceffb02d69a461a32f5829b659e",
+      "geometryUnchanged": true
+    }
   },
   "sourceTransform": {
     "matrixRows": [
@@ -4067,5 +4109,1386 @@
     ],
     "scale": 1,
     "note": "Native CAD millimetres; identity for native+Z fronts, proper Y180 and XY translation for C native-Z fronts. No omitted source components or inferred housing."
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "cad-128",
+      "positionMm": [
+        -0.0003893377327306663,
+        -36.74267510439993,
+        -7.670000076293945
+      ],
+      "normal": [
+        -6.152545438775842e-05,
+        -0.9999999981073093,
+        0.0
+      ],
+      "tangent": [
+        0.9999999981073093,
+        -6.152545438775842e-05,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -2.0003893339473495,
+          -36.74255205349115,
+          -8.470000076293946
+        ],
+        [
+          -2.0003893339473495,
+          -36.74255205349115,
+          -7.670000076293945
+        ],
+        [
+          -2.0003893339473495,
+          -36.74255205349115,
+          -6.8700000762939455
+        ],
+        [
+          -0.00038933773273066544,
+          -36.74267510439993,
+          -8.470000076293946
+        ],
+        [
+          -0.00038933773273066544,
+          -36.74267510439993,
+          -7.670000076293945
+        ],
+        [
+          -0.00038933773273066544,
+          -36.74267510439993,
+          -6.8700000762939455
+        ],
+        [
+          1.999610658481888,
+          -36.7427981553087,
+          -8.470000076293946
+        ],
+        [
+          1.999610658481888,
+          -36.7427981553087,
+          -7.670000076293945
+        ],
+        [
+          1.999610658481888,
+          -36.7427981553087,
+          -6.8700000762939455
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "back-photo",
+        "dimension-photo"
+      ],
+      "allowConnections": false,
+      "basis": "exact-SKU-native751vertex-lip-inward-profile-and-independent-standoff-plus-asymmetric-photo-register",
+      "notes": "Native8.94x3.16mm lip excludes.5mmhigher wholeboundscenter/rearleg wings andrejectedinnerbody. Nineabsolute carrier-localvoidsamples, fullmodelcarrier remainsopaque. Each2.8B SKU uses itsown namedSTEP/photo; no old2.8 pin/cover/population assumptions. Contactmating/pinorder/currentPCBversion/fullfit/firmwareunaccepted."
+    },
+    {
+      "id": "tf",
+      "type": "microSD",
+      "parentPart": "cad-466",
+      "positionMm": [
+        21.966708794174224,
+        -7.955373342624728,
+        -3.24
+      ],
+      "normal": [
+        0.9999986739923681,
+        -0.0016285003854764472,
+        0.0
+      ],
+      "tangent": [
+        0.0016285003854764472,
+        0.9999986739923681,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          21.957800897065667,
+          -13.425366089362983,
+          -3.54
+        ],
+        [
+          21.962254845619945,
+          -10.690369715993857,
+          -3.54
+        ],
+        [
+          21.966708794174224,
+          -7.955373342624729,
+          -3.54
+        ],
+        [
+          21.971162742728502,
+          -5.220376969255602,
+          -3.54
+        ],
+        [
+          21.97561669128278,
+          -2.485380595886475,
+          -3.54
+        ],
+        [
+          21.957800897065667,
+          -13.425366089362983,
+          -3.24
+        ],
+        [
+          21.962254845619945,
+          -10.690369715993857,
+          -3.24
+        ],
+        [
+          21.966708794174224,
+          -7.955373342624729,
+          -3.24
+        ],
+        [
+          21.971162742728502,
+          -5.220376969255602,
+          -3.24
+        ],
+        [
+          21.97561669128278,
+          -2.485380595886475,
+          -3.24
+        ],
+        [
+          21.957800897065667,
+          -13.425366089362983,
+          -2.9400000000000004
+        ],
+        [
+          21.962254845619945,
+          -10.690369715993857,
+          -2.9400000000000004
+        ],
+        [
+          21.966708794174224,
+          -7.955373342624729,
+          -2.9400000000000004
+        ],
+        [
+          21.971162742728502,
+          -5.220376969255602,
+          -2.9400000000000004
+        ],
+        [
+          21.97561669128278,
+          -2.485380595886475,
+          -2.9400000000000004
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "overview"
+      ],
+      "allowConnections": false,
+      "basis": "actual-wide-frontmetal-plane-and11.34mm-keyed-void-excluding0.7mm-protruding-latch-and-opposite8soldertails",
+      "notes": "RecessedbetweenLCDandPCB; maximum+Xsupport is latch, notcardmouth. Widefrontface plane plusactual.02inwardslice yieldsentrycenterZ-3.24; wholebodyboundscenter and opposite8tails rejected. Fifteenactualvoidsamples; entirecarrier/allotherCAD retained. Rearphotos concealactualslot, so CAD-derivedentry notindependentphoto slotdepth/mating/currentPCBversion acceptance."
+    },
+    {
+      "id": "gpio-header",
+      "type": "header-2.54mm-2x12-female",
+      "parentPart": "cad-467",
+      "positionMm": [
+        -17.64999,
+        6.89462,
+        -10.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -16.37999,
+          20.864620000000002,
+          -10.0
+        ],
+        [
+          -16.57999,
+          20.664620000000003,
+          -10.0
+        ],
+        [
+          -16.57999,
+          21.06462,
+          -10.0
+        ],
+        [
+          -16.17999,
+          20.664620000000003,
+          -10.0
+        ],
+        [
+          -16.17999,
+          21.06462,
+          -10.0
+        ],
+        [
+          -18.91999,
+          20.864620000000002,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          20.664620000000003,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          21.06462,
+          -10.0
+        ],
+        [
+          -18.71999,
+          20.664620000000003,
+          -10.0
+        ],
+        [
+          -18.71999,
+          21.06462,
+          -10.0
+        ],
+        [
+          -16.37999,
+          18.324620000000003,
+          -10.0
+        ],
+        [
+          -16.57999,
+          18.124620000000004,
+          -10.0
+        ],
+        [
+          -16.57999,
+          18.524620000000002,
+          -10.0
+        ],
+        [
+          -16.17999,
+          18.124620000000004,
+          -10.0
+        ],
+        [
+          -16.17999,
+          18.524620000000002,
+          -10.0
+        ],
+        [
+          -18.91999,
+          18.324620000000003,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          18.124620000000004,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          18.524620000000002,
+          -10.0
+        ],
+        [
+          -18.71999,
+          18.124620000000004,
+          -10.0
+        ],
+        [
+          -18.71999,
+          18.524620000000002,
+          -10.0
+        ],
+        [
+          -16.37999,
+          15.78462,
+          -10.0
+        ],
+        [
+          -16.57999,
+          15.584620000000001,
+          -10.0
+        ],
+        [
+          -16.57999,
+          15.98462,
+          -10.0
+        ],
+        [
+          -16.17999,
+          15.584620000000001,
+          -10.0
+        ],
+        [
+          -16.17999,
+          15.98462,
+          -10.0
+        ],
+        [
+          -18.91999,
+          15.78462,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          15.584620000000001,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          15.98462,
+          -10.0
+        ],
+        [
+          -18.71999,
+          15.584620000000001,
+          -10.0
+        ],
+        [
+          -18.71999,
+          15.98462,
+          -10.0
+        ],
+        [
+          -16.37999,
+          13.244620000000001,
+          -10.0
+        ],
+        [
+          -16.57999,
+          13.044620000000002,
+          -10.0
+        ],
+        [
+          -16.57999,
+          13.44462,
+          -10.0
+        ],
+        [
+          -16.17999,
+          13.044620000000002,
+          -10.0
+        ],
+        [
+          -16.17999,
+          13.44462,
+          -10.0
+        ],
+        [
+          -18.91999,
+          13.244620000000001,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          13.044620000000002,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          13.44462,
+          -10.0
+        ],
+        [
+          -18.71999,
+          13.044620000000002,
+          -10.0
+        ],
+        [
+          -18.71999,
+          13.44462,
+          -10.0
+        ],
+        [
+          -16.37999,
+          10.70462,
+          -10.0
+        ],
+        [
+          -16.57999,
+          10.504620000000001,
+          -10.0
+        ],
+        [
+          -16.57999,
+          10.90462,
+          -10.0
+        ],
+        [
+          -16.17999,
+          10.504620000000001,
+          -10.0
+        ],
+        [
+          -16.17999,
+          10.90462,
+          -10.0
+        ],
+        [
+          -18.91999,
+          10.70462,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          10.504620000000001,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          10.90462,
+          -10.0
+        ],
+        [
+          -18.71999,
+          10.504620000000001,
+          -10.0
+        ],
+        [
+          -18.71999,
+          10.90462,
+          -10.0
+        ],
+        [
+          -16.37999,
+          8.16462,
+          -10.0
+        ],
+        [
+          -16.57999,
+          7.964619999999999,
+          -10.0
+        ],
+        [
+          -16.57999,
+          8.364619999999999,
+          -10.0
+        ],
+        [
+          -16.17999,
+          7.964619999999999,
+          -10.0
+        ],
+        [
+          -16.17999,
+          8.364619999999999,
+          -10.0
+        ],
+        [
+          -18.91999,
+          8.16462,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          7.964619999999999,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          8.364619999999999,
+          -10.0
+        ],
+        [
+          -18.71999,
+          7.964619999999999,
+          -10.0
+        ],
+        [
+          -18.71999,
+          8.364619999999999,
+          -10.0
+        ],
+        [
+          -16.37999,
+          5.62462,
+          -10.0
+        ],
+        [
+          -16.57999,
+          5.42462,
+          -10.0
+        ],
+        [
+          -16.57999,
+          5.82462,
+          -10.0
+        ],
+        [
+          -16.17999,
+          5.42462,
+          -10.0
+        ],
+        [
+          -16.17999,
+          5.82462,
+          -10.0
+        ],
+        [
+          -18.91999,
+          5.62462,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          5.42462,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          5.82462,
+          -10.0
+        ],
+        [
+          -18.71999,
+          5.42462,
+          -10.0
+        ],
+        [
+          -18.71999,
+          5.82462,
+          -10.0
+        ],
+        [
+          -16.37999,
+          3.08462,
+          -10.0
+        ],
+        [
+          -16.57999,
+          2.88462,
+          -10.0
+        ],
+        [
+          -16.57999,
+          3.2846200000000003,
+          -10.0
+        ],
+        [
+          -16.17999,
+          2.88462,
+          -10.0
+        ],
+        [
+          -16.17999,
+          3.2846200000000003,
+          -10.0
+        ],
+        [
+          -18.91999,
+          3.08462,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          2.88462,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          3.2846200000000003,
+          -10.0
+        ],
+        [
+          -18.71999,
+          2.88462,
+          -10.0
+        ],
+        [
+          -18.71999,
+          3.2846200000000003,
+          -10.0
+        ],
+        [
+          -16.37999,
+          0.54462,
+          -10.0
+        ],
+        [
+          -16.57999,
+          0.34462,
+          -10.0
+        ],
+        [
+          -16.57999,
+          0.7446200000000001,
+          -10.0
+        ],
+        [
+          -16.17999,
+          0.34462,
+          -10.0
+        ],
+        [
+          -16.17999,
+          0.7446200000000001,
+          -10.0
+        ],
+        [
+          -18.91999,
+          0.54462,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          0.34462,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          0.7446200000000001,
+          -10.0
+        ],
+        [
+          -18.71999,
+          0.34462,
+          -10.0
+        ],
+        [
+          -18.71999,
+          0.7446200000000001,
+          -10.0
+        ],
+        [
+          -16.37999,
+          -1.99538,
+          -10.0
+        ],
+        [
+          -16.57999,
+          -2.19538,
+          -10.0
+        ],
+        [
+          -16.57999,
+          -1.79538,
+          -10.0
+        ],
+        [
+          -16.17999,
+          -2.19538,
+          -10.0
+        ],
+        [
+          -16.17999,
+          -1.79538,
+          -10.0
+        ],
+        [
+          -18.91999,
+          -1.99538,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          -2.19538,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          -1.79538,
+          -10.0
+        ],
+        [
+          -18.71999,
+          -2.19538,
+          -10.0
+        ],
+        [
+          -18.71999,
+          -1.79538,
+          -10.0
+        ],
+        [
+          -16.37999,
+          -4.53538,
+          -10.0
+        ],
+        [
+          -16.57999,
+          -4.73538,
+          -10.0
+        ],
+        [
+          -16.57999,
+          -4.33538,
+          -10.0
+        ],
+        [
+          -16.17999,
+          -4.73538,
+          -10.0
+        ],
+        [
+          -16.17999,
+          -4.33538,
+          -10.0
+        ],
+        [
+          -18.91999,
+          -4.53538,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          -4.73538,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          -4.33538,
+          -10.0
+        ],
+        [
+          -18.71999,
+          -4.73538,
+          -10.0
+        ],
+        [
+          -18.71999,
+          -4.33538,
+          -10.0
+        ],
+        [
+          -16.37999,
+          -7.07538,
+          -10.0
+        ],
+        [
+          -16.57999,
+          -7.27538,
+          -10.0
+        ],
+        [
+          -16.57999,
+          -6.87538,
+          -10.0
+        ],
+        [
+          -16.17999,
+          -7.27538,
+          -10.0
+        ],
+        [
+          -16.17999,
+          -6.87538,
+          -10.0
+        ],
+        [
+          -18.91999,
+          -7.07538,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          -7.27538,
+          -10.0
+        ],
+        [
+          -19.119989999999998,
+          -6.87538,
+          -10.0
+        ],
+        [
+          -18.71999,
+          -7.27538,
+          -10.0
+        ],
+        [
+          -18.71999,
+          -6.87538,
+          -10.0
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "overview",
+        "back-photo"
+      ],
+      "allowConnections": false,
+      "basis": "24actual1.2mm-square-lip-loops-and0.8mm-inwardbores-with-120absolute-carrier-local-voidpoints",
+      "notes": "Centraldatum liesonhousingbridge andisnot a visiblesample. Eachof24holes hascenterplus4innerpoints; allsourcecarrier remainsopaque. Independent24photoobservations reusefixedmount/off-axis-asymmetryregister. Originaloverview2x12/2.54mm andreservedPSRAM/USB/I2Cfacts preserved; no routableGPIO/mating/contactspring certification."
+    },
+    {
+      "id": "i2c",
+      "type": "4P-keyed-header-1mm",
+      "parentPart": "cad-456",
+      "positionMm": [
+        -12.649999999999999,
+        -35.85000228881836,
+        -7.48573
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -15.23,
+          -35.85000228881836,
+          -7.93573
+        ],
+        [
+          -13.94,
+          -35.85000228881836,
+          -7.93573
+        ],
+        [
+          -12.649999999999999,
+          -35.85000228881836,
+          -7.93573
+        ],
+        [
+          -11.36,
+          -35.85000228881836,
+          -7.93573
+        ],
+        [
+          -10.069999999999999,
+          -35.85000228881836,
+          -7.93573
+        ],
+        [
+          -14.780000000000001,
+          -35.85000228881836,
+          -7.48573
+        ],
+        [
+          -13.715,
+          -35.85000228881836,
+          -7.48573
+        ],
+        [
+          -12.65,
+          -35.85000228881836,
+          -7.48573
+        ],
+        [
+          -11.585,
+          -35.85000228881836,
+          -7.48573
+        ],
+        [
+          -10.52,
+          -35.85000228881836,
+          -7.48573
+        ],
+        [
+          -14.780000000000001,
+          -35.85000228881836,
+          -7.03573
+        ],
+        [
+          -13.715,
+          -35.85000228881836,
+          -7.03573
+        ],
+        [
+          -12.65,
+          -35.85000228881836,
+          -7.03573
+        ],
+        [
+          -11.585,
+          -35.85000228881836,
+          -7.03573
+        ],
+        [
+          -10.52,
+          -35.85000228881836,
+          -7.03573
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "overview",
+        "back-photo"
+      ],
+      "allowConnections": false,
+      "basis": "actual128frontvertices/12vertex-keyed-innerloop/4rear1mm-pitch-tails-and-independent-ownphoto-semantic-register",
+      "notes": "Nativecommonkeyedmouth not4separateholes; 15actualinnerpoints follow4.66/5.56mm keywidth. Fullcarrier/geometry kept. OriginaloverviewI2C15/7/UART43/44facts do notestablish contactnumber/mating/version/firmware ornew electricalrouting."
+    },
+    {
+      "id": "uart",
+      "type": "4P-keyed-header-1mm",
+      "parentPart": "cad-457",
+      "positionMm": [
+        12.649999999999999,
+        -35.85000228881836,
+        -7.48573
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          10.069999999999999,
+          -35.85000228881836,
+          -7.93573
+        ],
+        [
+          11.36,
+          -35.85000228881836,
+          -7.93573
+        ],
+        [
+          12.649999999999999,
+          -35.85000228881836,
+          -7.93573
+        ],
+        [
+          13.94,
+          -35.85000228881836,
+          -7.93573
+        ],
+        [
+          15.23,
+          -35.85000228881836,
+          -7.93573
+        ],
+        [
+          10.52,
+          -35.85000228881836,
+          -7.48573
+        ],
+        [
+          11.585,
+          -35.85000228881836,
+          -7.48573
+        ],
+        [
+          12.65,
+          -35.85000228881836,
+          -7.48573
+        ],
+        [
+          13.715,
+          -35.85000228881836,
+          -7.48573
+        ],
+        [
+          14.780000000000001,
+          -35.85000228881836,
+          -7.48573
+        ],
+        [
+          10.52,
+          -35.85000228881836,
+          -7.03573
+        ],
+        [
+          11.585,
+          -35.85000228881836,
+          -7.03573
+        ],
+        [
+          12.65,
+          -35.85000228881836,
+          -7.03573
+        ],
+        [
+          13.715,
+          -35.85000228881836,
+          -7.03573
+        ],
+        [
+          14.780000000000001,
+          -35.85000228881836,
+          -7.03573
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "overview",
+        "back-photo"
+      ],
+      "allowConnections": false,
+      "basis": "actual128frontvertices/12vertex-keyed-innerloop/4rear1mm-pitch-tails-and-independent-ownphoto-semantic-register",
+      "notes": "Nativecommonkeyedmouth not4separateholes; 15actualinnerpoints follow4.66/5.56mm keywidth. Fullcarrier/geometry kept. OriginaloverviewI2C15/7/UART43/44facts do notestablish contactnumber/mating/version/firmware ornew electricalrouting."
+    },
+    {
+      "id": "battery",
+      "type": "MX1.25-2P",
+      "parentPart": "cad-464",
+      "positionMm": [
+        -16.450000762939453,
+        -22.174999999999997,
+        -7.7
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "tangent": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -16.450000762939453,
+          -23.7,
+          -8.15
+        ],
+        [
+          -16.450000762939453,
+          -22.9375,
+          -8.15
+        ],
+        [
+          -16.450000762939453,
+          -22.174999999999997,
+          -8.15
+        ],
+        [
+          -16.450000762939453,
+          -21.412499999999998,
+          -8.15
+        ],
+        [
+          -16.450000762939453,
+          -20.65,
+          -8.15
+        ],
+        [
+          -16.450000762939453,
+          -23.7,
+          -7.7
+        ],
+        [
+          -16.450000762939453,
+          -22.9375,
+          -7.7
+        ],
+        [
+          -16.450000762939453,
+          -22.174999999999997,
+          -7.7
+        ],
+        [
+          -16.450000762939453,
+          -21.412499999999998,
+          -7.7
+        ],
+        [
+          -16.450000762939453,
+          -20.65,
+          -7.7
+        ],
+        [
+          -16.450000762939453,
+          -23.68,
+          -7.25
+        ],
+        [
+          -16.450000762939453,
+          -22.9275,
+          -7.25
+        ],
+        [
+          -16.450000762939453,
+          -22.174999999999997,
+          -7.25
+        ],
+        [
+          -16.450000762939453,
+          -21.4225,
+          -7.25
+        ],
+        [
+          -16.450000762939453,
+          -20.669999999999998,
+          -7.25
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "overview",
+        "back-photo"
+      ],
+      "allowConnections": false,
+      "basis": "actual-front-sidewalls-or12vertex-innerloop/rejected-two-opposite-soldertails-and-independent-ownphoto-semantic-register",
+      "notes": "Batteryfrontcentralcolumnopen, no inventedroof; RTCcommonkeyedmouth nottwoindividualholes. Fifteenactualinnerpoints, fullcarrier/otherCAD kept. Oppositesoldertails notmouth. Fullnormal mayhit remoteCAD and isnot shortclear/finiteclear. No newelectric/polarity/mating/charging/PCBversion/firmware certification."
+    },
+    {
+      "id": "rtc",
+      "type": "2P-keyed-header-1mm",
+      "parentPart": "cad-465",
+      "positionMm": [
+        -16.450000762939453,
+        -12.39613,
+        -7.48573
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "tangent": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -16.450000762939453,
+          -13.976130000000001,
+          -7.93573
+        ],
+        [
+          -16.450000762939453,
+          -13.18613,
+          -7.93573
+        ],
+        [
+          -16.450000762939453,
+          -12.39613,
+          -7.93573
+        ],
+        [
+          -16.450000762939453,
+          -11.60613,
+          -7.93573
+        ],
+        [
+          -16.450000762939453,
+          -10.81613,
+          -7.93573
+        ],
+        [
+          -16.450000762939453,
+          -13.52613,
+          -7.48573
+        ],
+        [
+          -16.450000762939453,
+          -12.96113,
+          -7.48573
+        ],
+        [
+          -16.450000762939453,
+          -12.39613,
+          -7.48573
+        ],
+        [
+          -16.450000762939453,
+          -11.831129999999998,
+          -7.48573
+        ],
+        [
+          -16.450000762939453,
+          -11.266129999999999,
+          -7.48573
+        ],
+        [
+          -16.450000762939453,
+          -13.52613,
+          -7.03573
+        ],
+        [
+          -16.450000762939453,
+          -12.96113,
+          -7.03573
+        ],
+        [
+          -16.450000762939453,
+          -12.39613,
+          -7.03573
+        ],
+        [
+          -16.450000762939453,
+          -11.831129999999998,
+          -7.03573
+        ],
+        [
+          -16.450000762939453,
+          -11.266129999999999,
+          -7.03573
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "overview",
+        "back-photo"
+      ],
+      "allowConnections": false,
+      "basis": "actual-front-sidewalls-or12vertex-innerloop/rejected-two-opposite-soldertails-and-independent-ownphoto-semantic-register",
+      "notes": "Batteryfrontcentralcolumnopen, no inventedroof; RTCcommonkeyedmouth nottwoindividualholes. Fifteenactualinnerpoints, fullcarrier/otherCAD kept. Oppositesoldertails notmouth. Fullnormal mayhit remoteCAD and isnot shortclear/finiteclear. No newelectric/polarity/mating/charging/PCBversion/firmware certification."
+    },
+    {
+      "id": "ipex",
+      "type": "IPEX1",
+      "parentPart": "cad-129",
+      "positionMm": [
+        -11.87467,
+        28.12473,
+        -7.25
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -11.47467,
+          28.12473,
+          -7.25
+        ],
+        [
+          -11.528259838486225,
+          28.32473,
+          -7.25
+        ],
+        [
+          -11.67467,
+          28.471140161513777,
+          -7.25
+        ],
+        [
+          -11.87467,
+          28.524729999999998,
+          -7.25
+        ],
+        [
+          -12.07467,
+          28.471140161513777,
+          -7.25
+        ],
+        [
+          -12.221080161513775,
+          28.32473,
+          -7.25
+        ],
+        [
+          -12.27467,
+          28.12473,
+          -7.25
+        ],
+        [
+          -12.221080161513775,
+          27.92473,
+          -7.25
+        ],
+        [
+          -12.074670000000001,
+          27.778319838486226,
+          -7.25
+        ],
+        [
+          -11.87467,
+          27.72473,
+          -7.25
+        ],
+        [
+          -11.67467,
+          27.778319838486222,
+          -7.25
+        ],
+        [
+          -11.528259838486225,
+          27.92473,
+          -7.25
+        ],
+        [
+          -11.17467,
+          28.12473,
+          -7.25
+        ],
+        [
+          -11.268452217350893,
+          28.47473,
+          -7.25
+        ],
+        [
+          -11.52467,
+          28.730947782649107,
+          -7.25
+        ],
+        [
+          -11.87467,
+          28.82473,
+          -7.25
+        ],
+        [
+          -12.22467,
+          28.730947782649107,
+          -7.25
+        ],
+        [
+          -12.480887782649107,
+          28.47473,
+          -7.25
+        ],
+        [
+          -12.57467,
+          28.12473,
+          -7.25
+        ],
+        [
+          -12.480887782649107,
+          27.774729999999998,
+          -7.25
+        ],
+        [
+          -12.22467,
+          27.518512217350892,
+          -7.25
+        ],
+        [
+          -11.87467,
+          27.42473,
+          -7.25
+        ],
+        [
+          -11.52467,
+          27.518512217350892,
+          -7.25
+        ],
+        [
+          -11.268452217350893,
+          27.774729999999998,
+          -7.25
+        ]
+      ],
+      "sourceIds": [
+        "official-cad",
+        "overview",
+        "back-photo"
+      ],
+      "allowConnections": false,
+      "basis": "actual-native52vertex-inner-and-outer-annular-lip-plus24-real-cavity-points-centerpin-preserved",
+      "notes": "Annularlip outer1.86/inner1.72mm atnegativeZ7.25; nativecenterpin tip is.1mmbehindlip, notremoved orusedassolemouthsample. Two12point radialrings(.4/.7mm) lie in actualcavity. Entireoriginalpart retained. OfficialIPEX1 needsresolderingselectionresistor for externalantenna; no RFconnection/performance/mating/pin/currentPCBproductionversion/firmware acceptance."
+    }
+  ]
 }
