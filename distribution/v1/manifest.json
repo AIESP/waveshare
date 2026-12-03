@@ -10575,6 +10575,209 @@
           }
         }
       ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/0a41524c4deb24e19a79141c5bff8e1c75fdd50caed58fe38fcbda215408bee2.bin.gz",
+      "wire": {
+        "sha256": "0a41524c4deb24e19a79141c5bff8e1c75fdd50caed58fe38fcbda215408bee2",
+        "bytes": 19424,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "d29c47189b92c06f9c5cbea3f83fe2ea7717a5d577857d358749c38d2dd34a64",
+        "bytes": 512064
+      },
+      "sources": [
+        {
+          "logicalPath": "waveshare-esp32-c6-lcd-1-28/geometry.bin.gz",
+          "logicalSource": {
+            "sha256": "7c24e23d9b4180f10564e21f9607bcfb078fb8dcaebd7041cbff8faa4c3e1c96",
+            "bytes": 58019,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "waveshare",
+            "commit": "7f747b3aee54be8bd3b915ea64798c4cda531cdf",
+            "path": "runtime/objects/7c/7c24e23d9b4180f10564e21f9607bcfb078fb8dcaebd7041cbff8faa4c3e1c96.bin.gz",
+            "sha256": "7c24e23d9b4180f10564e21f9607bcfb078fb8dcaebd7041cbff8faa4c3e1c96",
+            "bytes": 58019
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/2f3f5bec00bbce3fc2102c799293c078e87394ab3bacc14697a3cd9d81ecb231.bin.gz",
+      "wire": {
+        "sha256": "2f3f5bec00bbce3fc2102c799293c078e87394ab3bacc14697a3cd9d81ecb231",
+        "bytes": 17923,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "00d9b263dc6da7149367e12bf48fdb91464010c1b6df2eba6a2a312c9a246915",
+        "bytes": 409824
+      },
+      "sources": [
+        {
+          "logicalPath": "waveshare-esp32-c6-touch-lcd-1-69/geometry.bin.gz",
+          "logicalSource": {
+            "sha256": "8983e285e75dd28d8f1f3b8a70d60348031eb9b55b23a0ca0ea0c77a97930b17",
+            "bytes": 45712,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "waveshare",
+            "commit": "7f747b3aee54be8bd3b915ea64798c4cda531cdf",
+            "path": "runtime/objects/89/8983e285e75dd28d8f1f3b8a70d60348031eb9b55b23a0ca0ea0c77a97930b17.bin.gz",
+            "sha256": "8983e285e75dd28d8f1f3b8a70d60348031eb9b55b23a0ca0ea0c77a97930b17",
+            "bytes": 45712
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/532e3fba4d451fa2af038822ef188669af2cf244b5d88a17fb7351b1bd7fac15.bin.gz",
+      "wire": {
+        "sha256": "532e3fba4d451fa2af038822ef188669af2cf244b5d88a17fb7351b1bd7fac15",
+        "bytes": 48146,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "f3bbecf769263f19ab7646eaac181f34e9db8d9c6e4828fe7bdb9ba291e86b2c",
+        "bytes": 544608
+      },
+      "sources": [
+        {
+          "logicalPath": "waveshare-esp32-c6-touch-lcd-1-28-b/geometry.bin.gz",
+          "logicalSource": {
+            "sha256": "e288d6d0f75e0e00a6f5439133bee4f011cdca8fe8df3a4f0ad12fcc1d6e3c50",
+            "bytes": 81106,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "waveshare",
+            "commit": "7f747b3aee54be8bd3b915ea64798c4cda531cdf",
+            "path": "runtime/objects/e2/e288d6d0f75e0e00a6f5439133bee4f011cdca8fe8df3a4f0ad12fcc1d6e3c50.bin.gz",
+            "sha256": "e288d6d0f75e0e00a6f5439133bee4f011cdca8fe8df3a4f0ad12fcc1d6e3c50",
+            "bytes": 81106
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/614d2c6017fcb55c078dfdfe33aa0c0f5e730ab10855c21e747c108443994048.bin.gz",
+      "wire": {
+        "sha256": "614d2c6017fcb55c078dfdfe33aa0c0f5e730ab10855c21e747c108443994048",
+        "bytes": 63349,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "0b6190c806b6e734fd71eb50003cccef755413e096e9cdb92df98d19a07d591c",
+        "bytes": 758592
+      },
+      "sources": [
+        {
+          "logicalPath": "waveshare-esp32-c6-lcd-1-28-b/geometry.bin.gz",
+          "logicalSource": {
+            "sha256": "d4fcdc6996c007ee06777a7c20151ee5103bf6ba942f54a141b94bab496ed5cd",
+            "bytes": 104356,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "waveshare",
+            "commit": "7f747b3aee54be8bd3b915ea64798c4cda531cdf",
+            "path": "runtime/objects/d4/d4fcdc6996c007ee06777a7c20151ee5103bf6ba942f54a141b94bab496ed5cd.bin.gz",
+            "sha256": "d4fcdc6996c007ee06777a7c20151ee5103bf6ba942f54a141b94bab496ed5cd",
+            "bytes": 104356
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/64005da9ca48721464d3bc537fb3ee93e4dd14bc4e4fe0a8d0a679f4803afed6.bin.gz",
+      "wire": {
+        "sha256": "64005da9ca48721464d3bc537fb3ee93e4dd14bc4e4fe0a8d0a679f4803afed6",
+        "bytes": 731599,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "526fe9efd14d20e1ed549ad32e3cea674a92c11c36acc5fb240c5ebdf46a2c09",
+        "bytes": 4098384
+      },
+      "sources": [
+        {
+          "logicalPath": "waveshare-esp32-s3-touch-lcd-1-85b/geometry.bin.gz",
+          "logicalSource": {
+            "sha256": "8fe0ab1db3dc293d49e8e725d1800d07b072b274c8f48959d7eaef6fd0ebc232",
+            "bytes": 1108923,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "waveshare",
+            "commit": "7f747b3aee54be8bd3b915ea64798c4cda531cdf",
+            "path": "runtime/objects/8f/8fe0ab1db3dc293d49e8e725d1800d07b072b274c8f48959d7eaef6fd0ebc232.bin.gz",
+            "sha256": "8fe0ab1db3dc293d49e8e725d1800d07b072b274c8f48959d7eaef6fd0ebc232",
+            "bytes": 1108923
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/694dde03704f83827c18847a57e0c7edd950633d2a107c985a05e7eca070260f.bin.gz",
+      "wire": {
+        "sha256": "694dde03704f83827c18847a57e0c7edd950633d2a107c985a05e7eca070260f",
+        "bytes": 22996,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "908fe963d468b6c8eae4e14614531aa8ae9a8f91352431243cd57952c2d6cde2",
+        "bytes": 499968
+      },
+      "sources": [
+        {
+          "logicalPath": "waveshare-esp32-c6-lcd-1-69/geometry.bin.gz",
+          "logicalSource": {
+            "sha256": "ca75bd704d883061923d2e93cfabc5df36d4c23eefe3ebbebba96e596f2c20af",
+            "bytes": 56348,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "waveshare",
+            "commit": "7f747b3aee54be8bd3b915ea64798c4cda531cdf",
+            "path": "runtime/objects/ca/ca75bd704d883061923d2e93cfabc5df36d4c23eefe3ebbebba96e596f2c20af.bin.gz",
+            "sha256": "ca75bd704d883061923d2e93cfabc5df36d4c23eefe3ebbebba96e596f2c20af",
+            "bytes": 56348
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/da8273bebf8889b0cb4c56e7d1955a08de78ff14ad93c82ab592eac3f13ef840.bin.gz",
+      "wire": {
+        "sha256": "da8273bebf8889b0cb4c56e7d1955a08de78ff14ad93c82ab592eac3f13ef840",
+        "bytes": 19853,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "60e2eae308759b692c68ee129b964f3379f3e272ce1f38bc551d0391cf3a840d",
+        "bytes": 398592
+      },
+      "sources": [
+        {
+          "logicalPath": "waveshare-esp32-c6-touch-lcd-1-28/geometry.bin.gz",
+          "logicalSource": {
+            "sha256": "57d7d35729211204ba09be86450f6e2c2dde5e1ce10894170e359e9238828095",
+            "bytes": 47535,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "waveshare",
+            "commit": "7f747b3aee54be8bd3b915ea64798c4cda531cdf",
+            "path": "runtime/objects/57/57d7d35729211204ba09be86450f6e2c2dde5e1ce10894170e359e9238828095.bin.gz",
+            "sha256": "57d7d35729211204ba09be86450f6e2c2dde5e1ce10894170e359e9238828095",
+            "bytes": 47535
+          }
+        }
+      ]
     }
   ]
 }
