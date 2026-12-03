@@ -1,0 +1,813 @@
+{
+  "targetId": "waveshare-esp32-s3-touch-lcd-1-85b",
+  "affectedCatalogIds": [
+    "waveshare-esp32-s3-touch-lcd-1-85b",
+    "waveshare-esp32-s3-touch-lcd-1-85b-sku-34556"
+  ],
+  "skus": [
+    "34554",
+    "34556"
+  ],
+  "status": "source-inventory-and-pose-proposal-unfrozen",
+  "beforeModelSha256": "e41f968d2cb1c4554961c19c0be1a3cbf31b4428a0a13a19db4c7b376502546b",
+  "rawBodyReceiptInputs": [
+    {
+      "id": "cn-case-material",
+      "archiveName": "cn-case-material.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-9.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-9.jpg",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 290288,
+      "sha256": "94ad4a0977fc394d85cd5f77d68cd57c03c88f221892b64b8ab4b51a622ffaa9",
+      "requestedAt": "2026-12-02T23:37:20.867457Z",
+      "fetchedAt": "2026-12-02T23:37:21.000545Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU34554 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-en-photo-1",
+      "archiveName": "cn-en-photo-1.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-EN-1.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-EN-1.jpg",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 341921,
+      "sha256": "6a11ade2d716a792d14bfb46233e94c6338d9fba20494ad90682d804793105e5",
+      "requestedAt": "2026-12-02T23:51:43.839560Z",
+      "fetchedAt": "2026-12-02T23:51:43.986880Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Official source body at requested URL; exact target/role is validated separately, no pose or BOM claim."
+    },
+    {
+      "id": "cn-en-photo-3",
+      "archiveName": "cn-en-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-EN-3.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-EN-3.jpg",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 239577,
+      "sha256": "9b2210d65b1297f9f8d2bdd3a69463afca589ccc1daf8d0acf7c0e2242b20f14",
+      "requestedAt": "2026-12-02T23:51:43.839896Z",
+      "fetchedAt": "2026-12-02T23:51:43.964478Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Official source body at requested URL; exact target/role is validated separately, no pose or BOM claim."
+    },
+    {
+      "id": "cn-en-store",
+      "archiveName": "cn-en-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-S3-Touch-LCD-1.85B-EN.htm",
+      "resolvedUrl": "https://www.waveshare.net/shop/ESP32-S3-Touch-LCD-1.85B-EN.htm",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "bytes": 154363,
+      "sha256": "3537d03483786f47e740a462ba508e21c27e07310b3da3d20c52185484792a57",
+      "requestedAt": "2026-12-02T23:45:56.002153Z",
+      "fetchedAt": "2026-12-02T23:45:56.152012Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU34556 EN official source body; model-sharing/package difference checked separately, no neighbour pose or BOM acceptance.",
+      "initialReceiptSha256BeforeScopeCorrection": "8c83e00a70fabdadfe97ac5e14d111530d3408a0d604cbd16f9d746b1104faff",
+      "initialCaptureAnnotationNote": "Exact ownSKU34554 official source capture; no neighbour geometry or pose claim.",
+      "sourceRole": "own-sku34556-EN-storefront"
+    },
+    {
+      "id": "cn-exterior-labels",
+      "archiveName": "cn-exterior-labels.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-21.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-21.jpg",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 127238,
+      "sha256": "bbef67efa61654d51f7dbb58a8d61c2c58ea1e28513f1b23bb844c4cf41aae2d",
+      "requestedAt": "2026-12-02T23:37:20.867113Z",
+      "fetchedAt": "2026-12-02T23:37:20.968974Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU34554 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-photo-1",
+      "archiveName": "cn-photo-1.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-1.jpg?v=260417",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-1.jpg?v=260417",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 265297,
+      "sha256": "884c803048743f5cebb2630e2867ed12bb69f1dbc2d1101f765f3e16f99e3b47",
+      "requestedAt": "2026-12-02T23:34:55.061044Z",
+      "fetchedAt": "2026-12-02T23:34:55.193250Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU34554 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-photo-3",
+      "archiveName": "cn-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-3.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-3.jpg",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 223215,
+      "sha256": "ff503ff44b526b4a6c36786befc4ce07a460e42b55a84b514945fc74804fc35a",
+      "requestedAt": "2026-12-02T23:34:55.061359Z",
+      "fetchedAt": "2026-12-02T23:34:55.200590Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU34554 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-photo-4",
+      "archiveName": "cn-photo-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-4.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-4.jpg",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 233295,
+      "sha256": "a00bd5056f027203f590c63bd45544de044ec1ec7d63e3994f1170ac13693123",
+      "requestedAt": "2026-12-02T23:34:55.061457Z",
+      "fetchedAt": "2026-12-02T23:34:55.192851Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU34554 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-photo-5",
+      "archiveName": "cn-photo-5.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-5.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-5.jpg",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 345521,
+      "sha256": "16040e341e69a91895aab2aff11b85bb3c1ecaf97407d43240e82a2646b5133c",
+      "requestedAt": "2026-12-02T23:34:55.061530Z",
+      "fetchedAt": "2026-12-02T23:34:55.250566Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU34554 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-store",
+      "archiveName": "cn-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-S3-Touch-LCD-1.85B.htm",
+      "resolvedUrl": "https://www.waveshare.net/shop/ESP32-S3-Touch-LCD-1.85B.htm",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "bytes": 207552,
+      "sha256": "8fe69fb205c550c15681482c21a79b9efd85e27fd2bee9e2ab368a10ac239f97",
+      "requestedAt": "2026-12-02T23:33:33.528970Z",
+      "fetchedAt": "2026-12-02T23:33:33.679412Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU34554 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "tf-insertion-demo",
+      "archiveName": "tf-insertion-demo.mp4",
+      "url": "https://docs.waveshare.com/assets/medias/How-to-insert-a-TF-card-into-esp32-S3-Touch-Lcd-1.85B-7d6200189aa2a93a577e8b7ef9ada919.mp4",
+      "resolvedUrl": "https://docs.waveshare.com/assets/medias/How-to-insert-a-TF-card-into-esp32-S3-Touch-Lcd-1.85B-7d6200189aa2a93a577e8b7ef9ada919.mp4",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "video/mp4",
+      "bytes": 13874721,
+      "sha256": "6247ec89142dfcb7dbba76489cfa9eb3bc65314ffe9b9363e3f2c5bfaefc5841",
+      "requestedAt": "2026-12-02T23:33:33.529311Z",
+      "fetchedAt": "2026-12-02T23:33:34.340058Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU34554 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "targetId": "waveshare-esp32-s3-touch-lcd-1-85b",
+      "sourceId": "current-exact-overview",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85B",
+      "archiveName": "current-exact-overview.html",
+      "kind": "manufacturer-current-document",
+      "requestedAt": "2026-12-02T05:36:47.593277Z",
+      "completedAt": "2026-12-02T05:36:47.988008Z",
+      "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85B",
+      "httpStatus": 200,
+      "mediaType": "text/html; charset=utf-8",
+      "curlExitCode": 0,
+      "status": "fetched",
+      "sha256": "4330e759e758c967712c82f68b2a11214f356c32dd3c55d44e46728504c7d3ab",
+      "bytes": 75901,
+      "bodyPath": "sources/waveshare-esp32-s3-touch-lcd-1-85b/current-exact-overview.html",
+      "matchesHistoricalSha256": null,
+      "fetchedAt": "2026-12-02T05:36:47.988008Z",
+      "id": "current-exact-overview",
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "targetId": "waveshare-esp32-s3-touch-lcd-1-85b",
+      "sourceId": "current-exact-resources",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85B/Resources-And-Documents",
+      "archiveName": "current-exact-resources.html",
+      "kind": "manufacturer-current-document",
+      "requestedAt": "2026-12-02T05:36:47.818697Z",
+      "completedAt": "2026-12-02T05:36:48.229685Z",
+      "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85B/Resources-And-Documents",
+      "httpStatus": 200,
+      "mediaType": "text/html; charset=utf-8",
+      "curlExitCode": 0,
+      "status": "fetched",
+      "sha256": "b550a794e1f93418f1ddf726a2e85e5abe9da56d088ad333a49d8689a431b414",
+      "bytes": 66373,
+      "bodyPath": "sources/waveshare-esp32-s3-touch-lcd-1-85b/current-exact-resources.html",
+      "matchesHistoricalSha256": null,
+      "fetchedAt": "2026-12-02T05:36:48.229685Z",
+      "id": "current-exact-resources",
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "targetId": "waveshare-esp32-s3-touch-lcd-1-85b",
+      "sourceId": "current-hardware-directory",
+      "archiveName": "current-hardware-directory.html",
+      "url": "https://github.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/tree/main/hardware",
+      "kind": "manufacturer-hardware-source",
+      "discoveredFrom": "sources/waveshare-esp32-s3-touch-lcd-1-85b/current-exact-resources.html",
+      "requestedAt": "2026-12-02T05:42:31.900059Z",
+      "completedAt": "2026-12-02T05:42:33.326501Z",
+      "resolvedUrl": "https://github.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/tree/main/hardware",
+      "httpStatus": 200,
+      "mediaType": "text/html; charset=utf-8",
+      "curlExitCode": 0,
+      "status": "fetched",
+      "sha256": "007f783de35bd48f9229bd367143a8f5f4c2039ea99462e5a8718bc70bdbed16",
+      "bytes": 162195,
+      "bodyPath": "sources/waveshare-esp32-s3-touch-lcd-1-85b/current-hardware-directory.html",
+      "matchesHistoricalSha256": null,
+      "fetchedAt": "2026-12-02T05:42:33.326501Z",
+      "id": "current-hardware-directory",
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "targetId": "waveshare-esp32-s3-touch-lcd-1-85b",
+      "sourceId": "current-onboard-resources",
+      "archiveName": "current-onboard-resources.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-LCD-1.85B-details-intro-9725694669e6773e65496d4998632624.webp",
+      "kind": "manufacturer-hardware-source",
+      "discoveredFrom": "sources/waveshare-esp32-s3-touch-lcd-1-85b/current-exact-overview.html",
+      "requestedAt": "2026-12-02T05:42:31.415643Z",
+      "completedAt": "2026-12-02T05:42:31.899847Z",
+      "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-LCD-1.85B-details-intro-9725694669e6773e65496d4998632624.webp",
+      "httpStatus": 200,
+      "mediaType": "image/webp",
+      "curlExitCode": 0,
+      "status": "fetched",
+      "sha256": "30751b8e3b390ac1103872b56acd4408eedd845a4e8eb74d7bcba8c97bb31d90",
+      "bytes": 72604,
+      "bodyPath": "sources/waveshare-esp32-s3-touch-lcd-1-85b/current-onboard-resources.webp",
+      "matchesHistoricalSha256": null,
+      "fetchedAt": "2026-12-02T05:42:31.899847Z",
+      "id": "current-onboard-resources",
+      "contentType": "image/webp"
+    },
+    {
+      "targetId": "waveshare-esp32-s3-touch-lcd-1-85b",
+      "sourceId": "fixed-repository-schematic",
+      "archiveName": "fixed-repository-schematic.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/hardware/ESP32-S3-Touch-LCD-1.85B%20Rev1.1.pdf",
+      "kind": "manufacturer-fixed-repository-schematic",
+      "repoCommit": "5a98b8da1948340c07032a408ac0d93c47ca558f",
+      "commitEvidence": "sources/waveshare-esp32-s3-touch-lcd-1-85b/current-hardware-directory.html",
+      "requestedAt": "2026-12-02T05:44:27.692106Z",
+      "completedAt": "2026-12-02T05:44:28.365516Z",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/hardware/ESP32-S3-Touch-LCD-1.85B%20Rev1.1.pdf",
+      "httpStatus": 200,
+      "mediaType": "application/octet-stream",
+      "curlExitCode": 0,
+      "status": "fetched",
+      "sha256": "d4333dccd12f4c6a6f28351ee329eae08a4251cc61f083a37ef5ee59eff29b6d",
+      "bytes": 201943,
+      "bodyPath": "sources/waveshare-esp32-s3-touch-lcd-1-85b/fixed-repository-schematic.pdf",
+      "matchesHistoricalSha256": null,
+      "fetchedAt": "2026-12-02T05:44:28.365516Z",
+      "id": "fixed-repository-schematic",
+      "contentType": "application/octet-stream"
+    }
+  ],
+  "ownedHttpRequests": 14,
+  "ownedSuccessfulRequests": 13,
+  "failedOwnedHttpAttempts": [
+    {
+      "id": "pinned-repository-tree",
+      "archiveName": "pinned-repository-tree.json",
+      "url": "https://api.github.com/repos/waveshareteam/ESP32-S3-Touch-LCD-1.85B/git/trees/5a98b8da1948340c07032a408ac0d93c47ca558f?recursive=1",
+      "resolvedUrl": "https://api.github.com/repos/waveshareteam/ESP32-S3-Touch-LCD-1.85B/git/trees/5a98b8da1948340c07032a408ac0d93c47ca558f?recursive=1",
+      "status": "failed",
+      "httpStatus": 403,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 279,
+      "sha256": "c4c7eeff2bada25507a35217682fa6d3d47fa0c78bb6dc2f1b65f43e1fc9a660",
+      "requestedAt": "2026-12-03T00:01:15.184898Z",
+      "fetchedAt": "2026-12-03T00:01:15.782569Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Official source body at requested URL; exact target/role is validated separately, no pose or BOM claim."
+    }
+  ],
+  "ownedSuccessfulBodiesAdopted": 11,
+  "earlierFrozenBodiesAdopted": 5,
+  "adoptedEarlierArchives": [
+    "current-exact-overview.html",
+    "current-exact-resources.html",
+    "current-hardware-directory.html",
+    "current-onboard-resources.webp",
+    "fixed-repository-schematic.pdf"
+  ],
+  "unusedOwnedBodies": 2,
+  "unusedOwnedReceipts": [
+    {
+      "id": "cn-case-feature-map",
+      "archiveName": "cn-case-feature-map.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-6-2.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-6-2.jpg",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 245180,
+      "sha256": "acdbe6d39848ab8b857ca133cd0e7d8a8aa7f3511d558aeb1d80090355878005",
+      "requestedAt": "2026-12-02T23:36:43.677433Z",
+      "fetchedAt": "2026-12-02T23:36:43.794270Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU34554 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-feature-map",
+      "archiveName": "cn-feature-map.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-7.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-7.jpg",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 169160,
+      "sha256": "365fcfedf112aea54a29b8d1d454d3d3caaed76026644d0226a53cb210e3926e",
+      "requestedAt": "2026-12-02T23:36:43.677716Z",
+      "fetchedAt": "2026-12-02T23:36:43.785545Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU34554 official source capture; no neighbour geometry or pose claim."
+    }
+  ],
+  "unusedEarlierDuplicateCurrentSchematicNotReclassifiedAsNewCapture": true,
+  "sharedIdentity": {
+    "exactPageSkus": [
+      "34554",
+      "34556"
+    ],
+    "sameRearCaseAndBoardPhotoUrlsPresentInBothExactPages": [
+      "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-4.jpg",
+      "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-5.jpg"
+    ],
+    "independentEnFrontPhotoUrls": [
+      "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-EN-1.jpg",
+      "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-EN-3.jpg"
+    ],
+    "initialFourSharedUrlsAssumptionRejectedBeforeModel": "EN uses its own front1/front3 assets with different reference framebuffer artwork. Independent inspected EN pictures show same case/controls. Both exact pages share rear4/board5 and structural dimension/feature image references; no photo URLs silently substituted.",
+    "baseIncludesBatteryEnOmitsBattery": true,
+    "sameSharedCatalogModelUrl": "./assets/waveshare-esp32-s3-touch-lcd-1-85b/model.json",
+    "noBaseBatteryAddedToEn": true,
+    "noActualInstalledBatteryOrPcbPoseAcceptance": true
+  },
+  "ownPrintedDimensions": {
+    "caseDiameterMm": 61.6,
+    "caseDepthMm": 14.6,
+    "glassDiameterMm": 55,
+    "activeAreaDiameterMm": 45.68,
+    "viewAreaDiameterMm": 46.08,
+    "sourceIds": [
+      "dimension-photo"
+    ],
+    "aaVaGlassNotInterchanged": true
+  },
+  "optics": {
+    "originalFramebuffer": {
+      "shape": "circle",
+      "sizeMm": [
+        45.68,
+        45.68
+      ],
+      "positionMm": [
+        0,
+        0,
+        7.34
+      ],
+      "basis": "Official diameter45.68 mm AA; VA46.08 mm and glass55.00 mm are not substituted for AA."
+    },
+    "oldPhotoPlaneZmm": 7.32,
+    "noStaticPhotoOverLiveFramebuffer": true,
+    "innerEmissiveTransmissionPhysicalScanUnknown": true
+  },
+  "sourceExteriorFeatures": [
+    {
+      "id": "power",
+      "kind": "non-customizable power actuator",
+      "sideView": "usb",
+      "sourcePixelHorizontal": 134,
+      "sourceAzimuthEstimateRadians": -0.8336742350037392,
+      "sourceAzimuthEstimateDegrees": -47.76601515451182,
+      "sourceIds": [
+        "cn-exterior-labels"
+      ],
+      "angularUncertaintyDegrees": 5,
+      "notManufacturingOrMatingFrame": true
+    },
+    {
+      "id": "usb-cover",
+      "kind": "closed silicone cover, not underlying socket frame",
+      "sideView": "usb",
+      "sourcePixelHorizontal": 340,
+      "sourceAzimuthEstimateRadians": 0.0,
+      "sourceAzimuthEstimateDegrees": 0.0,
+      "sourceIds": [
+        "cn-exterior-labels"
+      ],
+      "angularUncertaintyDegrees": 5,
+      "notManufacturingOrMatingFrame": true
+    },
+    {
+      "id": "charge-indicator",
+      "kind": "power/charging indication aperture",
+      "sideView": "usb",
+      "sourcePixelHorizontal": 490,
+      "sourceAzimuthEstimateRadians": 0.4179303896871933,
+      "sourceAzimuthEstimateDegrees": 23.945647459334,
+      "sourceIds": [
+        "cn-exterior-labels"
+      ],
+      "angularUncertaintyDegrees": 5,
+      "notManufacturingOrMatingFrame": true
+    },
+    {
+      "id": "mic-usb-side",
+      "kind": "microphone aperture",
+      "sideView": "usb",
+      "sourcePixelHorizontal": 575,
+      "sourceAzimuthEstimateRadians": 0.6522363778248983,
+      "sourceAzimuthEstimateDegrees": 37.37039169426683,
+      "sourceIds": [
+        "cn-exterior-labels"
+      ],
+      "angularUncertaintyDegrees": 5,
+      "notManufacturingOrMatingFrame": true
+    },
+    {
+      "id": "boot",
+      "kind": "BOOT actuator; existing logical GPIO0 only",
+      "sideView": "usb",
+      "sourcePixelHorizontal": 690,
+      "sourceAzimuthEstimateRadians": 0.999259492564209,
+      "sourceAzimuthEstimateDegrees": 57.25335156231344,
+      "sourceIds": [
+        "cn-exterior-labels"
+      ],
+      "angularUncertaintyDegrees": 5,
+      "notManufacturingOrMatingFrame": true
+    },
+    {
+      "id": "lanyard-a",
+      "kind": "lanyard opening, hidden path unknown",
+      "sideView": "usb",
+      "sourcePixelHorizontal": 817,
+      "sourceAzimuthEstimateRadians": 1.5532899186706308,
+      "sourceAzimuthEstimateDegrees": 88.99695670004604,
+      "sourceIds": [
+        "cn-exterior-labels"
+      ],
+      "angularUncertaintyDegrees": 5,
+      "notManufacturingOrMatingFrame": true
+    },
+    {
+      "id": "lanyard-b",
+      "kind": "lanyard opening, hidden path unknown",
+      "sideView": "usb",
+      "sourcePixelHorizontal": 831,
+      "sourceAzimuthEstimateRadians": 1.6639857271645535,
+      "sourceAzimuthEstimateDegrees": 95.33935933653622,
+      "sourceIds": [
+        "cn-exterior-labels"
+      ],
+      "angularUncertaintyDegrees": 5,
+      "notManufacturingOrMatingFrame": true
+    },
+    {
+      "id": "mic-tf-side",
+      "kind": "microphone aperture",
+      "sideView": "tf",
+      "sourcePixelHorizontal": 145,
+      "sourceAzimuthEstimateRadians": 2.4956813389981773,
+      "sourceAzimuthEstimateDegrees": 142.99200773415362,
+      "sourceIds": [
+        "cn-exterior-labels"
+      ],
+      "angularUncertaintyDegrees": 5,
+      "notManufacturingOrMatingFrame": true
+    },
+    {
+      "id": "tf-case-access",
+      "kind": "source-proven externally accessible microSD case slot",
+      "sideView": "tf",
+      "sourcePixelHorizontal": 304,
+      "sourceAzimuthEstimateRadians": 3.141592653589793,
+      "sourceAzimuthEstimateDegrees": 180.0,
+      "sourceIds": [
+        "cn-exterior-labels"
+      ],
+      "angularUncertaintyDegrees": 5,
+      "notManufacturingOrMatingFrame": true
+    },
+    {
+      "id": "speaker-1",
+      "kind": "speaker aperture, not connector",
+      "sideView": "tf",
+      "sourcePixelHorizontal": 774,
+      "sourceAzimuthEstimateRadians": 4.569024126655266,
+      "sourceAzimuthEstimateDegrees": 261.7857989507936,
+      "sourceIds": [
+        "cn-exterior-labels"
+      ],
+      "angularUncertaintyDegrees": 5,
+      "notManufacturingOrMatingFrame": true
+    },
+    {
+      "id": "speaker-2",
+      "kind": "speaker aperture, not connector",
+      "sideView": "tf",
+      "sourcePixelHorizontal": 790,
+      "sourceAzimuthEstimateRadians": 4.64583227664609,
+      "sourceAzimuthEstimateDegrees": 266.1865817774757,
+      "sourceIds": [
+        "cn-exterior-labels"
+      ],
+      "angularUncertaintyDegrees": 5,
+      "notManufacturingOrMatingFrame": true
+    },
+    {
+      "id": "speaker-3",
+      "kind": "speaker aperture, not connector",
+      "sideView": "tf",
+      "sourcePixelHorizontal": 806,
+      "sourceAzimuthEstimateRadians": 4.733382979219543,
+      "sourceAzimuthEstimateDegrees": 271.2028675283397,
+      "sourceIds": [
+        "cn-exterior-labels"
+      ],
+      "angularUncertaintyDegrees": 5,
+      "notManufacturingOrMatingFrame": true
+    },
+    {
+      "id": "speaker-4",
+      "kind": "speaker aperture, not connector",
+      "sideView": "tf",
+      "sourcePixelHorizontal": 819,
+      "sourceAzimuthEstimateRadians": 4.817372238592935,
+      "sourceAzimuthEstimateDegrees": 276.01509761486466,
+      "sourceIds": [
+        "cn-exterior-labels"
+      ],
+      "angularUncertaintyDegrees": 5,
+      "notManufacturingOrMatingFrame": true
+    },
+    {
+      "id": "speaker-5",
+      "kind": "speaker aperture, not connector",
+      "sideView": "tf",
+      "sourcePixelHorizontal": 830,
+      "sourceAzimuthEstimateRadians": 4.904903240394777,
+      "sourceAzimuthEstimateDegrees": 281.03025459466215,
+      "sourceIds": [
+        "cn-exterior-labels"
+      ],
+      "angularUncertaintyDegrees": 5,
+      "notManufacturingOrMatingFrame": true
+    }
+  ],
+  "sideProfileEstimate": {
+    "sourceId": "cn-exterior-labels",
+    "manualBodyHorizontalBoundsPx": [
+      112,
+      847
+    ],
+    "centrePx": 479.5,
+    "referencePixelsPerMm": 11.931818181818182,
+    "ownPublishedDiameterUsed": 61.6,
+    "usbCoverCentrePixel": 340,
+    "tfSlotCentrePixel": 304,
+    "independentPerViewAzimuthDatumsNotFullCameraCalibration": true,
+    "usbClosedCoverAssignedAzimuth0": "Global XY datum only. Video/own board source corroborate opposite TF direction; not exact underlying metal pose.",
+    "tfCaseSlotAssignedAzimuthPi": "Exterior case-access focus only, metal/contact plane remains unknown.",
+    "manualPixelUncertainty": 5,
+    "positionUncertaintyMm": 2.5,
+    "angularUncertaintyDegrees": 5,
+    "allFineDepthsWallCutsIllustrative": true
+  },
+  "tfEvidence": {
+    "video": {
+      "id": "tf-insertion-demo",
+      "archiveName": "tf-insertion-demo.mp4",
+      "url": "https://docs.waveshare.com/assets/medias/How-to-insert-a-TF-card-into-esp32-S3-Touch-Lcd-1.85B-7d6200189aa2a93a577e8b7ef9ada919.mp4",
+      "resolvedUrl": "https://docs.waveshare.com/assets/medias/How-to-insert-a-TF-card-into-esp32-S3-Touch-Lcd-1.85B-7d6200189aa2a93a577e8b7ef9ada919.mp4",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "video/mp4",
+      "bytes": 13874721,
+      "sha256": "6247ec89142dfcb7dbba76489cfa9eb3bc65314ffe9b9363e3f2c5bfaefc5841",
+      "requestedAt": "2026-12-02T23:33:33.529311Z",
+      "fetchedAt": "2026-12-02T23:33:34.340058Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU34554 official source capture; no neighbour geometry or pose claim."
+    },
+    "extraction": {
+      "sourceArchiveName": "tf-insertion-demo.mp4",
+      "sourceSha256": "6247ec89142dfcb7dbba76489cfa9eb3bc65314ffe9b9363e3f2c5bfaefc5841",
+      "sourceFramesPerSecond": "30/1",
+      "decoder": "ffmpeg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "noCropResizeRetouchOrAudioModification": true,
+      "frames": [
+        {
+          "frameIndex": 30,
+          "sourceSeconds": 1.0,
+          "file": "frame-01.png",
+          "sha256": "309ce01857d1c39a4df4aaa329d08e0ea338ed5b5c4e3ab430655166612fcf56",
+          "bytes": 1004959
+        },
+        {
+          "frameIndex": 240,
+          "sourceSeconds": 8.0,
+          "file": "frame-02.png",
+          "sha256": "ad28c709aab8b8a543de1675abc6192199f1355ec9dfd4432983e679bd774263",
+          "bytes": 1143421
+        },
+        {
+          "frameIndex": 480,
+          "sourceSeconds": 16.0,
+          "file": "frame-03.png",
+          "sha256": "755c0801a50d8fb1579cab9a59dddfdf478f199aab451d914e750cd40b324cb0",
+          "bytes": 831087
+        },
+        {
+          "frameIndex": 720,
+          "sourceSeconds": 24.0,
+          "file": "frame-04.png",
+          "sha256": "ba2efe3c959539aa697e5c8e533e3bd7c777aaed604d55ed42b80f08c15e3e4d",
+          "bytes": 914597
+        },
+        {
+          "frameIndex": 960,
+          "sourceSeconds": 32.0,
+          "file": "frame-05.png",
+          "sha256": "a8f29bb0ce5efadf8b680561c57cd1da711595ff49794526379a1749a7e05181",
+          "bytes": 898423
+        },
+        {
+          "frameIndex": 1200,
+          "sourceSeconds": 40.0,
+          "file": "frame-06.png",
+          "sha256": "c9b838c2140c1fd7af47661426427e50078b943308d3c1be6adbd23d02e0373e",
+          "bytes": 1026172
+        }
+      ]
+    },
+    "directExternalInsertionVisibleFrameIndices": [
+      240,
+      1200
+    ],
+    "sourceCaseAccessWithoutRearCoverRemovalConfirmed": true,
+    "noClaimExactContactMatingFrameOrSocketManufacturer": true,
+    "proposedCaseVisualNormal": [
+      -1,
+      0,
+      0
+    ],
+    "proposedCaseVisualTangent": [
+      0,
+      -1,
+      0
+    ],
+    "insertionPlaneMustNotBeInferredFromSourceImageAxesAlone": true
+  },
+  "usbBoundary": {
+    "closedSiliconeCoverVisible": true,
+    "proposedObservationIsOpaqueCoverSurfaceOnly": true,
+    "actualUnderlyingSocketPoseMm": null,
+    "actualMatingFrameMm": null,
+    "noFakeOpenSocketForCameraClear": true
+  },
+  "sourceSearch": {
+    "pinnedCommit": "5a98b8da1948340c07032a408ac0d93c47ca558f",
+    "derivedArchiveName": "pinned-git-tree.json",
+    "derivedArchiveSha256": "d19b04248a1b001a8e57944fbfc59158b58d5460c7553243c58d6663aa057990",
+    "derivedArchiveBytes": 637080,
+    "method": "Git ls-tree -r -z exact fetched commit, GIT_NO_LAZY_FETCH=1; not an original HTTP body.",
+    "inspectedAtUTC": "2026-12-03T00:03:22.490626Z",
+    "entries": 2994,
+    "truncated": false,
+    "cadPcbFootprintMatches": [],
+    "api403NotAbsenceProof": true,
+    "gitObjectsReadWithoutLazyFetch": true,
+    "noGlobalCadAbsenceClaim": true
+  },
+  "rearCase": {
+    "sourceId": "cn-case-material",
+    "twistRearCoverWithFourGripRecesses": "Source description and photo, not four screws.",
+    "noInventedThreadOrHiddenBOM": true
+  },
+  "internalInventory": [
+    {
+      "id": "battery",
+      "physicalType": "MX1.25 two-contact receptacle",
+      "count": 1,
+      "positionMm": null,
+      "normal": null,
+      "installedCarrier": null
+    },
+    {
+      "id": "uart",
+      "physicalType": "SH1.0 four-contact receptacle; schematic J8 RXD/TXD/3V3/GND",
+      "count": 1,
+      "positionMm": null,
+      "normal": null,
+      "installedCarrier": null
+    },
+    {
+      "id": "gpio-j6",
+      "physicalType": "SH1.0 four-contact receptacle; schematic J6 GPIO7/8/3V3/GND, prose I2C conflict retained",
+      "count": 1,
+      "positionMm": null,
+      "normal": null,
+      "installedCarrier": null
+    },
+    {
+      "id": "screen-flex",
+      "physicalType": "occupied FPC socket",
+      "count": 1,
+      "positionMm": null,
+      "normal": null,
+      "installedCarrier": null
+    },
+    {
+      "id": "speaker-pads",
+      "physicalType": "solder-pad pair",
+      "count": 1,
+      "positionMm": null,
+      "normal": null,
+      "installedCarrier": null
+    }
+  ],
+  "schematicBoundary": {
+    "sourceId": "fixed-repository-schematic",
+    "pinnedCommit": "5a98b8da1948340c07032a408ac0d93c47ca558f",
+    "revision": "Rev1.1",
+    "j6LogicalSignals": [
+      "GPIO7",
+      "GPIO8",
+      "3V3",
+      "GND"
+    ],
+    "j8LogicalSignals": [
+      "UART_RXD",
+      "UART_TXD",
+      "3V3",
+      "GND"
+    ],
+    "i2cNetworkGpio10_11NotJ6Acceptance": true,
+    "gpio8ConnectedQmiInt1ViaR51_0R": true,
+    "actualPhysicalMatingPin1OrCableOrderUnknown": true,
+    "currentProductionRevisionAndHeaderFunctionConflictNotSilentlyResolved": true,
+    "noNewElectricalEndpointOrRuntimeAdoption": true
+  },
+  "pcbUnknownPolicy": {
+    "mandatoryUnknownLayer": true,
+    "bothLabelsProposed": true,
+    "actualInstalledPositionMm": null,
+    "ownPhotoUShapedOutlineMayBeEstimatedWithinOwnCaseOnly": true,
+    "noNeighbourBoardPoseOrGeometry": true,
+    "internalHeaderFramesRemainNullUntilOwnAssemblyEvidence": true
+  },
+  "legacyBodyDebt": {
+    "waveshare-esp32-s3-touch-lcd-1-85b": {
+      "beforeKnowledgeSha256": "6c628dd6d3e9dcf115f19c73bfab6a23ae24010e7b94f994c5e30539b04a9a9e",
+      "originalSourceRows": 16,
+      "unresolvedFetchedRowsInOwnedBefore": 14,
+      "newAdoptedBodiesLocateOldRows": [],
+      "remainingRowsInThisBoundedLocalRegistry": 14,
+      "notGlobalArchiveRegistryClosure": true,
+      "oldUtcNotRecertified": true
+    },
+    "waveshare-esp32-s3-touch-lcd-1-85b-sku-34556": {
+      "beforeKnowledgeSha256": "11da2a2fe72b51e7b81176a9378840750018dd4a21cc480652604ff9115d6c8e",
+      "originalSourceRows": 16,
+      "unresolvedFetchedRowsInOwnedBefore": 14,
+      "newAdoptedBodiesLocateOldRows": [],
+      "remainingRowsInThisBoundedLocalRegistry": 14,
+      "notGlobalArchiveRegistryClosure": true,
+      "oldUtcNotRecertified": true
+    }
+  },
+  "wholeProductAccepted": false
+}

@@ -1,0 +1,1111 @@
+{
+  "id": "waveshare-esp32-c6-lcd-1-28-b",
+  "dimensions": {
+    "display": {
+      "nominalDiameterMm": 32.512,
+      "basis": "Nominal 1.28 inch diagonal ×25.4, round panel; exact active diameter not published in inspected sources.",
+      "sourceIds": [
+        "overview"
+      ]
+    },
+    "enclosure": {
+      "outerDiameterMm": 48,
+      "bodyDiameterMm": 46,
+      "overallDepthMm": 11.5,
+      "viewingApertureDiameterMm": 33,
+      "sourceIds": [
+        "dimension-photo"
+      ],
+      "wallThicknessMm": null,
+      "bodyDepthMm": 9.5,
+      "estimatedWallThicknessMm": 1.8,
+      "wallThicknessAccepted": false,
+      "estimatedFrontRimAboveOriginalGlassMm": 0.7
+    }
+  },
+  "presentation": {
+    "screen": {
+      "shape": "circle",
+      "sizeMm": [
+        32.512,
+        32.512
+      ],
+      "positionMm": [
+        0,
+        0,
+        0.01
+      ]
+    },
+    "inspectionGroups": [
+      {
+        "id": "outer-optics",
+        "parts": [
+          "estimated-front-bezel",
+          "glass",
+          "live-display"
+        ],
+        "offsetMm": [
+          60,
+          0,
+          15
+        ],
+        "notes": "Diagnostic separation only, not actual disassembly/rigid mounting/adhesive instructions.",
+        "sourceIds": [
+          "dimension-photo",
+          "cn-case-size",
+          "cn-case-photo-2"
+        ]
+      },
+      {
+        "id": "unknown-board-proxy",
+        "parts": [
+          "pcb-main"
+        ],
+        "offsetMm": [
+          -55,
+          0,
+          -5
+        ],
+        "sourceIds": [
+          "dimension-photo",
+          "cn-case-size"
+        ],
+        "notes": "UNKNOWN enclosure-space carrier illustration only; actual PCB mount/outline hidden and unaccepted."
+      }
+    ]
+  },
+  "limitations": [
+    "This model is a dimension/photo reconstruction, not manufacturer CAD.",
+    "Unmeasured depths, corner radii and connector contact geometry are explicit illustrative estimates; no fit, drop-in enclosure or hardware acceptance claim.",
+    "Source photographs are unchanged. Any display artwork shown in them is reference only; the live screen receives the simulator framebuffer.",
+    "The -B exterior differs between touch and non-touch: only this exact SKU dimension drawing is used.",
+    "Own35451 exterior now proposed from own gallery, details7 and dimensions: three source-visible rear screwheads, one identified USB opening/lip, CNC metal body/frosted acrylic back description. Fine machining, screw spec/hidden length, seat/wall thickness estimated. No copied TouchB shell or four-screw layout.",
+    "Original684vertex glass and FB.01/nominal32.512 unchanged; exposed glass0/estimatedrim+.7 and rear support explicit. Exact emissive/transmission/AA/hidden adhesive/stack unknown.",
+    "Existing neutral UNKNOWN PCB envelope retained as illustration, labelboth/rolepcb explicit, actualInstalledPositionMm:null; no reliable internal board layout/BOM/mount/port carrier pose inferred from bareboard.",
+    "Existing TF electrical declaration unchanged and visual source frame remains unknown; no shell TF opening established. Only identified USB receives readonly display observation, no new electrical runtime/bridge or wiring permission. No extra hidden caseholes invented."
+  ],
+  "referencePhotos": [
+    {
+      "sourceId": "dimension-photo",
+      "file": "dimension-photo.webp",
+      "views": "Original manufacturer image, unchanged."
+    },
+    {
+      "sourceId": "back-photo",
+      "file": "back-photo.jpg",
+      "views": "Original manufacturer image, unchanged."
+    },
+    {
+      "sourceId": "angle-photo",
+      "file": "angle-photo.jpg",
+      "views": "Original manufacturer image, unchanged."
+    },
+    {
+      "sourceId": "cn-case-photo-1",
+      "file": "cn-case-photo-1.jpg",
+      "views": "Own35451 original manufacturer finished-case picture; static artwork is not framebuffer."
+    },
+    {
+      "sourceId": "cn-case-photo-2",
+      "file": "cn-case-photo-2.jpg",
+      "views": "Own35451 original manufacturer finished-case picture; static artwork is not framebuffer."
+    },
+    {
+      "sourceId": "cn-case-photo-3",
+      "file": "cn-case-photo-3.jpg",
+      "views": "Own35451 original manufacturer finished-case picture; static artwork is not framebuffer."
+    },
+    {
+      "sourceId": "cn-case-photo-4",
+      "file": "cn-case-photo-4.jpg",
+      "views": "Own35451 original manufacturer finished-case picture; static artwork is not framebuffer."
+    }
+  ],
+  "method": "dimension-photo-reconstruction",
+  "sourceSearch": {
+    "status": "no-matching-CAD-in-recorded-scope",
+    "inspected": [
+      "overview",
+      "resources",
+      "product",
+      "repository-tree"
+    ],
+    "repositoryCommit": "54e704868fef1c997b7a1afdb273750bd02abd2b",
+    "repositoryTreeTruncated": false,
+    "repositoryTreeEntries": 1822,
+    "result": "Canonical resources and the complete pinned official repository tree were inspected for CAD/STEP/mechanical files. No matching solid assembly was exposed in this recorded scope. This is not a global assertion that no CAD exists."
+  },
+  "schemaVersion": "1",
+  "unit": "mm",
+  "strideFloats": 6,
+  "binary": "geometry.bin.gz",
+  "binaryCompression": "gzip",
+  "parts": [
+    {
+      "name": "glass",
+      "role": "display-stack",
+      "color": "#0c1011",
+      "basis": "Published circular viewing aperture; glass thickness .7 mm is an estimate.",
+      "byteOffset": 0,
+      "vertexCount": 684,
+      "boundsMm": [
+        [
+          -16.5,
+          -16.475801467895508,
+          -0.699999988079071
+        ],
+        [
+          16.5,
+          16.475801467895508,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "estimated-front-bezel",
+      "role": "shell",
+      "color": "#242729",
+      "estimated": true,
+      "byteOffset": 16416,
+      "vertexCount": 13824,
+      "boundsMm": [
+        [
+          -24.0,
+          -24.0,
+          -1.4
+        ],
+        [
+          24.0,
+          24.0,
+          0.7
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-case-size",
+        "cn-case-photo-2",
+        "cn-case-photo-4"
+      ],
+      "basis": "Own35451 flangeD48/bodyD46/totaldepth11.5/bodydepth9.5 and viewingD33. Fronttop+.7/glass0 recess.7 and bevel profile estimated from own front/oblique, not precise laminate fit. Original glass/FB preserved."
+    },
+    {
+      "name": "estimated-case-wall",
+      "role": "shell",
+      "color": "#242729",
+      "estimated": true,
+      "byteOffset": 348192,
+      "vertexCount": 6132,
+      "boundsMm": [
+        [
+          -23.0,
+          -21.5,
+          -10.8
+        ],
+        [
+          23.0,
+          23.0,
+          -1.3000000000000007
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-case-size",
+        "cn-case-photo-2",
+        "cn-case-photo-4"
+      ],
+      "basis": "OwnD46x9.5body; lower USB land chordY-21.5 and source opening9.6x3.7 atZ-6.3 estimated ±1.5mm. No invented opposite opening or casehole for internal BAT/RTC/TF. Wall1.8mm estimate."
+    },
+    {
+      "name": "estimated-rear-cover",
+      "role": "shell",
+      "color": "#25292b",
+      "estimated": true,
+      "byteOffset": 495360,
+      "vertexCount": 5664,
+      "boundsMm": [
+        [
+          -22.45,
+          -20.9,
+          -10.8
+        ],
+        [
+          22.45,
+          22.45,
+          -9.8
+        ]
+      ],
+      "sourceIds": [
+        "cn-case-photo-4",
+        "cn-details-7",
+        "cn-case-size"
+      ],
+      "basis": "Own rear cover described as frosted acrylic, opaque black appearance retained. Actual material optical/mechanical parameters unknown. D44.9/flatY-20.9/1mm thickness and three head recesses estimated, not manufacturer BRep."
+    },
+    {
+      "name": "estimated-rear-screw-head-1",
+      "role": "component",
+      "color": "#383b3d",
+      "estimated": true,
+      "byteOffset": 631296,
+      "vertexCount": 1212,
+      "boundsMm": [
+        [
+          1.0660730018577593,
+          16.536343146957762,
+          -10.799999999999999
+        ],
+        [
+          4.666073001857759,
+          20.134150124226508,
+          -10.149999999999999
+        ]
+      ],
+      "sourceIds": [
+        "cn-case-photo-4",
+        "cn-details-7"
+      ],
+      "basis": "Exactly three own photographed screw heads. Source manual pixels weak-perspective XY ±1.5mm; head2R/slot/recess estimates, screw standard/hidden length/thread/shank/support unknown. Not four TouchB screws or equally forced120degree layout."
+    },
+    {
+      "name": "estimated-rear-screw-slot-1",
+      "role": "component",
+      "color": "#111616",
+      "estimated": true,
+      "byteOffset": 660384,
+      "vertexCount": 132,
+      "boundsMm": [
+        [
+          1.9660730018577595,
+          17.435246635592136,
+          -10.6475
+        ],
+        [
+          3.7660730018577597,
+          19.235246635592137,
+          -10.6325
+        ]
+      ],
+      "sourceIds": [
+        "cn-case-photo-4",
+        "cn-details-7"
+      ],
+      "basis": "Own three dark cross recesses. Thin estimated cavity floor sits inside actual partial-depth cross cut, not painted over the top; exact slot depth/material unknown. No hidden screw-shank geometry."
+    },
+    {
+      "name": "estimated-rear-screw-head-2",
+      "role": "component",
+      "color": "#383b3d",
+      "estimated": true,
+      "byteOffset": 663552,
+      "vertexCount": 1212,
+      "boundsMm": [
+        [
+          -15.181610901217397,
+          -16.85856239371172,
+          -10.799999999999999
+        ],
+        [
+          -11.581610901217395,
+          -13.260755416442972,
+          -10.149999999999999
+        ]
+      ],
+      "sourceIds": [
+        "cn-case-photo-4",
+        "cn-details-7"
+      ],
+      "basis": "Exactly three own photographed screw heads. Source manual pixels weak-perspective XY ±1.5mm; head2R/slot/recess estimates, screw standard/hidden length/thread/shank/support unknown. Not four TouchB screws or equally forced120degree layout."
+    },
+    {
+      "name": "estimated-rear-screw-slot-2",
+      "role": "component",
+      "color": "#111616",
+      "estimated": true,
+      "byteOffset": 692640,
+      "vertexCount": 132,
+      "boundsMm": [
+        [
+          -14.281610901217396,
+          -15.959658905077346,
+          -10.6475
+        ],
+        [
+          -12.481610901217396,
+          -14.159658905077345,
+          -10.6325
+        ]
+      ],
+      "sourceIds": [
+        "cn-case-photo-4",
+        "cn-details-7"
+      ],
+      "basis": "Own three dark cross recesses. Thin estimated cavity floor sits inside actual partial-depth cross cut, not painted over the top; exact slot depth/material unknown. No hidden screw-shank geometry."
+    },
+    {
+      "name": "estimated-rear-screw-head-3",
+      "role": "component",
+      "color": "#383b3d",
+      "estimated": true,
+      "byteOffset": 695808,
+      "vertexCount": 1212,
+      "boundsMm": [
+        [
+          8.613346404126206,
+          -20.191024449407802,
+          -10.799999999999999
+        ],
+        [
+          12.213346404126208,
+          -16.593217472139056,
+          -10.149999999999999
+        ]
+      ],
+      "sourceIds": [
+        "cn-case-photo-4",
+        "cn-details-7"
+      ],
+      "basis": "Exactly three own photographed screw heads. Source manual pixels weak-perspective XY ±1.5mm; head2R/slot/recess estimates, screw standard/hidden length/thread/shank/support unknown. Not four TouchB screws or equally forced120degree layout."
+    },
+    {
+      "name": "estimated-rear-screw-slot-3",
+      "role": "component",
+      "color": "#111616",
+      "estimated": true,
+      "byteOffset": 724896,
+      "vertexCount": 132,
+      "boundsMm": [
+        [
+          9.513346404126207,
+          -19.292120960773428,
+          -10.6475
+        ],
+        [
+          11.313346404126207,
+          -17.492120960773427,
+          -10.6325
+        ]
+      ],
+      "sourceIds": [
+        "cn-case-photo-4",
+        "cn-details-7"
+      ],
+      "basis": "Own three dark cross recesses. Thin estimated cavity floor sits inside actual partial-depth cross cut, not painted over the top; exact slot depth/material unknown. No hidden screw-shank geometry."
+    },
+    {
+      "name": "estimated-usb-c-body",
+      "role": "component",
+      "color": "#b8bbb9",
+      "estimated": true,
+      "byteOffset": 728064,
+      "vertexCount": 1200,
+      "boundsMm": [
+        [
+          -4.45,
+          -20.9,
+          -7.9
+        ],
+        [
+          4.45,
+          -16.9,
+          -4.699999999999999
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-case-size",
+        "cn-case-photo-2",
+        "cn-case-photo-4"
+      ],
+      "basis": "Own35451 actual visible USB metal lip in lower flat case land; source mouth/profile/board-Z ±1.5mm, lip recessed.6 behind estimatedcaseflat. Not bare35450 mount pose or accepted insertion/mating fit."
+    },
+    {
+      "name": "estimated-usb-tongue",
+      "role": "component",
+      "color": "#282c2c",
+      "estimated": true,
+      "byteOffset": 756864,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -3.2,
+          -20.3,
+          -6.6499999999999995
+        ],
+        [
+          3.2,
+          -16.900000000000002,
+          -5.949999999999999
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-case-size",
+        "cn-case-photo-2",
+        "cn-case-photo-4"
+      ],
+      "basis": "Bounded USB visual tongue behind source lip, estimated contacts/profile/tip; no pin1/contactcount/electrical endpoint claim."
+    },
+    {
+      "name": "estimated-usb-rear-carrier",
+      "role": "component",
+      "color": "#282c2c",
+      "estimated": true,
+      "byteOffset": 757728,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -4.0,
+          -17.1,
+          -7.55
+        ],
+        [
+          4.0,
+          -16.900000000000002,
+          -5.05
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-case-size",
+        "cn-case-photo-2",
+        "cn-case-photo-4"
+      ],
+      "basis": "Estimated opaque rear carrier; no fictitious through-open tube or claim of installed PCB carrier pose."
+    }
+  ],
+  "derivedParts": [
+    {
+      "id": "pcb-main",
+      "kind": "pcb-placeholder",
+      "color": "#627680",
+      "geometry": {
+        "sizeMm": [
+          34,
+          34,
+          1.6
+        ],
+        "shape": "disc",
+        "centerMm": [
+          0,
+          0,
+          -5.75
+        ],
+        "labelSide": "both",
+        "labelSizeMm": [
+          23,
+          6
+        ]
+      },
+      "basis": "Own35451 old neutralD34x1.6/centreZ-5.75 debug envelope retained, both UNKNOWN faces explicit. Actual PCB size/outline/layout/installed position unknown; illustration only inside own estimated case cavity, not actual installation tolerance. No bare35450 or TouchB board/component/pose import.",
+      "sourceIds": [
+        "resources",
+        "dimension-photo"
+      ],
+      "role": "pcb",
+      "estimated": true,
+      "actualInstalledPositionMm": null,
+      "illustrationCenterZRangeMm": [
+        -8.5,
+        -3.5
+      ],
+      "placementStatus": "unknown-illustration-only"
+    }
+  ],
+  "artifacts": {
+    "overview.html.gz": "4d2d048e4a33e0973d96604ea61fc3922d9e5beb38acf54e69a72725ec02d0b8",
+    "resources.html.gz": "e1f66686191962acfc5ee59e4ac065aaa9471ae711989fa8944497353f80f0c7",
+    "repository-tree.json.gz": "52c19c06f05687c44787fece1568d2b062818d026b188214a3b568409489442f",
+    "sku-selection.json": "5a5720ff4ade6c4948070eea92f14160b4f9f2a2d1ddfe2b1edfd90a76cca22c",
+    "dimension-photo.webp": "beeabda7f94778f91a917a51b5418720a56909dba098066e1c3edb03bd285dbb",
+    "back-photo.jpg": "feb856b8620761e6f665e97bac1ad4c9d060cd013fada9c2f9eb1d3fa210fad2",
+    "angle-photo.jpg": "116573336ff8c3c1b46494f186af8b682f6dc4044d92c0c88b83af04021c7660",
+    "geometry.bin.gz": "d4fcdc6996c007ee06777a7c20151ee5103bf6ba942f54a141b94bab496ed5cd",
+    "model-plan.json": "3f1572ae7cc78ba9b1a3a8907ec21359109ee589ff9d412d544423b65196435f",
+    "source-manifest.json": "3da68ef1b92fc096f347e82ad0ba98dd57c991badc70a93aeb1972c60223defd",
+    "SOURCE-RIGHTS.txt": "43191eff45f7a306045ec863a8b465a946be1589bc05fec630038831edccca22",
+    "exterior-source-measurements.json": "6f859971a7b8644a12842c3d22bff5d604ae2cd99fd8e12df59eaa74dc601f54",
+    "cn-case-photo-1.jpg": "116ba81d7e56392cd690fd1a0fae39c72858d6f14f8d1c7ff727ec319938514d",
+    "cn-case-photo-2.jpg": "c3f37e9dae940880c436f883ab22e500ceec4b0813dfbd2ad213e767d7c799da",
+    "cn-case-photo-3.jpg": "a66f7ab4340b15e30809b4841a20fd95e2243706eb6d2dae1ac36aa6f38725a6",
+    "cn-case-photo-4.jpg": "1bc13af16428f690ecccc97fb1f16cd5e1f2333d5a7bba9f9c776405176482be",
+    "cn-case-size.jpg": "38245b4b255a338054db8ecb6fe0c4fe72bbc84b0ca712c6f32686f75c1ec263",
+    "cn-details-7.jpg": "286bcda52221ba704727c597db895569c84897d06523fe796c1a021fb1d534db",
+    "cn-store.html": "e19691c3d7135b16eb6b0d1bee6abf675ac84053aaca83e66d9825976bdfd9b8"
+  },
+  "provenance": {
+    "kind": "dimension-photo-reconstruction",
+    "sources": [
+      {
+        "id": "overview",
+        "requestedUrl": "https://docs.waveshare.com/ESP32-C6-LCD-1.28",
+        "finalUrl": "https://docs.waveshare.com/ESP32-C6-LCD-1.28",
+        "requestedAt": "2026-11-23T16:31:51.762444Z",
+        "fetchedAt": "2026-11-23T16:31:56.751003Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 42562,
+        "sha256": "a1f1d797202128fb20df1aceb74c5dd9ebc3b067121fe2c25580318dc51ae44c",
+        "file": "overview.html.gz",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "url": "https://docs.waveshare.com/ESP32-C6-LCD-1.28",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 9570,
+          "sha256": "4d2d048e4a33e0973d96604ea61fc3922d9e5beb38acf54e69a72725ec02d0b8"
+        }
+      },
+      {
+        "id": "resources",
+        "requestedUrl": "https://docs.waveshare.com/ESP32-C6-LCD-1.28/Resources-And-Documents",
+        "finalUrl": "https://docs.waveshare.com/ESP32-C6-LCD-1.28/Resources-And-Documents",
+        "requestedAt": "2026-11-23T16:35:12.747679Z",
+        "fetchedAt": "2026-11-23T16:35:19.119297Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 33956,
+        "sha256": "fcd5f0a6c94f5c691c319f2949080004f2c5cf8b8f4582618a702bac896766dc",
+        "file": "resources.html.gz",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "url": "https://docs.waveshare.com/ESP32-C6-LCD-1.28/Resources-And-Documents",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 6713,
+          "sha256": "e1f66686191962acfc5ee59e4ac065aaa9471ae711989fa8944497353f80f0c7"
+        }
+      },
+      {
+        "url": "https://github.com/waveshareteam/ESP32-C6-LCD-1.28/tree/54e704868fef1c997b7a1afdb273750bd02abd2b",
+        "bytes": 338738,
+        "sha256": "44230d435811a0b208e2146732ad95f96be10d426bdf4f5fca9c59cdc59dcbd5",
+        "fetchedAt": "2026-11-23T16:46:37.619857+00:00",
+        "captureKind": "derived-git-ls-tree",
+        "sourceMethod": "git clone --depth 1 --filter=blob:none --no-checkout; git ls-tree -r HEAD; retained object database in scratch",
+        "commit": "54e704868fef1c997b7a1afdb273750bd02abd2b",
+        "id": "repository-tree",
+        "file": "repository-tree.json.gz",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 59649,
+          "sha256": "52c19c06f05687c44787fece1568d2b062818d026b188214a3b568409489442f"
+        }
+      },
+      {
+        "id": "product",
+        "file": "sku-selection.json",
+        "url": "https://www.waveshare.com/product/esp32-related/esp32-c6-lcd-1.28.htm",
+        "bytes": 1004,
+        "sha256": "5a5720ff4ade6c4948070eea92f14160b4f9f2a2d1ddfe2b1edfd90a76cca22c",
+        "captureKind": "derived-storefront-field-selection",
+        "fetchedAt": "2026-11-23T16:31:21.095513Z",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "notes": "Selected public SKU fields and source receipt; not original storefront HTTP response bytes."
+      },
+      {
+        "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-1.28-B-ProductSize-15a3ce7dcb5dff380e1e40e6df68e39b.webp",
+        "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-1.28-B-ProductSize-15a3ce7dcb5dff380e1e40e6df68e39b.webp",
+        "requestedAt": "2026-11-23T16:44:14.864155Z",
+        "fetchedAt": "2026-11-23T16:44:19.201421Z",
+        "mediaType": "image/webp",
+        "bytes": 63052,
+        "sha256": "beeabda7f94778f91a917a51b5418720a56909dba098066e1c3edb03bd285dbb",
+        "status": "fetched",
+        "id": "dimension-photo",
+        "file": "dimension-photo.webp",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "imagePixels": [
+          960,
+          620
+        ]
+      },
+      {
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-1.28-3.jpg",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-1.28-3.jpg",
+        "requestedAt": "2026-11-23T16:56:11.105399Z",
+        "fetchedAt": "2026-11-23T16:56:17.363067Z",
+        "mediaType": "image/jpeg",
+        "bytes": 81440,
+        "sha256": "feb856b8620761e6f665e97bac1ad4c9d060cd013fada9c2f9eb1d3fa210fad2",
+        "status": "fetched",
+        "id": "back-photo",
+        "file": "back-photo.jpg",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "imagePixels": [
+          800,
+          800
+        ]
+      },
+      {
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-1.28-4.jpg",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-1.28-4.jpg",
+        "requestedAt": "2026-11-23T16:56:17.328353Z",
+        "fetchedAt": "2026-11-23T16:56:23.713534Z",
+        "mediaType": "image/jpeg",
+        "bytes": 79446,
+        "sha256": "116573336ff8c3c1b46494f186af8b682f6dc4044d92c0c88b83af04021c7660",
+        "status": "fetched",
+        "id": "angle-photo",
+        "file": "angle-photo.jpg",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "imagePixels": [
+          800,
+          800
+        ]
+      },
+      {
+        "id": "cn-case-photo-1",
+        "file": "cn-case-photo-1.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-B-1.jpg",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-B-1.jpg",
+        "requestedAt": "2026-12-02T23:09:19.051773Z",
+        "fetchedAt": "2026-12-02T23:09:19.243507Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "contentType": "image/jpeg",
+        "bytes": 279937,
+        "sha256": "116ba81d7e56392cd690fd1a0fae39c72858d6f14f8d1c7ff727ec319938514d",
+        "captureKind": "owned-raw-http-body",
+        "role": "reference-only",
+        "notes": "Own35451 source original body/UTC retained; gallery/size/depiction do not certify hidden mounting or manufacturing fit.",
+        "rights": "Manufacturer original rights retained; public download is not a new redistribution licence."
+      },
+      {
+        "id": "cn-case-photo-2",
+        "file": "cn-case-photo-2.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-B-2.jpg",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-B-2.jpg",
+        "requestedAt": "2026-12-02T23:09:19.052069Z",
+        "fetchedAt": "2026-12-02T23:09:19.183896Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "contentType": "image/jpeg",
+        "bytes": 155202,
+        "sha256": "c3f37e9dae940880c436f883ab22e500ceec4b0813dfbd2ad213e767d7c799da",
+        "captureKind": "owned-raw-http-body",
+        "role": "reference-only",
+        "notes": "Own35451 source original body/UTC retained; gallery/size/depiction do not certify hidden mounting or manufacturing fit.",
+        "rights": "Manufacturer original rights retained; public download is not a new redistribution licence."
+      },
+      {
+        "id": "cn-case-photo-3",
+        "file": "cn-case-photo-3.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-B-3.jpg",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-B-3.jpg",
+        "requestedAt": "2026-12-02T23:09:19.052144Z",
+        "fetchedAt": "2026-12-02T23:09:19.209057Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "contentType": "image/jpeg",
+        "bytes": 153598,
+        "sha256": "a66f7ab4340b15e30809b4841a20fd95e2243706eb6d2dae1ac36aa6f38725a6",
+        "captureKind": "owned-raw-http-body",
+        "role": "reference-only",
+        "notes": "Own35451 source original body/UTC retained; gallery/size/depiction do not certify hidden mounting or manufacturing fit.",
+        "rights": "Manufacturer original rights retained; public download is not a new redistribution licence."
+      },
+      {
+        "id": "cn-case-photo-4",
+        "file": "cn-case-photo-4.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-B-4.jpg",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-B-4.jpg",
+        "requestedAt": "2026-12-02T23:09:19.052215Z",
+        "fetchedAt": "2026-12-02T23:09:19.209233Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "contentType": "image/jpeg",
+        "bytes": 149774,
+        "sha256": "1bc13af16428f690ecccc97fb1f16cd5e1f2333d5a7bba9f9c776405176482be",
+        "captureKind": "owned-raw-http-body",
+        "role": "reference-only",
+        "notes": "Own35451 source original body/UTC retained; gallery/size/depiction do not certify hidden mounting or manufacturing fit.",
+        "rights": "Manufacturer original rights retained; public download is not a new redistribution licence."
+      },
+      {
+        "id": "cn-case-size",
+        "file": "cn-case-size.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-details-size-2.jpg?v=260820",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-details-size-2.jpg?v=260820",
+        "requestedAt": "2026-12-02T23:10:13.818552Z",
+        "fetchedAt": "2026-12-02T23:10:13.914434Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "contentType": "image/jpeg",
+        "bytes": 51973,
+        "sha256": "38245b4b255a338054db8ecb6fe0c4fe72bbc84b0ca712c6f32686f75c1ec263",
+        "captureKind": "owned-raw-http-body",
+        "role": "reference-only",
+        "notes": "Own35451 source original body/UTC retained; gallery/size/depiction do not certify hidden mounting or manufacturing fit.",
+        "rights": "Manufacturer original rights retained; public download is not a new redistribution licence."
+      },
+      {
+        "id": "cn-details-7",
+        "file": "cn-details-7.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-details-7.jpg?v=260820",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-details-7.jpg?v=260820",
+        "requestedAt": "2026-12-02T23:10:13.818882Z",
+        "fetchedAt": "2026-12-02T23:10:13.914520Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "contentType": "image/jpeg",
+        "bytes": 86925,
+        "sha256": "286bcda52221ba704727c597db895569c84897d06523fe796c1a021fb1d534db",
+        "captureKind": "owned-raw-http-body",
+        "role": "reference-only",
+        "notes": "Own35451 source original body/UTC retained; gallery/size/depiction do not certify hidden mounting or manufacturing fit.",
+        "rights": "Manufacturer original rights retained; public download is not a new redistribution licence."
+      },
+      {
+        "id": "cn-store",
+        "file": "cn-store.html",
+        "url": "https://www.waveshare.net/shop/ESP32-C6-LCD-1.28-B.htm",
+        "resolvedUrl": "https://www.waveshare.net/shop/ESP32-C6-LCD-1.28-B.htm",
+        "requestedAt": "2026-12-02T23:09:02.463114Z",
+        "fetchedAt": "2026-12-02T23:09:02.669512Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "contentType": "text/html",
+        "bytes": 152334,
+        "sha256": "e19691c3d7135b16eb6b0d1bee6abf675ac84053aaca83e66d9825976bdfd9b8",
+        "captureKind": "owned-raw-http-body",
+        "role": "reference-only",
+        "notes": "Own35451 source original body/UTC retained; gallery/size/depiction do not certify hidden mounting or manufacturing fit.",
+        "rights": "Manufacturer original rights retained; public download is not a new redistribution licence."
+      }
+    ],
+    "generator": "tools/build-waveshare-c6lcd128b-exterior-20261203.py",
+    "generatorSha256": "8a93741be072b3f05b0a49d806ec0481f9f50a76cbbf6a6a13397a71567ff236",
+    "tessellation": {
+      "deflectionMm": 0.05,
+      "angleRadians": 0.25
+    },
+    "licenseFile": "SOURCE-RIGHTS.txt",
+    "materialBasis": "Published product photographs and explicit reconstruction estimates; unseen structures remain UNKNOWN.",
+    "finishedCaseReconstruction": {
+      "inputModelSha256": "9b0e741224b0120dae350f38b7d2102214b8e7303c386e3d5cc222912ffe15ee",
+      "generator": "tools/build-waveshare-c6lcd128b-exterior-20261203.py",
+      "generatorSha256": "8a93741be072b3f05b0a49d806ec0481f9f50a76cbbf6a6a13397a71567ff236",
+      "primitiveBuilder": "tools/build-waveshare-models.py",
+      "primitiveBuilderSha256": "35e45bc46e704659176d9a430d8e6ebacae83a21a33b0d47dbc82696346fd8ef",
+      "sourceMeasurementsSha256": "6f859971a7b8644a12842c3d22bff5d604ae2cd99fd8e12df59eaa74dc601f54",
+      "originalGlassNativeFloat32Exact": true,
+      "originalFramebufferExact": true,
+      "oldSourcePrefixAndUtcExact": true,
+      "allNewGeometryEstimated": true,
+      "ownScrewCount": 3,
+      "newReadonlyFrames": 1,
+      "actualPcbInstalledPositionMm": null,
+      "sourceRoleAndUnknownLabelChangesExplicit": true,
+      "ownedSuccessfulRequests": 7,
+      "ownedBodiesAdopted": 7,
+      "newSourceRecords": 7,
+      "noNeighbourGeometryPose": true,
+      "supersededBeforeLimitations": [
+        "Rear openings, shell seams, actuators and internal PCB placement are not shown dimensionally in the retained -B drawing and remain unmodeled. Ordinary BOOT remains a runtime keyboard control; no invented 3D external button is bound.",
+        "The rear cover is an explicitly approximate closed visual envelope, not a claim that the actual enclosure lacks ports or openings."
+      ],
+      "wholeProductAccepted": false
+    }
+  },
+  "sourceTransform": {
+    "matrixRows": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "scale": 1,
+    "note": "Front points toward +Z. Mechanical reconstruction is in millimetres; uncertain depth and hidden structures are not manufacturer measurements."
+  },
+  "photoRegistration": {
+    "sourceId": "cn-case-photo-4",
+    "weakPerspective": {
+      "sourceId": "cn-case-photo-4",
+      "rawSha256": "1bc13af16428f690ecccc97fb1f16cd5e1f2333d5a7bba9f9c776405176482be",
+      "manualRearLidRimPointsPx": [
+        [
+          818.0,
+          192.0
+        ],
+        [
+          1000.0,
+          218.0
+        ],
+        [
+          1150.0,
+          290.0
+        ],
+        [
+          1238.0,
+          400.0
+        ],
+        [
+          1260.0,
+          520.0
+        ],
+        [
+          1220.0,
+          650.0
+        ],
+        [
+          1110.0,
+          765.0
+        ],
+        [
+          950.0,
+          835.0
+        ],
+        [
+          800.0,
+          866.0
+        ],
+        [
+          635.0,
+          820.0
+        ],
+        [
+          492.0,
+          745.0
+        ],
+        [
+          387.0,
+          636.0
+        ],
+        [
+          337.0,
+          506.0
+        ],
+        [
+          358.0,
+          385.0
+        ],
+        [
+          445.0,
+          278.0
+        ],
+        [
+          600.0,
+          218.0
+        ]
+      ],
+      "manualPixelUncertainty": 10,
+      "ellipseCentrePixel": [
+        801.2831074120556,
+        514.9914224911712
+      ],
+      "whitenPixelDeltaToUnitCircleRows": [
+        [
+          0.0021605935867504253,
+          -4.44846154191966e-05
+        ],
+        [
+          -4.4484615419196584e-05,
+          0.0029933470431528116
+        ]
+      ],
+      "worldXyFromPixelDeltaRows": [
+        [
+          -0.04496615626812601,
+          0.027425540071121114
+        ],
+        [
+          -0.01821561978083059,
+          -0.0613576668360052
+        ]
+      ],
+      "registrationRadiusMm": 22.45,
+      "radiusIsEstimatedRearLidWithinOwnPublishedBody46": true,
+      "normalisedRimResidualMm": [
+        -0.6985242985851836,
+        0.02211452493168766,
+        0.6370073762945488,
+        0.35892384693137613,
+        -0.2044575597681263,
+        -0.49691823526918105,
+        -0.3407715015829669,
+        -0.008592258965643184,
+        1.142894171112192,
+        -0.15620286803716174,
+        -0.5284303683786193,
+        -0.50221849261594,
+        0.061662760714134277,
+        0.47429531578459405,
+        0.6359326052669674,
+        -0.5420701196220212
+      ],
+      "maxAbsRimResidualMm": 1.142894171112192,
+      "usbRadialReferencePixel": [
+        1005,
+        849
+      ],
+      "usbDirectionDefinesNegativeModelY": true,
+      "observedThreeScrewCentresPixel": [
+        [
+          593,
+          278
+        ],
+        [
+          1180,
+          648
+        ],
+        [
+          760,
+          827
+        ]
+      ],
+      "estimatedScrewCentresModelXyMm": [
+        [
+          2.8660730018577594,
+          18.335246635592135
+        ],
+        [
+          -13.381610901217396,
+          -15.059658905077345
+        ],
+        [
+          10.413346404126207,
+          -18.39212096077343
+        ]
+      ],
+      "threeOwnScrewsNotBorrowedFourTouchScrews": true,
+      "noPinSemanticOrExactPhotoCameraOrManufacturingFitClaim": true,
+      "estimatedXyUncertaintyMm": 1.5
+    },
+    "notFullCameraCalibrationOrManufacturingFit": true
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C-visual-mouth-estimated",
+      "parentPart": "estimated-usb-c-body",
+      "positionMm": [
+        0.0,
+        -20.9,
+        -6.3
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -3.5,
+          -20.9,
+          -7.2
+        ],
+        [
+          -1.75,
+          -20.9,
+          -7.2
+        ],
+        [
+          0.0,
+          -20.9,
+          -7.2
+        ],
+        [
+          1.75,
+          -20.9,
+          -7.2
+        ],
+        [
+          3.5,
+          -20.9,
+          -7.2
+        ],
+        [
+          -3.5,
+          -20.9,
+          -6.3
+        ],
+        [
+          -1.75,
+          -20.9,
+          -6.3
+        ],
+        [
+          0.0,
+          -20.9,
+          -6.3
+        ],
+        [
+          1.75,
+          -20.9,
+          -6.3
+        ],
+        [
+          3.5,
+          -20.9,
+          -6.3
+        ],
+        [
+          -3.5,
+          -20.9,
+          -5.3999999999999995
+        ],
+        [
+          -1.75,
+          -20.9,
+          -5.3999999999999995
+        ],
+        [
+          0.0,
+          -20.9,
+          -5.3999999999999995
+        ],
+        [
+          1.75,
+          -20.9,
+          -5.3999999999999995
+        ],
+        [
+          3.5,
+          -20.9,
+          -5.3999999999999995
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-case-size",
+        "cn-case-photo-2",
+        "cn-case-photo-4",
+        "cn-details-7"
+      ],
+      "allowConnections": false,
+      "basis": "Own35451 visible lower USB rim/outward face, explicit ±1.5mm pose/profile estimate. Absolute local inner-mouth samples.",
+      "notes": "Source-supported finished-case USB visual focus only, no electrical endpoint, runtime/bridge/wiring permission. Hidden metal contact/mating plane/key/pin1 and actual internal PCB mount unknown. No TouchB or bare board installation pose borrowed."
+    }
+  ]
+}

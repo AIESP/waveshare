@@ -45,6 +45,105 @@
       "title": "firmware/ESP32-C6-LCD-1.28_FactoryOnly_20260813.bin",
       "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-1.28/54e704868fef1c997b7a1afdb273750bd02abd2b/firmware/ESP32-C6-LCD-1.28_FactoryOnly_20260813.bin",
       "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "ports-dimension-photo",
+      "title": "dimension-photo.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-1.28-ProductSize-9f7583c634582792729aa208aafda762.webp",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:44:19.326887Z",
+      "sha256": "2bc3a7ca2d2a0c8b785dc225a83f8a7be75f3b6e74c40ba613d600323bb2ab5f",
+      "notes": "Own35450 original recorded body/time retained, not a newfetch. Visual focus estimate; production/mating limits remain."
+    },
+    {
+      "id": "ports-back-photo",
+      "title": "back-photo.jpg",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-1.28-3.jpg",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:56:17.363067Z",
+      "sha256": "feb856b8620761e6f665e97bac1ad4c9d060cd013fada9c2f9eb1d3fa210fad2",
+      "notes": "Own35450 original recorded body/time retained, not a newfetch. Visual focus estimate; production/mating limits remain."
+    },
+    {
+      "id": "ports-angle-photo",
+      "title": "angle-photo.jpg",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-1.28-4.jpg",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:56:23.713534Z",
+      "sha256": "116573336ff8c3c1b46494f186af8b682f6dc4044d92c0c88b83af04021c7660",
+      "notes": "Own35450 original recorded body/time retained, not a newfetch. Visual focus estimate; production/mating limits remain."
+    },
+    {
+      "id": "ports-cn-store",
+      "title": "cn-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-C6-LCD-1.28.htm",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T21:53:56.402501Z",
+      "sha256": "c44d7b51c5190254405cc30983597c29d7d69d74bcc0224dfd35a5e3dadf6cb1",
+      "notes": "Own35450 original HTTP body/query/hash/UTC preserved. Not productionrevision or mating certification. Visual focus estimate; production/mating limits remain."
+    },
+    {
+      "id": "ports-cn-photo-1",
+      "title": "cn-photo-1.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-1.jpg?v=5",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T21:54:41.388568Z",
+      "sha256": "07b4e8c6074f0dc30185fde5e0ad780621cc91ce7abc67beb299c5952a4f567d",
+      "notes": "Own35450 original HTTP body/query/hash/UTC preserved. Not productionrevision or mating certification. Visual focus estimate; production/mating limits remain."
+    },
+    {
+      "id": "ports-cn-photo-3",
+      "title": "cn-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-3.jpg?v=1",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T21:54:41.398467Z",
+      "sha256": "7bc4083daa00cd925759213d092ea4a0df8e8267598229702e58009b4de2d8d3",
+      "notes": "Own35450 original HTTP body/query/hash/UTC preserved. Not productionrevision or mating certification. Visual focus estimate; production/mating limits remain."
+    },
+    {
+      "id": "ports-cn-photo-4",
+      "title": "cn-photo-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-4.jpg",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T21:54:41.388657Z",
+      "sha256": "382f8b38291f6cd6ba360d8a5f90d4a0b2558c03c6c5bc39648518b6f09e0aec",
+      "notes": "Own35450 original HTTP body/query/hash/UTC preserved. Not productionrevision or mating certification. Visual focus estimate; production/mating limits remain."
+    },
+    {
+      "id": "ports-cn-photo-5",
+      "title": "cn-photo-5.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-5.jpg?v=1",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T21:54:41.362874Z",
+      "sha256": "878f798621c4866016c18ea5a5b8248b5a663fe623dd0e4de27612e29df92511",
+      "notes": "Own35450 original HTTP body/query/hash/UTC preserved. Not productionrevision or mating certification. Visual focus estimate; production/mating limits remain."
+    },
+    {
+      "id": "ports-current-interface-map",
+      "title": "current-interface-map.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-1.28-IntfIntro-6599d3e844c0230b6b7b73d41a166e1f.webp",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T05:42:28.427415Z",
+      "sha256": "feaebe94efc6071b0e7e49bee4dcaee8ddb162b3690331f7553309f9fbe07aee",
+      "notes": "Own35450 original HTTP body/query/hash/UTC preserved. Not productionrevision or mating certification. Visual focus estimate; production/mating limits remain."
+    },
+    {
+      "id": "ports-current-schematic",
+      "title": "current-schematic.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-1.28/main/hardware/schematics/ESP32-C6-LCD-1.28.pdf",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T05:42:28.854245Z",
+      "sha256": "4d5e572d17c5a6b8fa9e479618994d9eaeb4ccf0a0c6021dd0c577c8efb6b2b2",
+      "notes": "Own35450 original HTTP body/query/hash/UTC preserved. Not productionrevision or mating certification. Visual focus estimate; production/mating limits remain."
+    },
+    {
+      "id": "ports-mup-m6017-02",
+      "title": "mup-m6017-02.pdf",
+      "url": "https://www.mupconnector.com/uploads/products/TF%26SD%20Card/M6017-02/PDF/M6017-02.pdf",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T22:04:36.799476Z",
+      "sha256": "085d54e56f989e02e187f498a0b22315cba7f8a7ca4ff34caeef79bba618a3ca",
+      "notes": "Manufacturer component drawing explicitly aliases M617-2; nominal dimensions only, installed stock/revision/pose not certified. Visual focus estimate; production/mating limits remain."
     }
   ],
   "model": {

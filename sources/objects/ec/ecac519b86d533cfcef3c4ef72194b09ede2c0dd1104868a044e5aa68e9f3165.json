@@ -1,0 +1,7714 @@
+{
+  "schemaVersion": 1,
+  "id": "waveshare-esp32-c6-lcd-1-69",
+  "method": "dimension-photo-reconstruction",
+  "sources": [
+    {
+      "id": "overview",
+      "requestedUrl": "https://docs.waveshare.com/ESP32-C6-LCD-1.69",
+      "finalUrl": "https://docs.waveshare.com/ESP32-C6-LCD-1.69",
+      "requestedAt": "2026-11-23T16:31:56.686158Z",
+      "fetchedAt": "2026-11-23T16:32:01.021175Z",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 47727,
+      "sha256": "2ef75c998ccdf2c774a3c00a09b0ebdedc4e96cbb276f5b6283dc12de24fa567",
+      "file": "overview.html.gz",
+      "role": "reference-only",
+      "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+      "url": "https://docs.waveshare.com/ESP32-C6-LCD-1.69",
+      "retained": {
+        "encoding": "gzip",
+        "bytes": 15251,
+        "sha256": "2a69844d5cb2f33f801f9732b77c4f97a9b5ea50230ae6f6fef1ad15b21dbee4"
+      }
+    },
+    {
+      "id": "resources",
+      "requestedUrl": "https://docs.waveshare.com/ESP32-C6-LCD-1.69/Resources-And-Documents",
+      "finalUrl": "https://docs.waveshare.com/ESP32-C6-LCD-1.69/Resources-And-Documents",
+      "requestedAt": "2026-11-23T16:39:17.796840Z",
+      "fetchedAt": "2026-11-23T16:39:23.434949Z",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 38695,
+      "sha256": "880584bc7653b8bc6cb1e111f67f3aebd28876e45263afcb2f5ef02aa315cfd5",
+      "file": "resources.html.gz",
+      "role": "reference-only",
+      "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+      "url": "https://docs.waveshare.com/ESP32-C6-LCD-1.69/Resources-And-Documents",
+      "retained": {
+        "encoding": "gzip",
+        "bytes": 7747,
+        "sha256": "545ea0e64c7a360d7c5e1fdb854f69e552af979b08843d42a4c10751a2a6b262"
+      }
+    },
+    {
+      "id": "archive-inventory",
+      "file": "archive-inventory.json",
+      "url": "https://files.waveshare.com/wiki/ESP32-C6-LCD-1.69/ESP32-C6-LCD-1.69-Demo.zip",
+      "bytes": 849163,
+      "sha256": "4410846ea4a08c5795f61eef4a218603f4faf2fc5ae8755647963ad41d361324",
+      "fetchedAt": "2026-11-23T19:05:16.443840Z",
+      "captureKind": "derived-archive-member-inventory",
+      "role": "reference-only",
+      "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+      "notes": "Derived ZIP central directory; not a Git tree or HTTP response."
+    },
+    {
+      "id": "product",
+      "file": "sku-selection.json",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-c6-lcd-1.69.htm",
+      "bytes": 804,
+      "sha256": "012bcff6c2384d5141cbdfe5155ec63377c15262d5e1f7f18194ff1a323485bc",
+      "captureKind": "derived-storefront-field-selection",
+      "fetchedAt": "2026-11-23T16:33:01.279168Z",
+      "role": "reference-only",
+      "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+      "notes": "Selected public SKU fields and source receipt; not original storefront HTTP response bytes."
+    },
+    {
+      "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-1.69-size-7658ae48a9f4ca80027c134603fc6b0e.webp",
+      "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-1.69-size-7658ae48a9f4ca80027c134603fc6b0e.webp",
+      "requestedAt": "2026-11-23T19:05:07.769346Z",
+      "fetchedAt": "2026-11-23T19:05:11.737365Z",
+      "mediaType": "image/webp",
+      "bytes": 38688,
+      "sha256": "4b14214f9431d5789ad322e947126e28e9b02f5f0ecfae97eedc843dbf4938b4",
+      "status": "fetched",
+      "id": "dimension-photo",
+      "file": "dimension-photo.webp",
+      "role": "reference-only",
+      "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+      "imagePixels": [
+        800,
+        914
+      ]
+    },
+    {
+      "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-1.69-inter-980553341bf7a7d8848bc3d5bedeb54c.webp",
+      "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-1.69-inter-980553341bf7a7d8848bc3d5bedeb54c.webp",
+      "requestedAt": "2026-11-23T19:05:07.764031Z",
+      "fetchedAt": "2026-11-23T19:05:11.755056Z",
+      "mediaType": "image/webp",
+      "bytes": 24584,
+      "sha256": "b127eb75a92e4853d8ea758e262919b52faf1df1d54fd5be35466ce87b105a13",
+      "status": "fetched",
+      "id": "photo-0",
+      "file": "photo-0.webp",
+      "role": "reference-only",
+      "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+      "imagePixels": [
+        800,
+        444
+      ]
+    },
+    {
+      "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-1.69-intro-ae7c078d9964220630febc36c150a084.webp",
+      "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-1.69-intro-ae7c078d9964220630febc36c150a084.webp",
+      "requestedAt": "2026-11-23T19:05:03.638980Z",
+      "fetchedAt": "2026-11-23T19:05:07.761527Z",
+      "mediaType": "image/webp",
+      "bytes": 46626,
+      "sha256": "2c710c5968ece3215d72f2d0e4a880abe51cc2b1a06ca6319528061a75a227e9",
+      "status": "fetched",
+      "id": "photo-1",
+      "file": "photo-1.webp",
+      "role": "reference-only",
+      "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+      "imagePixels": [
+        800,
+        613
+      ]
+    },
+    {
+      "id": "cn-store",
+      "file": "cn-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-C6-LCD-1.69.htm",
+      "resolvedUrl": "https://www.waveshare.net/shop/ESP32-C6-LCD-1.69.htm",
+      "requestedAt": "2026-12-02T18:37:27.301655Z",
+      "fetchedAt": "2026-12-02T18:37:27.457176Z",
+      "httpStatus": 200,
+      "status": "fetched",
+      "captureKind": "owned-raw-http-body",
+      "contentType": "text/html",
+      "bytes": 202789,
+      "sha256": "c86930ecf5429d622a5b2c9f4ef2edf9b7eb7349fc63617eda855b3fb9cfd908",
+      "role": "reference-only",
+      "rights": "Originalmanufacturerbody/UTC retained; publicavailability doesnotgrantnewredistributionlicence."
+    },
+    {
+      "id": "cn-photo-3",
+      "file": "cn-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.69/ESP32-C6-LCD-1.69-3.jpg?v=260522",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.69/ESP32-C6-LCD-1.69-3.jpg?v=260522",
+      "requestedAt": "2026-12-02T18:37:42.585574Z",
+      "fetchedAt": "2026-12-02T18:37:42.798891Z",
+      "httpStatus": 200,
+      "status": "fetched",
+      "captureKind": "owned-raw-http-body",
+      "contentType": "image/jpeg",
+      "bytes": 709460,
+      "sha256": "96bb5fed2bfcb63b07c534ef7dc3427f13446aa82e64f1804e33bf2837c33366",
+      "role": "reference-only",
+      "rights": "Originalmanufacturerbody/UTC retained; publicavailability doesnotgrantnewredistributionlicence."
+    },
+    {
+      "id": "cn-photo-4",
+      "file": "cn-photo-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.69/ESP32-C6-LCD-1.69-4.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.69/ESP32-C6-LCD-1.69-4.jpg",
+      "requestedAt": "2026-12-02T18:37:42.585839Z",
+      "fetchedAt": "2026-12-02T18:37:42.829882Z",
+      "httpStatus": 200,
+      "status": "fetched",
+      "captureKind": "owned-raw-http-body",
+      "contentType": "image/jpeg",
+      "bytes": 225574,
+      "sha256": "99cee8243c5457b5d7beb05e60c61b0faa9fa1121a1f4ffb7b4de495f3961032",
+      "role": "reference-only",
+      "rights": "Originalmanufacturerbody/UTC retained; publicavailability doesnotgrantnewredistributionlicence."
+    },
+    {
+      "id": "cn-photo-5",
+      "file": "cn-photo-5.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.69/ESP32-C6-LCD-1.69-5.jpg?v=260522",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.69/ESP32-C6-LCD-1.69-5.jpg?v=260522",
+      "requestedAt": "2026-12-02T18:37:42.585838Z",
+      "fetchedAt": "2026-12-02T18:37:42.812096Z",
+      "httpStatus": 200,
+      "status": "fetched",
+      "captureKind": "owned-raw-http-body",
+      "contentType": "image/jpeg",
+      "bytes": 671680,
+      "sha256": "8b1b022afadfce440224c0517fc09b7721b920dd6a6c660e7d4c0e18a6624e26",
+      "role": "reference-only",
+      "rights": "Originalmanufacturerbody/UTC retained; publicavailability doesnotgrantnewredistributionlicence."
+    },
+    {
+      "id": "current-schematic",
+      "file": "current-schematic.pdf",
+      "url": "https://files.waveshare.com/wiki/ESP32-C6-LCD-1.69/ESP32-C6-LCD-1.69-Schematic.pdf",
+      "resolvedUrl": "https://files.waveshare.com/wiki/ESP32-C6-LCD-1.69/ESP32-C6-LCD-1.69-Schematic.pdf",
+      "requestedAt": "2026-12-02T18:37:42.585617Z",
+      "fetchedAt": "2026-12-02T18:37:43.741298Z",
+      "httpStatus": 200,
+      "status": "fetched",
+      "captureKind": "owned-raw-http-body",
+      "contentType": "application/pdf",
+      "bytes": 500864,
+      "sha256": "ac35f1b78c33e5de0214edb6868f31ebe20956a6b24c606f6448320a327fa7a3",
+      "role": "reference-only",
+      "rights": "Originalmanufacturerbody/UTC retained; publicavailability doesnotgrantnewredistributionlicence."
+    }
+  ],
+  "matrixRows": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "sourceTopologyCounts": {},
+  "parts": [
+    {
+      "name": "estimated-cover-glass",
+      "geometry": {
+        "shape": "plate",
+        "outlineMm": [
+          [
+            14.7,
+            13.2
+          ],
+          [
+            14.65722430686905,
+            13.852630961100257
+          ],
+          [
+            14.52962913144534,
+            14.494095225512602
+          ],
+          [
+            14.319397662556433,
+            15.11341716182545
+          ],
+          [
+            14.030127018922194,
+            15.7
+          ],
+          [
+            13.666766701456176,
+            16.243807145043604
+          ],
+          [
+            13.235533905932737,
+            16.735533905932737
+          ],
+          [
+            12.743807145043602,
+            17.166766701456176
+          ],
+          [
+            12.2,
+            17.530127018922194
+          ],
+          [
+            11.61341716182545,
+            17.819397662556433
+          ],
+          [
+            10.994095225512602,
+            18.02962913144534
+          ],
+          [
+            10.352630961100258,
+            18.15722430686905
+          ],
+          [
+            9.7,
+            18.2
+          ],
+          [
+            -9.7,
+            18.2
+          ],
+          [
+            -10.352630961100257,
+            18.15722430686905
+          ],
+          [
+            -10.994095225512604,
+            18.02962913144534
+          ],
+          [
+            -11.613417161825447,
+            17.819397662556433
+          ],
+          [
+            -12.2,
+            17.530127018922194
+          ],
+          [
+            -12.743807145043602,
+            17.166766701456176
+          ],
+          [
+            -13.235533905932737,
+            16.735533905932737
+          ],
+          [
+            -13.666766701456174,
+            16.243807145043604
+          ],
+          [
+            -14.030127018922194,
+            15.7
+          ],
+          [
+            -14.319397662556433,
+            15.11341716182545
+          ],
+          [
+            -14.52962913144534,
+            14.494095225512604
+          ],
+          [
+            -14.65722430686905,
+            13.852630961100257
+          ],
+          [
+            -14.7,
+            13.2
+          ],
+          [
+            -14.7,
+            -13.2
+          ],
+          [
+            -14.657224306869052,
+            -13.852630961100257
+          ],
+          [
+            -14.52962913144534,
+            -14.494095225512604
+          ],
+          [
+            -14.319397662556433,
+            -15.113417161825447
+          ],
+          [
+            -14.030127018922192,
+            -15.7
+          ],
+          [
+            -13.666766701456176,
+            -16.243807145043604
+          ],
+          [
+            -13.235533905932737,
+            -16.735533905932737
+          ],
+          [
+            -12.743807145043604,
+            -17.166766701456176
+          ],
+          [
+            -12.200000000000001,
+            -17.53012701892219
+          ],
+          [
+            -11.613417161825447,
+            -17.819397662556433
+          ],
+          [
+            -10.994095225512602,
+            -18.02962913144534
+          ],
+          [
+            -10.352630961100257,
+            -18.15722430686905
+          ],
+          [
+            -9.700000000000001,
+            -18.2
+          ],
+          [
+            9.699999999999998,
+            -18.2
+          ],
+          [
+            10.352630961100255,
+            -18.157224306869054
+          ],
+          [
+            10.9940952255126,
+            -18.02962913144534
+          ],
+          [
+            11.61341716182545,
+            -17.819397662556433
+          ],
+          [
+            12.2,
+            -17.530127018922194
+          ],
+          [
+            12.743807145043602,
+            -17.166766701456176
+          ],
+          [
+            13.235533905932737,
+            -16.735533905932737
+          ],
+          [
+            13.666766701456174,
+            -16.243807145043604
+          ],
+          [
+            14.03012701892219,
+            -15.700000000000001
+          ],
+          [
+            14.319397662556433,
+            -15.113417161825447
+          ],
+          [
+            14.52962913144534,
+            -14.494095225512602
+          ],
+          [
+            14.65722430686905,
+            -13.852630961100258
+          ],
+          [
+            14.7,
+            -13.200000000000001
+          ]
+        ],
+        "depthMm": 0.5,
+        "centerZMm": 1.25
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "display-stack",
+      "color": "#12171c",
+      "basis": "Own31693 dimension/frontphoto boundedflatLCDglass: AA27.972x32.634 published; outer29.4x36.4±.5mm estimated from ownpixelratios. ExposedviewdatumZ1.5; radius/thickness/inneremissive/transmission unknown. Not31538large2.5Dcover."
+    },
+    {
+      "name": "estimated-lcd-metal-tray",
+      "geometry": {
+        "shape": "plate",
+        "outlineMm": [
+          [
+            15.0,
+            13.559999999999999
+          ],
+          [
+            14.957224306869051,
+            14.212630961100256
+          ],
+          [
+            14.82962913144534,
+            14.854095225512602
+          ],
+          [
+            14.619397662556434,
+            15.473417161825449
+          ],
+          [
+            14.330127018922195,
+            16.06
+          ],
+          [
+            13.966766701456176,
+            16.603807145043604
+          ],
+          [
+            13.535533905932738,
+            17.095533905932736
+          ],
+          [
+            13.043807145043603,
+            17.526766701456175
+          ],
+          [
+            12.5,
+            17.890127018922193
+          ],
+          [
+            11.91341716182545,
+            18.179397662556433
+          ],
+          [
+            11.294095225512603,
+            18.38962913144534
+          ],
+          [
+            10.65263096110026,
+            18.51722430686905
+          ],
+          [
+            10.0,
+            18.56
+          ],
+          [
+            -10.0,
+            18.56
+          ],
+          [
+            -10.652630961100257,
+            18.51722430686905
+          ],
+          [
+            -11.294095225512605,
+            18.38962913144534
+          ],
+          [
+            -11.913417161825448,
+            18.179397662556433
+          ],
+          [
+            -12.5,
+            17.890127018922193
+          ],
+          [
+            -13.043807145043603,
+            17.526766701456175
+          ],
+          [
+            -13.535533905932738,
+            17.095533905932736
+          ],
+          [
+            -13.966766701456175,
+            16.603807145043604
+          ],
+          [
+            -14.330127018922195,
+            16.06
+          ],
+          [
+            -14.619397662556434,
+            15.473417161825449
+          ],
+          [
+            -14.82962913144534,
+            14.854095225512603
+          ],
+          [
+            -14.957224306869051,
+            14.212630961100256
+          ],
+          [
+            -15.0,
+            13.559999999999999
+          ],
+          [
+            -15.0,
+            -13.559999999999999
+          ],
+          [
+            -14.957224306869053,
+            -14.212630961100256
+          ],
+          [
+            -14.82962913144534,
+            -14.854095225512603
+          ],
+          [
+            -14.619397662556434,
+            -15.473417161825447
+          ],
+          [
+            -14.330127018922193,
+            -16.06
+          ],
+          [
+            -13.966766701456176,
+            -16.603807145043604
+          ],
+          [
+            -13.535533905932738,
+            -17.095533905932736
+          ],
+          [
+            -13.043807145043605,
+            -17.526766701456175
+          ],
+          [
+            -12.500000000000002,
+            -17.89012701892219
+          ],
+          [
+            -11.913417161825448,
+            -18.179397662556433
+          ],
+          [
+            -11.294095225512603,
+            -18.38962913144534
+          ],
+          [
+            -10.652630961100257,
+            -18.51722430686905
+          ],
+          [
+            -10.000000000000002,
+            -18.56
+          ],
+          [
+            9.999999999999998,
+            -18.56
+          ],
+          [
+            10.652630961100256,
+            -18.517224306869053
+          ],
+          [
+            11.294095225512601,
+            -18.38962913144534
+          ],
+          [
+            11.91341716182545,
+            -18.179397662556433
+          ],
+          [
+            12.5,
+            -17.890127018922193
+          ],
+          [
+            13.043807145043603,
+            -17.526766701456175
+          ],
+          [
+            13.535533905932738,
+            -17.095533905932736
+          ],
+          [
+            13.966766701456175,
+            -16.603807145043604
+          ],
+          [
+            14.330127018922191,
+            -16.060000000000002
+          ],
+          [
+            14.619397662556434,
+            -15.473417161825447
+          ],
+          [
+            14.82962913144534,
+            -14.854095225512602
+          ],
+          [
+            14.957224306869051,
+            -14.212630961100258
+          ],
+          [
+            15.0,
+            -13.56
+          ]
+        ],
+        "depthMm": 1.5,
+        "centerZMm": 0.25
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "display-stack",
+      "color": "#b7b7b4",
+      "basis": "Own31693 front/obliquevisible metaltray behindflatLCDglass. Depth/radius/clearance illustrative±1mm; not hiddenopticalvolume or nativeCAD."
+    },
+    {
+      "name": "estimated-pcb-board",
+      "geometry": {
+        "shape": "plate",
+        "outlineMm": [
+          [
+            15.0,
+            14.059999999999999
+          ],
+          [
+            14.961501876182147,
+            14.647367864990231
+          ],
+          [
+            14.846666218300808,
+            15.224685702961342
+          ],
+          [
+            14.65745789630079,
+            15.782075445642903
+          ],
+          [
+            14.397114317029974,
+            16.31
+          ],
+          [
+            14.070090031310558,
+            16.799426430539242
+          ],
+          [
+            13.681980515339465,
+            17.241980515339463
+          ],
+          [
+            13.239426430539243,
+            17.63009003131056
+          ],
+          [
+            12.75,
+            17.957114317029973
+          ],
+          [
+            12.222075445642904,
+            18.21745789630079
+          ],
+          [
+            11.664685702961343,
+            18.406666218300806
+          ],
+          [
+            11.087367864990233,
+            18.521501876182146
+          ],
+          [
+            10.5,
+            18.56
+          ],
+          [
+            -10.5,
+            18.56
+          ],
+          [
+            -11.087367864990233,
+            18.521501876182146
+          ],
+          [
+            -11.664685702961343,
+            18.406666218300806
+          ],
+          [
+            -12.222075445642904,
+            18.21745789630079
+          ],
+          [
+            -12.75,
+            17.957114317029973
+          ],
+          [
+            -13.239426430539243,
+            17.63009003131056
+          ],
+          [
+            -13.681980515339465,
+            17.241980515339463
+          ],
+          [
+            -14.070090031310558,
+            16.799426430539242
+          ],
+          [
+            -14.397114317029974,
+            16.31
+          ],
+          [
+            -14.65745789630079,
+            15.782075445642903
+          ],
+          [
+            -14.846666218300808,
+            15.224685702961343
+          ],
+          [
+            -14.961501876182147,
+            14.647367864990231
+          ],
+          [
+            -15.0,
+            14.059999999999999
+          ],
+          [
+            -15.0,
+            -14.059999999999999
+          ],
+          [
+            -14.961501876182147,
+            -14.64736786499023
+          ],
+          [
+            -14.846666218300808,
+            -15.224685702961342
+          ],
+          [
+            -14.65745789630079,
+            -15.782075445642903
+          ],
+          [
+            -14.397114317029974,
+            -16.31
+          ],
+          [
+            -14.070090031310558,
+            -16.799426430539242
+          ],
+          [
+            -13.681980515339465,
+            -17.241980515339463
+          ],
+          [
+            -13.239426430539243,
+            -17.630090031310555
+          ],
+          [
+            -12.750000000000002,
+            -17.957114317029973
+          ],
+          [
+            -12.222075445642902,
+            -18.21745789630079
+          ],
+          [
+            -11.664685702961343,
+            -18.406666218300806
+          ],
+          [
+            -11.087367864990233,
+            -18.521501876182146
+          ],
+          [
+            -10.5,
+            -18.56
+          ],
+          [
+            10.5,
+            -18.56
+          ],
+          [
+            11.087367864990231,
+            -18.521501876182146
+          ],
+          [
+            11.664685702961341,
+            -18.406666218300806
+          ],
+          [
+            12.222075445642904,
+            -18.21745789630079
+          ],
+          [
+            12.75,
+            -17.957114317029973
+          ],
+          [
+            13.239426430539243,
+            -17.63009003131056
+          ],
+          [
+            13.681980515339463,
+            -17.241980515339463
+          ],
+          [
+            14.070090031310556,
+            -16.799426430539242
+          ],
+          [
+            14.397114317029972,
+            -16.310000000000002
+          ],
+          [
+            14.65745789630079,
+            -15.782075445642901
+          ],
+          [
+            14.846666218300808,
+            -15.224685702961342
+          ],
+          [
+            14.961501876182147,
+            -14.647367864990231
+          ],
+          [
+            15.0,
+            -14.06
+          ]
+        ],
+        "depthMm": 0.8,
+        "centerZMm": -1.2
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "pcb",
+      "color": "#184c76",
+      "basis": "Own31693 published30x37.12 PCB; thickness.8±.2mm illustrative, sourceoblique. No31538PCB/coverpose reused. Mountbore throughPCB unknown; noPCBholes invented."
+    },
+    {
+      "name": "estimated-mount-post-1",
+      "geometry": {
+        "shape": "cylinder",
+        "radiusMm": 1.8,
+        "depthMm": 3.0,
+        "centerMm": [
+          13,
+          14.5,
+          -3.1
+        ],
+        "subtract": [
+          {
+            "shape": "cylinder",
+            "radiusMm": 1.0,
+            "depthMm": 3.2,
+            "centerMm": [
+              13,
+              14.5,
+              -3.1
+            ]
+          }
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#c3a64c",
+      "basis": "Own31693 visiblegoldthreadedpost atpublished26x29lattice. OuterD3.6/innerD2/height3 estimates±.5..1mm; noM2threadfit/hiddenfastener/throughPCBclaim. Bore mayclose atPCB; rearvisibleentry only."
+    },
+    {
+      "name": "estimated-mount-post-2",
+      "geometry": {
+        "shape": "cylinder",
+        "radiusMm": 1.8,
+        "depthMm": 3.0,
+        "centerMm": [
+          -13,
+          14.5,
+          -3.1
+        ],
+        "subtract": [
+          {
+            "shape": "cylinder",
+            "radiusMm": 1.0,
+            "depthMm": 3.2,
+            "centerMm": [
+              -13,
+              14.5,
+              -3.1
+            ]
+          }
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#c3a64c",
+      "basis": "Own31693 visiblegoldthreadedpost atpublished26x29lattice. OuterD3.6/innerD2/height3 estimates±.5..1mm; noM2threadfit/hiddenfastener/throughPCBclaim. Bore mayclose atPCB; rearvisibleentry only."
+    },
+    {
+      "name": "estimated-mount-post-3",
+      "geometry": {
+        "shape": "cylinder",
+        "radiusMm": 1.8,
+        "depthMm": 3.0,
+        "centerMm": [
+          13,
+          -14.5,
+          -3.1
+        ],
+        "subtract": [
+          {
+            "shape": "cylinder",
+            "radiusMm": 1.0,
+            "depthMm": 3.2,
+            "centerMm": [
+              13,
+              -14.5,
+              -3.1
+            ]
+          }
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#c3a64c",
+      "basis": "Own31693 visiblegoldthreadedpost atpublished26x29lattice. OuterD3.6/innerD2/height3 estimates±.5..1mm; noM2threadfit/hiddenfastener/throughPCBclaim. Bore mayclose atPCB; rearvisibleentry only."
+    },
+    {
+      "name": "estimated-mount-post-4",
+      "geometry": {
+        "shape": "cylinder",
+        "radiusMm": 1.8,
+        "depthMm": 3.0,
+        "centerMm": [
+          -13,
+          -14.5,
+          -3.1
+        ],
+        "subtract": [
+          {
+            "shape": "cylinder",
+            "radiusMm": 1.0,
+            "depthMm": 3.2,
+            "centerMm": [
+              -13,
+              -14.5,
+              -3.1
+            ]
+          }
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#c3a64c",
+      "basis": "Own31693 visiblegoldthreadedpost atpublished26x29lattice. OuterD3.6/innerD2/height3 estimates±.5..1mm; noM2threadfit/hiddenfastener/throughPCBclaim. Bore mayclose atPCB; rearvisibleentry only."
+    },
+    {
+      "name": "estimated-own-package-1",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          5.5,
+          5.5,
+          0.9
+        ],
+        "centerMm": [
+          4.558521560574948,
+          7.8707539353769675,
+          -2.0500000000000003
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#22282c",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-package-2",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          5.4,
+          5.3,
+          0.9
+        ],
+        "centerMm": [
+          7.186858316221765,
+          -0.9942004971002485,
+          -2.0500000000000003
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#22282c",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-package-3",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          3.0,
+          2.8,
+          0.7
+        ],
+        "centerMm": [
+          8.172484599589321,
+          -9.693454846727423,
+          -1.9500000000000002
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#22282c",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-package-4",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          3.2,
+          3.2,
+          0.6
+        ],
+        "centerMm": [
+          1.273100616016427,
+          -11.806130903065451,
+          -1.9000000000000001
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#22282c",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-package-5",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          3.5,
+          2.8,
+          0.7
+        ],
+        "centerMm": [
+          -7.186858316221765,
+          -13.628831814415907,
+          -1.9500000000000002
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#22282c",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-package-6",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          3.0,
+          3.2,
+          0.7
+        ],
+        "centerMm": [
+          -0.6981519507186857,
+          -0.08285004142502071,
+          -1.9500000000000002
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#22282c",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-package-7",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          2.5,
+          2.0,
+          0.7
+        ],
+        "centerMm": [
+          -2.0533880903490758,
+          14.747307373653687,
+          -1.9500000000000002
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#22282c",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-package-8",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          3.5,
+          3.2,
+          0.7
+        ],
+        "centerMm": [
+          -6.24229979466119,
+          16.32145816072908,
+          -1.9500000000000002
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#22282c",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-package-9",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          2.0,
+          3.0,
+          0.6
+        ],
+        "centerMm": [
+          -9.363449691991786,
+          16.32145816072908,
+          -1.9000000000000001
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#22282c",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-package-10",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          2.0,
+          3.5,
+          0.7
+        ],
+        "centerMm": [
+          -4.59958932238193,
+          -0.3728251864125932,
+          -1.9500000000000002
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#22282c",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-package-11",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          2.3,
+          1.8,
+          0.6
+        ],
+        "centerMm": [
+          1.3963039014373715,
+          -6.503728251864126,
+          -1.9000000000000001
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#22282c",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-package-12",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          1.6,
+          2.6,
+          0.6
+        ],
+        "centerMm": [
+          -2.0944558521560572,
+          4.971002485501242,
+          -1.9000000000000001
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#22282c",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-package-13",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          1.6,
+          2.6,
+          0.6
+        ],
+        "centerMm": [
+          -5.379876796714579,
+          5.012427506213753,
+          -1.9000000000000001
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#22282c",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-pwr-housing",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          2.8,
+          4.6,
+          1.5
+        ],
+        "centerMm": [
+          11.745379876796713,
+          9.527754763877383,
+          -2.35
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#dadbd4",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-pwr-cap",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          1.1,
+          2.4,
+          0.8
+        ],
+        "centerMm": [
+          14.5,
+          9.527754763877383,
+          -2.35
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#50555a",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-boot-housing",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          2.8,
+          4.6,
+          1.5
+        ],
+        "centerMm": [
+          11.745379876796713,
+          0.49710024855012425,
+          -2.35
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#dadbd4",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-boot-cap",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          1.1,
+          2.4,
+          0.8
+        ],
+        "centerMm": [
+          14.5,
+          0.49710024855012425,
+          -2.35
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#50555a",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-reset-housing",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          2.8,
+          4.6,
+          1.5
+        ],
+        "centerMm": [
+          11.868583162217659,
+          -8.24357912178956,
+          -2.35
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#dadbd4",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-reset-cap",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          1.1,
+          2.4,
+          0.8
+        ],
+        "centerMm": [
+          14.5,
+          -8.24357912178956,
+          -2.35
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#50555a",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-visible-lcd-flex",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          14.0,
+          1.0,
+          0.07
+        ],
+        "centerMm": [
+          0,
+          -18.9,
+          -0.55
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#ad7325",
+      "basis": "Only own31693 bottomvisibleLCDflex edge. Solder/contact/hiddenrouting unknown; no freeZIFservice mouth invented."
+    },
+    {
+      "name": "estimated-usb-c-shell",
+      "geometry": {
+        "shape": "plate",
+        "outlineMm": [
+          [
+            4.3,
+            0.0
+          ],
+          [
+            4.286739535129406,
+            0.20231559794107995
+          ],
+          [
+            4.247185030748056,
+            0.40116951990890715
+          ],
+          [
+            4.182013275392494,
+            0.5931593201658891
+          ],
+          [
+            4.09233937586588,
+            0.7749999999999999
+          ],
+          [
+            3.979697677451415,
+            0.9435802149635171
+          ],
+          [
+            3.8460155108391487,
+            1.0960155108391485
+          ],
+          [
+            3.693580214963517,
+            1.2296976774514146
+          ],
+          [
+            3.5250000000000004,
+            1.34233937586588
+          ],
+          [
+            3.3431593201658893,
+            1.4320132753924946
+          ],
+          [
+            3.1511695199089074,
+            1.4971850307480559
+          ],
+          [
+            2.9523155979410802,
+            1.5367395351294062
+          ],
+          [
+            2.75,
+            1.55
+          ],
+          [
+            -2.75,
+            1.55
+          ],
+          [
+            -2.95231559794108,
+            1.5367395351294062
+          ],
+          [
+            -3.1511695199089074,
+            1.4971850307480559
+          ],
+          [
+            -3.3431593201658893,
+            1.4320132753924946
+          ],
+          [
+            -3.525,
+            1.34233937586588
+          ],
+          [
+            -3.693580214963517,
+            1.2296976774514146
+          ],
+          [
+            -3.8460155108391483,
+            1.0960155108391487
+          ],
+          [
+            -3.9796976774514143,
+            0.9435802149635174
+          ],
+          [
+            -4.09233937586588,
+            0.7749999999999999
+          ],
+          [
+            -4.182013275392494,
+            0.5931593201658893
+          ],
+          [
+            -4.247185030748056,
+            0.4011695199089076
+          ],
+          [
+            -4.286739535129406,
+            0.20231559794107995
+          ],
+          [
+            -4.3,
+            1.8982025386783975e-16
+          ],
+          [
+            -4.3,
+            1.8982025386783975e-16
+          ],
+          [
+            -4.286739535129406,
+            -0.20231559794107956
+          ],
+          [
+            -4.247185030748056,
+            -0.40116951990890726
+          ],
+          [
+            -4.182013275392494,
+            -0.593159320165889
+          ],
+          [
+            -4.09233937586588,
+            -0.7750000000000002
+          ],
+          [
+            -3.979697677451415,
+            -0.9435802149635171
+          ],
+          [
+            -3.846015510839149,
+            -1.0960155108391485
+          ],
+          [
+            -3.6935802149635175,
+            -1.2296976774514141
+          ],
+          [
+            -3.525000000000001,
+            -1.3423393758658795
+          ],
+          [
+            -3.343159320165889,
+            -1.4320132753924946
+          ],
+          [
+            -3.151169519908907,
+            -1.4971850307480559
+          ],
+          [
+            -2.9523155979410802,
+            -1.5367395351294062
+          ],
+          [
+            -2.7500000000000004,
+            -1.55
+          ],
+          [
+            2.7499999999999996,
+            -1.55
+          ],
+          [
+            2.9523155979410793,
+            -1.5367395351294062
+          ],
+          [
+            3.1511695199089065,
+            -1.497185030748056
+          ],
+          [
+            3.3431593201658893,
+            -1.4320132753924943
+          ],
+          [
+            3.5250000000000004,
+            -1.34233937586588
+          ],
+          [
+            3.693580214963517,
+            -1.2296976774514146
+          ],
+          [
+            3.8460155108391483,
+            -1.096015510839149
+          ],
+          [
+            3.979697677451414,
+            -0.9435802149635174
+          ],
+          [
+            4.09233937586588,
+            -0.7750000000000007
+          ],
+          [
+            4.182013275392494,
+            -0.5931593201658888
+          ],
+          [
+            4.247185030748056,
+            -0.4011695199089071
+          ],
+          [
+            4.286739535129406,
+            -0.20231559794108012
+          ],
+          [
+            4.3,
+            -3.796405077356795e-16
+          ]
+        ],
+        "holesMm": [
+          [
+            [
+              4.025,
+              0.0
+            ],
+            [
+              4.014306076717263,
+              0.16315774027506447
+            ],
+            [
+              3.9824072828613355,
+              0.3235238063781509
+            ],
+            [
+              3.929849415639109,
+              0.47835429045636224
+            ],
+            [
+              3.857531754730549,
+              0.6249999999999999
+            ],
+            [
+              3.7666916753640445,
+              0.7609517862609008
+            ],
+            [
+              3.658883476483185,
+              0.8838834764831843
+            ],
+            [
+              3.535951786260901,
+              0.9916916753640439
+            ],
+            [
+              3.4000000000000004,
+              1.0825317547305482
+            ],
+            [
+              3.253354290456363,
+              1.1548494156391085
+            ],
+            [
+              3.098523806378151,
+              1.2074072828613354
+            ],
+            [
+              2.938157740275065,
+              1.239306076717263
+            ],
+            [
+              2.7750000000000004,
+              1.25
+            ],
+            [
+              -2.7750000000000004,
+              1.25
+            ],
+            [
+              -2.9381577402750647,
+              1.239306076717263
+            ],
+            [
+              -3.0985238063781515,
+              1.2074072828613354
+            ],
+            [
+              -3.2533542904563624,
+              1.1548494156391085
+            ],
+            [
+              -3.4000000000000004,
+              1.0825317547305484
+            ],
+            [
+              -3.535951786260901,
+              0.9916916753640439
+            ],
+            [
+              -3.658883476483185,
+              0.8838834764831844
+            ],
+            [
+              -3.766691675364044,
+              0.7609517862609011
+            ],
+            [
+              -3.857531754730549,
+              0.6249999999999999
+            ],
+            [
+              -3.929849415639109,
+              0.47835429045636235
+            ],
+            [
+              -3.9824072828613355,
+              0.32352380637815126
+            ],
+            [
+              -4.014306076717263,
+              0.16315774027506447
+            ],
+            [
+              -4.025,
+              1.5308084989341916e-16
+            ],
+            [
+              -4.025,
+              1.5308084989341916e-16
+            ],
+            [
+              -4.014306076717263,
+              -0.16315774027506416
+            ],
+            [
+              -3.9824072828613355,
+              -0.323523806378151
+            ],
+            [
+              -3.929849415639109,
+              -0.4783542904563621
+            ],
+            [
+              -3.8575317547305485,
+              -0.6250000000000001
+            ],
+            [
+              -3.7666916753640445,
+              -0.7609517862609008
+            ],
+            [
+              -3.658883476483185,
+              -0.8838834764831843
+            ],
+            [
+              -3.5359517862609016,
+              -0.9916916753640437
+            ],
+            [
+              -3.400000000000001,
+              -1.082531754730548
+            ],
+            [
+              -3.2533542904563624,
+              -1.1548494156391085
+            ],
+            [
+              -3.098523806378151,
+              -1.2074072828613354
+            ],
+            [
+              -2.9381577402750647,
+              -1.239306076717263
+            ],
+            [
+              -2.775000000000001,
+              -1.25
+            ],
+            [
+              2.775,
+              -1.25
+            ],
+            [
+              2.9381577402750643,
+              -1.2393060767172632
+            ],
+            [
+              3.0985238063781506,
+              -1.2074072828613356
+            ],
+            [
+              3.253354290456363,
+              -1.1548494156391083
+            ],
+            [
+              3.4000000000000004,
+              -1.0825317547305482
+            ],
+            [
+              3.535951786260901,
+              -0.9916916753640439
+            ],
+            [
+              3.658883476483185,
+              -0.8838834764831847
+            ],
+            [
+              3.766691675364044,
+              -0.7609517862609011
+            ],
+            [
+              3.857531754730548,
+              -0.6250000000000006
+            ],
+            [
+              3.929849415639109,
+              -0.47835429045636196
+            ],
+            [
+              3.9824072828613355,
+              -0.32352380637815087
+            ],
+            [
+              4.014306076717263,
+              -0.1631577402750646
+            ],
+            [
+              4.025,
+              -3.061616997868383e-16
+            ]
+          ]
+        ],
+        "depthMm": 7.0,
+        "centerZMm": -3.5
+      },
+      "rotationRows": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "translationMm": [
+        -15.1,
+        -0.4,
+        -2.9
+      ],
+      "role": "component",
+      "color": "#acafb1",
+      "basis": "Own31693 rear/obliqueUSBType-C visualmetalentry onnegativeXedge. LipprofileZ/innerclearance/depth are estimates±1mm, not mating/contactplane or manufacturerCAD."
+    },
+    {
+      "name": "estimated-battery-body",
+      "geometry": {
+        "shape": "union",
+        "parts": [
+          {
+            "shape": "box",
+            "sizeMm": [
+              4.3,
+              7.7,
+              0.3
+            ],
+            "centerMm": [
+              0,
+              0,
+              -1.75
+            ]
+          },
+          {
+            "shape": "box",
+            "sizeMm": [
+              1.3,
+              5.5,
+              3.1
+            ],
+            "centerMm": [
+              -1.5,
+              0,
+              -3.3
+            ]
+          },
+          {
+            "shape": "box",
+            "sizeMm": [
+              4.3,
+              1.0,
+              3.1
+            ],
+            "centerMm": [
+              0,
+              -3.35,
+              -3.3
+            ]
+          },
+          {
+            "shape": "box",
+            "sizeMm": [
+              4.3,
+              1.0,
+              3.1
+            ],
+            "centerMm": [
+              0,
+              3.35,
+              -3.3
+            ]
+          },
+          {
+            "shape": "box",
+            "sizeMm": [
+              1.2,
+              2.0,
+              0.65
+            ],
+            "centerMm": [
+              -0.7,
+              0,
+              -5.175
+            ]
+          }
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        -10.184804928131417,
+        8.616404308202155,
+        0.0
+      ],
+      "role": "component",
+      "color": "#ece7da",
+      "basis": "Own31693 whiteUbody footprint/longaxis fromphotos3/5; rearplasticprotrusionreference only. Bodydepth/profile illustrative; entry/matingdirection unknown. PH1.25vsMX1.25conflict retained."
+    },
+    {
+      "name": "estimated-battery-nominal-contact-0",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          1.0,
+          0.18,
+          0.18
+        ],
+        "centerMm": [
+          1.0,
+          -0.625,
+          -3.0
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        -10.184804928131417,
+        8.616404308202155,
+        0.0
+      ],
+      "role": "component",
+      "color": "#bbb8a3",
+      "basis": "Own2Pschematic nominal1.25pitch/contacthints. Tips/key/polarity/insertionnormal not accepted; no connectorregistry or route."
+    },
+    {
+      "name": "estimated-battery-nominal-contact-1",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          1.0,
+          0.18,
+          0.18
+        ],
+        "centerMm": [
+          1.0,
+          0.625,
+          -3.0
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        -10.184804928131417,
+        8.616404308202155,
+        0.0
+      ],
+      "role": "component",
+      "color": "#bbb8a3",
+      "basis": "Own2Pschematic nominal1.25pitch/contacthints. Tips/key/polarity/insertionnormal not accepted; no connectorregistry or route."
+    },
+    {
+      "name": "estimated-speaker-body",
+      "geometry": {
+        "shape": "union",
+        "parts": [
+          {
+            "shape": "box",
+            "sizeMm": [
+              4.3,
+              7.7,
+              0.3
+            ],
+            "centerMm": [
+              0,
+              0,
+              -1.75
+            ]
+          },
+          {
+            "shape": "box",
+            "sizeMm": [
+              1.3,
+              5.5,
+              3.1
+            ],
+            "centerMm": [
+              -1.5,
+              0,
+              -3.3
+            ]
+          },
+          {
+            "shape": "box",
+            "sizeMm": [
+              4.3,
+              1.0,
+              3.1
+            ],
+            "centerMm": [
+              0,
+              -3.35,
+              -3.3
+            ]
+          },
+          {
+            "shape": "box",
+            "sizeMm": [
+              4.3,
+              1.0,
+              3.1
+            ],
+            "centerMm": [
+              0,
+              3.35,
+              -3.3
+            ]
+          },
+          {
+            "shape": "box",
+            "sizeMm": [
+              1.2,
+              2.0,
+              0.65
+            ],
+            "centerMm": [
+              -0.7,
+              0,
+              -5.175
+            ]
+          }
+        ]
+      },
+      "rotationRows": [
+        [
+          6.123233995736766e-17,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          6.123233995736766e-17,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        -10.020533880903491,
+        -8.740679370339684,
+        0.0
+      ],
+      "role": "component",
+      "color": "#ece7da",
+      "basis": "Own31693 whiteUbody footprint/longaxis fromphotos3/5; rearplasticprotrusionreference only. Bodydepth/profile illustrative; entry/matingdirection unknown. PH1.25vsMX1.25conflict retained."
+    },
+    {
+      "name": "estimated-speaker-nominal-contact-0",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          1.0,
+          0.18,
+          0.18
+        ],
+        "centerMm": [
+          1.0,
+          -0.625,
+          -3.0
+        ]
+      },
+      "rotationRows": [
+        [
+          6.123233995736766e-17,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          6.123233995736766e-17,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        -10.020533880903491,
+        -8.740679370339684,
+        0.0
+      ],
+      "role": "component",
+      "color": "#bbb8a3",
+      "basis": "Own2Pschematic nominal1.25pitch/contacthints. Tips/key/polarity/insertionnormal not accepted; no connectorregistry or route."
+    },
+    {
+      "name": "estimated-speaker-nominal-contact-1",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          1.0,
+          0.18,
+          0.18
+        ],
+        "centerMm": [
+          1.0,
+          0.625,
+          -3.0
+        ]
+      },
+      "rotationRows": [
+        [
+          6.123233995736766e-17,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          6.123233995736766e-17,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        -10.020533880903491,
+        -8.740679370339684,
+        0.0
+      ],
+      "role": "component",
+      "color": "#bbb8a3",
+      "basis": "Own2Pschematic nominal1.25pitch/contacthints. Tips/key/polarity/insertionnormal not accepted; no connectorregistry or route."
+    },
+    {
+      "name": "estimated-pad-1",
+      "geometry": {
+        "shape": "plate",
+        "outlineMm": [
+          [
+            11.351606917453797,
+            -16.11355909279205
+          ],
+          [
+            11.34861261893463,
+            -16.067874925515028
+          ],
+          [
+            11.339680956654972,
+            -16.022972427006163
+          ],
+          [
+            11.324964753832749,
+            -15.979619891464266
+          ],
+          [
+            11.30471580877835,
+            -15.938559092792048
+          ],
+          [
+            11.27928058655573,
+            -15.900492592638994
+          ],
+          [
+            11.249094290869088,
+            -15.866071719376755
+          ],
+          [
+            11.21467341760685,
+            -15.835885423690115
+          ],
+          [
+            11.176606917453798,
+            -15.810450201467493
+          ],
+          [
+            11.13554611878158,
+            -15.790201256413097
+          ],
+          [
+            11.09219358323968,
+            -15.775485053590874
+          ],
+          [
+            11.047291084730816,
+            -15.766553391311213
+          ],
+          [
+            11.001606917453797,
+            -15.763559092792047
+          ],
+          [
+            10.801606917453798,
+            -15.763559092792047
+          ],
+          [
+            10.75592275017678,
+            -15.766553391311213
+          ],
+          [
+            10.711020251667914,
+            -15.775485053590874
+          ],
+          [
+            10.667667716126017,
+            -15.790201256413097
+          ],
+          [
+            10.626606917453797,
+            -15.810450201467493
+          ],
+          [
+            10.588540417300745,
+            -15.835885423690115
+          ],
+          [
+            10.554119544038507,
+            -15.866071719376755
+          ],
+          [
+            10.523933248351865,
+            -15.900492592638994
+          ],
+          [
+            10.498498026129244,
+            -15.938559092792048
+          ],
+          [
+            10.478249081074846,
+            -15.979619891464266
+          ],
+          [
+            10.463532878252623,
+            -16.022972427006163
+          ],
+          [
+            10.454601215972964,
+            -16.067874925515028
+          ],
+          [
+            10.451606917453798,
+            -16.11355909279205
+          ],
+          [
+            10.451606917453798,
+            -17.163559092792045
+          ],
+          [
+            10.454601215972964,
+            -17.209243260069066
+          ],
+          [
+            10.463532878252623,
+            -17.25414575857793
+          ],
+          [
+            10.478249081074846,
+            -17.29749829411983
+          ],
+          [
+            10.498498026129244,
+            -17.338559092792046
+          ],
+          [
+            10.523933248351865,
+            -17.3766255929451
+          ],
+          [
+            10.554119544038507,
+            -17.41104646620734
+          ],
+          [
+            10.588540417300745,
+            -17.44123276189398
+          ],
+          [
+            10.626606917453797,
+            -17.4666679841166
+          ],
+          [
+            10.667667716126017,
+            -17.486916929171
+          ],
+          [
+            10.711020251667914,
+            -17.50163313199322
+          ],
+          [
+            10.75592275017678,
+            -17.51056479427288
+          ],
+          [
+            10.801606917453798,
+            -17.513559092792047
+          ],
+          [
+            11.001606917453797,
+            -17.513559092792047
+          ],
+          [
+            11.047291084730816,
+            -17.51056479427288
+          ],
+          [
+            11.09219358323968,
+            -17.50163313199322
+          ],
+          [
+            11.13554611878158,
+            -17.486916929171
+          ],
+          [
+            11.176606917453798,
+            -17.4666679841166
+          ],
+          [
+            11.21467341760685,
+            -17.44123276189398
+          ],
+          [
+            11.249094290869088,
+            -17.41104646620734
+          ],
+          [
+            11.27928058655573,
+            -17.3766255929451
+          ],
+          [
+            11.30471580877835,
+            -17.338559092792046
+          ],
+          [
+            11.324964753832749,
+            -17.29749829411983
+          ],
+          [
+            11.339680956654972,
+            -17.25414575857793
+          ],
+          [
+            11.34861261893463,
+            -17.209243260069066
+          ],
+          [
+            11.351606917453797,
+            -17.163559092792045
+          ]
+        ],
+        "depthMm": 0.03,
+        "centerZMm": -1.615
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#babdb7",
+      "basis": "Own31693 individualsilverpadcentroid fromnative1600pxrearphoto, published11signals. Approx2.14±.15mmpitch, not assumedstandard; contactheight/profile illustrative."
+    },
+    {
+      "name": "estimated-pad-2",
+      "geometry": {
+        "shape": "plate",
+        "outlineMm": [
+          [
+            9.219425314168378,
+            -16.139335807787905
+          ],
+          [
+            9.216431015649212,
+            -16.093651640510885
+          ],
+          [
+            9.207499353369553,
+            -16.04874914200202
+          ],
+          [
+            9.19278315054733,
+            -16.00539660646012
+          ],
+          [
+            9.172534205492932,
+            -15.964335807787904
+          ],
+          [
+            9.147098983270311,
+            -15.92626930763485
+          ],
+          [
+            9.116912687583671,
+            -15.891848434372612
+          ],
+          [
+            9.08249181432143,
+            -15.861662138685972
+          ],
+          [
+            9.044425314168379,
+            -15.83622691646335
+          ],
+          [
+            9.003364515496159,
+            -15.815977971408953
+          ],
+          [
+            8.960011979954261,
+            -15.80126176858673
+          ],
+          [
+            8.915109481445397,
+            -15.79233010630707
+          ],
+          [
+            8.869425314168378,
+            -15.789335807787904
+          ],
+          [
+            8.669425314168379,
+            -15.789335807787904
+          ],
+          [
+            8.62374114689136,
+            -15.79233010630707
+          ],
+          [
+            8.578838648382495,
+            -15.80126176858673
+          ],
+          [
+            8.535486112840598,
+            -15.815977971408953
+          ],
+          [
+            8.494425314168378,
+            -15.83622691646335
+          ],
+          [
+            8.456358814015326,
+            -15.861662138685972
+          ],
+          [
+            8.421937940753088,
+            -15.891848434372612
+          ],
+          [
+            8.391751645066446,
+            -15.92626930763485
+          ],
+          [
+            8.366316422843825,
+            -15.964335807787904
+          ],
+          [
+            8.346067477789427,
+            -16.00539660646012
+          ],
+          [
+            8.331351274967204,
+            -16.04874914200202
+          ],
+          [
+            8.322419612687545,
+            -16.093651640510885
+          ],
+          [
+            8.31942531416838,
+            -16.139335807787905
+          ],
+          [
+            8.31942531416838,
+            -17.189335807787902
+          ],
+          [
+            8.322419612687545,
+            -17.235019975064922
+          ],
+          [
+            8.331351274967204,
+            -17.279922473573787
+          ],
+          [
+            8.346067477789427,
+            -17.323275009115687
+          ],
+          [
+            8.366316422843825,
+            -17.364335807787903
+          ],
+          [
+            8.391751645066446,
+            -17.402402307940957
+          ],
+          [
+            8.421937940753086,
+            -17.436823181203195
+          ],
+          [
+            8.456358814015326,
+            -17.467009476889835
+          ],
+          [
+            8.494425314168378,
+            -17.492444699112458
+          ],
+          [
+            8.535486112840598,
+            -17.512693644166855
+          ],
+          [
+            8.578838648382495,
+            -17.527409846989077
+          ],
+          [
+            8.62374114689136,
+            -17.536341509268738
+          ],
+          [
+            8.669425314168379,
+            -17.539335807787904
+          ],
+          [
+            8.869425314168378,
+            -17.539335807787904
+          ],
+          [
+            8.915109481445397,
+            -17.536341509268738
+          ],
+          [
+            8.96001197995426,
+            -17.527409846989077
+          ],
+          [
+            9.00336451549616,
+            -17.512693644166855
+          ],
+          [
+            9.044425314168379,
+            -17.492444699112458
+          ],
+          [
+            9.08249181432143,
+            -17.467009476889835
+          ],
+          [
+            9.11691268758367,
+            -17.436823181203195
+          ],
+          [
+            9.147098983270311,
+            -17.402402307940957
+          ],
+          [
+            9.172534205492932,
+            -17.364335807787903
+          ],
+          [
+            9.19278315054733,
+            -17.323275009115687
+          ],
+          [
+            9.207499353369553,
+            -17.279922473573787
+          ],
+          [
+            9.216431015649212,
+            -17.235019975064922
+          ],
+          [
+            9.219425314168378,
+            -17.189335807787902
+          ]
+        ],
+        "depthMm": 0.03,
+        "centerZMm": -1.615
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#babdb7",
+      "basis": "Own31693 individualsilverpadcentroid fromnative1600pxrearphoto, published11signals. Approx2.14±.15mmpitch, not assumedstandard; contactheight/profile illustrative."
+    },
+    {
+      "name": "estimated-pad-3",
+      "geometry": {
+        "shape": "plate",
+        "outlineMm": [
+          [
+            7.074916030390144,
+            -16.15438571665286
+          ],
+          [
+            7.071921731870977,
+            -16.10870154937584
+          ],
+          [
+            7.062990069591318,
+            -16.063799050866976
+          ],
+          [
+            7.048273866769094,
+            -16.020446515325077
+          ],
+          [
+            7.028024921714697,
+            -15.97938571665286
+          ],
+          [
+            7.002589699492076,
+            -15.941319216499807
+          ],
+          [
+            6.972403403805435,
+            -15.906898343237568
+          ],
+          [
+            6.937982530543196,
+            -15.876712047550928
+          ],
+          [
+            6.899916030390144,
+            -15.851276825328306
+          ],
+          [
+            6.858855231717925,
+            -15.83102788027391
+          ],
+          [
+            6.815502696176026,
+            -15.816311677451687
+          ],
+          [
+            6.770600197667162,
+            -15.807380015172026
+          ],
+          [
+            6.724916030390143,
+            -15.80438571665286
+          ],
+          [
+            6.524916030390144,
+            -15.80438571665286
+          ],
+          [
+            6.479231863113125,
+            -15.807380015172026
+          ],
+          [
+            6.434329364604261,
+            -15.816311677451687
+          ],
+          [
+            6.390976829062362,
+            -15.83102788027391
+          ],
+          [
+            6.349916030390143,
+            -15.851276825328306
+          ],
+          [
+            6.311849530237091,
+            -15.876712047550928
+          ],
+          [
+            6.277428656974852,
+            -15.906898343237568
+          ],
+          [
+            6.247242361288211,
+            -15.941319216499807
+          ],
+          [
+            6.22180713906559,
+            -15.97938571665286
+          ],
+          [
+            6.201558194011193,
+            -16.020446515325077
+          ],
+          [
+            6.186841991188969,
+            -16.063799050866976
+          ],
+          [
+            6.17791032890931,
+            -16.10870154937584
+          ],
+          [
+            6.174916030390143,
+            -16.15438571665286
+          ],
+          [
+            6.174916030390143,
+            -17.204385716652858
+          ],
+          [
+            6.17791032890931,
+            -17.25006988392988
+          ],
+          [
+            6.186841991188969,
+            -17.294972382438743
+          ],
+          [
+            6.201558194011193,
+            -17.338324917980643
+          ],
+          [
+            6.22180713906559,
+            -17.37938571665286
+          ],
+          [
+            6.247242361288211,
+            -17.417452216805913
+          ],
+          [
+            6.277428656974852,
+            -17.45187309006815
+          ],
+          [
+            6.311849530237091,
+            -17.48205938575479
+          ],
+          [
+            6.349916030390143,
+            -17.507494607977414
+          ],
+          [
+            6.390976829062362,
+            -17.52774355303181
+          ],
+          [
+            6.434329364604261,
+            -17.542459755854033
+          ],
+          [
+            6.479231863113125,
+            -17.551391418133694
+          ],
+          [
+            6.524916030390143,
+            -17.55438571665286
+          ],
+          [
+            6.724916030390143,
+            -17.55438571665286
+          ],
+          [
+            6.770600197667162,
+            -17.551391418133694
+          ],
+          [
+            6.815502696176026,
+            -17.542459755854033
+          ],
+          [
+            6.858855231717925,
+            -17.52774355303181
+          ],
+          [
+            6.899916030390144,
+            -17.507494607977414
+          ],
+          [
+            6.937982530543196,
+            -17.48205938575479
+          ],
+          [
+            6.972403403805435,
+            -17.45187309006815
+          ],
+          [
+            7.002589699492075,
+            -17.417452216805913
+          ],
+          [
+            7.028024921714697,
+            -17.37938571665286
+          ],
+          [
+            7.048273866769094,
+            -17.338324917980643
+          ],
+          [
+            7.062990069591318,
+            -17.294972382438743
+          ],
+          [
+            7.071921731870977,
+            -17.25006988392988
+          ],
+          [
+            7.074916030390144,
+            -17.204385716652858
+          ]
+        ],
+        "depthMm": 0.03,
+        "centerZMm": -1.615
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#babdb7",
+      "basis": "Own31693 individualsilverpadcentroid fromnative1600pxrearphoto, published11signals. Approx2.14±.15mmpitch, not assumedstandard; contactheight/profile illustrative."
+    },
+    {
+      "name": "estimated-pad-4",
+      "geometry": {
+        "shape": "plate",
+        "outlineMm": [
+          [
+            4.94877797207392,
+            -16.157461358740683
+          ],
+          [
+            4.945783673554753,
+            -16.111777191463663
+          ],
+          [
+            4.936852011275094,
+            -16.066874692954798
+          ],
+          [
+            4.92213580845287,
+            -16.0235221574129
+          ],
+          [
+            4.901886863398473,
+            -15.982461358740682
+          ],
+          [
+            4.876451641175852,
+            -15.944394858587629
+          ],
+          [
+            4.846265345489211,
+            -15.90997398532539
+          ],
+          [
+            4.811844472226972,
+            -15.87978768963875
+          ],
+          [
+            4.77377797207392,
+            -15.854352467416128
+          ],
+          [
+            4.732717173401701,
+            -15.834103522361731
+          ],
+          [
+            4.689364637859802,
+            -15.819387319539508
+          ],
+          [
+            4.644462139350938,
+            -15.810455657259848
+          ],
+          [
+            4.598777972073919,
+            -15.807461358740682
+          ],
+          [
+            4.39877797207392,
+            -15.807461358740682
+          ],
+          [
+            4.3530938047969014,
+            -15.810455657259848
+          ],
+          [
+            4.3081913062880375,
+            -15.819387319539508
+          ],
+          [
+            4.264838770746138,
+            -15.834103522361731
+          ],
+          [
+            4.223777972073919,
+            -15.854352467416128
+          ],
+          [
+            4.185711471920867,
+            -15.87978768963875
+          ],
+          [
+            4.151290598658628,
+            -15.90997398532539
+          ],
+          [
+            4.121104302971987,
+            -15.944394858587629
+          ],
+          [
+            4.095669080749366,
+            -15.982461358740682
+          ],
+          [
+            4.075420135694969,
+            -16.0235221574129
+          ],
+          [
+            4.0607039328727454,
+            -16.066874692954798
+          ],
+          [
+            4.051772270593086,
+            -16.111777191463663
+          ],
+          [
+            4.048777972073919,
+            -16.157461358740683
+          ],
+          [
+            4.048777972073919,
+            -17.20746135874068
+          ],
+          [
+            4.051772270593086,
+            -17.2531455260177
+          ],
+          [
+            4.0607039328727454,
+            -17.298048024526565
+          ],
+          [
+            4.075420135694969,
+            -17.341400560068465
+          ],
+          [
+            4.095669080749366,
+            -17.38246135874068
+          ],
+          [
+            4.121104302971987,
+            -17.420527858893735
+          ],
+          [
+            4.151290598658628,
+            -17.454948732155973
+          ],
+          [
+            4.185711471920867,
+            -17.485135027842613
+          ],
+          [
+            4.223777972073919,
+            -17.510570250065236
+          ],
+          [
+            4.264838770746138,
+            -17.530819195119633
+          ],
+          [
+            4.3081913062880375,
+            -17.545535397941855
+          ],
+          [
+            4.3530938047969014,
+            -17.554467060221516
+          ],
+          [
+            4.398777972073919,
+            -17.55746135874068
+          ],
+          [
+            4.598777972073919,
+            -17.55746135874068
+          ],
+          [
+            4.644462139350938,
+            -17.554467060221516
+          ],
+          [
+            4.689364637859802,
+            -17.545535397941855
+          ],
+          [
+            4.732717173401701,
+            -17.530819195119633
+          ],
+          [
+            4.77377797207392,
+            -17.510570250065236
+          ],
+          [
+            4.811844472226972,
+            -17.485135027842613
+          ],
+          [
+            4.846265345489211,
+            -17.454948732155973
+          ],
+          [
+            4.876451641175851,
+            -17.420527858893735
+          ],
+          [
+            4.901886863398473,
+            -17.38246135874068
+          ],
+          [
+            4.92213580845287,
+            -17.341400560068465
+          ],
+          [
+            4.936852011275094,
+            -17.298048024526565
+          ],
+          [
+            4.945783673554753,
+            -17.2531455260177
+          ],
+          [
+            4.94877797207392,
+            -17.20746135874068
+          ]
+        ],
+        "depthMm": 0.03,
+        "centerZMm": -1.615
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#babdb7",
+      "basis": "Own31693 individualsilverpadcentroid fromnative1600pxrearphoto, published11signals. Approx2.14±.15mmpitch, not assumedstandard; contactheight/profile illustrative."
+    },
+    {
+      "name": "estimated-pad-5",
+      "geometry": {
+        "shape": "plate",
+        "outlineMm": [
+          [
+            2.8062210981519495,
+            -16.15581179577465
+          ],
+          [
+            2.803226799632783,
+            -16.11012762849763
+          ],
+          [
+            2.7942951373531235,
+            -16.065225129988765
+          ],
+          [
+            2.7795789345308997,
+            -16.021872594446865
+          ],
+          [
+            2.759329989476503,
+            -15.980811795774649
+          ],
+          [
+            2.7338947672538816,
+            -15.942745295621595
+          ],
+          [
+            2.703708471567241,
+            -15.908324422359357
+          ],
+          [
+            2.6692875983050017,
+            -15.878138126672717
+          ],
+          [
+            2.6312210981519493,
+            -15.852702904450094
+          ],
+          [
+            2.590160299479731,
+            -15.832453959395698
+          ],
+          [
+            2.5468077639378315,
+            -15.817737756573475
+          ],
+          [
+            2.5019052654289675,
+            -15.808806094293814
+          ],
+          [
+            2.4562210981519494,
+            -15.805811795774648
+          ],
+          [
+            2.2562210981519493,
+            -15.805811795774648
+          ],
+          [
+            2.210536930874931,
+            -15.808806094293814
+          ],
+          [
+            2.1656344323660672,
+            -15.817737756573475
+          ],
+          [
+            2.122281896824168,
+            -15.832453959395698
+          ],
+          [
+            2.0812210981519494,
+            -15.852702904450094
+          ],
+          [
+            2.043154597998897,
+            -15.878138126672717
+          ],
+          [
+            2.0087337247366577,
+            -15.908324422359357
+          ],
+          [
+            1.9785474290500171,
+            -15.942745295621595
+          ],
+          [
+            1.9531122068273958,
+            -15.980811795774649
+          ],
+          [
+            1.932863261772999,
+            -16.021872594446865
+          ],
+          [
+            1.9181470589507754,
+            -16.065225129988765
+          ],
+          [
+            1.9092153966711156,
+            -16.11012762849763
+          ],
+          [
+            1.9062210981519494,
+            -16.15581179577465
+          ],
+          [
+            1.9062210981519494,
+            -17.205811795774647
+          ],
+          [
+            1.9092153966711156,
+            -17.251495963051667
+          ],
+          [
+            1.9181470589507754,
+            -17.296398461560532
+          ],
+          [
+            1.932863261772999,
+            -17.33975099710243
+          ],
+          [
+            1.9531122068273958,
+            -17.380811795774648
+          ],
+          [
+            1.9785474290500171,
+            -17.4188782959277
+          ],
+          [
+            2.0087337247366577,
+            -17.45329916918994
+          ],
+          [
+            2.043154597998897,
+            -17.48348546487658
+          ],
+          [
+            2.081221098151949,
+            -17.508920687099202
+          ],
+          [
+            2.122281896824168,
+            -17.5291696321536
+          ],
+          [
+            2.1656344323660672,
+            -17.54388583497582
+          ],
+          [
+            2.210536930874931,
+            -17.552817497255482
+          ],
+          [
+            2.2562210981519493,
+            -17.55581179577465
+          ],
+          [
+            2.4562210981519494,
+            -17.55581179577465
+          ],
+          [
+            2.5019052654289675,
+            -17.552817497255482
+          ],
+          [
+            2.5468077639378315,
+            -17.54388583497582
+          ],
+          [
+            2.590160299479731,
+            -17.5291696321536
+          ],
+          [
+            2.6312210981519493,
+            -17.508920687099202
+          ],
+          [
+            2.6692875983050017,
+            -17.48348546487658
+          ],
+          [
+            2.703708471567241,
+            -17.45329916918994
+          ],
+          [
+            2.7338947672538816,
+            -17.4188782959277
+          ],
+          [
+            2.7593299894765027,
+            -17.380811795774648
+          ],
+          [
+            2.7795789345308997,
+            -17.33975099710243
+          ],
+          [
+            2.7942951373531235,
+            -17.296398461560532
+          ],
+          [
+            2.803226799632783,
+            -17.251495963051667
+          ],
+          [
+            2.8062210981519495,
+            -17.205811795774647
+          ]
+        ],
+        "depthMm": 0.03,
+        "centerZMm": -1.615
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#babdb7",
+      "basis": "Own31693 individualsilverpadcentroid fromnative1600pxrearphoto, published11signals. Approx2.14±.15mmpitch, not assumedstandard; contactheight/profile illustrative."
+    },
+    {
+      "name": "estimated-pad-6",
+      "geometry": {
+        "shape": "plate",
+        "outlineMm": [
+          [
+            0.6684786090349093,
+            -16.17949708492129
+          ],
+          [
+            0.665484310515743,
+            -16.13381291764427
+          ],
+          [
+            0.6565526482360833,
+            -16.088910419135406
+          ],
+          [
+            0.6418364454138596,
+            -16.045557883593506
+          ],
+          [
+            0.6215875003594629,
+            -16.00449708492129
+          ],
+          [
+            0.5961522781368417,
+            -15.966430584768236
+          ],
+          [
+            0.565965982450201,
+            -15.932009711505998
+          ],
+          [
+            0.5315451091879616,
+            -15.901823415819358
+          ],
+          [
+            0.49347860903490937,
+            -15.876388193596735
+          ],
+          [
+            0.4524178103626908,
+            -15.85613924854234
+          ],
+          [
+            0.4090652748207916,
+            -15.841423045720116
+          ],
+          [
+            0.36416277631192745,
+            -15.832491383440455
+          ],
+          [
+            0.3184786090349094,
+            -15.82949708492129
+          ],
+          [
+            0.11847860903490931,
+            -15.82949708492129
+          ],
+          [
+            0.07279444175789121,
+            -15.832491383440455
+          ],
+          [
+            0.027891943249026996,
+            -15.841423045720116
+          ],
+          [
+            -0.01546059229287211,
+            -15.85613924854234
+          ],
+          [
+            -0.05652139096509065,
+            -15.876388193596735
+          ],
+          [
+            -0.09458789111814295,
+            -15.901823415819358
+          ],
+          [
+            -0.1290087643803823,
+            -15.932009711505998
+          ],
+          [
+            -0.15919506006702297,
+            -15.966430584768236
+          ],
+          [
+            -0.18463028228964426,
+            -16.00449708492129
+          ],
+          [
+            -0.20487922734404104,
+            -16.045557883593506
+          ],
+          [
+            -0.21959543016626457,
+            -16.088910419135406
+          ],
+          [
+            -0.2285270924459243,
+            -16.13381291764427
+          ],
+          [
+            -0.2315213909650907,
+            -16.17949708492129
+          ],
+          [
+            -0.2315213909650907,
+            -17.229497084921288
+          ],
+          [
+            -0.22852709244592437,
+            -17.27518125219831
+          ],
+          [
+            -0.21959543016626462,
+            -17.320083750707173
+          ],
+          [
+            -0.2048792273440411,
+            -17.363436286249073
+          ],
+          [
+            -0.1846302822896442,
+            -17.40449708492129
+          ],
+          [
+            -0.15919506006702303,
+            -17.442563585074343
+          ],
+          [
+            -0.12900876438038236,
+            -17.47698445833658
+          ],
+          [
+            -0.094587891118143,
+            -17.50717075402322
+          ],
+          [
+            -0.05652139096509087,
+            -17.532605976245843
+          ],
+          [
+            -0.015460592292872027,
+            -17.55285492130024
+          ],
+          [
+            0.02789194324902708,
+            -17.567571124122463
+          ],
+          [
+            0.07279444175789121,
+            -17.576502786402123
+          ],
+          [
+            0.11847860903490921,
+            -17.57949708492129
+          ],
+          [
+            0.31847860903490927,
+            -17.57949708492129
+          ],
+          [
+            0.3641627763119273,
+            -17.576502786402123
+          ],
+          [
+            0.40906527482079147,
+            -17.567571124122463
+          ],
+          [
+            0.45241781036269085,
+            -17.55285492130024
+          ],
+          [
+            0.49347860903490937,
+            -17.532605976245843
+          ],
+          [
+            0.5315451091879616,
+            -17.50717075402322
+          ],
+          [
+            0.5659659824502009,
+            -17.47698445833658
+          ],
+          [
+            0.5961522781368416,
+            -17.442563585074343
+          ],
+          [
+            0.6215875003594628,
+            -17.40449708492129
+          ],
+          [
+            0.6418364454138598,
+            -17.363436286249073
+          ],
+          [
+            0.6565526482360833,
+            -17.320083750707173
+          ],
+          [
+            0.665484310515743,
+            -17.27518125219831
+          ],
+          [
+            0.6684786090349093,
+            -17.229497084921288
+          ]
+        ],
+        "depthMm": 0.03,
+        "centerZMm": -1.615
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#babdb7",
+      "basis": "Own31693 individualsilverpadcentroid fromnative1600pxrearphoto, published11signals. Approx2.14±.15mmpitch, not assumedstandard; contactheight/profile illustrative."
+    },
+    {
+      "name": "estimated-pad-7",
+      "geometry": {
+        "shape": "plate",
+        "outlineMm": [
+          [
+            -1.4740814164271043,
+            -16.193575208367854
+          ],
+          [
+            -1.4770757149462708,
+            -16.147891041090833
+          ],
+          [
+            -1.4860073772259303,
+            -16.10298854258197
+          ],
+          [
+            -1.500723580048154,
+            -16.05963600704007
+          ],
+          [
+            -1.5209725251025508,
+            -16.018575208367853
+          ],
+          [
+            -1.5464077473251718,
+            -15.9805087082148
+          ],
+          [
+            -1.5765940430118126,
+            -15.94608783495256
+          ],
+          [
+            -1.6110149162740521,
+            -15.91590153926592
+          ],
+          [
+            -1.6490814164271042,
+            -15.890466317043298
+          ],
+          [
+            -1.6901422150993228,
+            -15.870217371988902
+          ],
+          [
+            -1.733494750641222,
+            -15.85550116916668
+          ],
+          [
+            -1.7783972491500861,
+            -15.846569506887018
+          ],
+          [
+            -1.8240814164271042,
+            -15.843575208367852
+          ],
+          [
+            -2.024081416427104,
+            -15.843575208367852
+          ],
+          [
+            -2.0697655837041222,
+            -15.846569506887018
+          ],
+          [
+            -2.1146680822129866,
+            -15.85550116916668
+          ],
+          [
+            -2.1580206177548855,
+            -15.870217371988902
+          ],
+          [
+            -2.1990814164271044,
+            -15.890466317043298
+          ],
+          [
+            -2.2371479165801564,
+            -15.91590153926592
+          ],
+          [
+            -2.2715687898423957,
+            -15.94608783495256
+          ],
+          [
+            -2.3017550855290367,
+            -15.9805087082148
+          ],
+          [
+            -2.327190307751658,
+            -16.018575208367853
+          ],
+          [
+            -2.347439252806055,
+            -16.05963600704007
+          ],
+          [
+            -2.3621554556282782,
+            -16.10298854258197
+          ],
+          [
+            -2.371087117907938,
+            -16.147891041090833
+          ],
+          [
+            -2.3740814164271042,
+            -16.193575208367854
+          ],
+          [
+            -2.3740814164271042,
+            -17.24357520836785
+          ],
+          [
+            -2.371087117907938,
+            -17.28925937564487
+          ],
+          [
+            -2.3621554556282782,
+            -17.334161874153736
+          ],
+          [
+            -2.347439252806055,
+            -17.377514409695635
+          ],
+          [
+            -2.327190307751658,
+            -17.41857520836785
+          ],
+          [
+            -2.3017550855290367,
+            -17.456641708520905
+          ],
+          [
+            -2.271568789842396,
+            -17.491062581783144
+          ],
+          [
+            -2.2371479165801564,
+            -17.521248877469784
+          ],
+          [
+            -2.1990814164271044,
+            -17.546684099692406
+          ],
+          [
+            -2.1580206177548855,
+            -17.566933044746804
+          ],
+          [
+            -2.1146680822129866,
+            -17.581649247569025
+          ],
+          [
+            -2.0697655837041222,
+            -17.590580909848686
+          ],
+          [
+            -2.0240814164271046,
+            -17.593575208367852
+          ],
+          [
+            -1.8240814164271044,
+            -17.593575208367852
+          ],
+          [
+            -1.7783972491500863,
+            -17.590580909848686
+          ],
+          [
+            -1.7334947506412222,
+            -17.581649247569025
+          ],
+          [
+            -1.6901422150993228,
+            -17.566933044746804
+          ],
+          [
+            -1.6490814164271042,
+            -17.546684099692406
+          ],
+          [
+            -1.6110149162740521,
+            -17.521248877469784
+          ],
+          [
+            -1.5765940430118128,
+            -17.491062581783144
+          ],
+          [
+            -1.546407747325172,
+            -17.456641708520905
+          ],
+          [
+            -1.5209725251025508,
+            -17.41857520836785
+          ],
+          [
+            -1.5007235800481538,
+            -17.377514409695635
+          ],
+          [
+            -1.4860073772259303,
+            -17.334161874153736
+          ],
+          [
+            -1.4770757149462708,
+            -17.28925937564487
+          ],
+          [
+            -1.4740814164271043,
+            -17.24357520836785
+          ]
+        ],
+        "depthMm": 0.03,
+        "centerZMm": -1.615
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#babdb7",
+      "basis": "Own31693 individualsilverpadcentroid fromnative1600pxrearphoto, published11signals. Approx2.14±.15mmpitch, not assumedstandard; contactheight/profile illustrative."
+    },
+    {
+      "name": "estimated-pad-8",
+      "geometry": {
+        "shape": "plate",
+        "outlineMm": [
+          [
+            -3.627910370431212,
+            -16.206345422120965
+          ],
+          [
+            -3.6309046689503783,
+            -16.160661254843944
+          ],
+          [
+            -3.639836331230038,
+            -16.11575875633508
+          ],
+          [
+            -3.6545525340522618,
+            -16.07240622079318
+          ],
+          [
+            -3.6748014791066583,
+            -16.031345422120964
+          ],
+          [
+            -3.70023670132928,
+            -15.99327892196791
+          ],
+          [
+            -3.7304229970159204,
+            -15.958858048705672
+          ],
+          [
+            -3.7648438702781597,
+            -15.928671753019032
+          ],
+          [
+            -3.802910370431212,
+            -15.90323653079641
+          ],
+          [
+            -3.8439711691034306,
+            -15.882987585742013
+          ],
+          [
+            -3.88732370464533,
+            -15.86827138291979
+          ],
+          [
+            -3.932226203154194,
+            -15.85933972064013
+          ],
+          [
+            -3.977910370431212,
+            -15.856345422120963
+          ],
+          [
+            -4.177910370431212,
+            -15.856345422120963
+          ],
+          [
+            -4.22359453770823,
+            -15.85933972064013
+          ],
+          [
+            -4.268497036217094,
+            -15.86827138291979
+          ],
+          [
+            -4.3118495717589935,
+            -15.882987585742013
+          ],
+          [
+            -4.352910370431212,
+            -15.90323653079641
+          ],
+          [
+            -4.3909768705842644,
+            -15.928671753019032
+          ],
+          [
+            -4.425397743846504,
+            -15.958858048705672
+          ],
+          [
+            -4.455584039533145,
+            -15.99327892196791
+          ],
+          [
+            -4.481019261755765,
+            -16.031345422120964
+          ],
+          [
+            -4.501268206810162,
+            -16.07240622079318
+          ],
+          [
+            -4.515984409632386,
+            -16.11575875633508
+          ],
+          [
+            -4.524916071912045,
+            -16.160661254843944
+          ],
+          [
+            -4.527910370431212,
+            -16.206345422120965
+          ],
+          [
+            -4.527910370431212,
+            -17.256345422120962
+          ],
+          [
+            -4.524916071912045,
+            -17.302029589397982
+          ],
+          [
+            -4.515984409632386,
+            -17.346932087906847
+          ],
+          [
+            -4.501268206810162,
+            -17.390284623448746
+          ],
+          [
+            -4.481019261755765,
+            -17.431345422120962
+          ],
+          [
+            -4.455584039533145,
+            -17.469411922274016
+          ],
+          [
+            -4.425397743846504,
+            -17.503832795536255
+          ],
+          [
+            -4.3909768705842644,
+            -17.534019091222895
+          ],
+          [
+            -4.352910370431212,
+            -17.559454313445517
+          ],
+          [
+            -4.3118495717589935,
+            -17.579703258499915
+          ],
+          [
+            -4.268497036217094,
+            -17.594419461322136
+          ],
+          [
+            -4.22359453770823,
+            -17.603351123601797
+          ],
+          [
+            -4.177910370431213,
+            -17.606345422120963
+          ],
+          [
+            -3.977910370431212,
+            -17.606345422120963
+          ],
+          [
+            -3.932226203154194,
+            -17.603351123601797
+          ],
+          [
+            -3.88732370464533,
+            -17.594419461322136
+          ],
+          [
+            -3.8439711691034306,
+            -17.579703258499915
+          ],
+          [
+            -3.802910370431212,
+            -17.559454313445517
+          ],
+          [
+            -3.7648438702781597,
+            -17.534019091222895
+          ],
+          [
+            -3.7304229970159204,
+            -17.503832795536255
+          ],
+          [
+            -3.70023670132928,
+            -17.469411922274016
+          ],
+          [
+            -3.6748014791066588,
+            -17.431345422120962
+          ],
+          [
+            -3.6545525340522618,
+            -17.390284623448746
+          ],
+          [
+            -3.639836331230038,
+            -17.346932087906847
+          ],
+          [
+            -3.6309046689503783,
+            -17.302029589397982
+          ],
+          [
+            -3.627910370431212,
+            -17.256345422120962
+          ]
+        ],
+        "depthMm": 0.03,
+        "centerZMm": -1.615
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#babdb7",
+      "basis": "Own31693 individualsilverpadcentroid fromnative1600pxrearphoto, published11signals. Approx2.14±.15mmpitch, not assumedstandard; contactheight/profile illustrative."
+    },
+    {
+      "name": "estimated-pad-9",
+      "geometry": {
+        "shape": "plate",
+        "outlineMm": [
+          [
+            -5.799173988090348,
+            -16.252401801159905
+          ],
+          [
+            -5.802168286609515,
+            -16.206717633882885
+          ],
+          [
+            -5.811099948889174,
+            -16.16181513537402
+          ],
+          [
+            -5.825816151711398,
+            -16.11846259983212
+          ],
+          [
+            -5.846065096765795,
+            -16.077401801159905
+          ],
+          [
+            -5.871500318988415,
+            -16.03933530100685
+          ],
+          [
+            -5.901686614675056,
+            -16.004914427744612
+          ],
+          [
+            -5.936107487937296,
+            -15.974728132057972
+          ],
+          [
+            -5.974173988090348,
+            -15.94929290983535
+          ],
+          [
+            -6.015234786762567,
+            -15.929043964780954
+          ],
+          [
+            -6.058587322304466,
+            -15.914327761958731
+          ],
+          [
+            -6.10348982081333,
+            -15.90539609967907
+          ],
+          [
+            -6.149173988090348,
+            -15.902401801159904
+          ],
+          [
+            -6.349173988090348,
+            -15.902401801159904
+          ],
+          [
+            -6.394858155367366,
+            -15.90539609967907
+          ],
+          [
+            -6.43976065387623,
+            -15.914327761958731
+          ],
+          [
+            -6.4831131894181295,
+            -15.929043964780954
+          ],
+          [
+            -6.524173988090348,
+            -15.94929290983535
+          ],
+          [
+            -6.5622404882434004,
+            -15.974728132057972
+          ],
+          [
+            -6.59666136150564,
+            -16.004914427744612
+          ],
+          [
+            -6.626847657192281,
+            -16.03933530100685
+          ],
+          [
+            -6.652282879414901,
+            -16.077401801159905
+          ],
+          [
+            -6.672531824469298,
+            -16.11846259983212
+          ],
+          [
+            -6.687248027291522,
+            -16.16181513537402
+          ],
+          [
+            -6.696179689571181,
+            -16.206717633882885
+          ],
+          [
+            -6.699173988090348,
+            -16.252401801159905
+          ],
+          [
+            -6.699173988090348,
+            -17.302401801159903
+          ],
+          [
+            -6.696179689571181,
+            -17.348085968436923
+          ],
+          [
+            -6.687248027291522,
+            -17.392988466945788
+          ],
+          [
+            -6.672531824469298,
+            -17.436341002487687
+          ],
+          [
+            -6.652282879414901,
+            -17.477401801159903
+          ],
+          [
+            -6.626847657192281,
+            -17.515468301312957
+          ],
+          [
+            -6.59666136150564,
+            -17.549889174575195
+          ],
+          [
+            -6.5622404882434004,
+            -17.580075470261836
+          ],
+          [
+            -6.524173988090348,
+            -17.605510692484458
+          ],
+          [
+            -6.4831131894181295,
+            -17.625759637538856
+          ],
+          [
+            -6.43976065387623,
+            -17.640475840361077
+          ],
+          [
+            -6.394858155367366,
+            -17.649407502640738
+          ],
+          [
+            -6.349173988090349,
+            -17.652401801159904
+          ],
+          [
+            -6.149173988090348,
+            -17.652401801159904
+          ],
+          [
+            -6.10348982081333,
+            -17.649407502640738
+          ],
+          [
+            -6.058587322304466,
+            -17.640475840361077
+          ],
+          [
+            -6.015234786762567,
+            -17.625759637538856
+          ],
+          [
+            -5.974173988090348,
+            -17.605510692484458
+          ],
+          [
+            -5.936107487937296,
+            -17.580075470261836
+          ],
+          [
+            -5.901686614675056,
+            -17.549889174575195
+          ],
+          [
+            -5.871500318988415,
+            -17.515468301312957
+          ],
+          [
+            -5.846065096765795,
+            -17.477401801159903
+          ],
+          [
+            -5.825816151711398,
+            -17.436341002487687
+          ],
+          [
+            -5.811099948889174,
+            -17.392988466945788
+          ],
+          [
+            -5.802168286609515,
+            -17.348085968436923
+          ],
+          [
+            -5.799173988090348,
+            -17.302401801159903
+          ]
+        ],
+        "depthMm": 0.03,
+        "centerZMm": -1.615
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#babdb7",
+      "basis": "Own31693 individualsilverpadcentroid fromnative1600pxrearphoto, published11signals. Approx2.14±.15mmpitch, not assumedstandard; contactheight/profile illustrative."
+    },
+    {
+      "name": "estimated-pad-10",
+      "geometry": {
+        "shape": "plate",
+        "outlineMm": [
+          [
+            -7.944744631622176,
+            -16.245738606876554
+          ],
+          [
+            -7.947738930141343,
+            -16.200054439599533
+          ],
+          [
+            -7.956670592421002,
+            -16.15515194109067
+          ],
+          [
+            -7.971386795243226,
+            -16.11179940554877
+          ],
+          [
+            -7.991635740297623,
+            -16.070738606876553
+          ],
+          [
+            -8.017070962520243,
+            -16.0326721067235
+          ],
+          [
+            -8.047257258206884,
+            -15.99825123346126
+          ],
+          [
+            -8.081678131469124,
+            -15.96806493777462
+          ],
+          [
+            -8.119744631622176,
+            -15.942629715551998
+          ],
+          [
+            -8.160805430294396,
+            -15.922380770497602
+          ],
+          [
+            -8.204157965836293,
+            -15.90766456767538
+          ],
+          [
+            -8.249060464345158,
+            -15.898732905395718
+          ],
+          [
+            -8.294744631622176,
+            -15.895738606876552
+          ],
+          [
+            -8.494744631622176,
+            -15.895738606876552
+          ],
+          [
+            -8.540428798899194,
+            -15.898732905395718
+          ],
+          [
+            -8.58533129740806,
+            -15.90766456767538
+          ],
+          [
+            -8.628683832949957,
+            -15.922380770497602
+          ],
+          [
+            -8.669744631622176,
+            -15.942629715551998
+          ],
+          [
+            -8.707811131775228,
+            -15.96806493777462
+          ],
+          [
+            -8.742232005037467,
+            -15.99825123346126
+          ],
+          [
+            -8.772418300724109,
+            -16.0326721067235
+          ],
+          [
+            -8.79785352294673,
+            -16.070738606876553
+          ],
+          [
+            -8.818102468001127,
+            -16.11179940554877
+          ],
+          [
+            -8.83281867082335,
+            -16.15515194109067
+          ],
+          [
+            -8.84175033310301,
+            -16.200054439599533
+          ],
+          [
+            -8.844744631622175,
+            -16.245738606876554
+          ],
+          [
+            -8.844744631622175,
+            -17.29573860687655
+          ],
+          [
+            -8.84175033310301,
+            -17.34142277415357
+          ],
+          [
+            -8.83281867082335,
+            -17.386325272662436
+          ],
+          [
+            -8.818102468001127,
+            -17.429677808204335
+          ],
+          [
+            -8.79785352294673,
+            -17.47073860687655
+          ],
+          [
+            -8.772418300724109,
+            -17.508805107029605
+          ],
+          [
+            -8.742232005037469,
+            -17.543225980291844
+          ],
+          [
+            -8.707811131775228,
+            -17.573412275978484
+          ],
+          [
+            -8.669744631622176,
+            -17.598847498201106
+          ],
+          [
+            -8.628683832949957,
+            -17.619096443255504
+          ],
+          [
+            -8.58533129740806,
+            -17.633812646077725
+          ],
+          [
+            -8.540428798899194,
+            -17.642744308357386
+          ],
+          [
+            -8.494744631622176,
+            -17.645738606876552
+          ],
+          [
+            -8.294744631622176,
+            -17.645738606876552
+          ],
+          [
+            -8.249060464345158,
+            -17.642744308357386
+          ],
+          [
+            -8.204157965836295,
+            -17.633812646077725
+          ],
+          [
+            -8.160805430294394,
+            -17.619096443255504
+          ],
+          [
+            -8.119744631622176,
+            -17.598847498201106
+          ],
+          [
+            -8.081678131469124,
+            -17.573412275978484
+          ],
+          [
+            -8.047257258206885,
+            -17.543225980291844
+          ],
+          [
+            -8.017070962520243,
+            -17.508805107029605
+          ],
+          [
+            -7.991635740297623,
+            -17.47073860687655
+          ],
+          [
+            -7.971386795243226,
+            -17.429677808204335
+          ],
+          [
+            -7.956670592421002,
+            -17.386325272662436
+          ],
+          [
+            -7.947738930141343,
+            -17.34142277415357
+          ],
+          [
+            -7.944744631622176,
+            -17.29573860687655
+          ]
+        ],
+        "depthMm": 0.03,
+        "centerZMm": -1.615
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#babdb7",
+      "basis": "Own31693 individualsilverpadcentroid fromnative1600pxrearphoto, published11signals. Approx2.14±.15mmpitch, not assumedstandard; contactheight/profile illustrative."
+    },
+    {
+      "name": "estimated-pad-11",
+      "geometry": {
+        "shape": "plate",
+        "outlineMm": [
+          [
+            -10.098320565092402,
+            -16.268648347141674
+          ],
+          [
+            -10.101314863611568,
+            -16.222964179864654
+          ],
+          [
+            -10.110246525891228,
+            -16.17806168135579
+          ],
+          [
+            -10.12496272871345,
+            -16.13470914581389
+          ],
+          [
+            -10.145211673767848,
+            -16.093648347141674
+          ],
+          [
+            -10.170646895990469,
+            -16.05558184698862
+          ],
+          [
+            -10.20083319167711,
+            -16.02116097372638
+          ],
+          [
+            -10.23525406493935,
+            -15.990974678039741
+          ],
+          [
+            -10.273320565092401,
+            -15.965539455817119
+          ],
+          [
+            -10.314381363764621,
+            -15.945290510762723
+          ],
+          [
+            -10.357733899306519,
+            -15.9305743079405
+          ],
+          [
+            -10.402636397815384,
+            -15.921642645660839
+          ],
+          [
+            -10.448320565092402,
+            -15.918648347141673
+          ],
+          [
+            -10.648320565092401,
+            -15.918648347141673
+          ],
+          [
+            -10.69400473236942,
+            -15.921642645660839
+          ],
+          [
+            -10.738907230878285,
+            -15.9305743079405
+          ],
+          [
+            -10.782259766420182,
+            -15.945290510762723
+          ],
+          [
+            -10.823320565092402,
+            -15.965539455817119
+          ],
+          [
+            -10.861387065245454,
+            -15.990974678039741
+          ],
+          [
+            -10.895807938507692,
+            -16.02116097372638
+          ],
+          [
+            -10.925994234194334,
+            -16.05558184698862
+          ],
+          [
+            -10.951429456416955,
+            -16.093648347141674
+          ],
+          [
+            -10.971678401471353,
+            -16.13470914581389
+          ],
+          [
+            -10.986394604293576,
+            -16.17806168135579
+          ],
+          [
+            -10.995326266573235,
+            -16.222964179864654
+          ],
+          [
+            -10.998320565092401,
+            -16.268648347141674
+          ],
+          [
+            -10.998320565092401,
+            -17.31864834714167
+          ],
+          [
+            -10.995326266573235,
+            -17.36433251441869
+          ],
+          [
+            -10.986394604293576,
+            -17.409235012927557
+          ],
+          [
+            -10.971678401471353,
+            -17.452587548469456
+          ],
+          [
+            -10.951429456416955,
+            -17.493648347141672
+          ],
+          [
+            -10.925994234194334,
+            -17.531714847294726
+          ],
+          [
+            -10.895807938507694,
+            -17.566135720556964
+          ],
+          [
+            -10.861387065245454,
+            -17.596322016243604
+          ],
+          [
+            -10.823320565092402,
+            -17.621757238466227
+          ],
+          [
+            -10.782259766420182,
+            -17.642006183520625
+          ],
+          [
+            -10.738907230878285,
+            -17.656722386342846
+          ],
+          [
+            -10.69400473236942,
+            -17.665654048622507
+          ],
+          [
+            -10.648320565092401,
+            -17.668648347141673
+          ],
+          [
+            -10.448320565092402,
+            -17.668648347141673
+          ],
+          [
+            -10.402636397815384,
+            -17.665654048622507
+          ],
+          [
+            -10.35773389930652,
+            -17.656722386342846
+          ],
+          [
+            -10.31438136376462,
+            -17.642006183520625
+          ],
+          [
+            -10.273320565092401,
+            -17.621757238466227
+          ],
+          [
+            -10.23525406493935,
+            -17.596322016243604
+          ],
+          [
+            -10.200833191677111,
+            -17.566135720556964
+          ],
+          [
+            -10.170646895990469,
+            -17.531714847294726
+          ],
+          [
+            -10.145211673767848,
+            -17.493648347141672
+          ],
+          [
+            -10.12496272871345,
+            -17.452587548469456
+          ],
+          [
+            -10.110246525891228,
+            -17.409235012927557
+          ],
+          [
+            -10.101314863611568,
+            -17.36433251441869
+          ],
+          [
+            -10.098320565092402,
+            -17.31864834714167
+          ]
+        ],
+        "depthMm": 0.03,
+        "centerZMm": -1.615
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#babdb7",
+      "basis": "Own31693 individualsilverpadcentroid fromnative1600pxrearphoto, published11signals. Approx2.14±.15mmpitch, not assumedstandard; contactheight/profile illustrative."
+    },
+    {
+      "name": "estimated-microphone-body",
+      "geometry": {
+        "shape": "plate",
+        "outlineMm": [
+          [
+            10.334907597535935,
+            -11.845981772990887
+          ],
+          [
+            10.334052083673315,
+            -11.832929153768882
+          ],
+          [
+            10.331500180164841,
+            -11.820099868480634
+          ],
+          [
+            10.327295550787063,
+            -11.807713429754378
+          ],
+          [
+            10.321510137914379,
+            -11.795981772990887
+          ],
+          [
+            10.314242931565058,
+            -11.785105630090015
+          ],
+          [
+            10.305618275654588,
+            -11.775271094872231
+          ],
+          [
+            10.295783740436807,
+            -11.766646438961763
+          ],
+          [
+            10.284907597535934,
+            -11.759379232612442
+          ],
+          [
+            10.273175940772443,
+            -11.753593819739757
+          ],
+          [
+            10.260789502046187,
+            -11.74938919036198
+          ],
+          [
+            10.247960216757939,
+            -11.746837286853506
+          ],
+          [
+            10.234907597535933,
+            -11.745981772990886
+          ],
+          [
+            7.834907597535934,
+            -11.745981772990886
+          ],
+          [
+            7.8218549783139295,
+            -11.746837286853506
+          ],
+          [
+            7.809025693025682,
+            -11.74938919036198
+          ],
+          [
+            7.796639254299425,
+            -11.753593819739757
+          ],
+          [
+            7.784907597535934,
+            -11.759379232612442
+          ],
+          [
+            7.774031454635062,
+            -11.766646438961763
+          ],
+          [
+            7.764196919417279,
+            -11.775271094872231
+          ],
+          [
+            7.75557226350681,
+            -11.785105630090015
+          ],
+          [
+            7.7483050571574905,
+            -11.795981772990887
+          ],
+          [
+            7.742519644284806,
+            -11.807713429754378
+          ],
+          [
+            7.738315014907027,
+            -11.820099868480634
+          ],
+          [
+            7.735763111398553,
+            -11.832929153768882
+          ],
+          [
+            7.734907597535934,
+            -11.845981772990887
+          ],
+          [
+            7.734907597535934,
+            -15.245981772990886
+          ],
+          [
+            7.735763111398553,
+            -15.259034392212891
+          ],
+          [
+            7.738315014907027,
+            -15.27186367750114
+          ],
+          [
+            7.742519644284806,
+            -15.284250116227396
+          ],
+          [
+            7.7483050571574905,
+            -15.295981772990887
+          ],
+          [
+            7.75557226350681,
+            -15.306857915891758
+          ],
+          [
+            7.764196919417279,
+            -15.316692451109542
+          ],
+          [
+            7.774031454635062,
+            -15.32531710702001
+          ],
+          [
+            7.784907597535934,
+            -15.332584313369331
+          ],
+          [
+            7.796639254299425,
+            -15.338369726242016
+          ],
+          [
+            7.809025693025682,
+            -15.342574355619794
+          ],
+          [
+            7.8218549783139295,
+            -15.345126259128268
+          ],
+          [
+            7.834907597535934,
+            -15.345981772990887
+          ],
+          [
+            10.234907597535933,
+            -15.345981772990887
+          ],
+          [
+            10.247960216757939,
+            -15.345126259128268
+          ],
+          [
+            10.260789502046187,
+            -15.342574355619794
+          ],
+          [
+            10.273175940772443,
+            -15.338369726242016
+          ],
+          [
+            10.284907597535934,
+            -15.332584313369331
+          ],
+          [
+            10.295783740436807,
+            -15.32531710702001
+          ],
+          [
+            10.305618275654588,
+            -15.316692451109542
+          ],
+          [
+            10.314242931565058,
+            -15.306857915891758
+          ],
+          [
+            10.321510137914379,
+            -15.295981772990887
+          ],
+          [
+            10.327295550787063,
+            -15.284250116227396
+          ],
+          [
+            10.331500180164841,
+            -15.27186367750114
+          ],
+          [
+            10.334052083673315,
+            -15.259034392212891
+          ],
+          [
+            10.334907597535935,
+            -15.245981772990886
+          ]
+        ],
+        "depthMm": 0.8,
+        "centerZMm": -2.0,
+        "subtract": [
+          {
+            "shape": "cylinder",
+            "radiusMm": 0.2,
+            "depthMm": 0.5,
+            "centerMm": [
+              9.034907597535934,
+              -12.71748135874068,
+              -2.4
+            ]
+          }
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#b6b9b7",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-microphone-well-floor",
+      "geometry": {
+        "shape": "plate",
+        "outlineMm": [
+          [
+            9.214907597535934,
+            -12.71648135874068
+          ],
+          [
+            9.213376227721847,
+            -12.69311717033329
+          ],
+          [
+            9.208808320441678,
+            -12.670152749667327
+          ],
+          [
+            9.201282033855454,
+            -12.647981024347327
+          ],
+          [
+            9.190926144813348,
+            -12.626981358740679
+          ],
+          [
+            9.177917845448064,
+            -12.607513062948119
+          ],
+          [
+            9.162479711368325,
+            -12.589909244908288
+          ],
+          [
+            9.144875893328495,
+            -12.574471110828549
+          ],
+          [
+            9.125407597535935,
+            -12.561462811463265
+          ],
+          [
+            9.104407931929286,
+            -12.551106922421159
+          ],
+          [
+            9.082236206609286,
+            -12.543580635834935
+          ],
+          [
+            9.059271785943324,
+            -12.539012728554766
+          ],
+          [
+            9.035907597535934,
+            -12.53748135874068
+          ],
+          [
+            9.033907597535935,
+            -12.53748135874068
+          ],
+          [
+            9.010543409128545,
+            -12.539012728554766
+          ],
+          [
+            8.987578988462582,
+            -12.543580635834935
+          ],
+          [
+            8.965407263142582,
+            -12.551106922421159
+          ],
+          [
+            8.944407597535934,
+            -12.561462811463265
+          ],
+          [
+            8.924939301743374,
+            -12.574471110828549
+          ],
+          [
+            8.907335483703543,
+            -12.589909244908288
+          ],
+          [
+            8.891897349623804,
+            -12.607513062948119
+          ],
+          [
+            8.87888905025852,
+            -12.626981358740679
+          ],
+          [
+            8.868533161216414,
+            -12.647981024347327
+          ],
+          [
+            8.86100687463019,
+            -12.670152749667327
+          ],
+          [
+            8.856438967350021,
+            -12.69311717033329
+          ],
+          [
+            8.854907597535934,
+            -12.71648135874068
+          ],
+          [
+            8.854907597535934,
+            -12.718481358740679
+          ],
+          [
+            8.856438967350021,
+            -12.741845547148069
+          ],
+          [
+            8.86100687463019,
+            -12.764809967814031
+          ],
+          [
+            8.868533161216414,
+            -12.786981693134031
+          ],
+          [
+            8.87888905025852,
+            -12.80798135874068
+          ],
+          [
+            8.891897349623804,
+            -12.82744965453324
+          ],
+          [
+            8.907335483703543,
+            -12.84505347257307
+          ],
+          [
+            8.924939301743374,
+            -12.86049160665281
+          ],
+          [
+            8.944407597535934,
+            -12.873499906018093
+          ],
+          [
+            8.965407263142582,
+            -12.8838557950602
+          ],
+          [
+            8.987578988462582,
+            -12.891382081646423
+          ],
+          [
+            9.010543409128545,
+            -12.895949988926592
+          ],
+          [
+            9.033907597535935,
+            -12.897481358740679
+          ],
+          [
+            9.035907597535934,
+            -12.897481358740679
+          ],
+          [
+            9.059271785943324,
+            -12.895949988926592
+          ],
+          [
+            9.082236206609286,
+            -12.891382081646423
+          ],
+          [
+            9.104407931929286,
+            -12.8838557950602
+          ],
+          [
+            9.125407597535935,
+            -12.873499906018093
+          ],
+          [
+            9.144875893328495,
+            -12.86049160665281
+          ],
+          [
+            9.162479711368325,
+            -12.84505347257307
+          ],
+          [
+            9.177917845448064,
+            -12.82744965453324
+          ],
+          [
+            9.190926144813348,
+            -12.80798135874068
+          ],
+          [
+            9.201282033855454,
+            -12.786981693134031
+          ],
+          [
+            9.208808320441678,
+            -12.764809967814031
+          ],
+          [
+            9.213376227721847,
+            -12.741845547148069
+          ],
+          [
+            9.214907597535934,
+            -12.718481358740679
+          ]
+        ],
+        "depthMm": 0.002,
+        "centerZMm": -2.151
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#161c20",
+      "basis": "Ownvisibleoffsetmicaperture; innerchannel/depthillustrative. No acoustictransport/PCBhole claim."
+    },
+    {
+      "name": "estimated-onboard-antenna",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          6.4,
+          1.8,
+          0.55
+        ],
+        "centerMm": [
+          6.776180698151951,
+          17.52278376139188,
+          -1.875
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#a54045",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-0",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          -0.4928131416837782,
+          17.688483844241922,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-1",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          -9.568788501026694,
+          17.72990886495443,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-2",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          9.19917864476386,
+          12.220381110190555,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-3",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          7.967145790554414,
+          12.054681027340513,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-4",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          7.104722792607802,
+          11.971830985915492,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-5",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          7.063655030800821,
+          4.1010770505385254,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-6",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          1.1498973305954825,
+          5.136702568351284,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-7",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          -1.108829568788501,
+          3.065451532725766,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-8",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          -1.7248459958932236,
+          2.36122618061309,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-9",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          -3.0800821355236137,
+          2.195526097763049,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-10",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          -4.845995893223819,
+          2.112676056338028,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-11",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          -5.503080082135523,
+          -6.4623032311516155,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-12",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          -3.2032854209445585,
+          -7.953603976801988,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-13",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          -2.792607802874743,
+          -10.107705053852527,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-14",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          -2.0944558521560572,
+          -10.687655343827672,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-15",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          3.490759753593429,
+          -14.623032311516155,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-16",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          1.8480492813141682,
+          -14.623032311516155,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-17",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          0.08213552361396304,
+          -14.623032311516155,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-18",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          -1.35523613963039,
+          -14.498757249378624,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-19",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          6.119096509240246,
+          -13.628831814415907,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-20",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          7.351129363449692,
+          -12.84175642087821,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-21",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          7.351129363449692,
+          -12.054681027340513,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    },
+    {
+      "name": "estimated-own-passive-22",
+      "geometry": {
+        "shape": "box",
+        "sizeMm": [
+          0.65,
+          1.0,
+          0.35
+        ],
+        "centerMm": [
+          9.117043121149896,
+          -7.1665285832642915,
+          -1.775
+        ]
+      },
+      "rotationRows": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "translationMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "role": "component",
+      "color": "#8b897e",
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry."
+    }
+  ],
+  "derivedParts": [],
+  "dimensions": {
+    "pcb": {
+      "sizeMm": [
+        30,
+        37.12,
+        null
+      ],
+      "illustrativeThicknessMm": 0.8,
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-5"
+      ],
+      "estimatedThicknessUncertaintyMm": 0.2
+    },
+    "display": {
+      "visibleSizeMm": [
+        27.972,
+        32.634
+      ],
+      "coverSizeMm": [
+        29.4,
+        36.4
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-4"
+      ],
+      "estimatedCoverSize": true,
+      "coverSizeUncertaintyMm": 0.5
+    }
+  },
+  "presentation": {
+    "screen": {
+      "shape": "rectangle",
+      "sizeMm": [
+        27.972,
+        32.634
+      ],
+      "positionMm": [
+        0,
+        0,
+        1.508
+      ],
+      "cornerRadiusMm": 3
+    },
+    "inspectionGroups": [
+      {
+        "id": "optical-stack",
+        "parts": [
+          "estimated-cover-glass",
+          "estimated-lcd-metal-tray",
+          "live-display"
+        ],
+        "offsetMm": [
+          45,
+          0,
+          13
+        ],
+        "sourceIds": [
+          "dimension-photo",
+          "cn-photo-4",
+          "cn-photo-5"
+        ],
+        "notes": "Own31693 estimatedflatLCD/metaltray diagnosticseparation. PCB/post/bodypositions retained; hiddenassembly unknown."
+      }
+    ]
+  },
+  "dimensionTargets": [
+    {
+      "part": "screen",
+      "sizeMm": [
+        27.972,
+        32.634,
+        null
+      ],
+      "toleranceMm": 0.001,
+      "sourceId": "dimension-photo"
+    }
+  ],
+  "validation": {
+    "display": {
+      "width": 240,
+      "height": 280
+    },
+    "controls": [],
+    "ledIndices": [],
+    "unknownPcbInspection": [],
+    "screenAspectRelativeTolerance": 0.001,
+    "visibleEstimatedPartCount": 71
+  },
+  "sourceSearch": {
+    "status": "no-retained-matching-CAD-in-recorded-resource-and-demo-inventory-scope",
+    "inspected": [
+      "overview",
+      "resources",
+      "archive-inventory",
+      "cn-store"
+    ],
+    "archiveMemberEntries": 5926,
+    "archiveSource": {
+      "url": "https://files.waveshare.com/wiki/ESP32-C6-LCD-1.69/ESP32-C6-LCD-1.69-Demo.zip",
+      "resolvedUrl": "https://files.waveshare.com/wiki/ESP32-C6-LCD-1.69/ESP32-C6-LCD-1.69-Demo.zip",
+      "requestedAt": "2026-11-23T19:05:07.771674Z",
+      "fetchedAt": "2026-11-23T19:05:16.443840Z",
+      "mediaType": "application/zip",
+      "bytes": 142983431,
+      "sha256": "8de271df9c2f78d938bc1480d5133efbe70ce1ddca51588d2f3c7ce6d23601f7",
+      "status": "fetched"
+    },
+    "repositoryCommit": null,
+    "repositoryTreeEntries": 0,
+    "notes": "Old5926entryvalue wasCRC32DemoZIPinventory, notpinnedGitTree. Retainedbeforemetadata/identity explicit; no globalCADabsenceclaim."
+  },
+  "materialBasis": "Published product photographs and explicit reconstruction estimates; unseen structures remain UNKNOWN.",
+  "assemblyNotes": "Front points toward +Z. Mechanical reconstruction is in millimetres; uncertain depth and hidden structures are not manufacturer measurements.",
+  "limitations": [
+    "This model is a dimension/photo reconstruction, not manufacturer CAD.",
+    "Unmeasured depths, corner radii and connector contact geometry are explicit illustrative estimates; no fit, drop-in enclosure or hardware acceptance claim.",
+    "Source photographs are unchanged. Any display artwork shown in them is reference only; the live screen receives the simulator framebuffer.",
+    "Published photograph is landscape. An explicit90-degree presentation choice gives27.972×32.634 mm for the240×280 portrait framebuffer; physical scan/touch orientation is not accepted from that aspect alone.",
+    "Glass/PCB separation, stack thickness and3 mm live-window corner radius are illustrative. BOOT/PWR remain exact workbench GPIO controls; no unmeasured3D actuator targets.",
+    "Own31693 photographedvisiblelayout replaces globalUNKNOWNPCB with estimatedparts; notmanufacturerCAD. 30x37.12board and26x29mountcentres are published; allheights, borethreads, inneremissive/transmission/currentPCBversion/hiddenBOM/mating remainunknown.",
+    "BAT/SPKlongaxes differ inownphoto. Body-viewrear normals referonlytovisibleopaquesurfaces; physicalinsertionnormal, PHvsMXseries/key/polarity remainunknown. NoTF or largeoccupiedrearLCD-ZIF is sourced; no separatefinishedcase is inferred. No31538geometry/pose/cover copied.",
+    "Old sourceSearch mislabeled5926DemoZIPmemberinventory asrepositorytree. Thismetadataisexplicitlycorrected; originalinventorybytes/CRC32, sources, UTC and beforemetadata remainretained. No globalCADabsenceclaim."
+  ],
+  "referencePhotos": [
+    {
+      "sourceId": "dimension-photo",
+      "file": "dimension-photo.webp",
+      "views": "Original manufacturer image, unchanged."
+    },
+    {
+      "sourceId": "photo-0",
+      "file": "photo-0.webp",
+      "views": "Original manufacturer image, unchanged."
+    },
+    {
+      "sourceId": "photo-1",
+      "file": "photo-1.webp",
+      "views": "Original manufacturer image, unchanged."
+    },
+    {
+      "sourceId": "cn-photo-3",
+      "file": "cn-photo-3.jpg",
+      "views": "Own31693 rawmanufacturerphotograph unchanged."
+    },
+    {
+      "sourceId": "cn-photo-4",
+      "file": "cn-photo-4.jpg",
+      "views": "Own31693 rawmanufacturerphotograph unchanged."
+    },
+    {
+      "sourceId": "cn-photo-5",
+      "file": "cn-photo-5.jpg",
+      "views": "Own31693 rawmanufacturerphotograph unchanged."
+    }
+  ],
+  "photoRegistration": {
+    "sourceId": "cn-photo-3",
+    "pixelFromModelXY": [
+      [
+        -24.35,
+        0,
+        800
+      ],
+      [
+        0,
+        -24.14,
+        604
+      ]
+    ],
+    "publishedMountCentreLatticeMm": [
+      26.0,
+      29.0
+    ],
+    "observationTolerancePx": 5,
+    "sourceMeasurements": "visible-source-measurements.json",
+    "notFullCameraCalibration": true
+  },
+  "connectorAnchors": [
+    {
+      "id": "mount-posts",
+      "type": "mount-post-bore-group-estimated",
+      "parentPart": "estimated-pcb-board",
+      "positionMm": [
+        0,
+        0,
+        -4.6
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          13,
+          14.5,
+          -4.6
+        ],
+        [
+          13.45,
+          14.5,
+          -4.6
+        ],
+        [
+          13.0,
+          14.95,
+          -4.6
+        ],
+        [
+          12.55,
+          14.5,
+          -4.6
+        ],
+        [
+          13.0,
+          14.05,
+          -4.6
+        ],
+        [
+          -13,
+          14.5,
+          -4.6
+        ],
+        [
+          -12.55,
+          14.5,
+          -4.6
+        ],
+        [
+          -13.0,
+          14.95,
+          -4.6
+        ],
+        [
+          -13.45,
+          14.5,
+          -4.6
+        ],
+        [
+          -13.0,
+          14.05,
+          -4.6
+        ],
+        [
+          13,
+          -14.5,
+          -4.6
+        ],
+        [
+          13.45,
+          -14.5,
+          -4.6
+        ],
+        [
+          13.0,
+          -14.05,
+          -4.6
+        ],
+        [
+          12.55,
+          -14.5,
+          -4.6
+        ],
+        [
+          13.0,
+          -14.95,
+          -4.6
+        ],
+        [
+          -13,
+          -14.5,
+          -4.6
+        ],
+        [
+          -12.55,
+          -14.5,
+          -4.6
+        ],
+        [
+          -13.0,
+          -14.05,
+          -4.6
+        ],
+        [
+          -13.45,
+          -14.5,
+          -4.6
+        ],
+        [
+          -13.0,
+          -14.95,
+          -4.6
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "allowConnections": false,
+      "basis": "Own31693 published26x29mountcentregrid and20actualhole-interior visualsamples",
+      "notes": "Readonlyfourrearvisiblepost-bore observations. Centre datum lies betweenposts; all20samples are actualdistinctboreinteriors, not centrePCB. Diameters/depth/threads/through-PCBfit unknownestimates; no mechanicalattachment permission."
+    },
+    {
+      "id": "usb-c",
+      "type": "USB-C-estimated",
+      "parentPart": "estimated-usb-c-shell",
+      "positionMm": [
+        -15.1,
+        -0.4,
+        -2.9
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -15.1,
+          -3.703232998312527,
+          -1.8499999999999999
+        ],
+        [
+          -15.1,
+          -2.0516164991562635,
+          -1.8499999999999999
+        ],
+        [
+          -15.1,
+          -0.4,
+          -1.8499999999999999
+        ],
+        [
+          -15.1,
+          1.2516164991562637,
+          -1.8499999999999999
+        ],
+        [
+          -15.1,
+          2.9032329983125273,
+          -1.8499999999999999
+        ],
+        [
+          -15.1,
+          -4.275,
+          -2.9
+        ],
+        [
+          -15.1,
+          -2.3375000000000004,
+          -2.9
+        ],
+        [
+          -15.1,
+          -0.4,
+          -2.9
+        ],
+        [
+          -15.1,
+          1.5375000000000005,
+          -2.9
+        ],
+        [
+          -15.1,
+          3.4750000000000005,
+          -2.9
+        ],
+        [
+          -15.1,
+          -3.703232998312527,
+          -3.95
+        ],
+        [
+          -15.1,
+          -2.0516164991562635,
+          -3.95
+        ],
+        [
+          -15.1,
+          -0.4,
+          -3.95
+        ],
+        [
+          -15.1,
+          1.2516164991562637,
+          -3.95
+        ],
+        [
+          -15.1,
+          2.9032329983125273,
+          -3.95
+        ]
+      ],
+      "sourceIds": [
+        "overview",
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "allowConnections": false,
+      "basis": "Own31693 photographedside-facingUSBentry; explicitestimatedlipZ/profile",
+      "notes": "ReadonlyestimatedUSBvisualfocus, XY±.6mm andZ/profile±1mm. Actualmouthside is sourced; contact/matingplane/tips/seriesfit unknown. No USBtransport/wiring/routing added."
+    },
+    {
+      "id": "battery-body-view",
+      "type": "2P-visible-body-reference",
+      "parentPart": "estimated-battery-body",
+      "positionMm": [
+        -10.884804928131416,
+        8.616404308202155,
+        -5.5
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -11.184804928131417,
+          8.016404308202155,
+          -5.5
+        ],
+        [
+          -11.184804928131417,
+          8.616404308202155,
+          -5.5
+        ],
+        [
+          -11.184804928131417,
+          9.216404308202154,
+          -5.5
+        ],
+        [
+          -10.884804928131416,
+          8.016404308202155,
+          -5.5
+        ],
+        [
+          -10.884804928131416,
+          8.616404308202155,
+          -5.5
+        ],
+        [
+          -10.884804928131416,
+          9.216404308202154,
+          -5.5
+        ],
+        [
+          -10.584804928131417,
+          8.016404308202155,
+          -5.5
+        ],
+        [
+          -10.584804928131417,
+          8.616404308202155,
+          -5.5
+        ],
+        [
+          -10.584804928131417,
+          9.216404308202154,
+          -5.5
+        ]
+      ],
+      "sourceIds": [
+        "overview",
+        "current-schematic",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "allowConnections": false,
+      "basis": "Own31693 visiblebodyrearplastic-surface observation; not mating-mouthframe",
+      "notes": "Readonlybodyreference onvisibleplastic, withnineopaquesurfacepoints. Rearnormal is not an acceptedinsertion/outwardmatingnormal. BATlongY/SPKlongX fromthisSKUphotos, not31538. XY±.6mm/depth±1mm; vendor/polarity/key/PH-MXseries unknown; no wiring/runtimepermission."
+    },
+    {
+      "id": "speaker-body-view",
+      "type": "2P-visible-body-reference",
+      "parentPart": "estimated-speaker-body",
+      "positionMm": [
+        -10.020533880903491,
+        -9.440679370339684,
+        -5.5
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        -1.0,
+        6.123233995736766e-17,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -9.420533880903491,
+          -9.740679370339684,
+          -5.5
+        ],
+        [
+          -10.020533880903491,
+          -9.740679370339684,
+          -5.5
+        ],
+        [
+          -10.62053388090349,
+          -9.740679370339684,
+          -5.5
+        ],
+        [
+          -9.420533880903491,
+          -9.440679370339684,
+          -5.5
+        ],
+        [
+          -10.020533880903491,
+          -9.440679370339684,
+          -5.5
+        ],
+        [
+          -10.62053388090349,
+          -9.440679370339684,
+          -5.5
+        ],
+        [
+          -9.420533880903491,
+          -9.140679370339685,
+          -5.5
+        ],
+        [
+          -10.020533880903491,
+          -9.140679370339685,
+          -5.5
+        ],
+        [
+          -10.62053388090349,
+          -9.140679370339685,
+          -5.5
+        ]
+      ],
+      "sourceIds": [
+        "overview",
+        "current-schematic",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "allowConnections": false,
+      "basis": "Own31693 visiblebodyrearplastic-surface observation; not mating-mouthframe",
+      "notes": "Readonlybodyreference onvisibleplastic, withnineopaquesurfacepoints. Rearnormal is not an acceptedinsertion/outwardmatingnormal. BATlongY/SPKlongX fromthisSKUphotos, not31538. XY±.6mm/depth±1mm; vendor/polarity/key/PH-MXseries unknown; no wiring/runtimepermission."
+    },
+    {
+      "id": "rear-pad-row",
+      "type": "solder-pad-row-11",
+      "parentPart": "estimated-pcb-board",
+      "positionMm": [
+        0.19774499723725986,
+        -16.712887294757852,
+        -1.6299999999999992
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        -1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          10.901606917453798,
+          -16.638559092792047,
+          -1.63
+        ],
+        [
+          8.769425314168378,
+          -16.664335807787904,
+          -1.63
+        ],
+        [
+          6.6249160303901435,
+          -16.67938571665286,
+          -1.63
+        ],
+        [
+          4.49877797207392,
+          -16.68246135874068,
+          -1.63
+        ],
+        [
+          2.3562210981519494,
+          -16.68081179577465,
+          -1.63
+        ],
+        [
+          0.21847860903490932,
+          -16.70449708492129,
+          -1.63
+        ],
+        [
+          -1.9240814164271043,
+          -16.718575208367852,
+          -1.63
+        ],
+        [
+          -4.077910370431212,
+          -16.731345422120963,
+          -1.63
+        ],
+        [
+          -6.249173988090348,
+          -16.777401801159904,
+          -1.63
+        ],
+        [
+          -8.394744631622176,
+          -16.770738606876552,
+          -1.63
+        ],
+        [
+          -10.548320565092402,
+          -16.793648347141673,
+          -1.63
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "photo-0",
+        "cn-photo-3"
+      ],
+      "allowConnections": false,
+      "basis": "Own31693 elevenindividuallyobservedsilverrearcontactcentres",
+      "notes": "Readonlyactualflatcontact-surface observations, not holes. Labelorder18/9/D+/D-/SCL/SDA/TX/RX/3V3/GND/5V preserved as sourceinventory; no newelectrical endpoints or solder/wiring permission. Z/profile estimated."
+    },
+    {
+      "id": "microphone-aperture",
+      "type": "microphone-aperture-estimated",
+      "parentPart": "estimated-microphone-body",
+      "positionMm": [
+        9.034907597535934,
+        -12.71748135874068,
+        -2.4
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          9.034907597535934,
+          -12.71748135874068,
+          -2.4
+        ],
+        [
+          9.134907597535934,
+          -12.71748135874068,
+          -2.4
+        ],
+        [
+          9.034907597535934,
+          -12.61748135874068,
+          -2.4
+        ],
+        [
+          8.934907597535934,
+          -12.71748135874068,
+          -2.4
+        ],
+        [
+          9.034907597535934,
+          -12.817481358740679,
+          -2.4
+        ]
+      ],
+      "sourceIds": [
+        "overview",
+        "photo-1",
+        "cn-photo-3"
+      ],
+      "allowConnections": false,
+      "basis": "Own31693 actualoffcentreMICvisiblebore, illustrativedepth",
+      "notes": "ReadonlyMICaperturelocation; diameter.4/depth.25mm illustrative. No audio transport/route/wiring or hiddenchannel accepted."
+    }
+  ],
+  "photoDerivedReconstruction": {
+    "inputModelSha256": "09573c0cc19e9915c285c19ef9e0b39c9be12775d10e33404c1bbc46f369dcba",
+    "generator": "tools/build-waveshare-c6lcd169-visible-20261203.py",
+    "generatorSha256": "93e8c454a4248e8907a1e88f73cd599ce4e7d38ecbfb6ea9a93b93f0ffcb2378",
+    "sourceMeasurementsSha256": "6d8fc73371540379cf20c0c943ba7473c9e08ca8d672bd5311b859bbbbc816ae",
+    "newOwnedSuccessfulBodyCaptures": 5,
+    "newSourceRecordsAppended": 5,
+    "allPartsEstimated": true,
+    "xyUncertaintyMm": 0.6,
+    "depthHeightUncertaintyMm": 1.0,
+    "physicalEntryNormalsUnknown": [
+      "battery",
+      "speaker"
+    ],
+    "oldSourcesOriginalUtcExactPrefix": true,
+    "baselineGenerator": {
+      "path": "tools/build-waveshare-models.py",
+      "sha256": "2966cc7b65cff4a819cd53b2fbb39099edee0228967004cecd290090453728d3"
+    },
+    "sourceSearchCorrection": {
+      "originalSearchMetadata": {
+        "status": "no-matching-CAD-in-recorded-scope",
+        "inspected": [
+          "overview",
+          "resources",
+          "product",
+          "repository-tree"
+        ],
+        "repositoryCommit": null,
+        "repositoryTreeTruncated": false,
+        "repositoryTreeEntries": 5926,
+        "result": "Canonical resources and the complete pinned official repository tree were inspected for CAD/STEP/mechanical files. No matching solid assembly was exposed in this recorded scope. This is not a global assertion that no CAD exists."
+      },
+      "actualArchiveInventoryMethod": "derived-ZIP-central-directory",
+      "actualArchiveSource": {
+        "url": "https://files.waveshare.com/wiki/ESP32-C6-LCD-1.69/ESP32-C6-LCD-1.69-Demo.zip",
+        "resolvedUrl": "https://files.waveshare.com/wiki/ESP32-C6-LCD-1.69/ESP32-C6-LCD-1.69-Demo.zip",
+        "requestedAt": "2026-11-23T19:05:07.771674Z",
+        "fetchedAt": "2026-11-23T19:05:16.443840Z",
+        "mediaType": "application/zip",
+        "bytes": 142983431,
+        "sha256": "8de271df9c2f78d938bc1480d5133efbe70ce1ddca51588d2f3c7ce6d23601f7",
+        "status": "fetched"
+      },
+      "actualZipMemberCount": 5926,
+      "actualGitCommit": null,
+      "CRC32MemberInventoryIsNotPinnedGitTree": true,
+      "newScope": "Recordedoldresources andDemoZIPmemberinventory containno retainedmatchingSTEP/CAD. RepositoryGitsearchnotproven bythisinventory; globalCADabsence notclaimed."
+    },
+    "wholeProductAccepted": false
+  }
+}

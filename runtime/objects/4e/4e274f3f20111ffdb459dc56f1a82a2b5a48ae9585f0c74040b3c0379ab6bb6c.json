@@ -1,0 +1,2385 @@
+{
+  "schemaVersion": "1",
+  "id": "waveshare-esp32-s3-touch-lcd-1-85b-sku-34556",
+  "kind": "product",
+  "catalogId": "waveshare-esp32-s3-touch-lcd-1-85b-sku-34556",
+  "title": "Waveshare ESP32-S3-Touch-LCD-1.85B-EN",
+  "summary": "16MiB Flash /8MiB PSRAM，360×360 ST77916圆屏与CST816S触控；实现精确QSPI四数据脚、RST/背光、触摸寄存器和4bit SDMMC。",
+  "summarySourceIds": [
+    "official-store",
+    "official-overview"
+  ],
+  "updatedAt": "2026-12-03T00:26:56.758363Z",
+  "hardwareRevision": "unspecified",
+  "identity": {
+    "listingId": "esp32-s3-touch-lcd-1.85b",
+    "sku": "34556",
+    "storeOptions": {
+      "3.7V MX1.25 Lithium Batt": "NOT Included"
+    },
+    "manufacturerProductNames": [
+      "ESP32-S3-Touch-LCD-1.85B-EN"
+    ]
+  },
+  "facts": [
+    {
+      "id": "store-sku",
+      "label": "精确商店SKU",
+      "value": "34556",
+      "basis": "official",
+      "sourceIds": [
+        "official-store"
+      ]
+    },
+    {
+      "id": "store-options",
+      "label": "此SKU的选项",
+      "value": {
+        "3.7V MX1.25 Lithium Batt": "NOT Included"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-store"
+      ]
+    },
+    {
+      "id": "model-name",
+      "label": "厂家命名",
+      "value": "ESP32-S3-Touch-LCD-1.85B-EN",
+      "basis": "official",
+      "sourceIds": [
+        "official-store"
+      ]
+    },
+    {
+      "id": "physical-memory",
+      "label": "主控存储容量",
+      "value": {
+        "flashMiB": 16,
+        "psramMiB": 8
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-overview"
+      ],
+      "notes": "容量属于此SKU/已注明硬件版本；不从通用ESP32名称推断。"
+    },
+    {
+      "id": "display-spec",
+      "label": "屏幕规格",
+      "value": {
+        "width": 360,
+        "height": 360,
+        "type": "LCD round",
+        "bus": "QSPI",
+        "controller": "ST77916",
+        "touch": true,
+        "attachment": "onboard"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-overview"
+      ]
+    },
+    {
+      "id": "board-wiring",
+      "label": "本次实现的源代码接线",
+      "value": {
+        "qspi": {
+          "clock": 40,
+          "data": [
+            46,
+            45,
+            42,
+            41
+          ],
+          "cs": 21,
+          "reset": 3,
+          "backlight": 5
+        },
+        "i2c": {
+          "sda": 11,
+          "scl": 10,
+          "touch": 21,
+          "rtc": 81,
+          "es8311": 24,
+          "es7210": 64
+        },
+        "touch": {
+          "reset": 1,
+          "irq": 4
+        },
+        "sdmmc": [
+          15,
+          14,
+          16,
+          17,
+          12,
+          13
+        ]
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-overview",
+        "board-source-0",
+        "board-source-1",
+        "board-source-2",
+        "board-source-3",
+        "board-source-4",
+        "board-source-5",
+        "board-source-6",
+        "board-source-7",
+        "board-source-8",
+        "board-source-9",
+        "board-source-10"
+      ]
+    },
+    {
+      "id": "factory-candidates",
+      "label": "官方原版镜像调查",
+      "value": [
+        {
+          "name": "ESP32-S3-Touch-LCD-1.85B_FactoryOnly_20261109.bin",
+          "sha256": "10dbcd2655fe44249840ff2b8879ff11152a7d73e1d6a3ebd8311c1f8e2b3b05",
+          "bytes": 10514658,
+          "mergedS3ChecksumsPass": true
+        }
+      ],
+      "basis": "official",
+      "sourceIds": [
+        "official-overview",
+        "board-source-0",
+        "board-source-1",
+        "board-source-2",
+        "board-source-3",
+        "board-source-4",
+        "board-source-5",
+        "board-source-6",
+        "board-source-7",
+        "board-source-8",
+        "board-source-9",
+        "board-source-10"
+      ],
+      "notes": "厂家README明确20261109为当前出厂应用并从0x0刷写；此版本有语音模型但故意不含用户徽章图片assets分区。该分区不能据此替换为假图或旧固件；尚未执行完整应用。"
+    },
+    {
+      "id": "s3touch185b-shared-visible-reconstruction-20261203",
+      "label": "本型号共享外壳、TF槽与关闭USB盖的观察位置",
+      "group": "mechanical",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "official-overview",
+        "visible-cn-case-material",
+        "visible-cn-en-photo-1",
+        "visible-cn-en-photo-3",
+        "visible-cn-en-store",
+        "visible-cn-exterior-labels",
+        "visible-cn-photo-1",
+        "visible-cn-photo-3",
+        "visible-cn-photo-4",
+        "visible-cn-photo-5",
+        "visible-cn-store",
+        "visible-tf-insertion-demo",
+        "visible-current-exact-overview",
+        "visible-current-exact-resources",
+        "visible-current-hardware-directory",
+        "visible-current-onboard-resources",
+        "visible-fixed-repository-schematic"
+      ],
+      "value": {
+        "artifactKind": "Platform-derived own34554/34556 shared finishedcase, externally accessible TF slot and CLOSED USB-cover observation",
+        "manufacturerStatement": false,
+        "materialCommit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+        "affectedCatalogIds": [
+          "waveshare-esp32-s3-touch-lcd-1-85b",
+          "waveshare-esp32-s3-touch-lcd-1-85b-sku-34556"
+        ],
+        "sharedPhysicalModelCount": 1,
+        "selectedCatalogId": "waveshare-esp32-s3-touch-lcd-1-85b-sku-34556",
+        "sku": "34556",
+        "baseIncludesBatteryEnOmitsBattery": true,
+        "noBatteryInstallationOrBarePoseAccepted": true,
+        "finalModel": {
+          "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/model.json",
+          "sha256": "ab67a16290c2dc9183b280be2773801648bb472fc687f734ff06839a5c9980a3",
+          "bytes": 50804
+        },
+        "finalModelPlan": {
+          "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/model-plan.json",
+          "sha256": "899d03bf4688fa88020a7d8f562a7183c2d4a7c9c3dc5efe6216a6721b7f57b4",
+          "bytes": 199744
+        },
+        "finalGeometry": {
+          "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/geometry.bin.gz",
+          "sha256": "8fe0ab1db3dc293d49e8e725d1800d07b072b274c8f48959d7eaef6fd0ebc232",
+          "bytes": 1108923
+        },
+        "nativePartCount": 8,
+        "roleShellParts": [
+          "estimated-unibody-case",
+          "estimated-twist-rear-cover"
+        ],
+        "allNativePartsEstimatedNotManufacturerCad": true,
+        "sourceDimensions": {
+          "caseDiameterMm": 61.6,
+          "caseDepthMm": 14.6,
+          "glassDiameterMm": 55,
+          "activeAreaDiameterMm": 45.68,
+          "viewAreaDiameterMm": 46.08,
+          "sourceIds": [
+            "dimension-photo"
+          ],
+          "aaVaGlassNotInterchanged": true
+        },
+        "originalFramebufferProjection": {
+          "shape": "circle",
+          "sizeMm": [
+            45.68,
+            45.68
+          ],
+          "positionMm": [
+            0,
+            0,
+            7.34
+          ],
+          "basis": "Official diameter45.68 mm AA; VA46.08 mm and glass55.00 mm are not substituted for AA."
+        },
+        "viewingSurfaceNotInnerEmissiveOrTransmissionStack": true,
+        "connectorAnchors": [
+          {
+            "id": "tf-case-access",
+            "type": "microSD-case-access-estimated",
+            "parentPart": "estimated-unibody-case",
+            "positionMm": [
+              -30.593574401664934,
+              0,
+              2.3
+            ],
+            "normal": [
+              -1,
+              0,
+              0
+            ],
+            "tangent": [
+              0,
+              -1,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                -30.593574401664934,
+                -5.7,
+                1.65
+              ],
+              [
+                -30.593574401664934,
+                -2.85,
+                1.65
+              ],
+              [
+                -30.593574401664934,
+                0,
+                1.65
+              ],
+              [
+                -30.593574401664934,
+                2.85,
+                1.65
+              ],
+              [
+                -30.593574401664934,
+                5.7,
+                1.65
+              ],
+              [
+                -30.593574401664934,
+                -5.7,
+                2.3
+              ],
+              [
+                -30.593574401664934,
+                -2.85,
+                2.3
+              ],
+              [
+                -30.593574401664934,
+                0,
+                2.3
+              ],
+              [
+                -30.593574401664934,
+                2.85,
+                2.3
+              ],
+              [
+                -30.593574401664934,
+                5.7,
+                2.3
+              ],
+              [
+                -30.593574401664934,
+                -5.7,
+                2.9499999999999997
+              ],
+              [
+                -30.593574401664934,
+                -2.85,
+                2.9499999999999997
+              ],
+              [
+                -30.593574401664934,
+                0,
+                2.9499999999999997
+              ],
+              [
+                -30.593574401664934,
+                2.85,
+                2.9499999999999997
+              ],
+              [
+                -30.593574401664934,
+                5.7,
+                2.9499999999999997
+              ]
+            ],
+            "sourceIds": [
+              "dimension-photo",
+              "cn-exterior-labels",
+              "tf-insertion-demo",
+              "cn-photo-4"
+            ],
+            "allowConnections": false,
+            "basis": "Own official exterior slot and direct insertion video, case-access visual focus only. Case-entry estimate±2.5mm/angular±5deg; actual metal/contact/mating plane unknown.",
+            "notes": "Existing SDMMC interface receives only a case-opening visual alias. Source video confirms access without removing rear cover; no new electrical/transport/runtime/wiring permission or exact mating claim."
+          },
+          {
+            "id": "usb-cover",
+            "type": "USB-closed-cover-surface-observation",
+            "parentPart": "estimated-usb-cover",
+            "positionMm": [
+              30.920087130831202,
+              0,
+              -0.2
+            ],
+            "normal": [
+              1,
+              0,
+              0
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                29.93356371903017,
+                -6.8,
+                -2.4000000000000004
+              ],
+              [
+                30.504359771074515,
+                -3.4,
+                -2.4000000000000004
+              ],
+              [
+                30.696962877506614,
+                0,
+                -2.4000000000000004
+              ],
+              [
+                30.503797164337715,
+                3.4,
+                -2.4000000000000004
+              ],
+              [
+                29.933563719011694,
+                6.8,
+                -2.4000000000000004
+              ],
+              [
+                30.162883860058592,
+                -6.8,
+                -0.2
+              ],
+              [
+                30.72915165063467,
+                -3.4,
+                -0.2
+              ],
+              [
+                30.920087130831202,
+                0,
+                -0.2
+              ],
+              [
+                30.7284905835635,
+                3.4,
+                -0.2
+              ],
+              [
+                30.162883860011036,
+                6.8,
+                -0.2
+              ],
+              [
+                30.00406362753322,
+                -6.8,
+                2.0
+              ],
+              [
+                30.573467555807888,
+                -3.4,
+                2.0
+              ],
+              [
+                30.766666686002097,
+                0,
+                2.0
+              ],
+              [
+                30.572874679402958,
+                3.4,
+                2.0
+              ],
+              [
+                30.0040636275058,
+                6.8,
+                2.0
+              ]
+            ],
+            "sourceIds": [
+              "dimension-photo",
+              "cn-exterior-labels",
+              "cn-photo-3",
+              "cn-en-photo-3"
+            ],
+            "allowConnections": false,
+            "basis": "Source-bound opaque CLOSED silicone-cover surface, geometry-derived actual surface samples with .003mm rendering separation. Not an aperture or underlying socket frame.",
+            "notes": "Observe closed Type-C cover only. Hidden USB socket installation/mating remains unknown and physically covered; surface camera visibility never asserts free insertion. No new electrical endpoint, runtime, bridge or wiring permission."
+          }
+        ],
+        "tfCaseAccessNotMetalOrMatingFrame": true,
+        "closedUsbCoverNotOpenSocketOrInsertionClearance": true,
+        "unknownPcb": {
+          "id": "pcb-inner-unknown",
+          "kind": "pcb-placeholder",
+          "geometry": {
+            "sizeMm": [
+              51.6,
+              51.6,
+              1
+            ],
+            "centerMm": [
+              0,
+              0,
+              0
+            ],
+            "labelSide": "both",
+            "shape": "polygon",
+            "outlineMm": [
+              [
+                9.699999999999998,
+                -23.90711191256694
+              ],
+              [
+                11.05600115417687,
+                -23.31104541797385
+              ],
+              [
+                12.375560317464302,
+                -22.638142742477857
+              ],
+              [
+                13.654328054443832,
+                -21.890621859180435
+              ],
+              [
+                14.888089383444331,
+                -21.07094669231955
+              ],
+              [
+                16.07277766965959,
+                -20.181818995860905
+              ],
+              [
+                17.204488029295632,
+                -19.226169448172023
+              ],
+              [
+                18.279490200566098,
+                -18.20714799213232
+              ],
+              [
+                19.2942408391112,
+                -17.12811345251933
+              ],
+              [
+                20.245395197312938,
+                -15.99262246489356
+              ],
+              [
+                21.12981814901018,
+                -14.804417752473755
+              ],
+              [
+                21.9445945232746,
+                -13.56741578964345
+              ],
+              [
+                22.68703871318614,
+                -12.285693892751576
+              ],
+              [
+                23.35470352793617,
+                -10.963476780757366
+              ],
+              [
+                23.945388259080737,
+                -9.605122650017458
+              ],
+              [
+                24.457145934356483,
+                -8.215108809114474
+              ],
+              [
+                24.8882897351497,
+                -6.798016921076481
+              ],
+              [
+                25.237398556465784,
+                -5.358517901630899
+              ],
+              [
+                25.50332169107267,
+                -3.901356523270097
+              ],
+              [
+                25.685182622378743,
+                -2.4313357758757004
+              ],
+              [
+                25.78238191354337,
+                -0.9533010354509021
+              ],
+              [
+                25.794599183297258,
+                0.5278759068572301
+              ],
+              [
+                25.721794161960005,
+                2.0073129028031786
+              ],
+              [
+                25.564206824174097,
+                3.4801335392267236
+              ],
+              [
+                25.322356597917846,
+                4.941483211333065
+              ],
+              [
+                24.99704065240452,
+                6.386545124089837
+              ],
+              [
+                24.58933127051084,
+                7.81055616899833
+              ],
+              [
+                24.10057231439575,
+                9.208822623906977
+              ],
+              [
+                23.532374795959274,
+                10.576735624118657
+              ],
+              [
+                22.88661156674162,
+                11.909786353796976
+              ],
+              [
+                22.165411144765514,
+                13.203580907598695
+              ],
+              [
+                21.371150698669112,
+                14.453854773546565
+              ],
+              [
+                20.506448212254764,
+                15.656486889405091
+              ],
+              [
+                19.574153855280287,
+                16.807513226227606
+              ],
+              [
+                18.577340588935666,
+                17.90313985430163
+              ],
+              [
+                17.519294036970756,
+                18.939755448425437
+              ],
+              [
+                16.403501655860047,
+                19.913943191296813
+              ],
+              [
+                15.23364123970108,
+                20.822492035778968
+              ],
+              [
+                14.013568797735621,
+                21.662407288921763
+              ],
+              [
+                12.747305844451082,
+                22.430920482851864
+              ],
+              [
+                11.439026144155555,
+                23.125498499996183
+              ],
+              [
+                10.093041953717867,
+                23.743851922560733
+              ],
+              [
+                8.713789808818609,
+                24.28394257874386
+              ],
+              [
+                7.30581590056232,
+                24.74399026081062
+              ],
+              [
+                5.873761090651309,
+                25.122478592884715
+              ],
+              [
+                4.422345614513205,
+                25.418160029116898
+              ],
+              [
+                2.956353522802568,
+                25.630059965755308
+              ],
+              [
+                1.480616912559276,
+                25.75747995356385
+              ],
+              [
+                -9.87770724323153e-15,
+                25.8
+              ],
+              [
+                -1.4806169125592843,
+                25.75747995356385
+              ],
+              [
+                -2.956353522802576,
+                25.630059965755304
+              ],
+              [
+                -4.422345614513224,
+                25.418160029116894
+              ],
+              [
+                -5.873761090651317,
+                25.122478592884715
+              ],
+              [
+                -7.305815900562327,
+                24.74399026081062
+              ],
+              [
+                -8.713789808818627,
+                24.283942578743854
+              ],
+              [
+                -10.093041953717874,
+                23.74385192256073
+              ],
+              [
+                -11.439026144155562,
+                23.12549849999618
+              ],
+              [
+                -12.7473058444511,
+                22.430920482851857
+              ],
+              [
+                -14.013568797735626,
+                21.66240728892176
+              ],
+              [
+                -15.23364123970109,
+                20.82249203577896
+              ],
+              [
+                -16.40350165586006,
+                19.9139431912968
+              ],
+              [
+                -17.519294036970763,
+                18.93975544842543
+              ],
+              [
+                -18.577340588935673,
+                17.903139854301628
+              ],
+              [
+                -19.5741538552803,
+                16.80751322622759
+              ],
+              [
+                -20.50644821225477,
+                15.656486889405079
+              ],
+              [
+                -21.371150698669116,
+                14.453854773546558
+              ],
+              [
+                -22.165411144765525,
+                13.20358090759868
+              ],
+              [
+                -22.886611566741628,
+                11.909786353796964
+              ],
+              [
+                -23.532374795959278,
+                10.57673562411865
+              ],
+              [
+                -24.100572314395762,
+                9.20882262390696
+              ],
+              [
+                -24.58933127051084,
+                7.8105561689983265
+              ],
+              [
+                -24.99704065240453,
+                6.386545124089818
+              ],
+              [
+                -25.32235659791785,
+                4.941483211333045
+              ],
+              [
+                -25.564206824174097,
+                3.48013353922671
+              ],
+              [
+                -25.721794161960005,
+                2.00731290280317
+              ],
+              [
+                -25.79459918329726,
+                0.5278759068572219
+              ],
+              [
+                -25.78238191354337,
+                -0.9533010354509048
+              ],
+              [
+                -25.68518262237874,
+                -2.4313357758757204
+              ],
+              [
+                -25.503321691072667,
+                -3.901356523270116
+              ],
+              [
+                -25.23739855646578,
+                -5.358517901630913
+              ],
+              [
+                -24.888289735149694,
+                -6.798016921076493
+              ],
+              [
+                -24.45714593435648,
+                -8.215108809114481
+              ],
+              [
+                -23.945388259080737,
+                -9.605122650017462
+              ],
+              [
+                -23.35470352793616,
+                -10.963476780757386
+              ],
+              [
+                -22.687038713186134,
+                -12.285693892751594
+              ],
+              [
+                -21.944594523274596,
+                -13.567415789643462
+              ],
+              [
+                -21.129818149010173,
+                -14.804417752473764
+              ],
+              [
+                -20.24539519731293,
+                -15.99262246489357
+              ],
+              [
+                -19.294240839111197,
+                -17.128113452519333
+              ],
+              [
+                -18.279490200566084,
+                -18.207147992132334
+              ],
+              [
+                -17.204488029295618,
+                -19.226169448172037
+              ],
+              [
+                -16.07277766965957,
+                -20.181818995860922
+              ],
+              [
+                -14.888089383444314,
+                -21.070946692319563
+              ],
+              [
+                -13.654328054443814,
+                -21.890621859180442
+              ],
+              [
+                -12.37556031746429,
+                -22.638142742477864
+              ],
+              [
+                -11.05600115417686,
+                -23.311045417973858
+              ],
+              [
+                -9.69999999999999,
+                -23.907111912566943
+              ],
+              [
+                -9.7,
+                -11.8
+              ],
+              [
+                9.7,
+                -11.8
+              ]
+            ],
+            "labelSizeMm": [
+              22,
+              5
+            ]
+          },
+          "color": "#25527b",
+          "basis": "Own source U-shaped board outline ratio estimated inside original51.6mm UNKNOWN envelope; that diameter/1mm/Z0 are illustration only, not measured installed board dimensions/pose. Photo-supported blue with color uncertainty, both UNKNOWN labels; no fabricated components/traces/pads/header frames or neighbour geometry.",
+          "role": "pcb",
+          "estimated": true,
+          "actualInstalledPositionMm": null,
+          "placementStatus": "unknown-illustration-only",
+          "sourceIds": [
+            "cn-photo-5",
+            "current-onboard-resources",
+            "dimension-photo"
+          ]
+        },
+        "actualInstalledPcbPositionMm": null,
+        "internalInventory": [
+          {
+            "id": "battery",
+            "physicalType": "MX1.25 two-contact receptacle",
+            "count": 1,
+            "positionMm": null,
+            "normal": null,
+            "installedCarrier": null
+          },
+          {
+            "id": "uart",
+            "physicalType": "SH1.0 four-contact receptacle; schematic J8 RXD/TXD/3V3/GND",
+            "count": 1,
+            "positionMm": null,
+            "normal": null,
+            "installedCarrier": null
+          },
+          {
+            "id": "gpio-j6",
+            "physicalType": "SH1.0 four-contact receptacle; schematic J6 GPIO7/8/3V3/GND, prose I2C conflict retained",
+            "count": 1,
+            "positionMm": null,
+            "normal": null,
+            "installedCarrier": null
+          },
+          {
+            "id": "screen-flex",
+            "physicalType": "occupied FPC socket",
+            "count": 1,
+            "positionMm": null,
+            "normal": null,
+            "installedCarrier": null
+          },
+          {
+            "id": "speaker-pads",
+            "physicalType": "solder-pad pair",
+            "count": 1,
+            "positionMm": null,
+            "normal": null,
+            "installedCarrier": null
+          }
+        ],
+        "schematicBoundary": {
+          "sourceId": "fixed-repository-schematic",
+          "pinnedCommit": "5a98b8da1948340c07032a408ac0d93c47ca558f",
+          "revision": "Rev1.1",
+          "j6LogicalSignals": [
+            "GPIO7",
+            "GPIO8",
+            "3V3",
+            "GND"
+          ],
+          "j8LogicalSignals": [
+            "UART_RXD",
+            "UART_TXD",
+            "3V3",
+            "GND"
+          ],
+          "i2cNetworkGpio10_11NotJ6Acceptance": true,
+          "gpio8ConnectedQmiInt1ViaR51_0R": true,
+          "actualPhysicalMatingPin1OrCableOrderUnknown": true,
+          "currentProductionRevisionAndHeaderFunctionConflictNotSilentlyResolved": true,
+          "noNewElectricalEndpointOrRuntimeAdoption": true
+        },
+        "sourceSideAzimuthEstimates": {
+          "sourceId": "cn-exterior-labels",
+          "manualBodyHorizontalBoundsPx": [
+            112,
+            847
+          ],
+          "centrePx": 479.5,
+          "referencePixelsPerMm": 11.931818181818182,
+          "ownPublishedDiameterUsed": 61.6,
+          "usbCoverCentrePixel": 340,
+          "tfSlotCentrePixel": 304,
+          "independentPerViewAzimuthDatumsNotFullCameraCalibration": true,
+          "usbClosedCoverAssignedAzimuth0": "Global XY datum only. Video/own board source corroborate opposite TF direction; not exact underlying metal pose.",
+          "tfCaseSlotAssignedAzimuthPi": "Exterior case-access focus only, metal/contact plane remains unknown.",
+          "manualPixelUncertainty": 5,
+          "positionUncertaintyMm": 2.5,
+          "angularUncertaintyDegrees": 5,
+          "allFineDepthsWallCutsIllustrative": true
+        },
+        "sourceExteriorFeatures": [
+          {
+            "id": "power",
+            "kind": "non-customizable power actuator",
+            "sideView": "usb",
+            "sourcePixelHorizontal": 134,
+            "sourceAzimuthEstimateRadians": -0.8336742350037392,
+            "sourceAzimuthEstimateDegrees": -47.76601515451182,
+            "sourceIds": [
+              "cn-exterior-labels"
+            ],
+            "angularUncertaintyDegrees": 5,
+            "notManufacturingOrMatingFrame": true
+          },
+          {
+            "id": "usb-cover",
+            "kind": "closed silicone cover, not underlying socket frame",
+            "sideView": "usb",
+            "sourcePixelHorizontal": 340,
+            "sourceAzimuthEstimateRadians": 0.0,
+            "sourceAzimuthEstimateDegrees": 0.0,
+            "sourceIds": [
+              "cn-exterior-labels"
+            ],
+            "angularUncertaintyDegrees": 5,
+            "notManufacturingOrMatingFrame": true
+          },
+          {
+            "id": "charge-indicator",
+            "kind": "power/charging indication aperture",
+            "sideView": "usb",
+            "sourcePixelHorizontal": 490,
+            "sourceAzimuthEstimateRadians": 0.4179303896871933,
+            "sourceAzimuthEstimateDegrees": 23.945647459334,
+            "sourceIds": [
+              "cn-exterior-labels"
+            ],
+            "angularUncertaintyDegrees": 5,
+            "notManufacturingOrMatingFrame": true
+          },
+          {
+            "id": "mic-usb-side",
+            "kind": "microphone aperture",
+            "sideView": "usb",
+            "sourcePixelHorizontal": 575,
+            "sourceAzimuthEstimateRadians": 0.6522363778248983,
+            "sourceAzimuthEstimateDegrees": 37.37039169426683,
+            "sourceIds": [
+              "cn-exterior-labels"
+            ],
+            "angularUncertaintyDegrees": 5,
+            "notManufacturingOrMatingFrame": true
+          },
+          {
+            "id": "boot",
+            "kind": "BOOT actuator; existing logical GPIO0 only",
+            "sideView": "usb",
+            "sourcePixelHorizontal": 690,
+            "sourceAzimuthEstimateRadians": 0.999259492564209,
+            "sourceAzimuthEstimateDegrees": 57.25335156231344,
+            "sourceIds": [
+              "cn-exterior-labels"
+            ],
+            "angularUncertaintyDegrees": 5,
+            "notManufacturingOrMatingFrame": true
+          },
+          {
+            "id": "lanyard-a",
+            "kind": "lanyard opening, hidden path unknown",
+            "sideView": "usb",
+            "sourcePixelHorizontal": 817,
+            "sourceAzimuthEstimateRadians": 1.5532899186706308,
+            "sourceAzimuthEstimateDegrees": 88.99695670004604,
+            "sourceIds": [
+              "cn-exterior-labels"
+            ],
+            "angularUncertaintyDegrees": 5,
+            "notManufacturingOrMatingFrame": true
+          },
+          {
+            "id": "lanyard-b",
+            "kind": "lanyard opening, hidden path unknown",
+            "sideView": "usb",
+            "sourcePixelHorizontal": 831,
+            "sourceAzimuthEstimateRadians": 1.6639857271645535,
+            "sourceAzimuthEstimateDegrees": 95.33935933653622,
+            "sourceIds": [
+              "cn-exterior-labels"
+            ],
+            "angularUncertaintyDegrees": 5,
+            "notManufacturingOrMatingFrame": true
+          },
+          {
+            "id": "mic-tf-side",
+            "kind": "microphone aperture",
+            "sideView": "tf",
+            "sourcePixelHorizontal": 145,
+            "sourceAzimuthEstimateRadians": 2.4956813389981773,
+            "sourceAzimuthEstimateDegrees": 142.99200773415362,
+            "sourceIds": [
+              "cn-exterior-labels"
+            ],
+            "angularUncertaintyDegrees": 5,
+            "notManufacturingOrMatingFrame": true
+          },
+          {
+            "id": "tf-case-access",
+            "kind": "source-proven externally accessible microSD case slot",
+            "sideView": "tf",
+            "sourcePixelHorizontal": 304,
+            "sourceAzimuthEstimateRadians": 3.141592653589793,
+            "sourceAzimuthEstimateDegrees": 180.0,
+            "sourceIds": [
+              "cn-exterior-labels"
+            ],
+            "angularUncertaintyDegrees": 5,
+            "notManufacturingOrMatingFrame": true
+          },
+          {
+            "id": "speaker-1",
+            "kind": "speaker aperture, not connector",
+            "sideView": "tf",
+            "sourcePixelHorizontal": 774,
+            "sourceAzimuthEstimateRadians": 4.569024126655266,
+            "sourceAzimuthEstimateDegrees": 261.7857989507936,
+            "sourceIds": [
+              "cn-exterior-labels"
+            ],
+            "angularUncertaintyDegrees": 5,
+            "notManufacturingOrMatingFrame": true
+          },
+          {
+            "id": "speaker-2",
+            "kind": "speaker aperture, not connector",
+            "sideView": "tf",
+            "sourcePixelHorizontal": 790,
+            "sourceAzimuthEstimateRadians": 4.64583227664609,
+            "sourceAzimuthEstimateDegrees": 266.1865817774757,
+            "sourceIds": [
+              "cn-exterior-labels"
+            ],
+            "angularUncertaintyDegrees": 5,
+            "notManufacturingOrMatingFrame": true
+          },
+          {
+            "id": "speaker-3",
+            "kind": "speaker aperture, not connector",
+            "sideView": "tf",
+            "sourcePixelHorizontal": 806,
+            "sourceAzimuthEstimateRadians": 4.733382979219543,
+            "sourceAzimuthEstimateDegrees": 271.2028675283397,
+            "sourceIds": [
+              "cn-exterior-labels"
+            ],
+            "angularUncertaintyDegrees": 5,
+            "notManufacturingOrMatingFrame": true
+          },
+          {
+            "id": "speaker-4",
+            "kind": "speaker aperture, not connector",
+            "sideView": "tf",
+            "sourcePixelHorizontal": 819,
+            "sourceAzimuthEstimateRadians": 4.817372238592935,
+            "sourceAzimuthEstimateDegrees": 276.01509761486466,
+            "sourceIds": [
+              "cn-exterior-labels"
+            ],
+            "angularUncertaintyDegrees": 5,
+            "notManufacturingOrMatingFrame": true
+          },
+          {
+            "id": "speaker-5",
+            "kind": "speaker aperture, not connector",
+            "sideView": "tf",
+            "sourcePixelHorizontal": 830,
+            "sourceAzimuthEstimateRadians": 4.904903240394777,
+            "sourceAzimuthEstimateDegrees": 281.03025459466215,
+            "sourceIds": [
+              "cn-exterior-labels"
+            ],
+            "angularUncertaintyDegrees": 5,
+            "notManufacturingOrMatingFrame": true
+          }
+        ],
+        "sourceSearchProof": {
+          "archive": {
+            "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/pinned-git-tree.json",
+            "sha256": "d19b04248a1b001a8e57944fbfc59158b58d5460c7553243c58d6663aa057990",
+            "bytes": 637080
+          },
+          "descriptor": {
+            "pinnedCommit": "5a98b8da1948340c07032a408ac0d93c47ca558f",
+            "derivedArchiveName": "pinned-git-tree.json",
+            "derivedArchiveSha256": "d19b04248a1b001a8e57944fbfc59158b58d5460c7553243c58d6663aa057990",
+            "derivedArchiveBytes": 637080,
+            "method": "Git ls-tree -r -z exact fetched commit, GIT_NO_LAZY_FETCH=1; not an original HTTP body.",
+            "inspectedAtUTC": "2026-12-03T00:03:22.490626Z",
+            "entries": 2994,
+            "truncated": false,
+            "cadPcbFootprintMatches": [],
+            "api403NotAbsenceProof": true,
+            "gitObjectsReadWithoutLazyFetch": true,
+            "noGlobalCadAbsenceClaim": true
+          },
+          "notHttpFetchedRecord": true,
+          "noGlobalCadAbsenceClaim": true
+        },
+        "newSourceBindings": [
+          {
+            "modelSourceId": "cn-case-material",
+            "knowledgeSourceId": "visible-cn-case-material",
+            "record": {
+              "id": "visible-cn-case-material",
+              "title": "cn-case-material.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-9.jpg",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-9.jpg",
+              "fetchedAt": "2026-12-02T23:37:21.000545Z",
+              "sha256": "94ad4a0977fc394d85cd5f77d68cd57c03c88f221892b64b8ab4b51a622ffaa9",
+              "bytes": 290288,
+              "archiveName": "cn-case-material.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/cn-case-material.jpg",
+              "sha256": "94ad4a0977fc394d85cd5f77d68cd57c03c88f221892b64b8ab4b51a622ffaa9",
+              "bytes": 290288
+            },
+            "originalRequestedAt": "2026-12-02T23:37:20.867457Z",
+            "originalFetchedAt": "2026-12-02T23:37:21.000545Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "cn-en-photo-1",
+            "knowledgeSourceId": "visible-cn-en-photo-1",
+            "record": {
+              "id": "visible-cn-en-photo-1",
+              "title": "cn-en-photo-1.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-EN-1.jpg",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-EN-1.jpg",
+              "fetchedAt": "2026-12-02T23:51:43.986880Z",
+              "sha256": "6a11ade2d716a792d14bfb46233e94c6338d9fba20494ad90682d804793105e5",
+              "bytes": 341921,
+              "archiveName": "cn-en-photo-1.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/cn-en-photo-1.jpg",
+              "sha256": "6a11ade2d716a792d14bfb46233e94c6338d9fba20494ad90682d804793105e5",
+              "bytes": 341921
+            },
+            "originalRequestedAt": "2026-12-02T23:51:43.839560Z",
+            "originalFetchedAt": "2026-12-02T23:51:43.986880Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "cn-en-photo-3",
+            "knowledgeSourceId": "visible-cn-en-photo-3",
+            "record": {
+              "id": "visible-cn-en-photo-3",
+              "title": "cn-en-photo-3.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-EN-3.jpg",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-EN-3.jpg",
+              "fetchedAt": "2026-12-02T23:51:43.964478Z",
+              "sha256": "9b2210d65b1297f9f8d2bdd3a69463afca589ccc1daf8d0acf7c0e2242b20f14",
+              "bytes": 239577,
+              "archiveName": "cn-en-photo-3.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/cn-en-photo-3.jpg",
+              "sha256": "9b2210d65b1297f9f8d2bdd3a69463afca589ccc1daf8d0acf7c0e2242b20f14",
+              "bytes": 239577
+            },
+            "originalRequestedAt": "2026-12-02T23:51:43.839896Z",
+            "originalFetchedAt": "2026-12-02T23:51:43.964478Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "cn-en-store",
+            "knowledgeSourceId": "visible-cn-en-store",
+            "record": {
+              "id": "visible-cn-en-store",
+              "title": "cn-en-store.html",
+              "url": "https://www.waveshare.net/shop/ESP32-S3-Touch-LCD-1.85B-EN.htm",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/shop/ESP32-S3-Touch-LCD-1.85B-EN.htm",
+              "fetchedAt": "2026-12-02T23:45:56.152012Z",
+              "sha256": "3537d03483786f47e740a462ba508e21c27e07310b3da3d20c52185484792a57",
+              "bytes": 154363,
+              "archiveName": "cn-en-store.html",
+              "mediaType": "text/html",
+              "httpStatus": 200,
+              "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/cn-en-store.html",
+              "sha256": "3537d03483786f47e740a462ba508e21c27e07310b3da3d20c52185484792a57",
+              "bytes": 154363
+            },
+            "originalRequestedAt": "2026-12-02T23:45:56.002153Z",
+            "originalFetchedAt": "2026-12-02T23:45:56.152012Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "cn-exterior-labels",
+            "knowledgeSourceId": "visible-cn-exterior-labels",
+            "record": {
+              "id": "visible-cn-exterior-labels",
+              "title": "cn-exterior-labels.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-21.jpg",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-21.jpg",
+              "fetchedAt": "2026-12-02T23:37:20.968974Z",
+              "sha256": "bbef67efa61654d51f7dbb58a8d61c2c58ea1e28513f1b23bb844c4cf41aae2d",
+              "bytes": 127238,
+              "archiveName": "cn-exterior-labels.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/cn-exterior-labels.jpg",
+              "sha256": "bbef67efa61654d51f7dbb58a8d61c2c58ea1e28513f1b23bb844c4cf41aae2d",
+              "bytes": 127238
+            },
+            "originalRequestedAt": "2026-12-02T23:37:20.867113Z",
+            "originalFetchedAt": "2026-12-02T23:37:20.968974Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "cn-photo-1",
+            "knowledgeSourceId": "visible-cn-photo-1",
+            "record": {
+              "id": "visible-cn-photo-1",
+              "title": "cn-photo-1.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-1.jpg?v=260417",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-1.jpg?v=260417",
+              "fetchedAt": "2026-12-02T23:34:55.193250Z",
+              "sha256": "884c803048743f5cebb2630e2867ed12bb69f1dbc2d1101f765f3e16f99e3b47",
+              "bytes": 265297,
+              "archiveName": "cn-photo-1.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/cn-photo-1.jpg",
+              "sha256": "884c803048743f5cebb2630e2867ed12bb69f1dbc2d1101f765f3e16f99e3b47",
+              "bytes": 265297
+            },
+            "originalRequestedAt": "2026-12-02T23:34:55.061044Z",
+            "originalFetchedAt": "2026-12-02T23:34:55.193250Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "cn-photo-3",
+            "knowledgeSourceId": "visible-cn-photo-3",
+            "record": {
+              "id": "visible-cn-photo-3",
+              "title": "cn-photo-3.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-3.jpg",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-3.jpg",
+              "fetchedAt": "2026-12-02T23:34:55.200590Z",
+              "sha256": "ff503ff44b526b4a6c36786befc4ce07a460e42b55a84b514945fc74804fc35a",
+              "bytes": 223215,
+              "archiveName": "cn-photo-3.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/cn-photo-3.jpg",
+              "sha256": "ff503ff44b526b4a6c36786befc4ce07a460e42b55a84b514945fc74804fc35a",
+              "bytes": 223215
+            },
+            "originalRequestedAt": "2026-12-02T23:34:55.061359Z",
+            "originalFetchedAt": "2026-12-02T23:34:55.200590Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "cn-photo-4",
+            "knowledgeSourceId": "visible-cn-photo-4",
+            "record": {
+              "id": "visible-cn-photo-4",
+              "title": "cn-photo-4.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-4.jpg",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-4.jpg",
+              "fetchedAt": "2026-12-02T23:34:55.192851Z",
+              "sha256": "a00bd5056f027203f590c63bd45544de044ec1ec7d63e3994f1170ac13693123",
+              "bytes": 233295,
+              "archiveName": "cn-photo-4.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/cn-photo-4.jpg",
+              "sha256": "a00bd5056f027203f590c63bd45544de044ec1ec7d63e3994f1170ac13693123",
+              "bytes": 233295
+            },
+            "originalRequestedAt": "2026-12-02T23:34:55.061457Z",
+            "originalFetchedAt": "2026-12-02T23:34:55.192851Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "cn-photo-5",
+            "knowledgeSourceId": "visible-cn-photo-5",
+            "record": {
+              "id": "visible-cn-photo-5",
+              "title": "cn-photo-5.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-5.jpg",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-5.jpg",
+              "fetchedAt": "2026-12-02T23:34:55.250566Z",
+              "sha256": "16040e341e69a91895aab2aff11b85bb3c1ecaf97407d43240e82a2646b5133c",
+              "bytes": 345521,
+              "archiveName": "cn-photo-5.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/cn-photo-5.jpg",
+              "sha256": "16040e341e69a91895aab2aff11b85bb3c1ecaf97407d43240e82a2646b5133c",
+              "bytes": 345521
+            },
+            "originalRequestedAt": "2026-12-02T23:34:55.061530Z",
+            "originalFetchedAt": "2026-12-02T23:34:55.250566Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "cn-store",
+            "knowledgeSourceId": "visible-cn-store",
+            "record": {
+              "id": "visible-cn-store",
+              "title": "cn-store.html",
+              "url": "https://www.waveshare.net/shop/ESP32-S3-Touch-LCD-1.85B.htm",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/shop/ESP32-S3-Touch-LCD-1.85B.htm",
+              "fetchedAt": "2026-12-02T23:33:33.679412Z",
+              "sha256": "8fe69fb205c550c15681482c21a79b9efd85e27fd2bee9e2ab368a10ac239f97",
+              "bytes": 207552,
+              "archiveName": "cn-store.html",
+              "mediaType": "text/html",
+              "httpStatus": 200,
+              "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/cn-store.html",
+              "sha256": "8fe69fb205c550c15681482c21a79b9efd85e27fd2bee9e2ab368a10ac239f97",
+              "bytes": 207552
+            },
+            "originalRequestedAt": "2026-12-02T23:33:33.528970Z",
+            "originalFetchedAt": "2026-12-02T23:33:33.679412Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "tf-insertion-demo",
+            "knowledgeSourceId": "visible-tf-insertion-demo",
+            "record": {
+              "id": "visible-tf-insertion-demo",
+              "title": "tf-insertion-demo.mp4",
+              "url": "https://docs.waveshare.com/assets/medias/How-to-insert-a-TF-card-into-esp32-S3-Touch-Lcd-1.85B-7d6200189aa2a93a577e8b7ef9ada919.mp4",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://docs.waveshare.com/assets/medias/How-to-insert-a-TF-card-into-esp32-S3-Touch-Lcd-1.85B-7d6200189aa2a93a577e8b7ef9ada919.mp4",
+              "fetchedAt": "2026-12-02T23:33:34.340058Z",
+              "sha256": "6247ec89142dfcb7dbba76489cfa9eb3bc65314ffe9b9363e3f2c5bfaefc5841",
+              "bytes": 13874721,
+              "archiveName": "tf-insertion-demo.mp4",
+              "mediaType": "video/mp4",
+              "httpStatus": 200,
+              "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/tf-insertion-demo.mp4",
+              "sha256": "6247ec89142dfcb7dbba76489cfa9eb3bc65314ffe9b9363e3f2c5bfaefc5841",
+              "bytes": 13874721
+            },
+            "originalRequestedAt": "2026-12-02T23:33:33.529311Z",
+            "originalFetchedAt": "2026-12-02T23:33:34.340058Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "current-exact-overview",
+            "knowledgeSourceId": "visible-current-exact-overview",
+            "record": {
+              "id": "visible-current-exact-overview",
+              "title": "current-exact-overview.html",
+              "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85B",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85B",
+              "fetchedAt": "2026-12-02T05:36:47.988008Z",
+              "sha256": "4330e759e758c967712c82f68b2a11214f356c32dd3c55d44e46728504c7d3ab",
+              "bytes": 75901,
+              "archiveName": "current-exact-overview.html",
+              "mediaType": "text/html; charset=utf-8",
+              "httpStatus": 200,
+              "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/current-exact-overview.html",
+              "sha256": "4330e759e758c967712c82f68b2a11214f356c32dd3c55d44e46728504c7d3ab",
+              "bytes": 75901
+            },
+            "originalRequestedAt": "2026-12-02T05:36:47.593277Z",
+            "originalFetchedAt": "2026-12-02T05:36:47.988008Z",
+            "captureKind": "adopted-earlier-frozen-raw-http-body"
+          },
+          {
+            "modelSourceId": "current-exact-resources",
+            "knowledgeSourceId": "visible-current-exact-resources",
+            "record": {
+              "id": "visible-current-exact-resources",
+              "title": "current-exact-resources.html",
+              "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85B/Resources-And-Documents",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85B/Resources-And-Documents",
+              "fetchedAt": "2026-12-02T05:36:48.229685Z",
+              "sha256": "b550a794e1f93418f1ddf726a2e85e5abe9da56d088ad333a49d8689a431b414",
+              "bytes": 66373,
+              "archiveName": "current-exact-resources.html",
+              "mediaType": "text/html; charset=utf-8",
+              "httpStatus": 200,
+              "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/current-exact-resources.html",
+              "sha256": "b550a794e1f93418f1ddf726a2e85e5abe9da56d088ad333a49d8689a431b414",
+              "bytes": 66373
+            },
+            "originalRequestedAt": "2026-12-02T05:36:47.818697Z",
+            "originalFetchedAt": "2026-12-02T05:36:48.229685Z",
+            "captureKind": "adopted-earlier-frozen-raw-http-body"
+          },
+          {
+            "modelSourceId": "current-hardware-directory",
+            "knowledgeSourceId": "visible-current-hardware-directory",
+            "record": {
+              "id": "visible-current-hardware-directory",
+              "title": "current-hardware-directory.html",
+              "url": "https://github.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/tree/main/hardware",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://github.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/tree/main/hardware",
+              "fetchedAt": "2026-12-02T05:42:33.326501Z",
+              "sha256": "007f783de35bd48f9229bd367143a8f5f4c2039ea99462e5a8718bc70bdbed16",
+              "bytes": 162195,
+              "archiveName": "current-hardware-directory.html",
+              "mediaType": "text/html; charset=utf-8",
+              "httpStatus": 200,
+              "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/current-hardware-directory.html",
+              "sha256": "007f783de35bd48f9229bd367143a8f5f4c2039ea99462e5a8718bc70bdbed16",
+              "bytes": 162195
+            },
+            "originalRequestedAt": "2026-12-02T05:42:31.900059Z",
+            "originalFetchedAt": "2026-12-02T05:42:33.326501Z",
+            "captureKind": "adopted-earlier-frozen-raw-http-body"
+          },
+          {
+            "modelSourceId": "current-onboard-resources",
+            "knowledgeSourceId": "visible-current-onboard-resources",
+            "record": {
+              "id": "visible-current-onboard-resources",
+              "title": "current-onboard-resources.webp",
+              "url": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-LCD-1.85B-details-intro-9725694669e6773e65496d4998632624.webp",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-LCD-1.85B-details-intro-9725694669e6773e65496d4998632624.webp",
+              "fetchedAt": "2026-12-02T05:42:31.899847Z",
+              "sha256": "30751b8e3b390ac1103872b56acd4408eedd845a4e8eb74d7bcba8c97bb31d90",
+              "bytes": 72604,
+              "archiveName": "current-onboard-resources.webp",
+              "mediaType": "image/webp",
+              "httpStatus": 200,
+              "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/current-onboard-resources.webp",
+              "sha256": "30751b8e3b390ac1103872b56acd4408eedd845a4e8eb74d7bcba8c97bb31d90",
+              "bytes": 72604
+            },
+            "originalRequestedAt": "2026-12-02T05:42:31.415643Z",
+            "originalFetchedAt": "2026-12-02T05:42:31.899847Z",
+            "captureKind": "adopted-earlier-frozen-raw-http-body"
+          },
+          {
+            "modelSourceId": "fixed-repository-schematic",
+            "knowledgeSourceId": "visible-fixed-repository-schematic",
+            "record": {
+              "id": "visible-fixed-repository-schematic",
+              "title": "fixed-repository-schematic.pdf",
+              "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/hardware/ESP32-S3-Touch-LCD-1.85B%20Rev1.1.pdf",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/hardware/ESP32-S3-Touch-LCD-1.85B%20Rev1.1.pdf",
+              "fetchedAt": "2026-12-02T05:44:28.365516Z",
+              "sha256": "d4333dccd12f4c6a6f28351ee329eae08a4251cc61f083a37ef5ee59eff29b6d",
+              "bytes": 201943,
+              "archiveName": "fixed-repository-schematic.pdf",
+              "mediaType": "application/octet-stream",
+              "httpStatus": 200,
+              "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/payload/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/fixed-repository-schematic.pdf",
+              "sha256": "d4333dccd12f4c6a6f28351ee329eae08a4251cc61f083a37ef5ee59eff29b6d",
+              "bytes": 201943
+            },
+            "originalRequestedAt": "2026-12-02T05:44:27.692106Z",
+            "originalFetchedAt": "2026-12-02T05:44:28.365516Z",
+            "captureKind": "adopted-earlier-frozen-raw-http-body"
+          }
+        ],
+        "legacyBodyDebt": {
+          "beforeKnowledgeSha256": "11da2a2fe72b51e7b81176a9378840750018dd4a21cc480652604ff9115d6c8e",
+          "originalSourceRows": 16,
+          "unresolvedFetchedRowsInOwnedBefore": 14,
+          "newAdoptedBodiesLocateOldRows": [],
+          "remainingRowsInThisBoundedLocalRegistry": 14,
+          "notGlobalArchiveRegistryClosure": true,
+          "oldUtcNotRecertified": true
+        },
+        "baselineUnresolvedFetchedKbRows": 14,
+        "remainingUnresolvedFetchedKbRows": 14,
+        "newOwnedHttpRequests": 14,
+        "newSuccessfulOwnedCaptures": 13,
+        "newSuccessfulBodiesAdopted": 11,
+        "adoptedEarlierFrozenBodies": 5,
+        "unusedOwnedSuccessfulBodies": 2,
+        "failedOwnedHttpRequests": 1,
+        "newFetchedSourceRecords": 16,
+        "newElectricalEndpoints": 0,
+        "newRuntimeBridgeTransportOrWiringPermissions": 0,
+        "actualBrowserSummary": {
+          "affectedCatalogIds": [
+            "waveshare-esp32-s3-touch-lcd-1-85b",
+            "waveshare-esp32-s3-touch-lcd-1-85b-sku-34556"
+          ],
+          "sharedPhysicalModelCount": 1,
+          "fixedCoherentCoreCommit": "8107aec7159c502402390518ddb869e8e4cbcf3e",
+          "actualLoadedModulesPerVariant": 161,
+          "actualFactorySha256": "3c42e2628839c8c7d74e5c156362b3eb3a139c67aae0c524860653661de8a462",
+          "actualModelSha256": "ab67a16290c2dc9183b280be2773801648bb472fc687f734ff06839a5c9980a3",
+          "actualModelPlanSha256": "899d03bf4688fa88020a7d8f562a7183c2d4a7c9c3dc5efe6216a6721b7f57b4",
+          "actualGeometrySha256": "8fe0ab1db3dc293d49e8e725d1800d07b072b274c8f48959d7eaef6fd0ebc232",
+          "actualGeometryBytes": 1108923,
+          "actualBeforeQuery": {
+            "registryCount": 0,
+            "actualQueryURL": "/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/geometry.bin.gz?sha256=02cfe39ee039e73589afac68411f8feec7c883922a0705cad7185b70b57a1efe",
+            "actualQueryBodySha256": "02cfe39ee039e73589afac68411f8feec7c883922a0705cad7185b70b57a1efe",
+            "bytes": 19825
+          },
+          "actualAfterQuery": {
+            "url": "/web/platform/assets/waveshare-esp32-s3-touch-lcd-1-85b/geometry.bin.gz?sha256=8fe0ab1db3dc293d49e8e725d1800d07b072b274c8f48959d7eaef6fd0ebc232",
+            "sha256": "8fe0ab1db3dc293d49e8e725d1800d07b072b274c8f48959d7eaef6fd0ebc232",
+            "bytes": 1108923
+          },
+          "estimatedNativeParts": 8,
+          "roleShellCount": 2,
+          "derivedUnknownPcb": 1,
+          "sourceAnchorCount": 2,
+          "caseTfApertureSamples": 15,
+          "closedUsbOpaqueSurfaceSamples": 15,
+          "rotationAndExplosionPoses": 8,
+          "nearApproachClearSamples": 30,
+          "surfaceEndpointHitSamples": 15,
+          "full100mmNormalBlockedSamples": 0,
+          "finiteCases": 12,
+          "finiteClear": 12,
+          "actualFiniteGpuSamples": 180,
+          "falseFiniteClear": 0,
+          "normalObliqueFramebufferSamples": 34,
+          "actualFramebufferFirst": 34,
+          "twoInputFramebufferGpuRows": 88,
+          "strictInteriorGpuRows": 60,
+          "glassPerimeterNoFarRearLeakSamples": 2160,
+          "actualViewerFloat32PartsCompared": 8,
+          "ordinaryEnSelectionsPerVariant": 2,
+          "ordinaryInspection100Then0": true,
+          "unknownBothFacesReadableAndUntintedThreePalettes": true,
+          "newElectricalEndpoints": 0,
+          "newWiringChoices": 0,
+          "prospectiveCatalogSchemaBeforeErrors": 0,
+          "prospectiveCatalogSchemaAfterErrors": 0,
+          "ownedHttpRequests": 14,
+          "ownedSuccessfulRequests": 13,
+          "failedOwnedRequests": 1,
+          "ownedBodiesAdopted": 11,
+          "earlierBodyAdoptions": 5,
+          "unusedOwnedBodies": 2,
+          "newFetchedSourceRecordsPerModel": 16,
+          "allOldPrefixAndUtcExact": true,
+          "unresolvedOldKbFetchedRowsPerVariant": 14,
+          "newFirmwareExecution": false,
+          "wholeProductAccepted": false
+        },
+        "evidence": {
+          "asset-change-plan.json": {
+            "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/asset-change-plan.json",
+            "sha256": "e45e94435637e28dafb31319d0a6e134eca14dccccbab025423eb6f86691ad44",
+            "bytes": 12833
+          },
+          "catalog-change-plan.json": {
+            "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/catalog-change-plan.json",
+            "sha256": "ad9eda336ae35daea0dab9ad8c59552a380831294b419f318635c7640cd57b6b",
+            "bytes": 78052
+          },
+          "source-checks.json": {
+            "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/source-checks.json",
+            "sha256": "ce394276c1077c978c3bd39595b48df0a7b9fbb41ddd2c9b180d7e0927505178",
+            "bytes": 745
+          },
+          "source-measurements.json": {
+            "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/source-measurements.json",
+            "sha256": "6377a6d938b67c895725ace75795e14851df77d270028d9b1bfb3208ad7bfbe3",
+            "bytes": 33204
+          },
+          "browser-summary.json": {
+            "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/browser-summary.json",
+            "sha256": "484a316d8557e1c55d40d4dcf5fe09877ba55428444215a3e28b80db7ab9c07d",
+            "bytes": 2592
+          },
+          "browser-numerics.json": {
+            "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/browser-numerics.json",
+            "sha256": "df5cb4c34a7f4a02cd31f4cc9d2aab672ef4a333f318aaad55ef8b2a5c97d3ff",
+            "bytes": 162197
+          },
+          "workbench-main-en.json": {
+            "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/workbench-main-en.json",
+            "sha256": "f37eed72cb7e09e111f8e3502c8eee69a61b40301e6352ba24d6e8aede285267",
+            "bytes": 29473
+          },
+          "workbench-envariant-en.json": {
+            "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/workbench-envariant-en.json",
+            "sha256": "686c1811643d2256d0e44e7fc9803af68093e28a8389809376e12b727ee51d31",
+            "bytes": 29533
+          },
+          "circle-seam-gpu.json": {
+            "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/circle-seam-gpu.json",
+            "sha256": "cb0457a093ed108b237eab69023d30a5bf7e0cb3387ac359353657a33da654f9",
+            "bytes": 42912
+          },
+          "optical-palette.json": {
+            "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/optical-palette.json",
+            "sha256": "6d49c3bb5a1e1fa6c9d8d9eb6eacbeeb520fb3a5fb357f168e976765deb9e69e",
+            "bytes": 344816
+          },
+          "replay-checks.json": {
+            "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/replay-checks.json",
+            "sha256": "e5c81dbb767dc67a440c36e917d32c2721233b631d89f3b85f5fc7dbcb0626d7",
+            "bytes": 34171
+          },
+          "negative-and-limitations.json": {
+            "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/negative-and-limitations.json",
+            "sha256": "a4e072fd795a773347be0d2885bf2833d0b412c54d71a9a8de45c92ec5ede1f9",
+            "bytes": 2836
+          },
+          "en-initial-capture-annotation-negative.json": {
+            "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/en-initial-capture-annotation-negative.json",
+            "sha256": "8c83e00a70fabdadfe97ac5e14d111530d3408a0d604cbd16f9d746b1104faff",
+            "bytes": 622
+          },
+          "video-frame-replay.json": {
+            "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/video-frame-replay.json",
+            "sha256": "c611eee8994c82fe250653d592dc07a39b0161e78bf5d95c6ed638c6edd0fc3c",
+            "bytes": 1524
+          },
+          "public-evidence-manifest.json": {
+            "commit": "4a18c3b5381bd9716646b581030bd2f41d421cd5",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchlcd185b-visible/public-evidence-manifest.json",
+            "sha256": "7ff2ee8a40dea7fde3f76ceadfa907404cdf288a7b1b6c6c390ec194fd881e09",
+            "bytes": 9204
+          }
+        },
+        "limits": {
+          "wholeProductAccepted": false,
+          "sharedPhysicalModel": true,
+          "affectedCatalogIds": [
+            "waveshare-esp32-s3-touch-lcd-1-85b",
+            "waveshare-esp32-s3-touch-lcd-1-85b-sku-34556"
+          ],
+          "allNativePartsEstimatedNotManufacturerCad": true,
+          "sourcePoseBounds": {
+            "exteriorXYEstimateMm": 2.5,
+            "sourceAzimuthEstimateDegrees": 5,
+            "fineZWallAndRecessDepthUnmeasured": true
+          },
+          "tfCaseAccessNotMetalOrMatingFrame": true,
+          "closedUsbCoverNotOpenSocketOrInsertionClearance": true,
+          "internalBATJ6J8FPCSPKInstalledPose": null,
+          "baseIncludesBatteryEnOmitsBattery": true,
+          "noBatteryGeometryInstallationBorrowedAcrossEn": true,
+          "sourceRev1_1J6Signals": [
+            "GPIO7",
+            "GPIO8",
+            "3V3",
+            "GND"
+          ],
+          "proseI2CConflictRetained": true,
+          "GPIO8AlsoQmiInt1ViaR51_0R": true,
+          "physicalPin1AndCurrentBoardPopulationUnknown": true,
+          "sourceNoCadSearchScopeOnly": true,
+          "githubApi403DoesNotProveNoCad": true,
+          "derivedGitTreeNotNewHttpBody": true,
+          "twistRearFourGripsNotFourScrews": true,
+          "opaqueGlassExposedViewingDatumNotInnerEmissiveStack": true,
+          "originalAaFbNotChanged": true,
+          "usbCoverFinePrintedGlyphNotReconstructed": true,
+          "unknownPcbOwnUShapeIllustrationNotInstalledDimensionsPoseOrBom": true,
+          "oldFetchedKbBodyDebtPerVariant": 14,
+          "oldBodyDebtNotGlobalRegistryClosure": true,
+          "oldSuccessfulSourceUtcNotRecertified": true,
+          "ownedSuccessfulUnusedBodies": 2,
+          "sourceRightsNotClearedByPublicAccess": true,
+          "sourceVideoIsFullSourceArchiveOnlyNotRuntimeDependency": true,
+          "prototypeNegatives": [
+            {
+              "privateRunRelative": "parallel/waveshare-s3touch185b-ruled-profile-prototype/manifest.json",
+              "manifestSha256": "ad200f135a6533a147033c23861349e4f4931d7ad0b86ee80ec8f46a0663ffb6",
+              "reason": "Ruled loft visibly banded; rebuilt continuous source-bounded RZ revolution before material freeze."
+            },
+            {
+              "privateRunRelative": "parallel/waveshare-s3touch185b-hidden-unknown-prototype/manifest.json",
+              "manifestSha256": "666424d18e2fa8e9eca97985e7939285ee55d867892c1e251190a0dbfddc5f8d",
+              "reason": "Front inspection100 UNKNOWN hidden by live-display; changed diagnostic separation only, actual installed PCB pose remains null."
+            }
+          ],
+          "initialEnCaptureScopeAnnotation": {
+            "originalReceiptSha256": "8c83e00a70fabdadfe97ac5e14d111530d3408a0d604cbd16f9d746b1104faff",
+            "correctedCanonicalReceiptSha256": "29c6505725e485991f3502247026db3e68c58c510bf2e24cf2a355d919f09b18",
+            "correction": "Initial generic capture note named34554 for exactEN34556 page. Canonical adopted receipt explicitly corrects SKU scope before freeze; original URL/body/UTC unchanged.",
+            "firstAllFourPhotosSharedGuardRejected": "ExactEN independentfront1/3photos adopted; only rear4/board5 and structural diagram URLs shared, no all-photo identity claim."
+          }
+        },
+        "wholeProductAccepted": false
+      },
+      "method": "分别核34554／34556商品页、独立EN前图及共用后／板图，按自身61.6×14.6／玻璃55／AA45.68／VA46.08估算CNC一体壳与旋拧后盖；官方完整视频第240／1200帧证明TF穿成品槽外部可达。15 TF绝对局部开口点、15关闭USB盖实际曲面点、8旋转展开、12有限画幅180GPU、34FB及88双色GPU、2160玻璃周边和两份普通UI分别实核；完整8107两份161模块、viewer原生float32与byte replay闭合。",
+      "uncertainty": "每侧独立弱投影datum，约±2.5mm／±5°，非标定／制造公差。所有细壁／深度／圆角估算；实际TF金属／接触／插合、USB盖下插座、内部BAT/J6/J8/FPC/SPK载体位置法向null。原51.6×51.6×1/Z0 U形UNKNOWN板仅示意，诊断展开位置不代表安装。Rev1.1 J6 GPIO7/8与正文I2C冲突保留，GPIO8亦经R51连QMI_INT1，针1/线序/当前量产版本未知。USB盖细印刷未重建，光学内部发光／透射／扫描未知。",
+      "notes": "旧facts/sources/assets/runtime/revisions/unknowns/UTC原样保留，只新增派生事实；TF只获得外壳槽视觉focus，USB只读盖表面，无新电气端点／接线／bridge／runtime权限。每份旧14条fetched本地body债仍14，不外推全局CAS缺失或版权清零，整机partial。"
+    }
+  ],
+  "revisions": [],
+  "sources": [
+    {
+      "id": "official-store",
+      "title": "官方商品页与精确SKU选项",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-touch-lcd-1.85b.htm",
+      "kind": "storefront",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:31:40Z",
+      "sha256": "c0106abbfeacc3e2fb6502d2ee2fa692ae0f2e5da0c9bb11869bc078198da47d",
+      "bytes": 328650,
+      "archiveName": "store-response-not-retained.html",
+      "notes": "原HTTP响应的字节哈希；原始商店HTML含匿名会话值，Git仅保留无会话值的SKU抽取与收据。",
+      "resolvedUrl": "https://www.waveshare.com/product/esp32-related/esp32-s3-touch-lcd-1.85b.htm"
+    },
+    {
+      "id": "official-overview",
+      "title": "官方型号、容量、接口与屏幕规格",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85B",
+      "kind": "documentation",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:33:41Z",
+      "sha256": "4e65e59e1a68dabca3b54e9ad3ed60aa1be3868b4e8335b7f0a492ff7a39309f",
+      "bytes": 74991,
+      "archiveName": "esp32-s3-touch-lcd-1-85b-overview.html",
+      "notes": "原始文档响应收据；可核对厂家URL与curated inventory。",
+      "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85B"
+    },
+    {
+      "id": "board-source-0",
+      "title": "固定提交：README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/README.md",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:46:05Z",
+      "sha256": "68e9872a70b992553d650a3eb91e33de2a8ee598f7bafa054062b4a4ecab22ef",
+      "bytes": 5578,
+      "archiveName": "68e9872a70b99255-README.md.gz",
+      "notes": "原始内容以gzip保留于docs/research/waveshare-s3-20261123；压缩包与源字节分别有SHA-256。",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/README.md",
+      "revision": {
+        "gitCommit": "5a98b8da1948340c07032a408ac0d93c47ca558f"
+      }
+    },
+    {
+      "id": "board-source-1",
+      "title": "固定提交：examples/esp-idf/02_sd_card/components/esp32_s3_touch_lcd_1_85B/include/bsp/display.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/examples/esp-idf/02_sd_card/components/esp32_s3_touch_lcd_1_85B/include/bsp/display.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:46:11Z",
+      "sha256": "92ed9a7510f8a458e37c7b12f9a51d5ce1d6debf8d549a7f61d681f324c16c79",
+      "bytes": 3845,
+      "archiveName": "92ed9a7510f8a458-display.h.gz",
+      "notes": "原始内容以gzip保留于docs/research/waveshare-s3-20261123；压缩包与源字节分别有SHA-256。",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/examples/esp-idf/02_sd_card/components/esp32_s3_touch_lcd_1_85B/include/bsp/display.h",
+      "revision": {
+        "gitCommit": "5a98b8da1948340c07032a408ac0d93c47ca558f"
+      }
+    },
+    {
+      "id": "board-source-2",
+      "title": "固定提交：examples/esp-idf/02_sd_card/components/esp32_s3_touch_lcd_1_85B/include/bsp/esp32_s3_touch_lcd_1_85B.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/examples/esp-idf/02_sd_card/components/esp32_s3_touch_lcd_1_85B/include/bsp/esp32_s3_touch_lcd_1_85B.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:46:05Z",
+      "sha256": "6220d7d2f217883042bbddf42db5f39d45a5f24c75dc78b3cf59476a47e82493",
+      "bytes": 4362,
+      "archiveName": "6220d7d2f2178830-esp32_s3_touch_lcd_1_85B.h.gz",
+      "notes": "原始内容以gzip保留于docs/research/waveshare-s3-20261123；压缩包与源字节分别有SHA-256。",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/examples/esp-idf/02_sd_card/components/esp32_s3_touch_lcd_1_85B/include/bsp/esp32_s3_touch_lcd_1_85B.h",
+      "revision": {
+        "gitCommit": "5a98b8da1948340c07032a408ac0d93c47ca558f"
+      }
+    },
+    {
+      "id": "board-source-3",
+      "title": "固定提交：examples/esp-idf/03_qmi8658/components/esp32_s3_touch_lcd_1_85B/include/bsp/display.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/examples/esp-idf/03_qmi8658/components/esp32_s3_touch_lcd_1_85B/include/bsp/display.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:46:11Z",
+      "sha256": "92ed9a7510f8a458e37c7b12f9a51d5ce1d6debf8d549a7f61d681f324c16c79",
+      "bytes": 3845,
+      "archiveName": "92ed9a7510f8a458-display.h.gz",
+      "notes": "原始内容以gzip保留于docs/research/waveshare-s3-20261123；压缩包与源字节分别有SHA-256。",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/examples/esp-idf/03_qmi8658/components/esp32_s3_touch_lcd_1_85B/include/bsp/display.h",
+      "revision": {
+        "gitCommit": "5a98b8da1948340c07032a408ac0d93c47ca558f"
+      }
+    },
+    {
+      "id": "board-source-4",
+      "title": "固定提交：examples/esp-idf/03_qmi8658/components/esp32_s3_touch_lcd_1_85B/include/bsp/esp32_s3_touch_lcd_1_85B.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/examples/esp-idf/03_qmi8658/components/esp32_s3_touch_lcd_1_85B/include/bsp/esp32_s3_touch_lcd_1_85B.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:46:11Z",
+      "sha256": "6220d7d2f217883042bbddf42db5f39d45a5f24c75dc78b3cf59476a47e82493",
+      "bytes": 4362,
+      "archiveName": "6220d7d2f2178830-esp32_s3_touch_lcd_1_85B.h.gz",
+      "notes": "原始内容以gzip保留于docs/research/waveshare-s3-20261123；压缩包与源字节分别有SHA-256。",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/examples/esp-idf/03_qmi8658/components/esp32_s3_touch_lcd_1_85B/include/bsp/esp32_s3_touch_lcd_1_85B.h",
+      "revision": {
+        "gitCommit": "5a98b8da1948340c07032a408ac0d93c47ca558f"
+      }
+    },
+    {
+      "id": "board-source-5",
+      "title": "固定提交：examples/esp-idf/05_bq27220/components/esp32_s3_touch_lcd_1_85B/include/bsp/display.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/examples/esp-idf/05_bq27220/components/esp32_s3_touch_lcd_1_85B/include/bsp/display.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:46:05Z",
+      "sha256": "92ed9a7510f8a458e37c7b12f9a51d5ce1d6debf8d549a7f61d681f324c16c79",
+      "bytes": 3845,
+      "archiveName": "92ed9a7510f8a458-display.h.gz",
+      "notes": "原始内容以gzip保留于docs/research/waveshare-s3-20261123；压缩包与源字节分别有SHA-256。",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/examples/esp-idf/05_bq27220/components/esp32_s3_touch_lcd_1_85B/include/bsp/display.h",
+      "revision": {
+        "gitCommit": "5a98b8da1948340c07032a408ac0d93c47ca558f"
+      }
+    },
+    {
+      "id": "board-source-6",
+      "title": "固定提交：examples/esp-idf/05_bq27220/components/esp32_s3_touch_lcd_1_85B/include/bsp/esp32_s3_touch_lcd_1_85B.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/examples/esp-idf/05_bq27220/components/esp32_s3_touch_lcd_1_85B/include/bsp/esp32_s3_touch_lcd_1_85B.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:46:11Z",
+      "sha256": "6220d7d2f217883042bbddf42db5f39d45a5f24c75dc78b3cf59476a47e82493",
+      "bytes": 4362,
+      "archiveName": "6220d7d2f2178830-esp32_s3_touch_lcd_1_85B.h.gz",
+      "notes": "原始内容以gzip保留于docs/research/waveshare-s3-20261123；压缩包与源字节分别有SHA-256。",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/examples/esp-idf/05_bq27220/components/esp32_s3_touch_lcd_1_85B/include/bsp/esp32_s3_touch_lcd_1_85B.h",
+      "revision": {
+        "gitCommit": "5a98b8da1948340c07032a408ac0d93c47ca558f"
+      }
+    },
+    {
+      "id": "board-source-7",
+      "title": "固定提交：examples/factory/components/esp32_s3_touch_lcd_1_85B/include/bsp/display.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/examples/factory/components/esp32_s3_touch_lcd_1_85B/include/bsp/display.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:46:05Z",
+      "sha256": "92ed9a7510f8a458e37c7b12f9a51d5ce1d6debf8d549a7f61d681f324c16c79",
+      "bytes": 3845,
+      "archiveName": "92ed9a7510f8a458-display.h.gz",
+      "notes": "原始内容以gzip保留于docs/research/waveshare-s3-20261123；压缩包与源字节分别有SHA-256。",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/examples/factory/components/esp32_s3_touch_lcd_1_85B/include/bsp/display.h",
+      "revision": {
+        "gitCommit": "5a98b8da1948340c07032a408ac0d93c47ca558f"
+      }
+    },
+    {
+      "id": "board-source-8",
+      "title": "固定提交：examples/factory/components/esp32_s3_touch_lcd_1_85B/include/bsp/esp32_s3_touch_lcd_1_85B.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/examples/factory/components/esp32_s3_touch_lcd_1_85B/include/bsp/esp32_s3_touch_lcd_1_85B.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:46:05Z",
+      "sha256": "6220d7d2f217883042bbddf42db5f39d45a5f24c75dc78b3cf59476a47e82493",
+      "bytes": 4362,
+      "archiveName": "6220d7d2f2178830-esp32_s3_touch_lcd_1_85B.h.gz",
+      "notes": "原始内容以gzip保留于docs/research/waveshare-s3-20261123；压缩包与源字节分别有SHA-256。",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/examples/factory/components/esp32_s3_touch_lcd_1_85B/include/bsp/esp32_s3_touch_lcd_1_85B.h",
+      "revision": {
+        "gitCommit": "5a98b8da1948340c07032a408ac0d93c47ca558f"
+      }
+    },
+    {
+      "id": "board-source-9",
+      "title": "固定提交：firmware/README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/firmware/README.md",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:46:05Z",
+      "sha256": "352d4a62547d84274ca36d83b00a1771c96dec2b4ab0ff99855e6f8c6d15de44",
+      "bytes": 1613,
+      "archiveName": "352d4a62547d8427-README.md.gz",
+      "notes": "原始内容以gzip保留于docs/research/waveshare-s3-20261123；压缩包与源字节分别有SHA-256。",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/firmware/README.md",
+      "revision": {
+        "gitCommit": "5a98b8da1948340c07032a408ac0d93c47ca558f"
+      }
+    },
+    {
+      "id": "board-source-10",
+      "title": "固定提交：firmware/README_ZH.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/firmware/README_ZH.md",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:46:11Z",
+      "sha256": "882fc9d9f65714ff2abbd7bca0e3f8f323a0182b8995c323e13bccf082dc7e8d",
+      "bytes": 1610,
+      "archiveName": "882fc9d9f65714ff-README_ZH.md.gz",
+      "notes": "原始内容以gzip保留于docs/research/waveshare-s3-20261123；压缩包与源字节分别有SHA-256。",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/firmware/README_ZH.md",
+      "revision": {
+        "gitCommit": "5a98b8da1948340c07032a408ac0d93c47ca558f"
+      }
+    },
+    {
+      "id": "uiflow-tree",
+      "title": "UIFlow 固定板树调查",
+      "url": "https://github.com/m5stack/uiflow-micropython/tree/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6",
+      "kind": "pinned-source-tree-inspection",
+      "status": "linked",
+      "notes": "完整固定提交板树的生成检查收据见 docs/platform/research/waveshare-shared-ecosystem-sources；不是HTTP原文。"
+    },
+    {
+      "id": "xiaozhi-tree",
+      "title": "小智固定板树调查",
+      "url": "https://github.com/78/xiaozhi-esp32/tree/92d400d6374bbe750e0a0188fa969fc4042820c2/main/boards/waveshare",
+      "kind": "pinned-source-tree-inspection",
+      "status": "linked",
+      "notes": "精确目标目录与型号关联须独立检查；不使用generic镜像替换。"
+    },
+    {
+      "id": "firmware-10dbcd2655fe",
+      "title": "ESP32-S3-Touch-LCD-1.85B_FactoryOnly_20261109.bin",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/firmware/ESP32-S3-Touch-LCD-1.85B_FactoryOnly_20261109.bin",
+      "kind": "original-manufacturer-binary",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:52:36Z",
+      "sha256": "10dbcd2655fe44249840ff2b8879ff11152a7d73e1d6a3ebd8311c1f8e2b3b05",
+      "bytes": 10514658,
+      "archiveName": "ESP32-S3-Touch-LCD-1.85B_FactoryOnly_20261109.bin",
+      "notes": "下载并检查原始镜像字节，BIN未收入Git；结构检查详情在firmware-manifest.json。",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/firmware/ESP32-S3-Touch-LCD-1.85B_FactoryOnly_20261109.bin",
+      "revision": {
+        "gitCommit": "5a98b8da1948340c07032a408ac0d93c47ca558f"
+      }
+    },
+    {
+      "id": "visible-cn-case-material",
+      "title": "cn-case-material.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-9.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-9.jpg",
+      "fetchedAt": "2026-12-02T23:37:21.000545Z",
+      "sha256": "94ad4a0977fc394d85cd5f77d68cd57c03c88f221892b64b8ab4b51a622ffaa9",
+      "bytes": 290288,
+      "archiveName": "cn-case-material.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-cn-en-photo-1",
+      "title": "cn-en-photo-1.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-EN-1.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-EN-1.jpg",
+      "fetchedAt": "2026-12-02T23:51:43.986880Z",
+      "sha256": "6a11ade2d716a792d14bfb46233e94c6338d9fba20494ad90682d804793105e5",
+      "bytes": 341921,
+      "archiveName": "cn-en-photo-1.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-cn-en-photo-3",
+      "title": "cn-en-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-EN-3.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-EN-3.jpg",
+      "fetchedAt": "2026-12-02T23:51:43.964478Z",
+      "sha256": "9b2210d65b1297f9f8d2bdd3a69463afca589ccc1daf8d0acf7c0e2242b20f14",
+      "bytes": 239577,
+      "archiveName": "cn-en-photo-3.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-cn-en-store",
+      "title": "cn-en-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-S3-Touch-LCD-1.85B-EN.htm",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/shop/ESP32-S3-Touch-LCD-1.85B-EN.htm",
+      "fetchedAt": "2026-12-02T23:45:56.152012Z",
+      "sha256": "3537d03483786f47e740a462ba508e21c27e07310b3da3d20c52185484792a57",
+      "bytes": 154363,
+      "archiveName": "cn-en-store.html",
+      "mediaType": "text/html",
+      "httpStatus": 200,
+      "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-cn-exterior-labels",
+      "title": "cn-exterior-labels.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-21.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-21.jpg",
+      "fetchedAt": "2026-12-02T23:37:20.968974Z",
+      "sha256": "bbef67efa61654d51f7dbb58a8d61c2c58ea1e28513f1b23bb844c4cf41aae2d",
+      "bytes": 127238,
+      "archiveName": "cn-exterior-labels.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-cn-photo-1",
+      "title": "cn-photo-1.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-1.jpg?v=260417",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-1.jpg?v=260417",
+      "fetchedAt": "2026-12-02T23:34:55.193250Z",
+      "sha256": "884c803048743f5cebb2630e2867ed12bb69f1dbc2d1101f765f3e16f99e3b47",
+      "bytes": 265297,
+      "archiveName": "cn-photo-1.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-cn-photo-3",
+      "title": "cn-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-3.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-3.jpg",
+      "fetchedAt": "2026-12-02T23:34:55.200590Z",
+      "sha256": "ff503ff44b526b4a6c36786befc4ce07a460e42b55a84b514945fc74804fc35a",
+      "bytes": 223215,
+      "archiveName": "cn-photo-3.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-cn-photo-4",
+      "title": "cn-photo-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-4.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-4.jpg",
+      "fetchedAt": "2026-12-02T23:34:55.192851Z",
+      "sha256": "a00bd5056f027203f590c63bd45544de044ec1ec7d63e3994f1170ac13693123",
+      "bytes": 233295,
+      "archiveName": "cn-photo-4.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-cn-photo-5",
+      "title": "cn-photo-5.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-5.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-5.jpg",
+      "fetchedAt": "2026-12-02T23:34:55.250566Z",
+      "sha256": "16040e341e69a91895aab2aff11b85bb3c1ecaf97407d43240e82a2646b5133c",
+      "bytes": 345521,
+      "archiveName": "cn-photo-5.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-cn-store",
+      "title": "cn-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-S3-Touch-LCD-1.85B.htm",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/shop/ESP32-S3-Touch-LCD-1.85B.htm",
+      "fetchedAt": "2026-12-02T23:33:33.679412Z",
+      "sha256": "8fe69fb205c550c15681482c21a79b9efd85e27fd2bee9e2ab368a10ac239f97",
+      "bytes": 207552,
+      "archiveName": "cn-store.html",
+      "mediaType": "text/html",
+      "httpStatus": 200,
+      "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-tf-insertion-demo",
+      "title": "tf-insertion-demo.mp4",
+      "url": "https://docs.waveshare.com/assets/medias/How-to-insert-a-TF-card-into-esp32-S3-Touch-Lcd-1.85B-7d6200189aa2a93a577e8b7ef9ada919.mp4",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.waveshare.com/assets/medias/How-to-insert-a-TF-card-into-esp32-S3-Touch-Lcd-1.85B-7d6200189aa2a93a577e8b7ef9ada919.mp4",
+      "fetchedAt": "2026-12-02T23:33:34.340058Z",
+      "sha256": "6247ec89142dfcb7dbba76489cfa9eb3bc65314ffe9b9363e3f2c5bfaefc5841",
+      "bytes": 13874721,
+      "archiveName": "tf-insertion-demo.mp4",
+      "mediaType": "video/mp4",
+      "httpStatus": 200,
+      "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-current-exact-overview",
+      "title": "current-exact-overview.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85B",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85B",
+      "fetchedAt": "2026-12-02T05:36:47.988008Z",
+      "sha256": "4330e759e758c967712c82f68b2a11214f356c32dd3c55d44e46728504c7d3ab",
+      "bytes": 75901,
+      "archiveName": "current-exact-overview.html",
+      "mediaType": "text/html; charset=utf-8",
+      "httpStatus": 200,
+      "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-current-exact-resources",
+      "title": "current-exact-resources.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85B/Resources-And-Documents",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85B/Resources-And-Documents",
+      "fetchedAt": "2026-12-02T05:36:48.229685Z",
+      "sha256": "b550a794e1f93418f1ddf726a2e85e5abe9da56d088ad333a49d8689a431b414",
+      "bytes": 66373,
+      "archiveName": "current-exact-resources.html",
+      "mediaType": "text/html; charset=utf-8",
+      "httpStatus": 200,
+      "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-current-hardware-directory",
+      "title": "current-hardware-directory.html",
+      "url": "https://github.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/tree/main/hardware",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://github.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/tree/main/hardware",
+      "fetchedAt": "2026-12-02T05:42:33.326501Z",
+      "sha256": "007f783de35bd48f9229bd367143a8f5f4c2039ea99462e5a8718bc70bdbed16",
+      "bytes": 162195,
+      "archiveName": "current-hardware-directory.html",
+      "mediaType": "text/html; charset=utf-8",
+      "httpStatus": 200,
+      "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-current-onboard-resources",
+      "title": "current-onboard-resources.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-LCD-1.85B-details-intro-9725694669e6773e65496d4998632624.webp",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-LCD-1.85B-details-intro-9725694669e6773e65496d4998632624.webp",
+      "fetchedAt": "2026-12-02T05:42:31.899847Z",
+      "sha256": "30751b8e3b390ac1103872b56acd4408eedd845a4e8eb74d7bcba8c97bb31d90",
+      "bytes": 72604,
+      "archiveName": "current-onboard-resources.webp",
+      "mediaType": "image/webp",
+      "httpStatus": 200,
+      "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-fixed-repository-schematic",
+      "title": "fixed-repository-schematic.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/hardware/ESP32-S3-Touch-LCD-1.85B%20Rev1.1.pdf",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/hardware/ESP32-S3-Touch-LCD-1.85B%20Rev1.1.pdf",
+      "fetchedAt": "2026-12-02T05:44:28.365516Z",
+      "sha256": "d4333dccd12f4c6a6f28351ee329eae08a4251cc61f083a37ef5ee59eff29b6d",
+      "bytes": 201943,
+      "archiveName": "fixed-repository-schematic.pdf",
+      "mediaType": "application/octet-stream",
+      "httpStatus": 200,
+      "notes": "Exact34554/34556 identity and shared-case source: original body/URL/query/UTC retained. EN front photos differ, rear/board references shared, base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    }
+  ],
+  "assets": [],
+  "unknowns": [
+    {
+      "id": "physical-acceptance",
+      "label": "实物验收",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [],
+      "notes": "未连接实物，未声明通过。"
+    },
+    {
+      "id": "unimplemented-scope",
+      "label": "未覆盖范围",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [],
+      "notes": "当前ST77916仅RGB565 DCS命令路径；Gamma、TE、完整原厂UI未验收。CST816S身份版本寄存器未知，未伪造芯片/项目ID。；QMI8658、BQ27220燃料计、模拟音频和电池/充电电气未实现；只有源代码证实的ES8311/ES7210数字控制。；模型以61.60mm直径/14.60mm厚度和原始正面照片构建，45.68mm AA单独映射实时屏幕；内部PCB与电池、侧接口精确几何UNKNOWN。；本型号尚未完成实物验证。目录、数字外设测试、原厂固件原生执行和浏览器worker验收是不同证据层；逐项范围见知识页。；商品页顺序用作带屏优先的工作队列，不能据此认定发布日期。"
+    }
+  ],
+  "collectionNotes": [
+    "Native: source_routes_rgb565_pixels_touch_and_wrong_lane_rejection PASS；精确窗写入红绿像素、错误数据脚拒绝、复位熄屏、触摸坐标从真实I2C寄存器读取。",
+    "Exact storefront SKU registration with the stated digital subsets. Partial does not mean whole-device or physical acceptance.",
+    "精确SKU包内电池、外壳、排针和天线差异保持独立身份；共用数字路径不表示机械与RF等价。",
+    "UIFlow/小智是固定Git板树的范围化调查，生成检查收据不冒称HTTP响应：{\"uiflow\": \"固定提交a61a29409f09f1f4bebae05e15c4bd6dcc4956b6板树中无Waveshare命名目录；此检索范围不证明不存在第三方移植。\", \"xiaozhi\": \"固定板树包含esp32-s3-touch-lcd-1.85b精确目标，源码已固定；尚无对应SKU小智可运行镜像验证。\"}",
+    "后续空腔修正：原实心外廓已拆为有实际内腔的侧壁、带光学孔的前盖及独立后盖；外尺寸取原厂标注，1.5mm壁厚/盖厚、未标注接缝与孔位是明确估计，不能用于制造或装配。照片保持原样，模型开孔去除照片中的端口覆盖；隐藏电路板标识UNKNOWN。本修正取代早期实心外廓说明，不增加整机或WebGL验收声明。"
+  ]
+}

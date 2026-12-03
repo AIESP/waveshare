@@ -45,6 +45,78 @@
       "title": "firmware/ESP32-C6-LCD-1.28_FactoryOnly_20260813.bin",
       "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-1.28/54e704868fef1c997b7a1afdb273750bd02abd2b/firmware/ESP32-C6-LCD-1.28_FactoryOnly_20260813.bin",
       "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "ports-dimension-photo",
+      "title": "dimension-photo.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-1.28-B-ProductSize-15a3ce7dcb5dff380e1e40e6df68e39b.webp",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:44:19.201421Z",
+      "sha256": "beeabda7f94778f91a917a51b5418720a56909dba098066e1c3edb03bd285dbb",
+      "notes": "Original ownB source record retained; no newfetchUTC. Casevisualestimateonly, no hiddenmating/BOM acceptance."
+    },
+    {
+      "id": "ports-cn-case-photo-1",
+      "title": "cn-case-photo-1.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-B-1.jpg",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T23:09:19.243507Z",
+      "sha256": "116ba81d7e56392cd690fd1a0fae39c72858d6f14f8d1c7ff727ec319938514d",
+      "notes": "Own35451 source original body/UTC retained; gallery/size/depiction do not certify hidden mounting or manufacturing fit. Casevisualestimateonly, no hiddenmating/BOM acceptance."
+    },
+    {
+      "id": "ports-cn-case-photo-2",
+      "title": "cn-case-photo-2.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-B-2.jpg",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T23:09:19.183896Z",
+      "sha256": "c3f37e9dae940880c436f883ab22e500ceec4b0813dfbd2ad213e767d7c799da",
+      "notes": "Own35451 source original body/UTC retained; gallery/size/depiction do not certify hidden mounting or manufacturing fit. Casevisualestimateonly, no hiddenmating/BOM acceptance."
+    },
+    {
+      "id": "ports-cn-case-photo-3",
+      "title": "cn-case-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-B-3.jpg",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T23:09:19.209057Z",
+      "sha256": "a66f7ab4340b15e30809b4841a20fd95e2243706eb6d2dae1ac36aa6f38725a6",
+      "notes": "Own35451 source original body/UTC retained; gallery/size/depiction do not certify hidden mounting or manufacturing fit. Casevisualestimateonly, no hiddenmating/BOM acceptance."
+    },
+    {
+      "id": "ports-cn-case-photo-4",
+      "title": "cn-case-photo-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-B-4.jpg",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T23:09:19.209233Z",
+      "sha256": "1bc13af16428f690ecccc97fb1f16cd5e1f2333d5a7bba9f9c776405176482be",
+      "notes": "Own35451 source original body/UTC retained; gallery/size/depiction do not certify hidden mounting or manufacturing fit. Casevisualestimateonly, no hiddenmating/BOM acceptance."
+    },
+    {
+      "id": "ports-cn-case-size",
+      "title": "cn-case-size.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-details-size-2.jpg?v=260820",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T23:10:13.914434Z",
+      "sha256": "38245b4b255a338054db8ecb6fe0c4fe72bbc84b0ca712c6f32686f75c1ec263",
+      "notes": "Own35451 source original body/UTC retained; gallery/size/depiction do not certify hidden mounting or manufacturing fit. Casevisualestimateonly, no hiddenmating/BOM acceptance."
+    },
+    {
+      "id": "ports-cn-details-7",
+      "title": "cn-details-7.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-details-7.jpg?v=260820",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T23:10:13.914520Z",
+      "sha256": "286bcda52221ba704727c597db895569c84897d06523fe796c1a021fb1d534db",
+      "notes": "Own35451 source original body/UTC retained; gallery/size/depiction do not certify hidden mounting or manufacturing fit. Casevisualestimateonly, no hiddenmating/BOM acceptance."
+    },
+    {
+      "id": "ports-cn-store",
+      "title": "cn-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-C6-LCD-1.28-B.htm",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T23:09:02.669512Z",
+      "sha256": "e19691c3d7135b16eb6b0d1bee6abf675ac84053aaca83e66d9825976bdfd9b8",
+      "notes": "Own35451 source original body/UTC retained; gallery/size/depiction do not certify hidden mounting or manufacturing fit. Casevisualestimateonly, no hiddenmating/BOM acceptance."
     }
   ],
   "model": {

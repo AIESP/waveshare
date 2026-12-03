@@ -45,6 +45,60 @@
       "title": "firmware/ESP32-C6-Touch-LCD-1.69_FactoryOnly_20250618.bin",
       "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.69/48906a4a31a80ecd128bd83c9ebc36e257236e5f/firmware/ESP32-C6-Touch-LCD-1.69_FactoryOnly_20250618.bin",
       "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "ports-dimension-photo",
+      "title": "dimension-photo.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-C6-Touch-LCD-1.69-size-700c7a3021b4ceb963313ff8e7c3a0aa.webp",
+      "checkedAt": "2026-11-23",
+      "sha256": "bf23e2863b616da10a4efaf048359fa64e82a56698c1114890dd71bb1872ba6e",
+      "fetchedAt": "2026-11-23T19:05:07.749858Z",
+      "notes": "Original recorded source body/UTC. Visual photo-reconstruction scope only; no new mating/production/electrical acceptance."
+    },
+    {
+      "id": "ports-cn-store",
+      "title": "cn-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-C6-Touch-LCD-1.69.htm",
+      "checkedAt": "2026-12-02",
+      "sha256": "3b453feed859013c8b5031a8b80075e62c397002753b2af71187378a15a6408b",
+      "fetchedAt": "2026-12-02T17:04:12.030571Z",
+      "notes": "Original recorded source body/UTC. Visual photo-reconstruction scope only; no new mating/production/electrical acceptance."
+    },
+    {
+      "id": "ports-cn-photo-3",
+      "title": "cn-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.69/ESP32-C6-Touch-LCD-1.69-3.jpg?v=260610",
+      "checkedAt": "2026-12-02",
+      "sha256": "153879be8784f443b9aea3afb9e800351db5d79684fcd73999212b461a26cf57",
+      "fetchedAt": "2026-12-02T17:05:10.495875Z",
+      "notes": "Original recorded source body/UTC. Visual photo-reconstruction scope only; no new mating/production/electrical acceptance."
+    },
+    {
+      "id": "ports-cn-photo-4",
+      "title": "cn-photo-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.69/ESP32-C6-Touch-LCD-1.69-4.jpg?v=260610",
+      "checkedAt": "2026-12-02",
+      "sha256": "1fc19c364e414f084abe0833f7201c5adbcf486c2af575153897a845ee18bce0",
+      "fetchedAt": "2026-12-02T17:04:35.564895Z",
+      "notes": "Original recorded source body/UTC. Visual photo-reconstruction scope only; no new mating/production/electrical acceptance."
+    },
+    {
+      "id": "ports-cn-photo-5",
+      "title": "cn-photo-5.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.69/ESP32-C6-Touch-LCD-1.69-5.jpg?v=260610",
+      "checkedAt": "2026-12-02",
+      "sha256": "08b7e53164939dd8712c614381494ca40d3e2f2dfc4eddc43779b3860691eaa6",
+      "fetchedAt": "2026-12-02T17:04:42.519470Z",
+      "notes": "Original recorded source body/UTC. Visual photo-reconstruction scope only; no new mating/production/electrical acceptance."
+    },
+    {
+      "id": "ports-current-schematic",
+      "title": "current-schematic.pdf",
+      "url": "https://files.waveshare.com/wiki/ESP32-C6-Touch-LCD-1.69/ESP32-C6-Touch-LCD-1.69-Schematic.pdf",
+      "checkedAt": "2026-12-02",
+      "sha256": "58190224821721df0cee3f1e008082bfd4deb7cbf2478fa9c360afb95be3e00e",
+      "fetchedAt": "2026-12-02T05:42:30.719476Z",
+      "notes": "Original recorded source body/UTC. Visual photo-reconstruction scope only; no new mating/production/electrical acceptance."
     }
   ],
   "model": {

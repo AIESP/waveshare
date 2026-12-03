@@ -1,0 +1,939 @@
+{
+  "targetId": "waveshare-esp32-c6-lcd-1-28",
+  "sku": "35450",
+  "beforeModelSha256": "51af475deef1b8bd9037cebac79d6f5cfa3e2625df33d48807d375d6fc96a3c8",
+  "beforeKnowledgeSha256": "422d7185dd08a214ea6a2317c19c9ad43ec4548e9e989ddf3587f73a8630bb4c",
+  "rawBodyReceiptInputs": [
+    {
+      "id": "cn-photo-1",
+      "archiveName": "cn-photo-1.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-1.jpg?v=5",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-1.jpg?v=5",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 285343,
+      "sha256": "07b4e8c6074f0dc30185fde5e0ad780621cc91ce7abc67beb299c5952a4f567d",
+      "requestedAt": "2026-12-02T21:54:41.245193Z",
+      "fetchedAt": "2026-12-02T21:54:41.388568Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU35450 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-photo-3",
+      "archiveName": "cn-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-3.jpg?v=1",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-3.jpg?v=1",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 332513,
+      "sha256": "7bc4083daa00cd925759213d092ea4a0df8e8267598229702e58009b4de2d8d3",
+      "requestedAt": "2026-12-02T21:54:41.245510Z",
+      "fetchedAt": "2026-12-02T21:54:41.398467Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU35450 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-photo-4",
+      "archiveName": "cn-photo-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-4.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-4.jpg",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 297133,
+      "sha256": "382f8b38291f6cd6ba360d8a5f90d4a0b2558c03c6c5bc39648518b6f09e0aec",
+      "requestedAt": "2026-12-02T21:54:41.245591Z",
+      "fetchedAt": "2026-12-02T21:54:41.388657Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU35450 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-photo-5",
+      "archiveName": "cn-photo-5.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-5.jpg?v=1",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-5.jpg?v=1",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 202546,
+      "sha256": "878f798621c4866016c18ea5a5b8248b5a663fe623dd0e4de27612e29df92511",
+      "requestedAt": "2026-12-02T21:54:41.245644Z",
+      "fetchedAt": "2026-12-02T21:54:41.362874Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU35450 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-store",
+      "archiveName": "cn-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-C6-LCD-1.28.htm",
+      "resolvedUrl": "https://www.waveshare.net/shop/ESP32-C6-LCD-1.28.htm",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "bytes": 151923,
+      "sha256": "c44d7b51c5190254405cc30983597c29d7d69d74bcc0224dfd35a5e3dadf6cb1",
+      "requestedAt": "2026-12-02T21:53:56.216691Z",
+      "fetchedAt": "2026-12-02T21:53:56.402501Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU35450 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "targetId": "waveshare-esp32-c6-lcd-1-28",
+      "sourceId": "current-interface-map",
+      "archiveName": "current-interface-map.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-1.28-IntfIntro-6599d3e844c0230b6b7b73d41a166e1f.webp",
+      "kind": "manufacturer-hardware-source",
+      "discoveredFrom": "sources/waveshare-esp32-c6-lcd-1-28/current-exact-overview.html",
+      "requestedAt": "2026-12-02T05:42:27.700785Z",
+      "completedAt": "2026-12-02T05:42:28.427415Z",
+      "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-1.28-IntfIntro-6599d3e844c0230b6b7b73d41a166e1f.webp",
+      "httpStatus": 200,
+      "mediaType": "image/webp",
+      "curlExitCode": 0,
+      "status": "fetched",
+      "sha256": "feaebe94efc6071b0e7e49bee4dcaee8ddb162b3690331f7553309f9fbe07aee",
+      "bytes": 262670,
+      "bodyPath": "sources/waveshare-esp32-c6-lcd-1-28/current-interface-map.webp",
+      "matchesHistoricalSha256": null,
+      "fetchedAt": "2026-12-02T05:42:28.427415Z"
+    },
+    {
+      "targetId": "waveshare-esp32-c6-lcd-1-28",
+      "sourceId": "current-schematic",
+      "archiveName": "current-schematic.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-1.28/main/hardware/schematics/ESP32-C6-LCD-1.28.pdf",
+      "kind": "manufacturer-hardware-source",
+      "discoveredFrom": "sources/waveshare-esp32-c6-lcd-1-28/current-exact-resources.html",
+      "requestedAt": "2026-12-02T05:42:28.269191Z",
+      "completedAt": "2026-12-02T05:42:28.854245Z",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-1.28/main/hardware/schematics/ESP32-C6-LCD-1.28.pdf",
+      "httpStatus": 200,
+      "mediaType": "application/octet-stream",
+      "curlExitCode": 0,
+      "status": "fetched",
+      "sha256": "4d5e572d17c5a6b8fa9e479618994d9eaeb4ccf0a0c6021dd0c577c8efb6b2b2",
+      "bytes": 152322,
+      "bodyPath": "sources/waveshare-esp32-c6-lcd-1-28/current-schematic.pdf",
+      "matchesHistoricalSha256": null,
+      "fetchedAt": "2026-12-02T05:42:28.854245Z"
+    },
+    {
+      "id": "mup-m6017-02",
+      "archiveName": "mup-m6017-02.pdf",
+      "url": "https://www.mupconnector.com/uploads/products/TF%26SD%20Card/M6017-02/PDF/M6017-02.pdf",
+      "resolvedUrl": "https://www.mupconnector.com/uploads/products/TF%26SD%20Card/M6017-02/PDF/M6017-02.pdf",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 295657,
+      "sha256": "085d54e56f989e02e187f498a0b22315cba7f8a7ca4ff34caeef79bba618a3ca",
+      "requestedAt": "2026-12-02T22:04:35.898269Z",
+      "fetchedAt": "2026-12-02T22:04:36.799476Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Primary MUP component drawing, not an exact own-SKU board image. Drawing explicitly OriginalModel:M617-2/currentMUP-M6017-02; matches nominal part named by own schematic, current installed supplier/revision not certified.",
+      "initialCaptureAnnotationNote": "Exact ownSKU35450 official source capture; no neighbour geometry or pose claim.",
+      "initialReceiptSha256BeforeScopeCorrection": "1f7f695122720a1bcd39c92548c64fc2d0fd99eb6e7a56b1506061cd36c84225",
+      "sourceRole": "manufacturer-component-drawing",
+      "discoveryMethod": "Exact catalogue model plus known manufacturer PDF directory pattern; direct response200 and manualdrawingidentitycheck, not a claimed hyperlink scrape."
+    }
+  ],
+  "ownedSuccessfulRequests": 6,
+  "ownedSuccessfulBodiesAdopted": 6,
+  "earlierFrozenBodiesAdopted": 2,
+  "unusedOwnedBodies": 0,
+  "adoptedEarlierArchives": [
+    "current-schematic.pdf",
+    "current-interface-map.webp"
+  ],
+  "componentOnlyArchives": [
+    "mup-m6017-02.pdf"
+  ],
+  "sourceBackCircle": {
+    "sourceId": "cn-photo-3",
+    "rawSha256": "7bc4083daa00cd925759213d092ea4a0df8e8267598229702e58009b4de2d8d3",
+    "nativePixels": [
+      1600,
+      1200
+    ],
+    "blueMask": "B>1.3R, B>1.1G, B>35; rows220..850 step10; extremaX in350..1250",
+    "observedPointsPixel": [
+      [
+        536,
+        220
+      ],
+      [
+        1063,
+        220
+      ],
+      [
+        523,
+        230
+      ],
+      [
+        1076,
+        230
+      ],
+      [
+        512,
+        240
+      ],
+      [
+        1087,
+        240
+      ],
+      [
+        501,
+        250
+      ],
+      [
+        1097,
+        250
+      ],
+      [
+        492,
+        260
+      ],
+      [
+        1108,
+        260
+      ],
+      [
+        483,
+        270
+      ],
+      [
+        1117,
+        270
+      ],
+      [
+        473,
+        280
+      ],
+      [
+        1126,
+        280
+      ],
+      [
+        466,
+        290
+      ],
+      [
+        1134,
+        290
+      ],
+      [
+        457,
+        300
+      ],
+      [
+        1141,
+        300
+      ],
+      [
+        450,
+        310
+      ],
+      [
+        1149,
+        310
+      ],
+      [
+        444,
+        320
+      ],
+      [
+        1156,
+        320
+      ],
+      [
+        437,
+        330
+      ],
+      [
+        1162,
+        330
+      ],
+      [
+        431,
+        340
+      ],
+      [
+        1168,
+        340
+      ],
+      [
+        425,
+        350
+      ],
+      [
+        1174,
+        350
+      ],
+      [
+        420,
+        360
+      ],
+      [
+        1179,
+        360
+      ],
+      [
+        414,
+        370
+      ],
+      [
+        1184,
+        370
+      ],
+      [
+        410,
+        380
+      ],
+      [
+        1189,
+        380
+      ],
+      [
+        406,
+        390
+      ],
+      [
+        1193,
+        390
+      ],
+      [
+        401,
+        400
+      ],
+      [
+        1197,
+        400
+      ],
+      [
+        398,
+        410
+      ],
+      [
+        1201,
+        410
+      ],
+      [
+        394,
+        420
+      ],
+      [
+        1205,
+        420
+      ],
+      [
+        391,
+        430
+      ],
+      [
+        1208,
+        430
+      ],
+      [
+        388,
+        440
+      ],
+      [
+        1211,
+        440
+      ],
+      [
+        386,
+        450
+      ],
+      [
+        1213,
+        450
+      ],
+      [
+        383,
+        460
+      ],
+      [
+        1216,
+        460
+      ],
+      [
+        381,
+        470
+      ],
+      [
+        1218,
+        470
+      ],
+      [
+        379,
+        480
+      ],
+      [
+        1220,
+        480
+      ],
+      [
+        377,
+        490
+      ],
+      [
+        1221,
+        490
+      ],
+      [
+        375,
+        500
+      ],
+      [
+        1223,
+        500
+      ],
+      [
+        374,
+        510
+      ],
+      [
+        1224,
+        510
+      ],
+      [
+        373,
+        520
+      ],
+      [
+        1225,
+        520
+      ],
+      [
+        372,
+        530
+      ],
+      [
+        1226,
+        530
+      ],
+      [
+        372,
+        540
+      ],
+      [
+        1226,
+        540
+      ],
+      [
+        372,
+        550
+      ],
+      [
+        1226,
+        550
+      ],
+      [
+        372,
+        560
+      ],
+      [
+        1226,
+        560
+      ],
+      [
+        372,
+        570
+      ],
+      [
+        1226,
+        570
+      ],
+      [
+        372,
+        580
+      ],
+      [
+        1226,
+        580
+      ],
+      [
+        373,
+        590
+      ],
+      [
+        1225,
+        590
+      ],
+      [
+        374,
+        600
+      ],
+      [
+        1224,
+        600
+      ],
+      [
+        375,
+        610
+      ],
+      [
+        1223,
+        610
+      ],
+      [
+        376,
+        620
+      ],
+      [
+        1222,
+        620
+      ],
+      [
+        378,
+        630
+      ],
+      [
+        1220,
+        630
+      ],
+      [
+        380,
+        640
+      ],
+      [
+        1219,
+        640
+      ],
+      [
+        382,
+        650
+      ],
+      [
+        1216,
+        650
+      ],
+      [
+        385,
+        660
+      ],
+      [
+        1214,
+        660
+      ],
+      [
+        387,
+        670
+      ],
+      [
+        1211,
+        670
+      ],
+      [
+        390,
+        680
+      ],
+      [
+        1208,
+        680
+      ],
+      [
+        394,
+        690
+      ],
+      [
+        1205,
+        690
+      ],
+      [
+        397,
+        700
+      ],
+      [
+        1202,
+        700
+      ],
+      [
+        401,
+        710
+      ],
+      [
+        1198,
+        710
+      ],
+      [
+        405,
+        720
+      ],
+      [
+        1194,
+        720
+      ],
+      [
+        452,
+        730
+      ],
+      [
+        1189,
+        730
+      ],
+      [
+        473,
+        740
+      ],
+      [
+        1185,
+        740
+      ],
+      [
+        485,
+        750
+      ],
+      [
+        1179,
+        750
+      ],
+      [
+        495,
+        760
+      ],
+      [
+        1175,
+        760
+      ],
+      [
+        603,
+        770
+      ],
+      [
+        1169,
+        770
+      ],
+      [
+        604,
+        780
+      ],
+      [
+        1163,
+        780
+      ],
+      [
+        605,
+        790
+      ],
+      [
+        1157,
+        790
+      ],
+      [
+        605,
+        800
+      ],
+      [
+        1150,
+        800
+      ],
+      [
+        605,
+        810
+      ],
+      [
+        1143,
+        810
+      ],
+      [
+        649,
+        820
+      ],
+      [
+        1135,
+        820
+      ],
+      [
+        608,
+        830
+      ],
+      [
+        1127,
+        830
+      ],
+      [
+        593,
+        840
+      ],
+      [
+        1118,
+        840
+      ],
+      [
+        592,
+        850
+      ],
+      [
+        1109,
+        850
+      ]
+    ],
+    "fitIterations": 6,
+    "initialTrimPx": 10,
+    "laterTrimPx": 4,
+    "retainedPoints": 115,
+    "totalPoints": 128,
+    "circleCentrePixel": [
+      799.2643075347519,
+      556.0450593096343
+    ],
+    "radiusPixel": 427.31876127582075,
+    "ownPublishedMainRadiusMm": 18.25,
+    "pixelsPerMm": 23.41472664525045,
+    "fitResidualMaxPixel": 0.9178757815891458,
+    "xyRegisterUncertaintyMm": 0.6,
+    "fitResidualIsNotManufacturingPrecision": true,
+    "pixelFromModelXy": [
+      [
+        -23.41472664525045,
+        0,
+        799.2643075347519
+      ],
+      [
+        0,
+        -23.41472664525045,
+        556.0450593096343
+      ]
+    ]
+  },
+  "antenna": {
+    "sourceId": "cn-photo-3",
+    "roiSourcePixel": [
+      370,
+      430,
+      450,
+      590
+    ],
+    "redMask": "R>90,R>1.3G,R>1.25B; largest4connectedcomponent",
+    "pixelCount": 3560,
+    "redCentroidPixel": [
+      415.4955056179775,
+      494.25365168539327
+    ],
+    "principalAxisPixel": [
+      -0.13413794795826092,
+      0.9909626687809924
+    ],
+    "varianceEigenvalues": [
+      219.13722811776714,
+      605.5781078243451
+    ],
+    "localYRotationRadians": 0.13454349739312602,
+    "manualPlacementPixel": [
+      410,
+      508
+    ],
+    "placementMm": [
+      16.62476412526097,
+      2.0519163019731432
+    ],
+    "redCentroidNotUsedForPlacement": true
+  },
+  "nativeHeaderReview": {
+    "sourceId": "cn-photo-3",
+    "solderTailCount": 14,
+    "twoFacingInternalSpringRowsDoNotMean28ElectricalContacts": true,
+    "solderTailCentresSourcePixel": [
+      [
+        643,
+        184
+      ],
+      [
+        666,
+        184
+      ],
+      [
+        690,
+        184
+      ],
+      [
+        714,
+        184
+      ],
+      [
+        737,
+        184
+      ],
+      [
+        761,
+        184
+      ],
+      [
+        784,
+        184
+      ],
+      [
+        808,
+        184
+      ],
+      [
+        832,
+        184
+      ],
+      [
+        855,
+        184
+      ],
+      [
+        879,
+        184
+      ],
+      [
+        902,
+        184
+      ],
+      [
+        926,
+        184
+      ],
+      [
+        950,
+        184
+      ]
+    ],
+    "manualPixelUncertainty": 3,
+    "ownSchematicP1Contacts": 14,
+    "detailedStore14pinAndIntro12pinConflictRetained": true,
+    "physicalPin1NotAcceptedFromWhiteDotAlone": true,
+    "normalFromOwnOpenRearCup": [
+      0,
+      0,
+      -1
+    ],
+    "tangent": [
+      1,
+      0,
+      0
+    ]
+  },
+  "ownVisibleActuators": {
+    "bootPixel": [
+      548,
+      320
+    ],
+    "resetPixel": [
+      1060,
+      320
+    ],
+    "bootCentreEstimateMm": [
+      10.731037408276533,
+      10.081051249749045
+    ],
+    "resetCentreEstimateMm": [
+      -11.135542875028051,
+      10.081051249749045
+    ],
+    "beforeBootCentreMm": [
+      10.6,
+      11.8
+    ],
+    "beforeResetCentreMm": [
+      -10.4,
+      11.8
+    ],
+    "logicalBootOnlyPreservedNoResetCallback": true
+  },
+  "mupDrawing": {
+    "file": "mup-m6017-02.pdf",
+    "rawSha256": "085d54e56f989e02e187f498a0b22315cba7f8a7ca4ff34caeef79bba618a3ca",
+    "currentModel": "MUP-M6017-02",
+    "explicitOriginalModel": "M617-2",
+    "aliasRevisionDate": "2023/12/15",
+    "manufacturerNominalBodyMm": [
+      11.4,
+      5.5,
+      2.87
+    ],
+    "drawingOuterToleranceMm": [
+      0.25,
+      0.25,
+      0.2
+    ],
+    "specifiedNominalPartMatchesOwnSchematic": true,
+    "installedSupplierProductionRevisionAndMatingNotCertified": true
+  },
+  "tfDirectionInvestigation": {
+    "rejectedHypothesisNormal": [
+      0,
+      1,
+      0
+    ],
+    "falseCue": "EightSMDcomponentsbelowroof are not connector soldertails; do not infermouthfromthisrow.",
+    "photoRoofStepLatchAndExactMupCardProtrusionCrosscheckNormal": [
+      0,
+      -1,
+      0
+    ],
+    "notChosenByCameraClearance": true,
+    "neverFrozenAsPlusY": true
+  },
+  "sourcePortPixelDatums": {
+    "usbLip": [
+      800,
+      1051
+    ],
+    "tfRoofCentre": [
+      794,
+      453
+    ],
+    "tfLongEntryEdge": [
+      794,
+      520
+    ],
+    "batteryCup": [
+      1093,
+      699
+    ],
+    "rtcMouth": [
+      548,
+      752
+    ],
+    "rtcBody": [
+      548,
+      796
+    ],
+    "expansion14Cup": [
+      799,
+      234
+    ]
+  },
+  "pcbUnknownPolicy": {
+    "reuseOnlyOwnBefore83PointOutline": true,
+    "frontUnknownLabelRetained": true,
+    "backColorPhotoSupportedBlue": true,
+    "noCentralFpcWindowOrTouchChipBorrowed": true,
+    "physicalBoardZThicknessAndHiddenLayoutNotCadAccepted": true
+  },
+  "sourceSearch": {
+    "repositoryCommit": "54e704868fef1c997b7a1afdb273750bd02abd2b",
+    "treeEntries": 1822,
+    "truncated": false,
+    "cadOrPcbOrFootprintFileMatches": [],
+    "noGlobalCadAbsenceClaim": true
+  },
+  "legacyBodyDebt": {
+    "baselineUnresolvedFetchedRows": 4,
+    "samePdfOldRecords": [],
+    "remainingUnresolvedFetchedRows": 4,
+    "originalKnowledgeSourceRows": 13,
+    "ownKnowledgeHadNoHistoricalSchematicRow": true,
+    "oldUtcNotRecertified": true
+  },
+  "frontScope": {
+    "originalFbPositionMm": [
+      0,
+      0,
+      0.01
+    ],
+    "originalNominalFbDiameterMm": 32.512,
+    "nominalNotIndependentExactAa": true,
+    "ownSourceBlackDriverTailAndBrownFlexNotBlueFrontNose": true,
+    "innerEmissiveTransmissionScanUnknown": true
+  },
+  "noTouch35442Or35443BOr35451Or169GeometryPoseBorrowed": true,
+  "wholeProductAccepted": false
+}

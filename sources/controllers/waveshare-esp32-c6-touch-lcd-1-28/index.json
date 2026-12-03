@@ -45,6 +45,105 @@
       "title": "firmware/ESP32-C6-Touch-LCD-1.28_FactoryOnly_20260821.bin",
       "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/firmware/ESP32-C6-Touch-LCD-1.28_FactoryOnly_20260821.bin",
       "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "ports-dimension-photo",
+      "title": "dimension-photo.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-C6-Touch-LCD-1.28-ProductSize-36ff09b1d6b27b5499bb07dd703141cf.webp",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:44:19.455236Z",
+      "sha256": "f50b69d63930437acffad4377ade255612850ac7eb86e34332d148bca9bf349f",
+      "notes": "OriginalrecordedownSKUbody/time retained; not a newfetch. Visualsourcefocus only; source/mating/production limits retained."
+    },
+    {
+      "id": "ports-back-photo",
+      "title": "back-photo.jpg",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-touch-lcd-1.28-4_1.jpg",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:56:17.422928Z",
+      "sha256": "9f2d0fec3ef9bde87e28f7daea698f97615481e3c3cc4bb6fdd165f67f4832d4",
+      "notes": "OriginalrecordedownSKUbody/time retained; not a newfetch. Visualsourcefocus only; source/mating/production limits retained."
+    },
+    {
+      "id": "ports-angle-photo",
+      "title": "angle-photo.jpg",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-touch-lcd-1.28-5_1.jpg",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:56:18.287121Z",
+      "sha256": "dedbdbd76b7d058fe925c94eb707c9723f5eac31e7f46ce4cf6636581e6f8bd3",
+      "notes": "OriginalrecordedownSKUbody/time retained; not a newfetch. Visualsourcefocus only; source/mating/production limits retained."
+    },
+    {
+      "id": "ports-cn-store",
+      "title": "cn-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-C6-Touch-LCD-1.28.htm",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T19:13:30.660658Z",
+      "sha256": "d91c801fd5d70085171effc6e88c856c730320fad557ebaa8208abe46488fe03",
+      "notes": "Own35442originalbody/UTC retained, not productionrevision/matingcertification. Visualsourcefocus only; source/mating/production limits retained."
+    },
+    {
+      "id": "ports-cn-photo-1",
+      "title": "cn-photo-1.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-1.jpg?v=1",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T19:13:57.219061Z",
+      "sha256": "13101940c5c1af8e48bfe66db1937457dbd884e68332230fb17843ba296479b7",
+      "notes": "Own35442originalbody/UTC retained, not productionrevision/matingcertification. Visualsourcefocus only; source/mating/production limits retained."
+    },
+    {
+      "id": "ports-cn-photo-3",
+      "title": "cn-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-3.jpg",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T19:13:57.243441Z",
+      "sha256": "729e19a0ed0c65e2ab6f9461045df4d19ea78a40d500fd79eed7327e8a5e222f",
+      "notes": "Own35442originalbody/UTC retained, not productionrevision/matingcertification. Visualsourcefocus only; source/mating/production limits retained."
+    },
+    {
+      "id": "ports-cn-photo-4",
+      "title": "cn-photo-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-4.jpg?v=1",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T19:13:57.307477Z",
+      "sha256": "01a3aa708673d4bd31d2a3e63732527ed6c65b9c6620f6f0baf337dcc0b33f8f",
+      "notes": "Own35442originalbody/UTC retained, not productionrevision/matingcertification. Visualsourcefocus only; source/mating/production limits retained."
+    },
+    {
+      "id": "ports-cn-photo-5",
+      "title": "cn-photo-5.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-5.jpg",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T19:13:57.265701Z",
+      "sha256": "f5c025ff9fe51b9198df456ad36954eaf1b13a83e436062e5aa562d9c4d1b398",
+      "notes": "Own35442originalbody/UTC retained, not productionrevision/matingcertification. Visualsourcefocus only; source/mating/production limits retained."
+    },
+    {
+      "id": "ports-current-interface-map",
+      "title": "current-interface-map.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-C6-Touch-LCD-1.28-IntfIntro-24a01cc7e9d98e0f0748362c64ea01cf.webp",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T05:42:29.281208Z",
+      "sha256": "1851ce33a457a6376bf2327f4662fef52305e09f825181f34cd70e47c77b788e",
+      "notes": "Own35442originalbody/UTC retained, not productionrevision/matingcertification. Visualsourcefocus only; source/mating/production limits retained."
+    },
+    {
+      "id": "ports-current-schematic",
+      "title": "current-schematic.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/main/hardware/schematics/ESP32-C6-Touch-LCD-1.28.pdf",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T05:42:29.624880Z",
+      "sha256": "249ce62b6f65c1fd1855cdd0e2a0183ac17cc5e6b1ba3833023a0b9b73ea4b11",
+      "notes": "Own35442originalbody/UTC retained, not productionrevision/matingcertification. Visualsourcefocus only; source/mating/production limits retained."
+    },
+    {
+      "id": "ports-mup-m6017-05",
+      "title": "mup-m6017-05.pdf",
+      "url": "https://www.mupconnector.com/uploads/products/TF%26SD%20Card/M6017-05/PDF/M6017-05.pdf",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T19:22:20.794161Z",
+      "sha256": "c5c5ea5d5a297998ae629dd60e1272fcb3f12e1773428eec7cf5f6a82c169583",
+      "notes": "Relatedcomponentvariantonly: M6017-05 is not proveninstalledM617-2. Morphologyusedtorejectlatch-as-mouth, no installeddimensions/pose/BOM acceptance. Visualsourcefocus only; source/mating/production limits retained."
     }
   ],
   "model": {

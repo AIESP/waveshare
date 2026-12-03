@@ -45,6 +45,60 @@
       "title": "archive-members/Firmware/01_factory.bin",
       "url": "https://files.waveshare.com/wiki/ESP32-C6-LCD-1.69/ESP32-C6-LCD-1.69-Demo.zip",
       "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "ports-dimension-photo",
+      "title": "dimension-photo.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-1.69-size-7658ae48a9f4ca80027c134603fc6b0e.webp",
+      "checkedAt": "2026-11-23",
+      "sha256": "4b14214f9431d5789ad322e947126e28e9b02f5f0ecfae97eedc843dbf4938b4",
+      "fetchedAt": "2026-11-23T19:05:11.737365Z",
+      "notes": "Original recorded source body/UTC. Visual photo-reconstruction scope only; no new mating/production/electrical acceptance."
+    },
+    {
+      "id": "ports-cn-store",
+      "title": "cn-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-C6-LCD-1.69.htm",
+      "checkedAt": "2026-12-02",
+      "sha256": "c86930ecf5429d622a5b2c9f4ef2edf9b7eb7349fc63617eda855b3fb9cfd908",
+      "fetchedAt": "2026-12-02T18:37:27.457176Z",
+      "notes": "Original recorded source body/UTC. Visual photo-reconstruction scope only; no new mating/production/electrical acceptance."
+    },
+    {
+      "id": "ports-cn-photo-3",
+      "title": "cn-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.69/ESP32-C6-LCD-1.69-3.jpg?v=260522",
+      "checkedAt": "2026-12-02",
+      "sha256": "96bb5fed2bfcb63b07c534ef7dc3427f13446aa82e64f1804e33bf2837c33366",
+      "fetchedAt": "2026-12-02T18:37:42.798891Z",
+      "notes": "Original recorded source body/UTC. Visual photo-reconstruction scope only; no new mating/production/electrical acceptance."
+    },
+    {
+      "id": "ports-cn-photo-4",
+      "title": "cn-photo-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.69/ESP32-C6-LCD-1.69-4.jpg",
+      "checkedAt": "2026-12-02",
+      "sha256": "99cee8243c5457b5d7beb05e60c61b0faa9fa1121a1f4ffb7b4de495f3961032",
+      "fetchedAt": "2026-12-02T18:37:42.829882Z",
+      "notes": "Original recorded source body/UTC. Visual photo-reconstruction scope only; no new mating/production/electrical acceptance."
+    },
+    {
+      "id": "ports-cn-photo-5",
+      "title": "cn-photo-5.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.69/ESP32-C6-LCD-1.69-5.jpg?v=260522",
+      "checkedAt": "2026-12-02",
+      "sha256": "8b1b022afadfce440224c0517fc09b7721b920dd6a6c660e7d4c0e18a6624e26",
+      "fetchedAt": "2026-12-02T18:37:42.812096Z",
+      "notes": "Original recorded source body/UTC. Visual photo-reconstruction scope only; no new mating/production/electrical acceptance."
+    },
+    {
+      "id": "ports-current-schematic",
+      "title": "current-schematic.pdf",
+      "url": "https://files.waveshare.com/wiki/ESP32-C6-LCD-1.69/ESP32-C6-LCD-1.69-Schematic.pdf",
+      "checkedAt": "2026-12-02",
+      "sha256": "ac35f1b78c33e5de0214edb6868f31ebe20956a6b24c606f6448320a327fa7a3",
+      "fetchedAt": "2026-12-02T18:37:43.741298Z",
+      "notes": "Original recorded source body/UTC. Visual photo-reconstruction scope only; no new mating/production/electrical acceptance."
     }
   ],
   "model": {

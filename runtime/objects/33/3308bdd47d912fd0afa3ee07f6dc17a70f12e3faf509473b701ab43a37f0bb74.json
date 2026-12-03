@@ -1,0 +1,1904 @@
+{
+  "schemaVersion": "1",
+  "id": "waveshare-esp32-c6-touch-lcd-1-28",
+  "kind": "product",
+  "catalogId": "waveshare-esp32-c6-touch-lcd-1-28",
+  "title": "Waveshare ESP32-C6-Touch-LCD-1.28",
+  "summary": "1.28 英寸 240×240 GC9A01A，16 MiB Flash、无PSRAM；触摸 CST816S。",
+  "summarySourceIds": [
+    "electrical-0",
+    "electrical-1",
+    "electrical-2",
+    "electrical-3",
+    "electrical-4",
+    "electrical-5",
+    "electrical-6",
+    "electrical-7",
+    "electrical-8",
+    "electrical-9",
+    "electrical-10",
+    "electrical-11",
+    "overview"
+  ],
+  "updatedAt": "2026-12-02T20:46:48Z",
+  "hardwareRevision": "unspecified",
+  "facts": [
+    {
+      "id": "hardware",
+      "label": "精确SKU硬件与接线",
+      "value": {
+        "sku": "35442",
+        "storeOptions": {
+          "Version Options": "without case"
+        },
+        "flashMiB": 16,
+        "psramMiB": 0,
+        "display": {
+          "width": 240,
+          "height": 240,
+          "type": "TFT LCD",
+          "controller": "GC9A01A",
+          "bus": "SPI2",
+          "diagonalInches": 1.28,
+          "touch": true
+        },
+        "spi": {
+          "CLK": 11,
+          "MOSI": 21,
+          "CS": 10,
+          "DC": 19,
+          "RST": 20,
+          "BL": 7
+        },
+        "i2c": {
+          "SDA": 18,
+          "SCL": 8
+        },
+        "sd": {
+          "CLK": 11,
+          "MOSI": 21,
+          "MISO": 22,
+          "CS": 15
+        },
+        "components": [
+          "CST816S@0x15 RST23 IRQ4",
+          "QMI8658@0x6b (common register subset)",
+          "PCF85063@0x51"
+        ],
+        "buttons": [
+          {
+            "id": "boot",
+            "name": "BOOT",
+            "type": "button",
+            "pin": 9,
+            "activeLow": true,
+            "defaultKeyCode": "Space"
+          }
+        ]
+      },
+      "basis": "official",
+      "sourceIds": [
+        "electrical-0",
+        "electrical-1",
+        "electrical-2",
+        "electrical-3",
+        "electrical-4",
+        "electrical-5",
+        "electrical-6",
+        "electrical-7",
+        "electrical-8",
+        "electrical-9",
+        "electrical-10",
+        "electrical-11",
+        "overview",
+        "product"
+      ]
+    },
+    {
+      "id": "factory-layout",
+      "label": "原厂镜像字节与分区验证",
+      "value": {
+        "sha256": "8ff1390b73e5483db4eefb1b0b7d6b09e73117f1570f75535657a29689f77fc6",
+        "bytes": 1454816,
+        "layout": {
+          "loadOffset": 0,
+          "chipId": 13,
+          "bootloaderChecksumAndDigestValid": true,
+          "partitionTableOffset": 32768,
+          "partitionTableMd5Valid": true,
+          "partitions": [
+            {
+              "type": 1,
+              "subtype": 2,
+              "offset": 36864,
+              "bytes": 24576,
+              "label": "nvs",
+              "flags": 0
+            },
+            {
+              "type": 1,
+              "subtype": 1,
+              "offset": 61440,
+              "bytes": 4096,
+              "label": "phy_init",
+              "flags": 0
+            },
+            {
+              "type": 0,
+              "subtype": 0,
+              "offset": 65536,
+              "bytes": 6291456,
+              "label": "factory",
+              "flags": 0,
+              "imageChipId": 13,
+              "imageChecksumsValid": true
+            }
+          ],
+          "fitsFlashMiB": 16,
+          "headerFlashSizeCode": 4,
+          "minimumChipRevision": 0,
+          "minimumFullRevision": 0,
+          "maximumFullRevision": 99
+        },
+        "evidencePath": "docs/evidence/waveshare-c6-new-lcd-2026-11-23/factory-image-verification.json"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "factory"
+      ]
+    },
+    {
+      "id": "ecosystem-investigation",
+      "label": "原厂、小智与UIFlow调查",
+      "value": {
+        "officialFactory": "exact downloaded merged image; checksums pass; application partial",
+        "xiaozhiExactBoardPaths": [],
+        "xiaozhiBinaryVerified": false,
+        "uiflowExactNamedBoardPaths": [],
+        "uiflowBinaryVerified": false,
+        "note": "Exact path presence is source support, not a verified flashable image; lack of a matching named path is limited to the pinned inspected tree."
+      },
+      "basis": "official",
+      "sourceIds": [
+        "factory",
+        "resources",
+        "xiaozhi-tree",
+        "uiflow-tree"
+      ]
+    },
+    {
+      "id": "source-conflicts",
+      "label": "厂家资料冲突及采用依据",
+      "value": [
+        "Touch and non-touch1.28 share SPI pin numbers but have distinct PCB shapes and different -B case dimensions. Do not infer shared mechanical geometry.",
+        "IMU INT2 sharesGPIO4 with touch IRQ; only source-backed touch IRQ semantics are modeled, not a fabricated IMU IRQ."
+      ],
+      "basis": "official",
+      "sourceIds": [
+        "electrical-0",
+        "electrical-1",
+        "electrical-2",
+        "electrical-3",
+        "electrical-4",
+        "electrical-5",
+        "electrical-6",
+        "electrical-7",
+        "electrical-8",
+        "electrical-9",
+        "electrical-10",
+        "electrical-11",
+        "overview"
+      ]
+    },
+    {
+      "id": "c6touch128-visible-source-reconstruction-20261203",
+      "label": "本型号可见结构、五口定位与只读观察",
+      "group": "mechanical",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "overview",
+        "dimension-photo",
+        "back-photo",
+        "angle-photo",
+        "visible-cn-photo-1",
+        "visible-cn-photo-3",
+        "visible-cn-photo-4",
+        "visible-cn-photo-5",
+        "visible-cn-store",
+        "visible-mup-m6017-05",
+        "visible-current-interface-map",
+        "visible-current-schematic"
+      ],
+      "value": {
+        "artifactKind": "Platform-derived own35442 estimated visible geometry and five readonly/visual frames",
+        "manufacturerStatement": false,
+        "materialCommit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+        "finalModel": {
+          "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/payload/web/platform/assets/waveshare-esp32-c6-touch-lcd-1-28/model.json",
+          "sha256": "d21144e1ab50635a9809a9e3012d3a01bb7682840e44df2758c22f732aed48c1",
+          "bytes": 106755
+        },
+        "finalModelPlan": {
+          "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/payload/web/platform/assets/waveshare-esp32-c6-touch-lcd-1-28/model-plan.json",
+          "sha256": "5f5d6b8a080e14892755d8f4fd982c5bcf9fbda5f064cb47d8171f18c60ae19e",
+          "bytes": 224725
+        },
+        "finalGeometry": {
+          "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/payload/web/platform/assets/waveshare-esp32-c6-touch-lcd-1-28/geometry.bin.gz",
+          "sha256": "57d7d35729211204ba09be86450f6e2c2dde5e1ce10894170e359e9238828095",
+          "bytes": 47535
+        },
+        "oldGlobalPcbPlaceholderSupersededOnlyForVisibleEstimatedGeometry": true,
+        "supersedesFactScope": {
+          "id": "model-scope",
+          "scope": "Global UNKNOWN PCB/photo plane replaced by bounded own-SKU visible estimated geometry; hidden topology, current production version, mating and full hardware acceptance remain unknown."
+        },
+        "allNewPartsEstimated": true,
+        "estimatedPartCount": 107,
+        "connectorAnchors": [
+          {
+            "id": "usb-c",
+            "type": "USB-C-visual-mouth-estimated",
+            "parentPart": "estimated-usb-c-body",
+            "positionMm": [
+              0.0,
+              -21.1,
+              -6.2
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                -3.25,
+                -21.1,
+                -7.32
+              ],
+              [
+                -1.625,
+                -21.1,
+                -7.32
+              ],
+              [
+                0.0,
+                -21.1,
+                -7.32
+              ],
+              [
+                1.625,
+                -21.1,
+                -7.32
+              ],
+              [
+                3.25,
+                -21.1,
+                -7.32
+              ],
+              [
+                -3.8899999999999997,
+                -21.1,
+                -6.2
+              ],
+              [
+                -1.9449999999999998,
+                -21.1,
+                -6.2
+              ],
+              [
+                0.0,
+                -21.1,
+                -6.2
+              ],
+              [
+                1.9449999999999994,
+                -21.1,
+                -6.2
+              ],
+              [
+                3.8899999999999997,
+                -21.1,
+                -6.2
+              ],
+              [
+                -3.25,
+                -21.1,
+                -5.08
+              ],
+              [
+                -1.625,
+                -21.1,
+                -5.08
+              ],
+              [
+                0.0,
+                -21.1,
+                -5.08
+              ],
+              [
+                1.625,
+                -21.1,
+                -5.08
+              ],
+              [
+                3.25,
+                -21.1,
+                -5.08
+              ]
+            ],
+            "sourceIds": [
+              "dimension-photo",
+              "cn-photo-4",
+              "cn-photo-5",
+              "current-schematic"
+            ],
+            "allowConnections": false,
+            "basis": "Own35442 photo/schematic outwardside; estimatedlipZ/profile; absoluteinneraperturesamples",
+            "notes": "OwnbottomType-Cvisualentry; dimensionannotation9.92 is not assertedlipwidth. Mainlip8.9 estimate; fullwingextent9.92separate. XY±.6..1mm/Z-height±1mm; no certifiedvendor/key/pin1/polarity/hiddenmatingfit. Visualfocus only; no newelectrical/bridge/runtime/wiringpermission."
+          },
+          {
+            "id": "tf",
+            "type": "microSD-visual-mouth-estimated",
+            "parentPart": "estimated-tf-body",
+            "positionMm": [
+              0.46,
+              3.7,
+              -6.5
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                -4.79,
+                3.7,
+                -6.9
+              ],
+              [
+                -2.165,
+                3.7,
+                -6.9
+              ],
+              [
+                0.46,
+                3.7,
+                -6.9
+              ],
+              [
+                3.085,
+                3.7,
+                -6.9
+              ],
+              [
+                5.71,
+                3.7,
+                -6.9
+              ],
+              [
+                -4.79,
+                3.7,
+                -6.5
+              ],
+              [
+                -2.165,
+                3.7,
+                -6.5
+              ],
+              [
+                0.46,
+                3.7,
+                -6.5
+              ],
+              [
+                3.085,
+                3.7,
+                -6.5
+              ],
+              [
+                5.71,
+                3.7,
+                -6.5
+              ],
+              [
+                -4.79,
+                3.7,
+                -6.1
+              ],
+              [
+                -2.165,
+                3.7,
+                -6.1
+              ],
+              [
+                0.46,
+                3.7,
+                -6.1
+              ],
+              [
+                3.085,
+                3.7,
+                -6.1
+              ],
+              [
+                5.71,
+                3.7,
+                -6.1
+              ]
+            ],
+            "sourceIds": [
+              "dimension-photo",
+              "cn-photo-4",
+              "cn-photo-5",
+              "current-schematic",
+              "mup-m6017-05"
+            ],
+            "allowConnections": false,
+            "basis": "Own35442longloweropeningedge towardcentralPCBwindow; sourceH2.8 andexplicitestimatedZ/profile",
+            "notes": "Side-right5.5mmnotchislatch, not11mmwidecardmouth. RelatedM6017-05drawing only morphologycrosscheck, not exactM617-2installedidentity/dimensions/pose. XY±.6..1mm/Z±1mm; contactplane/key/matingfitunknown. Full100mmnormal maymeetrealremoteUSB; retainblocked, neverflipforclear. ExistingTFelectricalfields unchanged; visualfocusonly."
+          },
+          {
+            "id": "battery",
+            "type": "GH-MX1.25-2P-visual-mouth-estimated",
+            "parentPart": "estimated-battery-body",
+            "positionMm": [
+              -15.0,
+              0.4,
+              -8.5
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                -15.870000000000001,
+                -1.1400000000000001,
+                -8.5
+              ],
+              [
+                -15.870000000000001,
+                -0.3700000000000001,
+                -8.5
+              ],
+              [
+                -15.870000000000001,
+                0.4,
+                -8.5
+              ],
+              [
+                -15.870000000000001,
+                1.1700000000000004,
+                -8.5
+              ],
+              [
+                -15.870000000000001,
+                1.9400000000000004,
+                -8.5
+              ],
+              [
+                -15.0,
+                -1.1400000000000001,
+                -8.5
+              ],
+              [
+                -15.0,
+                -0.3700000000000001,
+                -8.5
+              ],
+              [
+                -15.0,
+                0.4,
+                -8.5
+              ],
+              [
+                -15.0,
+                1.1700000000000004,
+                -8.5
+              ],
+              [
+                -15.0,
+                1.9400000000000004,
+                -8.5
+              ],
+              [
+                -14.129999999999999,
+                -1.1400000000000001,
+                -8.5
+              ],
+              [
+                -14.129999999999999,
+                -0.3700000000000001,
+                -8.5
+              ],
+              [
+                -14.129999999999999,
+                0.4,
+                -8.5
+              ],
+              [
+                -14.129999999999999,
+                1.1700000000000004,
+                -8.5
+              ],
+              [
+                -14.129999999999999,
+                1.9400000000000004,
+                -8.5
+              ]
+            ],
+            "sourceIds": [
+              "dimension-photo",
+              "cn-photo-4",
+              "cn-photo-5",
+              "current-schematic"
+            ],
+            "allowConnections": false,
+            "basis": "Own35442 photo/schematic outwardside; estimatedlipZ/profile; absoluteinneraperturesamples",
+            "notes": "OwnschematicGH1.25立贴versusdocsMX1.25namingconflict; twoobservedcontacts, nominal1.25pitch. XY±.6..1mm/Z-height±1mm; no certifiedvendor/key/pin1/polarity/hiddenmatingfit. Visualfocus only; no newelectrical/bridge/runtime/wiringpermission."
+          },
+          {
+            "id": "rtc",
+            "type": "SH1.0-2P-visual-mouth-estimated",
+            "parentPart": "estimated-rtc-body",
+            "positionMm": [
+              14.65,
+              -0.1,
+              -8.2
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                14.08,
+                -0.99,
+                -8.2
+              ],
+              [
+                14.08,
+                -0.545,
+                -8.2
+              ],
+              [
+                14.08,
+                -0.1,
+                -8.2
+              ],
+              [
+                14.08,
+                0.345,
+                -8.2
+              ],
+              [
+                14.08,
+                0.79,
+                -8.2
+              ],
+              [
+                14.65,
+                -0.99,
+                -8.2
+              ],
+              [
+                14.65,
+                -0.545,
+                -8.2
+              ],
+              [
+                14.65,
+                -0.1,
+                -8.2
+              ],
+              [
+                14.65,
+                0.345,
+                -8.2
+              ],
+              [
+                14.65,
+                0.79,
+                -8.2
+              ],
+              [
+                15.22,
+                -0.99,
+                -8.2
+              ],
+              [
+                15.22,
+                -0.545,
+                -8.2
+              ],
+              [
+                15.22,
+                -0.1,
+                -8.2
+              ],
+              [
+                15.22,
+                0.345,
+                -8.2
+              ],
+              [
+                15.22,
+                0.79,
+                -8.2
+              ]
+            ],
+            "sourceIds": [
+              "dimension-photo",
+              "cn-photo-4",
+              "cn-photo-5",
+              "current-schematic"
+            ],
+            "allowConnections": false,
+            "basis": "Own35442 photo/schematic outwardside; estimatedlipZ/profile; absoluteinneraperturesamples",
+            "notes": "OwnSH1.0 2P立贴andvisiblecup, nominal1.0pitch. XY±.6..1mm/Z-height±1mm; no certifiedvendor/key/pin1/polarity/hiddenmatingfit. Visualfocus only; no newelectrical/bridge/runtime/wiringpermission."
+          },
+          {
+            "id": "expansion12",
+            "type": "SH1.0-12P-visual-mouth-estimated",
+            "parentPart": "estimated-expansion12-body",
+            "positionMm": [
+              0.24,
+              15.7,
+              -5.7
+            ],
+            "normal": [
+              0,
+              1,
+              0
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                -6.1,
+                15.7,
+                -5.28
+              ],
+              [
+                -2.9299999999999997,
+                15.7,
+                -5.28
+              ],
+              [
+                0.24,
+                15.7,
+                -5.28
+              ],
+              [
+                3.41,
+                15.7,
+                -5.28
+              ],
+              [
+                6.58,
+                15.7,
+                -5.28
+              ],
+              [
+                -6.1,
+                15.7,
+                -5.7
+              ],
+              [
+                -2.9299999999999997,
+                15.7,
+                -5.7
+              ],
+              [
+                0.24,
+                15.7,
+                -5.7
+              ],
+              [
+                3.41,
+                15.7,
+                -5.7
+              ],
+              [
+                6.58,
+                15.7,
+                -5.7
+              ],
+              [
+                -6.1,
+                15.7,
+                -6.12
+              ],
+              [
+                -2.9299999999999997,
+                15.7,
+                -6.12
+              ],
+              [
+                0.24,
+                15.7,
+                -6.12
+              ],
+              [
+                3.41,
+                15.7,
+                -6.12
+              ],
+              [
+                6.58,
+                15.7,
+                -6.12
+              ]
+            ],
+            "sourceIds": [
+              "dimension-photo",
+              "cn-photo-4",
+              "cn-photo-5",
+              "current-schematic",
+              "current-interface-map"
+            ],
+            "allowConnections": false,
+            "basis": "Own35442 photo/schematic outwardside; estimatedlipZ/profile; absoluteinneraperturesamples",
+            "notes": "Own12P卧贴, notnon-touch14P. Twelveobservedsignalcontacts; twoendmetalretentiontabs are separate. Nominal1.0pitch, frontgender/signalpin1mappingunaccepted; readonlyobservationonly. XY±.6..1mm/Z-height±1mm; no certifiedvendor/key/pin1/polarity/hiddenmatingfit. Visualfocus only; no newelectrical/bridge/runtime/wiringpermission."
+          }
+        ],
+        "estimatedVisibleOpeningFramesNotCertifiedMatingFrames": true,
+        "estimatedApertureSamples": 75,
+        "originalTfElectricalFieldsPinsPermissionsNotesRuntimeExact": true,
+        "newReadonlyRows": 4,
+        "newSourceRegistryEntries": 0,
+        "framebufferOriginalProjectionExact": {
+          "shape": "circle",
+          "sizeMm": [
+            32.512,
+            32.512
+          ],
+          "positionMm": [
+            0,
+            0,
+            0.01
+          ]
+        },
+        "screenScope": "Original circular FB position[0,0,.01]/nominaldiameter32.512 retained; nominal inch conversion is not exact measured AA. Source-exposedcentralfaceZestimate0; inner emissive depth/transmission, scan/touch orientation unknown.",
+        "ownPublishedDimensionsAndDepthEstimates": {
+          "display": {
+            "nominalDiameterMm": 32.512,
+            "basis": "Nominal 1.28 inch diagonal ×25.4, round panel; exact active diameter not published in inspected sources.",
+            "sourceIds": [
+              "overview"
+            ],
+            "estimatedFrontEnvelope": {
+              "mainArcRadiusMm": 18.75,
+              "diagonalStartAngleDegrees": -45,
+              "flatTailYmm": -18.75,
+              "flatCornerRadiusEstimateMm": 2.0,
+              "geometryAndLayerUncertaintyMm": 0.5
+            }
+          },
+          "pcb": {
+            "outerRadiusMm": 18.75,
+            "overallHeightMm": 39.49,
+            "sourceIds": [
+              "dimension-photo"
+            ],
+            "nominalVisualThicknessMm": 1.6,
+            "outlineUncertaintyMm": 0.8,
+            "thicknessAccepted": false
+          }
+        },
+        "photoRegistration": {
+          "sourceId": "cn-photo-4",
+          "pixelFromModelXY": [
+            [
+              -22.7,
+              0,
+              797.5
+            ],
+            [
+              0,
+              -22.7,
+              562.6
+            ]
+          ],
+          "xyUncertaintyMm": 0.6,
+          "sourceMeasurements": "visible-source-measurements.json",
+          "notFullCameraCalibration": true
+        },
+        "own83PointPcbOutlineAndRealFlexWindow": true,
+        "ownTwelveSignalSolderLegsAndTwoRetentionsSeparated": true,
+        "notNonTouch14pOr31538Or31693Geometry": true,
+        "noSeparateExternalCaseForBareSku": true,
+        "originalLogicalBootOnlyNoNewGpioCallback": true,
+        "sourceSeriesConflict": "Own schematic GH1.25-2P versus docs MX1.25; two contacts/nominal1.25pitch do not certify vendor/key/pin1/polarity or hidden mating fit. RTC SH1.0 2P; own P2 SH1.0 12P horizontal.",
+        "relatedMupM6017_05MorphologyOnlyInstalledM617_2Unknown": true,
+        "relatedDrawingNoDimensionsGeometryOrPoseBorrowed": true,
+        "newSourceBindings": [
+          {
+            "modelSourceId": "cn-photo-1",
+            "knowledgeSourceId": "visible-cn-photo-1",
+            "record": {
+              "id": "visible-cn-photo-1",
+              "title": "cn-photo-1.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-1.jpg?v=1",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-1.jpg?v=1",
+              "fetchedAt": "2026-12-02T19:13:57.219061Z",
+              "sha256": "13101940c5c1af8e48bfe66db1937457dbd884e68332230fb17843ba296479b7",
+              "bytes": 183501,
+              "archiveName": "cn-photo-1.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Original source body and recorded capture UTC retained. Own35442originalbody/UTC retained, not productionrevision/matingcertification. Own-SKU source; original main URL or earlier capture retained, no new pinned revision invented. Byte identity does not certify production revision, hidden fit or new source rights."
+            },
+            "rawBodyOwner": {
+              "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/payload/web/platform/assets/waveshare-esp32-c6-touch-lcd-1-28/cn-photo-1.jpg",
+              "sha256": "13101940c5c1af8e48bfe66db1937457dbd884e68332230fb17843ba296479b7",
+              "bytes": 183501
+            },
+            "originalRequestedAt": "2026-12-02T19:13:57.072525Z",
+            "originalFetchedAt": "2026-12-02T19:13:57.219061Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "cn-photo-3",
+            "knowledgeSourceId": "visible-cn-photo-3",
+            "record": {
+              "id": "visible-cn-photo-3",
+              "title": "cn-photo-3.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-3.jpg",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-3.jpg",
+              "fetchedAt": "2026-12-02T19:13:57.243441Z",
+              "sha256": "729e19a0ed0c65e2ab6f9461045df4d19ea78a40d500fd79eed7327e8a5e222f",
+              "bytes": 122727,
+              "archiveName": "cn-photo-3.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Original source body and recorded capture UTC retained. Own35442originalbody/UTC retained, not productionrevision/matingcertification. Own-SKU source; original main URL or earlier capture retained, no new pinned revision invented. Byte identity does not certify production revision, hidden fit or new source rights."
+            },
+            "rawBodyOwner": {
+              "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/payload/web/platform/assets/waveshare-esp32-c6-touch-lcd-1-28/cn-photo-3.jpg",
+              "sha256": "729e19a0ed0c65e2ab6f9461045df4d19ea78a40d500fd79eed7327e8a5e222f",
+              "bytes": 122727
+            },
+            "originalRequestedAt": "2026-12-02T19:13:57.072650Z",
+            "originalFetchedAt": "2026-12-02T19:13:57.243441Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "cn-photo-4",
+            "knowledgeSourceId": "visible-cn-photo-4",
+            "record": {
+              "id": "visible-cn-photo-4",
+              "title": "cn-photo-4.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-4.jpg?v=1",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-4.jpg?v=1",
+              "fetchedAt": "2026-12-02T19:13:57.307477Z",
+              "sha256": "01a3aa708673d4bd31d2a3e63732527ed6c65b9c6620f6f0baf337dcc0b33f8f",
+              "bytes": 327139,
+              "archiveName": "cn-photo-4.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Original source body and recorded capture UTC retained. Own35442originalbody/UTC retained, not productionrevision/matingcertification. Own-SKU source; original main URL or earlier capture retained, no new pinned revision invented. Byte identity does not certify production revision, hidden fit or new source rights."
+            },
+            "rawBodyOwner": {
+              "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/payload/web/platform/assets/waveshare-esp32-c6-touch-lcd-1-28/cn-photo-4.jpg",
+              "sha256": "01a3aa708673d4bd31d2a3e63732527ed6c65b9c6620f6f0baf337dcc0b33f8f",
+              "bytes": 327139
+            },
+            "originalRequestedAt": "2026-12-02T19:13:57.072577Z",
+            "originalFetchedAt": "2026-12-02T19:13:57.307477Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "cn-photo-5",
+            "knowledgeSourceId": "visible-cn-photo-5",
+            "record": {
+              "id": "visible-cn-photo-5",
+              "title": "cn-photo-5.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-5.jpg",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-5.jpg",
+              "fetchedAt": "2026-12-02T19:13:57.265701Z",
+              "sha256": "f5c025ff9fe51b9198df456ad36954eaf1b13a83e436062e5aa562d9c4d1b398",
+              "bytes": 302581,
+              "archiveName": "cn-photo-5.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Original source body and recorded capture UTC retained. Own35442originalbody/UTC retained, not productionrevision/matingcertification. Own-SKU source; original main URL or earlier capture retained, no new pinned revision invented. Byte identity does not certify production revision, hidden fit or new source rights."
+            },
+            "rawBodyOwner": {
+              "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/payload/web/platform/assets/waveshare-esp32-c6-touch-lcd-1-28/cn-photo-5.jpg",
+              "sha256": "f5c025ff9fe51b9198df456ad36954eaf1b13a83e436062e5aa562d9c4d1b398",
+              "bytes": 302581
+            },
+            "originalRequestedAt": "2026-12-02T19:13:57.072538Z",
+            "originalFetchedAt": "2026-12-02T19:13:57.265701Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "cn-store",
+            "knowledgeSourceId": "visible-cn-store",
+            "record": {
+              "id": "visible-cn-store",
+              "title": "cn-store.html",
+              "url": "https://www.waveshare.net/shop/ESP32-C6-Touch-LCD-1.28.htm",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/shop/ESP32-C6-Touch-LCD-1.28.htm",
+              "fetchedAt": "2026-12-02T19:13:30.660658Z",
+              "sha256": "d91c801fd5d70085171effc6e88c856c730320fad557ebaa8208abe46488fe03",
+              "bytes": 152674,
+              "archiveName": "cn-store.html",
+              "mediaType": "text/html",
+              "httpStatus": 200,
+              "notes": "Original source body and recorded capture UTC retained. Own35442originalbody/UTC retained, not productionrevision/matingcertification. Own-SKU source; original main URL or earlier capture retained, no new pinned revision invented. Byte identity does not certify production revision, hidden fit or new source rights."
+            },
+            "rawBodyOwner": {
+              "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/payload/web/platform/assets/waveshare-esp32-c6-touch-lcd-1-28/cn-store.html",
+              "sha256": "d91c801fd5d70085171effc6e88c856c730320fad557ebaa8208abe46488fe03",
+              "bytes": 152674
+            },
+            "originalRequestedAt": "2026-12-02T19:13:30.524915Z",
+            "originalFetchedAt": "2026-12-02T19:13:30.660658Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "mup-m6017-05",
+            "knowledgeSourceId": "visible-mup-m6017-05",
+            "record": {
+              "id": "visible-mup-m6017-05",
+              "title": "mup-m6017-05.pdf",
+              "url": "https://www.mupconnector.com/uploads/products/TF%26SD%20Card/M6017-05/PDF/M6017-05.pdf",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.mupconnector.com/uploads/products/TF%26SD%20Card/M6017-05/PDF/M6017-05.pdf",
+              "fetchedAt": "2026-12-02T19:22:20.794161Z",
+              "sha256": "c5c5ea5d5a297998ae629dd60e1272fcb3f12e1773428eec7cf5f6a82c169583",
+              "bytes": 315138,
+              "archiveName": "mup-m6017-05.pdf",
+              "mediaType": "application/pdf",
+              "httpStatus": 200,
+              "notes": "Original source body and recorded capture UTC retained. Relatedcomponentvariantonly: M6017-05 is not proveninstalledM617-2. Morphologyusedtorejectlatch-as-mouth, no installeddimensions/pose/BOM acceptance. Related MUP drawing is a morphology reference only, not installed M617-2 identity/dimensions/pose. Byte identity does not certify production revision, hidden fit or new source rights."
+            },
+            "rawBodyOwner": {
+              "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/payload/web/platform/assets/waveshare-esp32-c6-touch-lcd-1-28/mup-m6017-05.pdf",
+              "sha256": "c5c5ea5d5a297998ae629dd60e1272fcb3f12e1773428eec7cf5f6a82c169583",
+              "bytes": 315138
+            },
+            "originalRequestedAt": "2026-12-02T19:22:19.626570Z",
+            "originalFetchedAt": "2026-12-02T19:22:20.794161Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "current-interface-map",
+            "knowledgeSourceId": "visible-current-interface-map",
+            "record": {
+              "id": "visible-current-interface-map",
+              "title": "current-interface-map.webp",
+              "url": "https://docs.waveshare.com/assets/images/ESP32-C6-Touch-LCD-1.28-IntfIntro-24a01cc7e9d98e0f0748362c64ea01cf.webp",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-C6-Touch-LCD-1.28-IntfIntro-24a01cc7e9d98e0f0748362c64ea01cf.webp",
+              "fetchedAt": "2026-12-02T05:42:29.281208Z",
+              "sha256": "1851ce33a457a6376bf2327f4662fef52305e09f825181f34cd70e47c77b788e",
+              "bytes": 284436,
+              "archiveName": "current-interface-map.webp",
+              "mediaType": "image/webp",
+              "httpStatus": 200,
+              "notes": "Original source body and recorded capture UTC retained. Own35442originalbody/UTC retained, not productionrevision/matingcertification. Own-SKU source; original main URL or earlier capture retained, no new pinned revision invented. Byte identity does not certify production revision, hidden fit or new source rights."
+            },
+            "rawBodyOwner": {
+              "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/payload/web/platform/assets/waveshare-esp32-c6-touch-lcd-1-28/current-interface-map.webp",
+              "sha256": "1851ce33a457a6376bf2327f4662fef52305e09f825181f34cd70e47c77b788e",
+              "bytes": 284436
+            },
+            "originalRequestedAt": "2026-12-02T05:42:28.854569Z",
+            "originalFetchedAt": "2026-12-02T05:42:29.281208Z",
+            "captureKind": "adopted-earlier-frozen-raw-http-body"
+          },
+          {
+            "modelSourceId": "current-schematic",
+            "knowledgeSourceId": "visible-current-schematic",
+            "record": {
+              "id": "visible-current-schematic",
+              "title": "current-schematic.pdf",
+              "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/main/hardware/schematics/ESP32-C6-Touch-LCD-1.28.pdf",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/main/hardware/schematics/ESP32-C6-Touch-LCD-1.28.pdf",
+              "fetchedAt": "2026-12-02T05:42:29.624880Z",
+              "sha256": "249ce62b6f65c1fd1855cdd0e2a0183ac17cc5e6b1ba3833023a0b9b73ea4b11",
+              "bytes": 153620,
+              "archiveName": "current-schematic.pdf",
+              "mediaType": "application/octet-stream",
+              "httpStatus": 200,
+              "notes": "Original source body and recorded capture UTC retained. Own35442originalbody/UTC retained, not productionrevision/matingcertification. Own-SKU source; original main URL or earlier capture retained, no new pinned revision invented. Byte identity does not certify production revision, hidden fit or new source rights."
+            },
+            "rawBodyOwner": {
+              "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/payload/web/platform/assets/waveshare-esp32-c6-touch-lcd-1-28/current-schematic.pdf",
+              "sha256": "249ce62b6f65c1fd1855cdd0e2a0183ac17cc5e6b1ba3833023a0b9b73ea4b11",
+              "bytes": 153620
+            },
+            "originalRequestedAt": "2026-12-02T05:42:28.993450Z",
+            "originalFetchedAt": "2026-12-02T05:42:29.624880Z",
+            "captureKind": "adopted-earlier-frozen-raw-http-body"
+          }
+        ],
+        "legacySourceBodyIdentityRecovery": [
+          {
+            "originalKnowledgeRecord": {
+              "id": "electrical-11",
+              "title": "hardware/schematics/ESP32-C6-Touch-LCD-1.28.pdf",
+              "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/hardware/schematics/ESP32-C6-Touch-LCD-1.28.pdf",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/hardware/schematics/ESP32-C6-Touch-LCD-1.28.pdf",
+              "fetchedAt": "2026-11-23T16:44:21Z",
+              "bytes": 153620,
+              "sha256": "249ce62b6f65c1fd1855cdd0e2a0183ac17cc5e6b1ba3833023a0b9b73ea4b11",
+              "archiveName": "ESP32-C6-Touch-LCD-1.28_files_hardware_schematics_ESP32-C6-Touch-LCD-1.28.pdf.gz",
+              "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-Touch-LCD-1.28_files_hardware_schematics_ESP32-C6-Touch-LCD-1.28.pdf.gz"
+            },
+            "retainedBody": "web/platform/assets/waveshare-esp32-c6-touch-lcd-1-28/current-schematic.pdf",
+            "originalAcquisitionUtcNotReaccepted": true
+          }
+        ],
+        "baselineUnresolvedFetchedKbRows": 13,
+        "exactOldSchematicRowsNowLocated": 1,
+        "remainingUnresolvedFetchedKbRows": 12,
+        "oldPortSourceGapCountIsNotFullKbBodyClosure": true,
+        "newOwnedRequests": 7,
+        "newSuccessfulOwnedCaptures": 7,
+        "newSuccessfulBodiesAdopted": 6,
+        "adoptedEarlierFrozenBodies": 2,
+        "extraUnusedOwnedReferenceBodies": 1,
+        "newElectricalEndpoints": 0,
+        "newRuntimeBridgeTransportOrWiringPermissions": 0,
+        "actualBrowserSummary": {
+          "productId": "waveshare-esp32-c6-touch-lcd-1-28",
+          "sku": "35442",
+          "fixedCoherentCoreCommit": "8107aec7159c502402390518ddb869e8e4cbcf3e",
+          "actualLoadedModules": 161,
+          "allActualModuleHttpBodiesMatchPinnedGit": true,
+          "actualSceneModelFactorySha256": "3c42e2628839c8c7d74e5c156362b3eb3a139c67aae0c524860653661de8a462",
+          "actualModelSha256": "d21144e1ab50635a9809a9e3012d3a01bb7682840e44df2758c22f732aed48c1",
+          "actualModelPlanSha256": "5f5d6b8a080e14892755d8f4fd982c5bcf9fbda5f064cb47d8171f18c60ae19e",
+          "actualGeometrySha256": "57d7d35729211204ba09be86450f6e2c2dde5e1ce10894170e359e9238828095",
+          "actualBeforeQuery": {
+            "registryCount": 0,
+            "actualQueryURL": "/web/platform/assets/waveshare-esp32-c6-touch-lcd-1-28/geometry.bin.gz?sha256=32f36a660daed10ec6f09404ba32e40f785776aded90960e7d179e531a7d5fc2",
+            "actualQueryBodySha256": "32f36a660daed10ec6f09404ba32e40f785776aded90960e7d179e531a7d5fc2",
+            "bytes": 1170
+          },
+          "actualAfterQuery": {
+            "url": "/web/platform/assets/waveshare-esp32-c6-touch-lcd-1-28/geometry.bin.gz?sha256=57d7d35729211204ba09be86450f6e2c2dde5e1ce10894170e359e9238828095",
+            "sha256": "57d7d35729211204ba09be86450f6e2c2dde5e1ce10894170e359e9238828095",
+            "bytes": 47535
+          },
+          "estimatedPartCount": 107,
+          "sourceAnchorCount": 5,
+          "electricalRegistryCount": 0,
+          "rotationAndExplosionPoses": 8,
+          "localSamples": 75,
+          "opaqueSurfaceReferences": 0,
+          "apertureSamples": 75,
+          "full100mmNormalRayBlocked": 9,
+          "finiteCases": 30,
+          "finiteClear": 30,
+          "actualGpuSamples": 450,
+          "falseFiniteClear": 0,
+          "normalObliqueActualFramebufferSamples": 34,
+          "independentTwoInputFramebufferGpuRows": 88,
+          "strictInteriorGpuRows": 60,
+          "ordinaryEnSelections": 5,
+          "newElectricalEndpoints": 0,
+          "newWiringChoices": 0,
+          "allThreePalettesNoTintableShellActualGpuExact": true,
+          "visibleOpeningNormalsEstimatedNotCertifiedMatingFrames": true,
+          "tfFull100mmNormalBlockedSamples": 9,
+          "circleFanSeamCpuNegativeRetainedAndIndependentGpuVerified": true,
+          "baselineUnresolvedFetchedKbRows": 13,
+          "exactOldSchematicBodyRowsLocated": 1,
+          "remainingUnresolvedFetchedKbRows": 12,
+          "wholeProductAccepted": false
+        },
+        "actualSourcePcaAndFrontContour": {
+          "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/buffer-source-checks.json",
+          "sha256": "44d52bd628aacf4a918499556f115a8ca459ad470c72bb90b9a59b6c1c0036ba",
+          "bytes": 11132
+        },
+        "unfrozenWrongAntennaAndFullCircleCoverPrototypePreserved": true,
+        "circleCpuTriangleSeamNegativeSeparateFromRealGpu": true,
+        "tfNineFull100mmNormalRemoteUsbBlocksRetained": true,
+        "evidence": {
+          "asset-change-plan.json": {
+            "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/asset-change-plan.json",
+            "sha256": "f497a642da83e7c81722a1e9457d2745278e1db46c8ffb65d1276fa19eb3f5fb",
+            "bytes": 6373
+          },
+          "catalog-change-plan.json": {
+            "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/catalog-change-plan.json",
+            "sha256": "4cbef38ba044603599cefd412138a99f06e814e03319ca177fca81d4209450bd",
+            "bytes": 27802
+          },
+          "identity-checks.json": {
+            "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/identity-checks.json",
+            "sha256": "40567e815a9bf9732c5f81400bb9357413aa7d244900e62c3b476b8141d02d9f",
+            "bytes": 1458
+          },
+          "source-checks.json": {
+            "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/source-checks.json",
+            "sha256": "52dab0c45fd570464e91ce7351886dde085a06a7a3f5d579882002dd40944c3f",
+            "bytes": 992
+          },
+          "source-measurements.json": {
+            "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/source-measurements.json",
+            "sha256": "644255b7e142ceca83bc0270ba6825e1b8b8429ab1372a7c16423b1e3abb516e",
+            "bytes": 17796
+          },
+          "schema-and-artifact-checks.json": {
+            "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/schema-and-artifact-checks.json",
+            "sha256": "3f6e8722ae24c0bfff7c3eb43f6bb9e77bc5ff6c0026256b2cebaab82a50f9ed",
+            "bytes": 4045
+          },
+          "browser-summary.json": {
+            "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/browser-summary.json",
+            "sha256": "6ec7cddaa39022f03a8d2132fc0fc782a1e969da737920c3f3a2d8ec535f09b7",
+            "bytes": 2161
+          },
+          "browser-numerics.json": {
+            "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/browser-numerics.json",
+            "sha256": "9b6de4f992cb151ae0495fe52084dadf50206a576acff4e5c0d5e89e898dc36c",
+            "bytes": 350443
+          },
+          "workbench-en.json": {
+            "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/workbench-en.json",
+            "sha256": "69499b16e28eb5864d616a77d7561ce05e7595fcc9baf36bcfdf4e88c97185d1",
+            "bytes": 30269
+          },
+          "palette-gpu.json": {
+            "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/palette-gpu.json",
+            "sha256": "853838e56f4555892e9c71a83ec49283a2a431955fd9590eb73fd7696fbef60d",
+            "bytes": 8023
+          },
+          "replay-checks.json": {
+            "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/replay-checks.json",
+            "sha256": "7db18cde94dda0cd508637cd24e743284294cc2a3bbc45581e00332e20b1aad8",
+            "bytes": 28987
+          },
+          "negative-and-limitations.json": {
+            "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/negative-and-limitations.json",
+            "sha256": "aa5bc92dc95301416221af4433215046c650068c79f9c1775f522a293dc5746e",
+            "bytes": 2112
+          },
+          "buffer-source-checks.json": {
+            "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/buffer-source-checks.json",
+            "sha256": "44d52bd628aacf4a918499556f115a8ca459ad470c72bb90b9a59b6c1c0036ba",
+            "bytes": 11132
+          },
+          "silhouette-and-antenna-measurements.json": {
+            "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/silhouette-and-antenna-measurements.json",
+            "sha256": "99935b3a25affd0ef3fb82440ee38ec18e8634dfb4ce932f41fe83e678590cd7",
+            "bytes": 2743
+          },
+          "contact-count-checks.json": {
+            "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/contact-count-checks.json",
+            "sha256": "9aee79d5847471bf9e85191d0923fdaa3b3118c8aa06ca556b2f9568ec0ab101",
+            "bytes": 1409
+          },
+          "circle-cpu-seam-negative.json": {
+            "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/circle-cpu-seam-negative.json",
+            "sha256": "deffc341dccc71ebc74a1c6849721f39b55ace890c1458bcdbac51c2d2c08e7a",
+            "bytes": 2751
+          },
+          "circle-seam-gpu-pre-silhouette.json": {
+            "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/circle-seam-gpu-pre-silhouette.json",
+            "sha256": "8d2b5dade942350ca5a75c136f163efb27eb352f5b56c7b438ae149fc3d14da6",
+            "bytes": 42139
+          },
+          "circle-seam-gpu.json": {
+            "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/circle-seam-gpu.json",
+            "sha256": "a66f8b2ada0f9284bcefa28180d30ae7e4932f354117fe0a431c2351e002b34d",
+            "bytes": 52875
+          },
+          "public-evidence-manifest.json": {
+            "commit": "83f3fbde35bdaec55062d0a08e28b4d38c9f8888",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6touchlcd128-visible/public-evidence-manifest.json",
+            "sha256": "c4a2c02331c533e9bcf0f383f61cc64d036760d57d7b5f8c61d0f7685d78d07d",
+            "bytes": 11404
+          }
+        },
+        "limits": {
+          "wholeProductAccepted": false,
+          "all107PartsEstimatedNotManufacturerCad": true,
+          "baselineGlobalPcbBackPhotoAndPlaceholderReplaced": true,
+          "own12SignalContactsAndTwoRetentionsNot14Signals": true,
+          "tfRejectedSideNotchNormal": [
+            -1,
+            0,
+            0
+          ],
+          "tfActualLongCardEntryNormal": [
+            0,
+            -1,
+            0
+          ],
+          "localNearSegments75Clear": true,
+          "full100mmTfRayBlockedCount": 9,
+          "full100mmTfRaySampleCount": 15,
+          "remoteBlocker": "estimated USB metal/rear structure, retained; no hidden parts or normal changes",
+          "finite30Cases450ActualGpuSamplesClearSeparateFromNormalRay": true,
+          "cpuCircleTriangleSeamNegativeFile": "circle-cpu-seam-negative.json",
+          "oldPrototypeGpuProof": "circle-seam-gpu-pre-silhouette.json",
+          "finalModelGpuProof": "circle-seam-gpu.json",
+          "circleSeamNoFbRaisedAaShrunkOrSourceGeometryHidden": true,
+          "preSilhouettePrototypeModelSha256": "99b4d46efe0618b716debec51b13be2ed7a421b5aaaae5cb19b57cac6d129c22",
+          "preSilhouetteArchiveManifestSha256": "01e4c757f5e48f8b283855cea0c0d747c2ec4d58c1afdc5245d31a1249d1eec5",
+          "antennaWrongRotationRadians": 0.72,
+          "sourceCorrectedRotationRadians": -0.6972083532430052,
+          "fullCircleFrontCoverRejectedByOwnLowerPhotoContour": true,
+          "originalFbPositionMm": [
+            0,
+            0,
+            0.01
+          ],
+          "originalNominalFbDiameterMm": 32.512,
+          "nominalDiameterNotIndependentExactAaMeasurement": true,
+          "sourceCentralExposedFaceZestimateMm": 0,
+          "innerEmissivePlaneTransmissionScanTouchOrientationUnknown": true,
+          "noSeparateFinishedCaseForBareSku": true,
+          "batGhVsMxNamingConflict": true,
+          "pin1PolarityAndHiddenMatingFitUnknown": true,
+          "relatedMupDrawingExactInstalledM617_2VariantUnknown": true,
+          "relatedMupDrawingNoDimensionsGeometryOrPoseBorrowed": true,
+          "geometryXyUncertaintyMm": 0.6,
+          "zAndHiddenDepthUncertaintyMm": 1,
+          "baselineUnresolvedFetchedKbRows": 13,
+          "sameRawPdfBodyLocatesOldElectrical11Only": true,
+          "remainingUnresolvedFetchedKbRows": 12,
+          "sameBytesDoNotProveOldFetchUtc": true,
+          "newElectricalEndpoints": 0,
+          "firmwareNotRun": true,
+          "copyrightPermissionsNotInferredFromPublicDownload": true
+        },
+        "wholeProductAccepted": false
+      },
+      "method": "依据本SKU尺寸图、83点PCB轮廓和背面/正面/斜角照片登记；原理图及本图逐根区分12信号与2固定脚，相关MUP图仅辨别入口形态。实际float32核触点、天线非对称主轴、前盖暗边截面；固定完整8107浏览器、普通UI、两输入GPU屏幕检查以及局部/长射线/有限相机分别核对；12资产独立重建逐字一致。",
+      "uncertainty": "XY约±.6..1mm，Z/深度约±1mm；GH/MX系列冲突、针1/极性/隐藏插合、当前PCB版次、内发光面/透射/触摸扫描未知。FB32.512为原名义值。TF长程9点被USB遮挡保留；CircleGeometry径向CPU缝由独立GPU补证，不是实际透光缝。",
+      "notes": "原facts/sources/revisions/assets/unknowns及全部旧UTC保留；新增为明确估算派生事实，不混厂家CAD/隐藏BOM/制造fit，不新增运行或接线许可。"
+    }
+  ],
+  "revisions": [],
+  "sources": [
+    {
+      "id": "overview",
+      "title": "overview.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.28",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.28",
+      "fetchedAt": "2026-11-23T16:32:14Z",
+      "bytes": 43148,
+      "sha256": "a5fb739d10482b55e6023c076e7510487eb383dbdcb4157841b58a314a234711",
+      "archiveName": "overview.html.gz",
+      "notes": "Retained in web/platform/assets/waveshare-esp32-c6-touch-lcd-1-28/overview.html.gz"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.28/Resources-And-Documents",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.28/Resources-And-Documents",
+      "fetchedAt": "2026-11-23T16:35:19Z",
+      "bytes": 34154,
+      "sha256": "cdb3b0caa04252fc74084d814114925cf8b85032c2d190328f374f67e04168cc",
+      "archiveName": "resources.html.gz",
+      "notes": "Retained in web/platform/assets/waveshare-esp32-c6-touch-lcd-1-28/resources.html.gz"
+    },
+    {
+      "id": "repository-tree",
+      "title": "repository-tree.json.gz",
+      "url": "https://github.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/tree/aef9604e55bb3b7a14a41b421a8a2b97895f68a7",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://github.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/tree/aef9604e55bb3b7a14a41b421a8a2b97895f68a7",
+      "fetchedAt": "2026-11-23T16:46:42Z",
+      "bytes": 457593,
+      "sha256": "f6a2a83aa0f0b72b1c08ba1c515cdabc3389e01b29af1f28888df67bcde829b3",
+      "archiveName": "repository-tree.json.gz",
+      "notes": "Derived public Git tree listing, not original HTTP bytes. Retained in web/platform/assets/waveshare-esp32-c6-touch-lcd-1-28/repository-tree.json.gz"
+    },
+    {
+      "id": "dimension-photo",
+      "title": "dimension-photo.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-C6-Touch-LCD-1.28-ProductSize-36ff09b1d6b27b5499bb07dd703141cf.webp",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-C6-Touch-LCD-1.28-ProductSize-36ff09b1d6b27b5499bb07dd703141cf.webp",
+      "fetchedAt": "2026-11-23T16:44:19Z",
+      "bytes": 279090,
+      "sha256": "f50b69d63930437acffad4377ade255612850ac7eb86e34332d148bca9bf349f",
+      "archiveName": "dimension-photo.webp",
+      "notes": "Retained in web/platform/assets/waveshare-esp32-c6-touch-lcd-1-28/dimension-photo.webp"
+    },
+    {
+      "id": "back-photo",
+      "title": "back-photo.jpg",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-touch-lcd-1.28-4_1.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-touch-lcd-1.28-4_1.jpg",
+      "fetchedAt": "2026-11-23T16:56:17Z",
+      "bytes": 83430,
+      "sha256": "9f2d0fec3ef9bde87e28f7daea698f97615481e3c3cc4bb6fdd165f67f4832d4",
+      "archiveName": "back-photo.jpg",
+      "notes": "Retained in web/platform/assets/waveshare-esp32-c6-touch-lcd-1-28/back-photo.jpg"
+    },
+    {
+      "id": "angle-photo",
+      "title": "angle-photo.jpg",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-touch-lcd-1.28-5_1.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-touch-lcd-1.28-5_1.jpg",
+      "fetchedAt": "2026-11-23T16:56:18Z",
+      "bytes": 79946,
+      "sha256": "dedbdbd76b7d058fe925c94eb707c9723f5eac31e7f46ce4cf6636581e6f8bd3",
+      "archiveName": "angle-photo.jpg",
+      "notes": "Retained in web/platform/assets/waveshare-esp32-c6-touch-lcd-1-28/angle-photo.jpg"
+    },
+    {
+      "id": "product",
+      "title": "Official exact-SKU storefront selection",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-c6-touch-lcd-1.28.htm",
+      "kind": "manufacturer-product",
+      "status": "linked",
+      "notes": "Public SKU selection and original-page receipt retained in model source manifest. Full storefront response remains scratch because it contains anonymous session fields; the selection is not presented as raw response bytes."
+    },
+    {
+      "id": "electrical-0",
+      "title": "HARDWARE_REFERENCE.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/HARDWARE_REFERENCE.md",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/HARDWARE_REFERENCE.md",
+      "fetchedAt": "2026-11-23T16:40:15Z",
+      "bytes": 6219,
+      "sha256": "ad8cce1fc6218a053f7c681f94613a7a5c2e28faa0f0176e4694239fdc022225",
+      "archiveName": "ESP32-C6-Touch-LCD-1.28_files_HARDWARE_REFERENCE.md.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-Touch-LCD-1.28_files_HARDWARE_REFERENCE.md.gz"
+    },
+    {
+      "id": "electrical-1",
+      "title": "README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/README.md",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/README.md",
+      "fetchedAt": "2026-11-23T16:40:20Z",
+      "bytes": 2398,
+      "sha256": "88bc469c23f801c20634c1bc7f882dbd54ca8aca317d0f6c52d385bdc55a6081",
+      "archiveName": "ESP32-C6-Touch-LCD-1.28_files_README.md.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-Touch-LCD-1.28_files_README.md.gz"
+    },
+    {
+      "id": "electrical-2",
+      "title": "examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/app_bsp/lvgl_bsp.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/app_bsp/lvgl_bsp.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/app_bsp/lvgl_bsp.h",
+      "fetchedAt": "2026-11-23T16:44:16Z",
+      "bytes": 759,
+      "sha256": "6efc739e383be482f1b3dacad1ea7c52e67740462ce8579d6fdd64f98a1eb01a",
+      "archiveName": "ESP32-C6-Touch-LCD-1.28_files_examples_ESP-IDF-v5.5.2_08_LVGL_Demo_components_app_bsp_lvgl_bsp.h.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-Touch-LCD-1.28_files_examples_ESP-IDF-v5.5.2_08_LVGL_Demo_components_app_bsp_lvgl_bsp.h.gz"
+    },
+    {
+      "id": "electrical-3",
+      "title": "examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/esp32_c6_touch_lcd_1_28.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/esp32_c6_touch_lcd_1_28.c",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/esp32_c6_touch_lcd_1_28.c",
+      "fetchedAt": "2026-11-23T16:44:16Z",
+      "bytes": 17607,
+      "sha256": "95190706ad7cf567e7855536be585fe45758a5dea8f8c905b6deb6b56dabed26",
+      "archiveName": "ESP32-C6-Touch-LCD-1.28_files_examples_ESP-IDF-v5.5.2_08_LVGL_Demo_components_esp32_c6_touch_lcd_1_28_esp32_c6_touch_lcd_1_28.c.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-Touch-LCD-1.28_files_examples_ESP-IDF-v5.5.2_08_LVGL_Demo_components_esp32_c6_touch_lcd_1_28_esp32_c6_touch_lcd_1_28.c.gz"
+    },
+    {
+      "id": "electrical-4",
+      "title": "examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/include/bsp/config.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/include/bsp/config.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/include/bsp/config.h",
+      "fetchedAt": "2026-11-23T16:44:16Z",
+      "bytes": 585,
+      "sha256": "d1abc2eefac059b153a9a7d521ec87597be1d0bdacf56d9fe734d27305dfd7ee",
+      "archiveName": "ESP32-C6-Touch-LCD-1.28_files_examples_ESP-IDF-v5.5.2_08_LVGL_Demo_components_esp32_c6_touch_lcd_1_28_include_bsp_config.h.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-Touch-LCD-1.28_files_examples_ESP-IDF-v5.5.2_08_LVGL_Demo_components_esp32_c6_touch_lcd_1_28_include_bsp_config.h.gz"
+    },
+    {
+      "id": "electrical-5",
+      "title": "examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/include/bsp/display.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/include/bsp/display.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/include/bsp/display.h",
+      "fetchedAt": "2026-11-23T16:44:15Z",
+      "bytes": 3711,
+      "sha256": "ed21e4ee08fca8b2c2acf4ab1810da08e2aba2292d69b71cf65b8a8194d7dbbb",
+      "archiveName": "ESP32-C6-Touch-LCD-1.28_files_examples_ESP-IDF-v5.5.2_08_LVGL_Demo_components_esp32_c6_touch_lcd_1_28_include_bsp_display.h.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-Touch-LCD-1.28_files_examples_ESP-IDF-v5.5.2_08_LVGL_Demo_components_esp32_c6_touch_lcd_1_28_include_bsp_display.h.gz"
+    },
+    {
+      "id": "electrical-6",
+      "title": "examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/include/bsp/esp-bsp.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/include/bsp/esp-bsp.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/include/bsp/esp-bsp.h",
+      "fetchedAt": "2026-11-23T16:44:16Z",
+      "bytes": 55,
+      "sha256": "66c26d7eda4d5259936904421fb199e8bf13ed6f626654aa95cbe3a3679cb346",
+      "archiveName": "ESP32-C6-Touch-LCD-1.28_files_examples_ESP-IDF-v5.5.2_08_LVGL_Demo_components_esp32_c6_touch_lcd_1_28_include_bsp_esp-bsp.h.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-Touch-LCD-1.28_files_examples_ESP-IDF-v5.5.2_08_LVGL_Demo_components_esp32_c6_touch_lcd_1_28_include_bsp_esp-bsp.h.gz"
+    },
+    {
+      "id": "electrical-7",
+      "title": "examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/include/bsp/esp32_c6_touch_lcd_1_28.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/include/bsp/esp32_c6_touch_lcd_1_28.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/include/bsp/esp32_c6_touch_lcd_1_28.h",
+      "fetchedAt": "2026-11-23T16:44:15Z",
+      "bytes": 8087,
+      "sha256": "0ef77d62639f83541be525a9f985806e33caf9baa617ee12407d3753b0ae1972",
+      "archiveName": "ESP32-C6-Touch-LCD-1.28_files_examples_ESP-IDF-v5.5.2_08_LVGL_Demo_components_esp32_c6_touch_lcd_1_28_include_bsp_esp32_c6_touch_lcd_1_28.h.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-Touch-LCD-1.28_files_examples_ESP-IDF-v5.5.2_08_LVGL_Demo_components_esp32_c6_touch_lcd_1_28_include_bsp_esp32_c6_touch_lcd_1_28.h.gz"
+    },
+    {
+      "id": "electrical-8",
+      "title": "examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/include/bsp/touch.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/include/bsp/touch.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/include/bsp/touch.h",
+      "fetchedAt": "2026-11-23T16:44:15Z",
+      "bytes": 766,
+      "sha256": "2c02db2b2d9487a3c1ba09db4b07ecc730b1b420a428a3b9f6a4cc085a49e85b",
+      "archiveName": "ESP32-C6-Touch-LCD-1.28_files_examples_ESP-IDF-v5.5.2_08_LVGL_Demo_components_esp32_c6_touch_lcd_1_28_include_bsp_touch.h.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-Touch-LCD-1.28_files_examples_ESP-IDF-v5.5.2_08_LVGL_Demo_components_esp32_c6_touch_lcd_1_28_include_bsp_touch.h.gz"
+    },
+    {
+      "id": "electrical-9",
+      "title": "examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/priv_include/bsp_err_check.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/priv_include/bsp_err_check.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/priv_include/bsp_err_check.h",
+      "fetchedAt": "2026-11-23T16:44:16Z",
+      "bytes": 1552,
+      "sha256": "6cd5c12994dcf3221810b71adf7796e029522fca474f5ddcfd6b72f72ae5f4f8",
+      "archiveName": "ESP32-C6-Touch-LCD-1.28_files_examples_ESP-IDF-v5.5.2_08_LVGL_Demo_components_esp32_c6_touch_lcd_1_28_priv_include_bsp_err_check.h.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-Touch-LCD-1.28_files_examples_ESP-IDF-v5.5.2_08_LVGL_Demo_components_esp32_c6_touch_lcd_1_28_priv_include_bsp_err_check.h.gz"
+    },
+    {
+      "id": "electrical-10",
+      "title": "firmware/README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/firmware/README.md",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/firmware/README.md",
+      "fetchedAt": "2026-11-23T16:40:27Z",
+      "bytes": 792,
+      "sha256": "92f5aa572f97bbb4f7e17f759dd883878d7d2c94813b743514b1b34201feb273",
+      "archiveName": "ESP32-C6-Touch-LCD-1.28_files_firmware_README.md.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-Touch-LCD-1.28_files_firmware_README.md.gz"
+    },
+    {
+      "id": "electrical-11",
+      "title": "hardware/schematics/ESP32-C6-Touch-LCD-1.28.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/hardware/schematics/ESP32-C6-Touch-LCD-1.28.pdf",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/hardware/schematics/ESP32-C6-Touch-LCD-1.28.pdf",
+      "fetchedAt": "2026-11-23T16:44:21Z",
+      "bytes": 153620,
+      "sha256": "249ce62b6f65c1fd1855cdd0e2a0183ac17cc5e6b1ba3833023a0b9b73ea4b11",
+      "archiveName": "ESP32-C6-Touch-LCD-1.28_files_hardware_schematics_ESP32-C6-Touch-LCD-1.28.pdf.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-Touch-LCD-1.28_files_hardware_schematics_ESP32-C6-Touch-LCD-1.28.pdf.gz"
+    },
+    {
+      "id": "xiaozhi-tree",
+      "title": "78/xiaozhi-esp32 exact board-path inventory",
+      "url": "https://github.com/78/xiaozhi-esp32/tree/92d400d6374bbe750e0a0188fa969fc4042820c2",
+      "kind": "upstream-source-tree",
+      "status": "linked",
+      "notes": "Pinned Git tree inspected at 2026-11-23T16:55:27Z; method=public filtered git clone and git ls-tree -r --name-only HEAD. Shared investigation receipt: docs/platform/research/waveshare-shared-ecosystem-sources/xiaozhi-esp32-board-tree.json"
+    },
+    {
+      "id": "uiflow-tree",
+      "title": "m5stack/uiflow-micropython exact board-path inventory",
+      "url": "https://github.com/m5stack/uiflow-micropython/tree/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6",
+      "kind": "upstream-source-tree",
+      "status": "linked",
+      "notes": "Pinned Git tree inspected at 2026-11-23T16:55:27Z; method=public filtered git clone and git ls-tree -r --name-only HEAD. Shared investigation receipt: docs/platform/research/waveshare-shared-ecosystem-sources/uiflow-micropython-board-tree.json"
+    },
+    {
+      "id": "factory",
+      "title": "firmware/ESP32-C6-Touch-LCD-1.28_FactoryOnly_20260821.bin",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/firmware/ESP32-C6-Touch-LCD-1.28_FactoryOnly_20260821.bin",
+      "kind": "manufacturer-firmware",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/firmware/ESP32-C6-Touch-LCD-1.28_FactoryOnly_20260821.bin",
+      "fetchedAt": "2026-11-23T16:51:05Z",
+      "bytes": 1454816,
+      "sha256": "8ff1390b73e5483db4eefb1b0b7d6b09e73117f1570f75535657a29689f77fc6",
+      "archiveName": "ESP32-C6-Touch-LCD-1.28_FactoryOnly_20260821.bin",
+      "notes": "Original binary validated in scratch and kept remote-only. Retained checksum/partition evidence is docs/evidence/waveshare-c6-new-lcd-2026-11-23/factory-image-verification.json."
+    },
+    {
+      "id": "visible-cn-photo-1",
+      "title": "cn-photo-1.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-1.jpg?v=1",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-1.jpg?v=1",
+      "fetchedAt": "2026-12-02T19:13:57.219061Z",
+      "sha256": "13101940c5c1af8e48bfe66db1937457dbd884e68332230fb17843ba296479b7",
+      "bytes": 183501,
+      "archiveName": "cn-photo-1.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Original source body and recorded capture UTC retained. Own35442originalbody/UTC retained, not productionrevision/matingcertification. Own-SKU source; original main URL or earlier capture retained, no new pinned revision invented. Byte identity does not certify production revision, hidden fit or new source rights."
+    },
+    {
+      "id": "visible-cn-photo-3",
+      "title": "cn-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-3.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-3.jpg",
+      "fetchedAt": "2026-12-02T19:13:57.243441Z",
+      "sha256": "729e19a0ed0c65e2ab6f9461045df4d19ea78a40d500fd79eed7327e8a5e222f",
+      "bytes": 122727,
+      "archiveName": "cn-photo-3.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Original source body and recorded capture UTC retained. Own35442originalbody/UTC retained, not productionrevision/matingcertification. Own-SKU source; original main URL or earlier capture retained, no new pinned revision invented. Byte identity does not certify production revision, hidden fit or new source rights."
+    },
+    {
+      "id": "visible-cn-photo-4",
+      "title": "cn-photo-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-4.jpg?v=1",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-4.jpg?v=1",
+      "fetchedAt": "2026-12-02T19:13:57.307477Z",
+      "sha256": "01a3aa708673d4bd31d2a3e63732527ed6c65b9c6620f6f0baf337dcc0b33f8f",
+      "bytes": 327139,
+      "archiveName": "cn-photo-4.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Original source body and recorded capture UTC retained. Own35442originalbody/UTC retained, not productionrevision/matingcertification. Own-SKU source; original main URL or earlier capture retained, no new pinned revision invented. Byte identity does not certify production revision, hidden fit or new source rights."
+    },
+    {
+      "id": "visible-cn-photo-5",
+      "title": "cn-photo-5.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-5.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-5.jpg",
+      "fetchedAt": "2026-12-02T19:13:57.265701Z",
+      "sha256": "f5c025ff9fe51b9198df456ad36954eaf1b13a83e436062e5aa562d9c4d1b398",
+      "bytes": 302581,
+      "archiveName": "cn-photo-5.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Original source body and recorded capture UTC retained. Own35442originalbody/UTC retained, not productionrevision/matingcertification. Own-SKU source; original main URL or earlier capture retained, no new pinned revision invented. Byte identity does not certify production revision, hidden fit or new source rights."
+    },
+    {
+      "id": "visible-cn-store",
+      "title": "cn-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-C6-Touch-LCD-1.28.htm",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/shop/ESP32-C6-Touch-LCD-1.28.htm",
+      "fetchedAt": "2026-12-02T19:13:30.660658Z",
+      "sha256": "d91c801fd5d70085171effc6e88c856c730320fad557ebaa8208abe46488fe03",
+      "bytes": 152674,
+      "archiveName": "cn-store.html",
+      "mediaType": "text/html",
+      "httpStatus": 200,
+      "notes": "Original source body and recorded capture UTC retained. Own35442originalbody/UTC retained, not productionrevision/matingcertification. Own-SKU source; original main URL or earlier capture retained, no new pinned revision invented. Byte identity does not certify production revision, hidden fit or new source rights."
+    },
+    {
+      "id": "visible-mup-m6017-05",
+      "title": "mup-m6017-05.pdf",
+      "url": "https://www.mupconnector.com/uploads/products/TF%26SD%20Card/M6017-05/PDF/M6017-05.pdf",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.mupconnector.com/uploads/products/TF%26SD%20Card/M6017-05/PDF/M6017-05.pdf",
+      "fetchedAt": "2026-12-02T19:22:20.794161Z",
+      "sha256": "c5c5ea5d5a297998ae629dd60e1272fcb3f12e1773428eec7cf5f6a82c169583",
+      "bytes": 315138,
+      "archiveName": "mup-m6017-05.pdf",
+      "mediaType": "application/pdf",
+      "httpStatus": 200,
+      "notes": "Original source body and recorded capture UTC retained. Relatedcomponentvariantonly: M6017-05 is not proveninstalledM617-2. Morphologyusedtorejectlatch-as-mouth, no installeddimensions/pose/BOM acceptance. Related MUP drawing is a morphology reference only, not installed M617-2 identity/dimensions/pose. Byte identity does not certify production revision, hidden fit or new source rights."
+    },
+    {
+      "id": "visible-current-interface-map",
+      "title": "current-interface-map.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-C6-Touch-LCD-1.28-IntfIntro-24a01cc7e9d98e0f0748362c64ea01cf.webp",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-C6-Touch-LCD-1.28-IntfIntro-24a01cc7e9d98e0f0748362c64ea01cf.webp",
+      "fetchedAt": "2026-12-02T05:42:29.281208Z",
+      "sha256": "1851ce33a457a6376bf2327f4662fef52305e09f825181f34cd70e47c77b788e",
+      "bytes": 284436,
+      "archiveName": "current-interface-map.webp",
+      "mediaType": "image/webp",
+      "httpStatus": 200,
+      "notes": "Original source body and recorded capture UTC retained. Own35442originalbody/UTC retained, not productionrevision/matingcertification. Own-SKU source; original main URL or earlier capture retained, no new pinned revision invented. Byte identity does not certify production revision, hidden fit or new source rights."
+    },
+    {
+      "id": "visible-current-schematic",
+      "title": "current-schematic.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/main/hardware/schematics/ESP32-C6-Touch-LCD-1.28.pdf",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/main/hardware/schematics/ESP32-C6-Touch-LCD-1.28.pdf",
+      "fetchedAt": "2026-12-02T05:42:29.624880Z",
+      "sha256": "249ce62b6f65c1fd1855cdd0e2a0183ac17cc5e6b1ba3833023a0b9b73ea4b11",
+      "bytes": 153620,
+      "archiveName": "current-schematic.pdf",
+      "mediaType": "application/octet-stream",
+      "httpStatus": 200,
+      "notes": "Original source body and recorded capture UTC retained. Own35442originalbody/UTC retained, not productionrevision/matingcertification. Own-SKU source; original main URL or earlier capture retained, no new pinned revision invented. Byte identity does not certify production revision, hidden fit or new source rights."
+    }
+  ],
+  "assets": [
+    {
+      "id": "overview",
+      "sourceId": "overview",
+      "role": "source-document",
+      "url": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.28"
+    },
+    {
+      "id": "resources",
+      "sourceId": "resources",
+      "role": "source-document",
+      "url": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.28/Resources-And-Documents"
+    },
+    {
+      "id": "repository-tree",
+      "sourceId": "repository-tree",
+      "role": "source-document",
+      "url": "https://github.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/tree/aef9604e55bb3b7a14a41b421a8a2b97895f68a7"
+    },
+    {
+      "id": "dimension-photo",
+      "sourceId": "dimension-photo",
+      "role": "source-document",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-C6-Touch-LCD-1.28-ProductSize-36ff09b1d6b27b5499bb07dd703141cf.webp"
+    },
+    {
+      "id": "back-photo",
+      "sourceId": "back-photo",
+      "role": "source-document",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-touch-lcd-1.28-4_1.jpg"
+    },
+    {
+      "id": "angle-photo",
+      "sourceId": "angle-photo",
+      "role": "source-document",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-touch-lcd-1.28-5_1.jpg"
+    },
+    {
+      "id": "product",
+      "sourceId": "product",
+      "role": "source-document",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-c6-touch-lcd-1.28.htm"
+    },
+    {
+      "id": "electrical-0",
+      "sourceId": "electrical-0",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/HARDWARE_REFERENCE.md"
+    },
+    {
+      "id": "electrical-1",
+      "sourceId": "electrical-1",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/README.md"
+    },
+    {
+      "id": "electrical-2",
+      "sourceId": "electrical-2",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/app_bsp/lvgl_bsp.h"
+    },
+    {
+      "id": "electrical-3",
+      "sourceId": "electrical-3",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/esp32_c6_touch_lcd_1_28.c"
+    },
+    {
+      "id": "electrical-4",
+      "sourceId": "electrical-4",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/include/bsp/config.h"
+    },
+    {
+      "id": "electrical-5",
+      "sourceId": "electrical-5",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/include/bsp/display.h"
+    },
+    {
+      "id": "electrical-6",
+      "sourceId": "electrical-6",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/include/bsp/esp-bsp.h"
+    },
+    {
+      "id": "electrical-7",
+      "sourceId": "electrical-7",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/include/bsp/esp32_c6_touch_lcd_1_28.h"
+    },
+    {
+      "id": "electrical-8",
+      "sourceId": "electrical-8",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/include/bsp/touch.h"
+    },
+    {
+      "id": "electrical-9",
+      "sourceId": "electrical-9",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/examples/ESP-IDF-v5.5.2/08_LVGL_Demo/components/esp32_c6_touch_lcd_1_28/priv_include/bsp_err_check.h"
+    },
+    {
+      "id": "electrical-10",
+      "sourceId": "electrical-10",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/firmware/README.md"
+    },
+    {
+      "id": "electrical-11",
+      "sourceId": "electrical-11",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/hardware/schematics/ESP32-C6-Touch-LCD-1.28.pdf"
+    },
+    {
+      "id": "xiaozhi-tree",
+      "sourceId": "xiaozhi-tree",
+      "role": "source-document",
+      "url": "https://github.com/78/xiaozhi-esp32/tree/92d400d6374bbe750e0a0188fa969fc4042820c2"
+    },
+    {
+      "id": "uiflow-tree",
+      "sourceId": "uiflow-tree",
+      "role": "source-document",
+      "url": "https://github.com/m5stack/uiflow-micropython/tree/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6"
+    },
+    {
+      "id": "factory",
+      "sourceId": "factory",
+      "role": "firmware-download",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/firmware/ESP32-C6-Touch-LCD-1.28_FactoryOnly_20260821.bin"
+    }
+  ],
+  "unknowns": [
+    {
+      "id": "release-date",
+      "label": "真实硬件发布日期",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "overview",
+        "product"
+      ]
+    },
+    {
+      "id": "full-app-acceptance",
+      "label": "完整原厂应用验收",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "factory"
+      ],
+      "notes": "Native 5-second bounded run: waveshare-c6-touch-lcd128.log; 1 RGB colors. No browser/WebGL or hardware acceptance inferred."
+    },
+    {
+      "id": "hardware-depth",
+      "label": "未出版内部/深度尺寸",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "resources"
+      ],
+      "notes": "Exact source/model limits are retained in waveshare-esp32-c6-touch-lcd-1-28/model-plan.json."
+    }
+  ],
+  "collectionNotes": [
+    "部分适配：数字显示/复位/触摸/BOOT和精确总线接线已实现；原厂完整交互、无线和实物尚未验收。",
+    "使用原始厂家合并镜像、真实ESP32-C6 ROM；五秒执行记录有0异常，板级像素测试独立于原厂UI。",
+    "音频PCM、模拟电源/充电/电池ADC、SHTC3、外部扩展、物理扫描/色彩和传感器姿态未逐项验收。",
+    "3D来源与未确认内部结构见模型；重建模型的估计厚度不作为厂家尺寸。",
+    "TF数字卡接口已接入；本次原厂记录未插卡，不把无卡错误声明为卡槽不存在。",
+    "五秒原厂执行已写入显示像素，但最终快照单色；仍需逐项核验界面资源、时序与交互。",
+    "Touch and non-touch1.28 share SPI pin numbers but have distinct PCB shapes and different -B case dimensions. Do not infer shared mechanical geometry.",
+    "IMU INT2 sharesGPIO4 with touch IRQ; only source-backed touch IRQ semantics are modeled, not a fabricated IMU IRQ."
+  ]
+}

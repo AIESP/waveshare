@@ -45,6 +45,78 @@
       "title": "firmware/ESP32-C6-Touch-LCD-1.28_FactoryOnly_20260821.bin",
       "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/firmware/ESP32-C6-Touch-LCD-1.28_FactoryOnly_20260821.bin",
       "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "ports-dimension-photo",
+      "title": "dimension-photo.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-C6-Touch-LCD-1.28-B-ProductSize-7d017a8a620acf61a9f0dbda1da41f3a.webp",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:44:19.451250Z",
+      "sha256": "05b6e745903090a5c582ae956315d7836f702a10f46fb1a1fd232e89ab860d11",
+      "notes": "Original ownB source record retained; no newfetchUTC. Casevisualestimateonly, no hiddenmating/BOM acceptance."
+    },
+    {
+      "id": "ports-case-details7",
+      "title": "case-details7.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-details-7.jpg?v=260820",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T20:58:14.208898Z",
+      "sha256": "df6efb701bec15427e175b65b60f9a63244c492d2097aca7b4e2fe8be3a97ea4",
+      "notes": "Own35443 source; unmodified raw capture/UTC. No neighbouringSKU pose or hiddeninstalledBOM acceptance. Casevisualestimateonly, no hiddenmating/BOM acceptance."
+    },
+    {
+      "id": "ports-cn-case-photo-1",
+      "title": "cn-case-photo-1.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-B-1.jpg?v=2",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T20:52:26.027293Z",
+      "sha256": "37f495843bd2ddcb93b5a9bd32d4103d17a200c6995aa2695b72a14897b800ae",
+      "notes": "Own35443 source; unmodified raw capture/UTC. No neighbouringSKU pose or hiddeninstalledBOM acceptance. Casevisualestimateonly, no hiddenmating/BOM acceptance."
+    },
+    {
+      "id": "ports-cn-case-photo-2",
+      "title": "cn-case-photo-2.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-B-2.jpg",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T20:52:26.025443Z",
+      "sha256": "263c88cc427105337044a81599947ffd664b6941955c38faeecd9e22a4a7999d",
+      "notes": "Own35443 source; unmodified raw capture/UTC. No neighbouringSKU pose or hiddeninstalledBOM acceptance. Casevisualestimateonly, no hiddenmating/BOM acceptance."
+    },
+    {
+      "id": "ports-cn-case-photo-3",
+      "title": "cn-case-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-B-3.jpg",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T20:52:26.063326Z",
+      "sha256": "acafcbab59f1c3df7f89aa944da27d2e6931bb0c571b16bf44db71824dd28e64",
+      "notes": "Own35443 source; unmodified raw capture/UTC. No neighbouringSKU pose or hiddeninstalledBOM acceptance. Casevisualestimateonly, no hiddenmating/BOM acceptance."
+    },
+    {
+      "id": "ports-cn-case-photo-4",
+      "title": "cn-case-photo-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-B-4.jpg",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T20:52:26.074487Z",
+      "sha256": "d00f34badf9619945e1289812b62b80c75c18a9dc5ed974d9978847545e05d57",
+      "notes": "Own35443 source; unmodified raw capture/UTC. No neighbouringSKU pose or hiddeninstalledBOM acceptance. Casevisualestimateonly, no hiddenmating/BOM acceptance."
+    },
+    {
+      "id": "ports-cn-store",
+      "title": "cn-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-C6-Touch-LCD-1.28-B.htm",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T20:52:15.430086Z",
+      "sha256": "8c1642d721cdaa3ae90183a861acac84db36b9ee8b41bd4b5c1c8ff2380fed32",
+      "notes": "Own35443 source; unmodified raw capture/UTC. No neighbouringSKU pose or hiddeninstalledBOM acceptance. Casevisualestimateonly, no hiddenmating/BOM acceptance."
+    },
+    {
+      "id": "ports-pinned-case-size",
+      "title": "pinned-case-size.jpg",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/hardware/dimensions/ESP32-C6-Touch-LCD-1.28-B-details-size.jpg",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T20:53:40.065675Z",
+      "sha256": "d23e0363e05b7ad3f09da8f88cad8708ce0f246052d3498d8b33cff9ceb25564",
+      "notes": "Own35443 source; unmodified raw capture/UTC. No neighbouringSKU pose or hiddeninstalledBOM acceptance. Casevisualestimateonly, no hiddenmating/BOM acceptance."
     }
   ],
   "model": {

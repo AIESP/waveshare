@@ -1,0 +1,354 @@
+{
+  "targetId": "waveshare-esp32-c6-touch-lcd-1-28-b",
+  "sku": "35443",
+  "beforeModelSha256": "97f76f93d74b583ed7521b0bf40f6f36ded9ac9e0ebf9d72d3f5982001533ab7",
+  "beforeKnowledgeSha256": "48e9ded0252d6b8e824688cdfdd87663f79831e6c076cefd68431cd853adeeb5",
+  "rawBodyReceiptInputs": [
+    {
+      "id": "case-details7",
+      "archiveName": "case-details7.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-details-7.jpg?v=260820",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-details-7.jpg?v=260820",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 55349,
+      "sha256": "df6efb701bec15427e175b65b60f9a63244c492d2097aca7b4e2fe8be3a97ea4",
+      "requestedAt": "2026-12-02T20:58:14.092886Z",
+      "fetchedAt": "2026-12-02T20:58:14.208898Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU35443 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-case-photo-1",
+      "archiveName": "cn-case-photo-1.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-B-1.jpg?v=2",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-B-1.jpg?v=2",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 168335,
+      "sha256": "37f495843bd2ddcb93b5a9bd32d4103d17a200c6995aa2695b72a14897b800ae",
+      "requestedAt": "2026-12-02T20:52:25.861694Z",
+      "fetchedAt": "2026-12-02T20:52:26.027293Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU35443 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-case-photo-2",
+      "archiveName": "cn-case-photo-2.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-B-2.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-B-2.jpg",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 147926,
+      "sha256": "263c88cc427105337044a81599947ffd664b6941955c38faeecd9e22a4a7999d",
+      "requestedAt": "2026-12-02T20:52:25.862017Z",
+      "fetchedAt": "2026-12-02T20:52:26.025443Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU35443 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-case-photo-3",
+      "archiveName": "cn-case-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-B-3.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-B-3.jpg",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 148679,
+      "sha256": "acafcbab59f1c3df7f89aa944da27d2e6931bb0c571b16bf44db71824dd28e64",
+      "requestedAt": "2026-12-02T20:52:25.862111Z",
+      "fetchedAt": "2026-12-02T20:52:26.063326Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU35443 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-case-photo-4",
+      "archiveName": "cn-case-photo-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-B-4.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-B-4.jpg",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 171614,
+      "sha256": "d00f34badf9619945e1289812b62b80c75c18a9dc5ed974d9978847545e05d57",
+      "requestedAt": "2026-12-02T20:52:25.862174Z",
+      "fetchedAt": "2026-12-02T20:52:26.074487Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU35443 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-store",
+      "archiveName": "cn-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-C6-Touch-LCD-1.28-B.htm",
+      "resolvedUrl": "https://www.waveshare.net/shop/ESP32-C6-Touch-LCD-1.28-B.htm",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "bytes": 153118,
+      "sha256": "8c1642d721cdaa3ae90183a861acac84db36b9ee8b41bd4b5c1c8ff2380fed32",
+      "requestedAt": "2026-12-02T20:52:15.220742Z",
+      "fetchedAt": "2026-12-02T20:52:15.430086Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU35443 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "pinned-case-size",
+      "archiveName": "pinned-case-size.jpg",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/hardware/dimensions/ESP32-C6-Touch-LCD-1.28-B-details-size.jpg",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.28/aef9604e55bb3b7a14a41b421a8a2b97895f68a7/hardware/dimensions/ESP32-C6-Touch-LCD-1.28-B-details-size.jpg",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 48373,
+      "sha256": "d23e0363e05b7ad3f09da8f88cad8708ce0f246052d3498d8b33cff9ceb25564",
+      "requestedAt": "2026-12-02T20:53:39.565614Z",
+      "fetchedAt": "2026-12-02T20:53:40.065675Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU35443 official source capture; no neighbour geometry or pose claim."
+    }
+  ],
+  "ownedSuccessfulRequests": 8,
+  "adoptedBodies": 7,
+  "adoptedEarlierBodies": 0,
+  "exactOfficialPublishedDimensions": {
+    "outerDiameterMm": 48,
+    "bodyDiameterMm": 44.2,
+    "overallDepthMm": 12.5,
+    "frontViewingApertureDiameterMm": 35.85,
+    "rearBodyDepthDimensionMm": 9.5,
+    "otherShoulderDimensionMm": 7.5,
+    "sourceIds": [
+      "dimension-photo",
+      "pinned-case-size"
+    ]
+  },
+  "depthDatumEstimate": {
+    "originalGlassTopZmm": 0,
+    "originalFbZmm": 0.01,
+    "newOuterFrontRimZestimateMm": 0.7,
+    "newBackZmm": -11.8,
+    "frontFlangeBackZmm": -2.3,
+    "glassRecessEstimateMm": 0.7,
+    "datumScope": "Originalglass/viewframe retained. Outerfrontlip raisedby ownobliquevisible recess estimate, totaldepth12.5 exact. Not an measured emittingdepth or mechanicalmountingorigin.",
+    "hiddenWallThicknessEstimateMm": 1.8,
+    "allUnmeasuredDepthUncertaintyMm": 1
+  },
+  "rearPhotographicAffineEstimate": {
+    "sourceId": "cn-case-photo-4",
+    "nativePixels": [
+      1600,
+      1200
+    ],
+    "pixelFromModelXy": [
+      [
+        -19.97,
+        9.7,
+        800
+      ],
+      [
+        6.48,
+        12.86,
+        515
+      ]
+    ],
+    "manualCircularCoverBoundaryPixel": [
+      [
+        309,
+        515
+      ],
+      [
+        1292,
+        515
+      ],
+      [
+        800,
+        197
+      ],
+      [
+        805,
+        833
+      ]
+    ],
+    "normalViewFromBackNotProofOfInternalBoardPose": true,
+    "screwsSourcePixel": [
+      [
+        410,
+        410
+      ],
+      [
+        864,
+        245
+      ],
+      [
+        1198,
+        612
+      ],
+      [
+        730,
+        790
+      ]
+    ],
+    "screwsSourceDerivedXyMm": [
+      [
+        12.50319861,
+        -14.46506431
+      ],
+      [
+        -10.76747223,
+        -15.56973406
+      ],
+      [
+        -13.06778048,
+        14.12746637
+      ],
+      [
+        11.16056486,
+        15.76046188
+      ]
+    ],
+    "xyEstimateUncertaintyMm": 1,
+    "noPerfectSquareOrSymmetricHoleLatticeAssumed": true,
+    "oppositeCaseSlotFacetCentreProjectedPixelEstimate": [
+      1000,
+      780
+    ],
+    "orientationBasis": "Owncase-details7 same rearimage has visiblemetalUSB andoppositebackcover notch. B-4 longblackslot isotherfacet, not automatically theUSB. No bareboardpose inherited."
+  },
+  "visibleUsbEstimate": {
+    "sourceIds": [
+      "cn-case-photo-2",
+      "cn-case-photo-4"
+    ],
+    "caseFlattenedYmm": -20.6,
+    "openingCentreMm": [
+      0,
+      -20.6,
+      -7.2
+    ],
+    "caseOpeningWidthHeightMm": [
+      9.5,
+      4.2
+    ],
+    "metalMouthCentreMm": [
+      0,
+      -20.62,
+      -7.2
+    ],
+    "metalWidthHeightMm": [
+      8.6,
+      3.2
+    ],
+    "metalInnerWidthHeightMm": [
+      8.0,
+      2.6
+    ],
+    "normal": [
+      0,
+      -1,
+      0
+    ],
+    "tangent": [
+      1,
+      0,
+      0
+    ],
+    "depthEstimateMm": 6.5,
+    "basis": "OwnB USBflatfacet/frontoblique, no bare35442posecopy. Sourcefront/sideonly; widthheight/depth±1mm, hiddenmatingcontactcount unknown."
+  },
+  "visibleInventory": {
+    "usb": "Explicit chromeUSB fromownB-2 andcase-details7 rearlowerfacet; visualmouthestimated at-Y.",
+    "rearCover": "Four countersunk screws, seam, steppedoppositeblackslot edge; no inventedTF/BAT/RTC holes.",
+    "tf": "Existing electrical TF remains; exactmetalpose and accessibility after opening enclosure unknown. Closed B photos do not show exposed TF mouth.",
+    "batteryRtcHeader": "Ownstore says familyboard2P/12P; finishedassemblypose/occupiedstate unknown, no bareframe imported.",
+    "bootReset": "No externally visible caseactuator proved; keyboardBOOT remains without invented 3Dcallback.",
+    "oppositeCaseSlot": "B-4 andcase-details7 showopposite longblackslot/backcovernotch. Caseopeningonly; possible12Paccess inferred fromfamilyP2 but exactpurpose/matingunconfirmed. Do not declarephysicalheadercontacts/metalframe."
+  },
+  "sourceSearchScope": {
+    "retainedTreeSha256": "74b839b278bc43a47548d1e18c8cc7defa1a9b7c32df3318279c233efb184ea7",
+    "repositoryCommit": "aef9604e55bb3b7a14a41b421a8a2b97895f68a7",
+    "entries": 2330,
+    "truncated": false,
+    "mechanicalSuffixMatches": [],
+    "noGlobalCadAbsenceClaim": true
+  },
+  "oldBackAndAnglePhotosAreBareBoardReferencesNotFinishedCaseCalibration": true,
+  "nominalFbDiameterPreservedMm": 32.512,
+  "nominalDiameterNotIndependentExactAaMeasurement": true,
+  "innerEmissiveDepthTransmissionAndPhysicalScanUnknown": true,
+  "noBare35442OrNonTouch35451Or31538Or31693GeometryPoseImported": true,
+  "allReconstructionEstimatedNotCad": true,
+  "wholeProductAccepted": false,
+  "unusedOwnBody": "case-size2.jpg is the bareboard sheet, retainedbutnotadoptedasBcasegeometry",
+  "extraUnusedOwnedBodyReceipt": {
+    "id": "case-size2",
+    "archiveName": "case-size2.jpg",
+    "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-details-size-2.jpg?v=260820",
+    "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-details-size-2.jpg?v=260820",
+    "status": "fetched",
+    "httpStatus": 200,
+    "contentType": "image/jpeg",
+    "bytes": 179538,
+    "sha256": "4f556c02e279fd36419d8016bc5034061aa2994fe1c53d854e32707d1370cbed",
+    "requestedAt": "2026-12-02T20:58:14.093205Z",
+    "fetchedAt": "2026-12-02T20:58:14.203994Z",
+    "captureKind": "owned-new-http-body",
+    "notes": "Exact ownSKU35443 official source capture; no neighbour geometry or pose claim."
+  },
+  "visibleCaseSlotEstimate": {
+    "sourceIds": [
+      "cn-case-photo-4",
+      "case-details7"
+    ],
+    "positionMm": [
+      0,
+      20.6,
+      -10.5
+    ],
+    "normal": [
+      0,
+      1,
+      0
+    ],
+    "tangent": [
+      1,
+      0,
+      0
+    ],
+    "widthHeightMm": [
+      13.5,
+      1.8
+    ],
+    "sourceOpeningEstimatedNotMetalMating": true,
+    "possible12pPurposeNotAccepted": true,
+    "sourceZAndWidthUncertaintyMm": 1
+  },
+  "initialOnlyUsbHypothesisRetained": {
+    "runRelativePath": "parallel/waveshare-c6touch128b-initial-one-opening-hypothesis/initial-source-measurements.json",
+    "sha256": "e5bf7c744e99b9db334b8fd377c463d9eb5a1289544b9188ac079a1846e8635b",
+    "reasonRejected": "Ownlatercase-details7 explicitlyshowssecondoppositeopening; initialB-4sameUSBassumptionunproved. Neverfrozen/adopted."
+  },
+  "estimatedGlassRearSupport": {
+    "innerRadiusMm": 17.65,
+    "upperZmm": -0.7,
+    "lowerTaperZmm": -0.71,
+    "glassOriginalOuterRadiusMm": 17.925,
+    "basis": "Explicitestimatedshellsupportseat underoriginalglassrear; closegraphicsperimeterfacet mismatch withoutalteringoriginalglass/FB/AA. Hiddenactualmanufacturingseatunmeasured, notvendorCAD claim.",
+    "manufacturingFitUnknown": true
+  },
+  "rejectedUnsupportedRimPrototype": {
+    "runRelativePath": "parallel/waveshare-c6touch128b-pre-seat-prototype",
+    "manifestSha256": "299aa541d9d0df8b9b6580c9b7e5d49e2bec96cdac537f5a8e575543fc252c0c",
+    "modelSha256": "3db8da82a2b6ecc40b359e424008b84f651d0999f35be7313004f4ab11bbc1b6",
+    "actualProbeSha256": "31971809817e0c59749cddd9fe909abff8b28ac0dc501df162b82b2265395af9",
+    "probeCounts": {
+      "17.88": 0,
+      "17.9": 0,
+      "17.915": 300,
+      "17.923": 60
+    },
+    "notFrozenOrAdopted": true
+  }
+}

@@ -99,6 +99,159 @@
       "title": "固定提交：firmware/README_ZH.md",
       "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/firmware/README_ZH.md",
       "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "ports-dimension-photo",
+      "title": "dimension-photo.jpg",
+      "url": "https://www.waveshare.com/img/devkit/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-size.jpg",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:48:47.987382Z",
+      "sha256": "368e15d8b31b218003c6693fa5bf0d9ccd21fb5941b831eaee1f9c497b7190ca",
+      "notes": "Original exact/shared-case source URL/body/time retained. Visible case estimate only; current production revision, hidden installation and mating remain unconfirmed."
+    },
+    {
+      "id": "ports-cn-case-material",
+      "title": "cn-case-material.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-9.jpg",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T23:37:21.000545Z",
+      "sha256": "94ad4a0977fc394d85cd5f77d68cd57c03c88f221892b64b8ab4b51a622ffaa9",
+      "notes": "Original exact/shared-case source URL/body/time retained. Visible case estimate only; current production revision, hidden installation and mating remain unconfirmed."
+    },
+    {
+      "id": "ports-cn-en-photo-1",
+      "title": "cn-en-photo-1.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-EN-1.jpg",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T23:51:43.986880Z",
+      "sha256": "6a11ade2d716a792d14bfb46233e94c6338d9fba20494ad90682d804793105e5",
+      "notes": "Original exact/shared-case source URL/body/time retained. Visible case estimate only; current production revision, hidden installation and mating remain unconfirmed."
+    },
+    {
+      "id": "ports-cn-en-photo-3",
+      "title": "cn-en-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-EN-3.jpg",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T23:51:43.964478Z",
+      "sha256": "9b2210d65b1297f9f8d2bdd3a69463afca589ccc1daf8d0acf7c0e2242b20f14",
+      "notes": "Original exact/shared-case source URL/body/time retained. Visible case estimate only; current production revision, hidden installation and mating remain unconfirmed."
+    },
+    {
+      "id": "ports-cn-en-store",
+      "title": "cn-en-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-S3-Touch-LCD-1.85B-EN.htm",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T23:45:56.152012Z",
+      "sha256": "3537d03483786f47e740a462ba508e21c27e07310b3da3d20c52185484792a57",
+      "notes": "Original exact/shared-case source URL/body/time retained. Visible case estimate only; current production revision, hidden installation and mating remain unconfirmed."
+    },
+    {
+      "id": "ports-cn-exterior-labels",
+      "title": "cn-exterior-labels.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-21.jpg",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T23:37:20.968974Z",
+      "sha256": "bbef67efa61654d51f7dbb58a8d61c2c58ea1e28513f1b23bb844c4cf41aae2d",
+      "notes": "Original exact/shared-case source URL/body/time retained. Visible case estimate only; current production revision, hidden installation and mating remain unconfirmed."
+    },
+    {
+      "id": "ports-cn-photo-1",
+      "title": "cn-photo-1.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-1.jpg?v=260417",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T23:34:55.193250Z",
+      "sha256": "884c803048743f5cebb2630e2867ed12bb69f1dbc2d1101f765f3e16f99e3b47",
+      "notes": "Original exact/shared-case source URL/body/time retained. Visible case estimate only; current production revision, hidden installation and mating remain unconfirmed."
+    },
+    {
+      "id": "ports-cn-photo-3",
+      "title": "cn-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-3.jpg",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T23:34:55.200590Z",
+      "sha256": "ff503ff44b526b4a6c36786befc4ce07a460e42b55a84b514945fc74804fc35a",
+      "notes": "Original exact/shared-case source URL/body/time retained. Visible case estimate only; current production revision, hidden installation and mating remain unconfirmed."
+    },
+    {
+      "id": "ports-cn-photo-4",
+      "title": "cn-photo-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-4.jpg",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T23:34:55.192851Z",
+      "sha256": "a00bd5056f027203f590c63bd45544de044ec1ec7d63e3994f1170ac13693123",
+      "notes": "Original exact/shared-case source URL/body/time retained. Visible case estimate only; current production revision, hidden installation and mating remain unconfirmed."
+    },
+    {
+      "id": "ports-cn-photo-5",
+      "title": "cn-photo-5.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-5.jpg",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T23:34:55.250566Z",
+      "sha256": "16040e341e69a91895aab2aff11b85bb3c1ecaf97407d43240e82a2646b5133c",
+      "notes": "Original exact/shared-case source URL/body/time retained. Visible case estimate only; current production revision, hidden installation and mating remain unconfirmed."
+    },
+    {
+      "id": "ports-cn-store",
+      "title": "cn-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-S3-Touch-LCD-1.85B.htm",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T23:33:33.679412Z",
+      "sha256": "8fe69fb205c550c15681482c21a79b9efd85e27fd2bee9e2ab368a10ac239f97",
+      "notes": "Original exact/shared-case source URL/body/time retained. Visible case estimate only; current production revision, hidden installation and mating remain unconfirmed."
+    },
+    {
+      "id": "ports-tf-insertion-demo",
+      "title": "tf-insertion-demo.mp4",
+      "url": "https://docs.waveshare.com/assets/medias/How-to-insert-a-TF-card-into-esp32-S3-Touch-Lcd-1.85B-7d6200189aa2a93a577e8b7ef9ada919.mp4",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T23:33:34.340058Z",
+      "sha256": "6247ec89142dfcb7dbba76489cfa9eb3bc65314ffe9b9363e3f2c5bfaefc5841",
+      "notes": "Original exact/shared-case source URL/body/time retained. Visible case estimate only; current production revision, hidden installation and mating remain unconfirmed."
+    },
+    {
+      "id": "ports-current-exact-overview",
+      "title": "current-exact-overview.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85B",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T05:36:47.988008Z",
+      "sha256": "4330e759e758c967712c82f68b2a11214f356c32dd3c55d44e46728504c7d3ab",
+      "notes": "Original exact/shared-case source URL/body/time retained. Visible case estimate only; current production revision, hidden installation and mating remain unconfirmed."
+    },
+    {
+      "id": "ports-current-exact-resources",
+      "title": "current-exact-resources.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85B/Resources-And-Documents",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T05:36:48.229685Z",
+      "sha256": "b550a794e1f93418f1ddf726a2e85e5abe9da56d088ad333a49d8689a431b414",
+      "notes": "Original exact/shared-case source URL/body/time retained. Visible case estimate only; current production revision, hidden installation and mating remain unconfirmed."
+    },
+    {
+      "id": "ports-current-hardware-directory",
+      "title": "current-hardware-directory.html",
+      "url": "https://github.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/tree/main/hardware",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T05:42:33.326501Z",
+      "sha256": "007f783de35bd48f9229bd367143a8f5f4c2039ea99462e5a8718bc70bdbed16",
+      "notes": "Original exact/shared-case source URL/body/time retained. Visible case estimate only; current production revision, hidden installation and mating remain unconfirmed."
+    },
+    {
+      "id": "ports-current-onboard-resources",
+      "title": "current-onboard-resources.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-LCD-1.85B-details-intro-9725694669e6773e65496d4998632624.webp",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T05:42:31.899847Z",
+      "sha256": "30751b8e3b390ac1103872b56acd4408eedd845a4e8eb74d7bcba8c97bb31d90",
+      "notes": "Original exact/shared-case source URL/body/time retained. Visible case estimate only; current production revision, hidden installation and mating remain unconfirmed."
+    },
+    {
+      "id": "ports-fixed-repository-schematic",
+      "title": "fixed-repository-schematic.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/5a98b8da1948340c07032a408ac0d93c47ca558f/hardware/ESP32-S3-Touch-LCD-1.85B%20Rev1.1.pdf",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T05:44:28.365516Z",
+      "sha256": "d4333dccd12f4c6a6f28351ee329eae08a4251cc61f083a37ef5ee59eff29b6d",
+      "notes": "Original exact/shared-case source URL/body/time retained. Visible case estimate only; current production revision, hidden installation and mating remain unconfirmed."
     }
   ],
   "model": {

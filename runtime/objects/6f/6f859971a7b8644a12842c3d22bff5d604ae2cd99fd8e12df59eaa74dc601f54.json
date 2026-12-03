@@ -1,0 +1,377 @@
+{
+  "targetId": "waveshare-esp32-c6-lcd-1-28-b",
+  "sku": "35451",
+  "beforeModelSha256": "9b0e741224b0120dae350f38b7d2102214b8e7303c386e3d5cc222912ffe15ee",
+  "beforeKnowledgeSha256": "a40ea0255ae88ab6e6ba040b164278425015b31595cefd95d64e19a433774284",
+  "rawBodyReceiptInputs": [
+    {
+      "id": "cn-case-photo-1",
+      "archiveName": "cn-case-photo-1.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-B-1.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-B-1.jpg",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 279937,
+      "sha256": "116ba81d7e56392cd690fd1a0fae39c72858d6f14f8d1c7ff727ec319938514d",
+      "requestedAt": "2026-12-02T23:09:19.051773Z",
+      "fetchedAt": "2026-12-02T23:09:19.243507Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU35451 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-case-photo-2",
+      "archiveName": "cn-case-photo-2.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-B-2.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-B-2.jpg",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 155202,
+      "sha256": "c3f37e9dae940880c436f883ab22e500ceec4b0813dfbd2ad213e767d7c799da",
+      "requestedAt": "2026-12-02T23:09:19.052069Z",
+      "fetchedAt": "2026-12-02T23:09:19.183896Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU35451 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-case-photo-3",
+      "archiveName": "cn-case-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-B-3.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-B-3.jpg",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 153598,
+      "sha256": "a66f7ab4340b15e30809b4841a20fd95e2243706eb6d2dae1ac36aa6f38725a6",
+      "requestedAt": "2026-12-02T23:09:19.052144Z",
+      "fetchedAt": "2026-12-02T23:09:19.209057Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU35451 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-case-photo-4",
+      "archiveName": "cn-case-photo-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-B-4.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-B-4.jpg",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 149774,
+      "sha256": "1bc13af16428f690ecccc97fb1f16cd5e1f2333d5a7bba9f9c776405176482be",
+      "requestedAt": "2026-12-02T23:09:19.052215Z",
+      "fetchedAt": "2026-12-02T23:09:19.209233Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU35451 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-case-size",
+      "archiveName": "cn-case-size.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-details-size-2.jpg?v=260820",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-details-size-2.jpg?v=260820",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 51973,
+      "sha256": "38245b4b255a338054db8ecb6fe0c4fe72bbc84b0ca712c6f32686f75c1ec263",
+      "requestedAt": "2026-12-02T23:10:13.818552Z",
+      "fetchedAt": "2026-12-02T23:10:13.914434Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU35451 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-details-7",
+      "archiveName": "cn-details-7.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-details-7.jpg?v=260820",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-details-7.jpg?v=260820",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 86925,
+      "sha256": "286bcda52221ba704727c597db895569c84897d06523fe796c1a021fb1d534db",
+      "requestedAt": "2026-12-02T23:10:13.818882Z",
+      "fetchedAt": "2026-12-02T23:10:13.914520Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU35451 official source capture; no neighbour geometry or pose claim."
+    },
+    {
+      "id": "cn-store",
+      "archiveName": "cn-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-C6-LCD-1.28-B.htm",
+      "resolvedUrl": "https://www.waveshare.net/shop/ESP32-C6-LCD-1.28-B.htm",
+      "status": "fetched",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "bytes": 152334,
+      "sha256": "e19691c3d7135b16eb6b0d1bee6abf675ac84053aaca83e66d9825976bdfd9b8",
+      "requestedAt": "2026-12-02T23:09:02.463114Z",
+      "fetchedAt": "2026-12-02T23:09:02.669512Z",
+      "captureKind": "owned-new-http-body",
+      "notes": "Exact ownSKU35451 official source capture; no neighbour geometry or pose claim."
+    }
+  ],
+  "ownedSuccessfulRequests": 7,
+  "ownedSuccessfulBodiesAdopted": 7,
+  "earlierFrozenBodiesAdopted": 0,
+  "unusedOwnedBodies": 0,
+  "adoptedEarlierArchives": [],
+  "componentOnlyArchives": [],
+  "officialOwnCaseDimensions": {
+    "outerDiameterMm": 48,
+    "bodyDiameterMm": 46,
+    "overallDepthMm": 11.5,
+    "bodyDepthMm": 9.5,
+    "viewingApertureDiameterMm": 33,
+    "sourceIds": [
+      "dimension-photo",
+      "cn-case-size"
+    ],
+    "noTouch35443Body44_2Depth12_5Imported": true
+  },
+  "materialDescriptions": {
+    "sourceId": "cn-details-7",
+    "outercase": "CNC metal enclosure",
+    "rearcover": "frosted acrylic bottom plate",
+    "originalSourceDescriptionsNotMaterialEngineeringCertification": true
+  },
+  "rearWeakPerspectiveRegistration": {
+    "sourceId": "cn-case-photo-4",
+    "rawSha256": "1bc13af16428f690ecccc97fb1f16cd5e1f2333d5a7bba9f9c776405176482be",
+    "manualRearLidRimPointsPx": [
+      [
+        818.0,
+        192.0
+      ],
+      [
+        1000.0,
+        218.0
+      ],
+      [
+        1150.0,
+        290.0
+      ],
+      [
+        1238.0,
+        400.0
+      ],
+      [
+        1260.0,
+        520.0
+      ],
+      [
+        1220.0,
+        650.0
+      ],
+      [
+        1110.0,
+        765.0
+      ],
+      [
+        950.0,
+        835.0
+      ],
+      [
+        800.0,
+        866.0
+      ],
+      [
+        635.0,
+        820.0
+      ],
+      [
+        492.0,
+        745.0
+      ],
+      [
+        387.0,
+        636.0
+      ],
+      [
+        337.0,
+        506.0
+      ],
+      [
+        358.0,
+        385.0
+      ],
+      [
+        445.0,
+        278.0
+      ],
+      [
+        600.0,
+        218.0
+      ]
+    ],
+    "manualPixelUncertainty": 10,
+    "ellipseCentrePixel": [
+      801.2831074120556,
+      514.9914224911712
+    ],
+    "whitenPixelDeltaToUnitCircleRows": [
+      [
+        0.0021605935867504253,
+        -4.44846154191966e-05
+      ],
+      [
+        -4.4484615419196584e-05,
+        0.0029933470431528116
+      ]
+    ],
+    "worldXyFromPixelDeltaRows": [
+      [
+        -0.04496615626812601,
+        0.027425540071121114
+      ],
+      [
+        -0.01821561978083059,
+        -0.0613576668360052
+      ]
+    ],
+    "registrationRadiusMm": 22.45,
+    "radiusIsEstimatedRearLidWithinOwnPublishedBody46": true,
+    "normalisedRimResidualMm": [
+      -0.6985242985851836,
+      0.02211452493168766,
+      0.6370073762945488,
+      0.35892384693137613,
+      -0.2044575597681263,
+      -0.49691823526918105,
+      -0.3407715015829669,
+      -0.008592258965643184,
+      1.142894171112192,
+      -0.15620286803716174,
+      -0.5284303683786193,
+      -0.50221849261594,
+      0.061662760714134277,
+      0.47429531578459405,
+      0.6359326052669674,
+      -0.5420701196220212
+    ],
+    "maxAbsRimResidualMm": 1.142894171112192,
+    "usbRadialReferencePixel": [
+      1005,
+      849
+    ],
+    "usbDirectionDefinesNegativeModelY": true,
+    "observedThreeScrewCentresPixel": [
+      [
+        593,
+        278
+      ],
+      [
+        1180,
+        648
+      ],
+      [
+        760,
+        827
+      ]
+    ],
+    "estimatedScrewCentresModelXyMm": [
+      [
+        2.8660730018577594,
+        18.335246635592135
+      ],
+      [
+        -13.381610901217396,
+        -15.059658905077345
+      ],
+      [
+        10.413346404126207,
+        -18.39212096077343
+      ]
+    ],
+    "threeOwnScrewsNotBorrowedFourTouchScrews": true,
+    "noPinSemanticOrExactPhotoCameraOrManufacturingFitClaim": true,
+    "estimatedXyUncertaintyMm": 1.5
+  },
+  "exteriorPortInventory": {
+    "identifiedUsb": {
+      "sourceIds": [
+        "cn-case-photo-2",
+        "cn-case-photo-4",
+        "cn-details-7"
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthPositionMm": [
+        0,
+        -20.9,
+        -6.3
+      ],
+      "positionEstimatedUncertaintyMm": 1.5,
+      "actualHiddenMatingAndPcbCarrierPoseUnknown": true
+    },
+    "tf": {
+      "originalElectricalDeclarationRetained": true,
+      "caseAccessOpeningNotEstablished": true,
+      "installedMetalFrameMm": null,
+      "normal": null
+    },
+    "otherExternalOpenings": "No second opening established by retained views; not a complete unseen-circumference zero-port certification."
+  },
+  "pcbUnknownPolicy": {
+    "requiredNeutralProxy": true,
+    "actualInstalledPositionMm": null,
+    "noBare35450ShapePoseOrInternalComponentsImported": true,
+    "illustrationOnlyOwnCaseInteriorSpace": true
+  },
+  "optics": {
+    "originalGlassNativePart": "glass",
+    "originalGlassVertices": 684,
+    "originalNativeGeometrySha256": "a8ef78294488a754cf332897639eb88917c47d85dadf69d73c76535622df69b7",
+    "originalGlassTopMm": 0,
+    "originalFramebufferPositionMm": [
+      0,
+      0,
+      0.01
+    ],
+    "originalNominalFramebufferDiameterMm": 32.512,
+    "nativeGlassAndFramebufferUnchanged": true,
+    "innerEmissiveTransmissionExactAaUnknown": true
+  },
+  "sourceSearch": {
+    "pinnedRepository": "54e704868fef1c997b7a1afdb273750bd02abd2b",
+    "entries": 1822,
+    "truncated": false,
+    "recordedCadPcbFootprintMatches": [],
+    "noGlobalCadAbsenceClaim": true
+  },
+  "legacyBodyDebt": {
+    "oldSourceRows": 13,
+    "unresolvedFetchedRows": 4,
+    "unresolvedRecords": [
+      {
+        "id": "electrical-0",
+        "sha256": "ef6fa3d6207f9842d144275c1faa1b81fbba2f2f218df42950789622480077dd",
+        "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-1.28/54e704868fef1c997b7a1afdb273750bd02abd2b/HARDWARE_REFERENCE.md"
+      },
+      {
+        "id": "electrical-1",
+        "sha256": "8c5af2aa898d8ed07ca4551b23ce261ea40c51f47a220d3a0c472bb807a2aba7",
+        "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-1.28/54e704868fef1c997b7a1afdb273750bd02abd2b/README.md"
+      },
+      {
+        "id": "electrical-2",
+        "sha256": "a4d85b5d7dd11381125e3ed75327b4b16930c8749f23f5cd57538f00a7a8ac2c",
+        "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-1.28/54e704868fef1c997b7a1afdb273750bd02abd2b/firmware/README.md"
+      },
+      {
+        "id": "factory",
+        "sha256": "59788ab31632396f27cff960329f63e75192b39863f99cd34400d55cf609accc",
+        "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-1.28/54e704868fef1c997b7a1afdb273750bd02abd2b/firmware/ESP32-C6-LCD-1.28_FactoryOnly_20260813.bin"
+      }
+    ],
+    "noOldUtcRecertification": true
+  },
+  "wholeProductAccepted": false
+}

@@ -1,0 +1,2713 @@
+{
+  "id": "waveshare-esp32-c6-touch-lcd-1-69",
+  "dimensions": {
+    "pcb": {
+      "sizeMm": [
+        29.83,
+        37.12,
+        null
+      ],
+      "illustrativeThicknessMm": 0.8,
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-5"
+      ],
+      "estimatedThicknessUncertaintyMm": 0.2
+    },
+    "display": {
+      "visibleSizeMm": [
+        27.972,
+        32.634
+      ],
+      "coverSizeMm": [
+        33.13,
+        41.13
+      ],
+      "sourceIds": [
+        "dimension-photo"
+      ]
+    }
+  },
+  "presentation": {
+    "screen": {
+      "shape": "rectangle",
+      "sizeMm": [
+        27.972,
+        32.634
+      ],
+      "positionMm": [
+        0,
+        0,
+        1.508
+      ],
+      "cornerRadiusMm": 3
+    },
+    "inspectionGroups": [
+      {
+        "id": "optical-stack",
+        "parts": [
+          "estimated-cover-glass",
+          "estimated-lcd-metal-back",
+          "live-display"
+        ],
+        "offsetMm": [
+          45,
+          0,
+          13
+        ],
+        "sourceIds": [
+          "dimension-photo",
+          "cn-photo-3",
+          "cn-photo-5"
+        ],
+        "notes": "Source-visible optical cover andLCDmetalback separate only as a diagnostic explodedview. Own photo-derived PCB/components andfoam remain; hiddenassembly/adhesivecoverage unknown."
+      }
+    ]
+  },
+  "limitations": [
+    "This model is a dimension/photo reconstruction, not manufacturer CAD.",
+    "Unmeasured depths, corner radii and connector contact geometry are explicit illustrative estimates; no fit, drop-in enclosure or hardware acceptance claim.",
+    "Source photographs are unchanged. Any display artwork shown in them is reference only; the live screen receives the simulator framebuffer.",
+    "Published photograph is landscape. An explicit90-degree presentation choice gives27.972×32.634 mm for the240×280 portrait framebuffer; physical scan/touch orientation is not accepted from that aspect alone.",
+    "Glass/PCB separation, stack thickness and3 mm live-window corner radius are illustrative. BOOT/PWR remain exact workbench GPIO controls; no unmeasured3D actuator targets.",
+    "The prior globalUNKNOWNPCB is replaced with bounded ownSKU photo-derived visible layout. Exactcurrentproductionversion, hiddenPCB layers/BOM/cables/fit andvendor matingseries remainunknown. New ownside/back gallery clarifies rearvisibleBAT/SPK bodyreference with matingnormalUNKNOWN versus side-facingUSB; earlier incorrect privateprototype was neverfrozen.",
+    "Own31538 photo-derived visible PCB/cover contour, majorpackages,3switches,1open USB envelope and2visible socketbody references,11rear pads and occupiedFPC replace globalUNKNOWN placeholder. All depth/heights/cornerprofiles/contact/matingseries are estimates. No TF socket is supported. No separateexternalcase is inferred from the black displaycover. CurrentPCBversion/hiddenparts/completeBOM/fit remainunknown. Corner silverregions are not assertedholes. Newports are readonlyvisualframes only."
+  ],
+  "referencePhotos": [
+    {
+      "sourceId": "dimension-photo",
+      "file": "dimension-photo.webp",
+      "views": "Original manufacturer image, unchanged."
+    },
+    {
+      "sourceId": "photo-0",
+      "file": "photo-0.webp",
+      "views": "Original manufacturer image, unchanged."
+    },
+    {
+      "sourceId": "photo-1",
+      "file": "photo-1.webp",
+      "views": "Original manufacturer image, unchanged."
+    },
+    {
+      "sourceId": "cn-photo-3",
+      "file": "cn-photo-3.jpg",
+      "views": "OwnSKU31538 large rear photo, unchanged."
+    },
+    {
+      "sourceId": "cn-photo-4",
+      "file": "cn-photo-4.jpg",
+      "views": "OwnSKU31538 oblique front glass, unchanged."
+    },
+    {
+      "sourceId": "cn-photo-5",
+      "file": "cn-photo-5.jpg",
+      "views": "OwnSKU31538 side layer/cup observation, unchanged."
+    }
+  ],
+  "method": "dimension-photo-reconstruction",
+  "sourceSearch": {
+    "status": "no-matching-CAD-in-recorded-scope",
+    "inspected": [
+      "overview",
+      "resources",
+      "product",
+      "repository-tree"
+    ],
+    "repositoryCommit": "48906a4a31a80ecd128bd83c9ebc36e257236e5f",
+    "repositoryTreeTruncated": false,
+    "repositoryTreeEntries": 5227,
+    "result": "Canonical resources and the complete pinned official repository tree were inspected for CAD/STEP/mechanical files. No matching solid assembly was exposed in this recorded scope. This is not a global assertion that no CAD exists."
+  },
+  "photoRegistration": {
+    "sourceId": "cn-photo-3",
+    "pixelFromModelXY": [
+      [
+        0,
+        22.93,
+        815
+      ],
+      [
+        -22.99,
+        0,
+        587.5
+      ]
+    ],
+    "method": "manual board-outline orthographic estimate; samephoto feature placements are derivation, not independent acceptance",
+    "observationUncertaintyPx": 5,
+    "landmarksAndRejectedHypotheses": "visible-source-measurements.json"
+  },
+  "schemaVersion": "1",
+  "unit": "mm",
+  "strideFloats": 6,
+  "binary": "geometry.bin.gz",
+  "binaryCompression": "gzip",
+  "parts": [
+    {
+      "name": "estimated-cover-glass",
+      "role": "display-stack",
+      "color": "#12171c",
+      "byteOffset": 0,
+      "vertexCount": 1080,
+      "boundsMm": [
+        [
+          -16.565,
+          -20.565,
+          -0.3
+        ],
+        [
+          16.565,
+          20.565,
+          1.5
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own31538 front/side photograph bounded2.5D cover bevel: published33.13x41.13 outer, estimatedcentral thickness1.8 andedge.45. Exposed viewingdatumZ1.5 retained; true emissive/transparent optical layers and radius remainunknown. No separatecase.",
+      "estimated": true,
+      "opticalLayer": {
+        "kind": "unknown",
+        "sourceIds": [
+          "dimension-photo",
+          "cn-photo-4",
+          "cn-photo-5"
+        ],
+        "notes": "Own visible2.5D cover envelope and central viewingdatum; exact transmission/inneremissive plane unmeasured. LiveFB projects activepixels on estimated exposedviewingface, not a physical optical-volume simulation."
+      }
+    },
+    {
+      "name": "estimated-pcb-board",
+      "role": "pcb",
+      "color": "#174571",
+      "byteOffset": 25920,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -14.915,
+          -18.56,
+          -4.880000000000001
+        ],
+        [
+          14.915,
+          18.56,
+          -4.080000000000001
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Ownpublished29.83x37.12 board; sidephoto22.6px/mm givesabout.8mm thickness. RoundedR3.8/stackpositions estimates; silvercornerregions are not assumedholes.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-lcd-metal-back",
+      "role": "display-stack",
+      "color": "#b6b8b4",
+      "byteOffset": 40608,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -15.7,
+          -19.7,
+          -2.26
+        ],
+        [
+          15.7,
+          19.7,
+          -0.6599999999999997
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Ownside photograph separateLCDmetalback behindcover; estimatedfront-.66/rear-2.26mm, XY/radius uncertain. Not nativeCAD.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-foam-left",
+      "role": "component",
+      "color": "#272a27",
+      "byteOffset": 55296,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -14.5,
+          -18.0,
+          -4.08
+        ],
+        [
+          -3.0999999999999996,
+          -16.0,
+          -2.26
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Only ownside-photo visibleblackspacer strip: estimatedgap-2.26..-4.08. Hiddenextent/adhesive unknown.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-foam-right",
+      "role": "component",
+      "color": "#272a27",
+      "byteOffset": 56160,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          6.499999999999999,
+          -18.0,
+          -4.08
+        ],
+        [
+          13.899999999999999,
+          -16.0,
+          -2.26
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Only ownside-photo visibleblackspacer strip: estimatedgap-2.26..-4.08. Hiddenextent/adhesive unknown.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-photo-package-1",
+      "role": "component",
+      "color": "#22282c",
+      "byteOffset": 57024,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          2.702392344497608,
+          5.268033144352377,
+          -5.7299999999999995
+        ],
+        [
+          8.302392344497608,
+          10.868033144352378,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-photo-package-2",
+      "role": "component",
+      "color": "#22282c",
+      "byteOffset": 57888,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          5.679708568943019,
+          -3.0722197993894462,
+          -5.78
+        ],
+        [
+          10.979708568943018,
+          1.3277802006105541,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-photo-package-3",
+      "role": "component",
+      "color": "#22282c",
+      "byteOffset": 58752,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          2.599499782514137,
+          -0.3969472307021369,
+          -5.63
+        ],
+        [
+          5.099499782514137,
+          2.403052769297863,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-photo-package-4",
+      "role": "component",
+      "color": "#22282c",
+      "byteOffset": 59616,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -1.8437146585471944,
+          -4.956934147405146,
+          -5.680000000000001
+        ],
+        [
+          0.7562853414528057,
+          -2.4569341474051463,
+          -4.880000000000001
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-photo-package-5",
+      "role": "component",
+      "color": "#22282c",
+      "byteOffset": 60480,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -6.997912135711179,
+          14.118011338857391,
+          -5.7299999999999995
+        ],
+        [
+          -3.3979121357111786,
+          17.71801133885739,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-photo-package-14",
+      "role": "component",
+      "color": "#22282c",
+      "byteOffset": 61344,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -7.750369725967813,
+          -3.0669428696031398,
+          -5.88
+        ],
+        [
+          -3.950369725967813,
+          1.9330571303968602,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-photo-package-15",
+      "role": "component",
+      "color": "#22282c",
+      "byteOffset": 62208,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -1.2282514136581122,
+          -2.0786088094199737,
+          -5.579999999999999
+        ],
+        [
+          1.2717485863418878,
+          0.4213911905800263,
+          -4.879999999999999
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-photo-package-16",
+      "role": "component",
+      "color": "#22282c",
+      "byteOffset": 63072,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -2.0437146585471946,
+          4.594984736153511,
+          -5.63
+        ],
+        [
+          0.9562853414528054,
+          6.394984736153511,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-photo-package-17",
+      "role": "component",
+      "color": "#22282c",
+      "byteOffset": 63936,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -7.696324488908221,
+          4.338595726122983,
+          -5.680000000000001
+        ],
+        [
+          -5.396324488908221,
+          6.738595726122982,
+          -4.880000000000001
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-corner-silver-14",
+      "role": "component",
+      "color": "#bfc3c2",
+      "byteOffset": 64800,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -14.915,
+          -16.240000000000002,
+          -4.905
+        ],
+        [
+          -13.165,
+          -14.4,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Visible corner silver region only; through-hole/drill interpretation unknown. No PCB hole is cut from this ambiguous photograph.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-corner-silver-15",
+      "role": "component",
+      "color": "#bfc3c2",
+      "byteOffset": 79488,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -14.915,
+          14.4,
+          -4.905
+        ],
+        [
+          -13.165,
+          16.240000000000002,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Visible corner silver region only; through-hole/drill interpretation unknown. No PCB hole is cut from this ambiguous photograph.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-corner-silver-16",
+      "role": "component",
+      "color": "#bfc3c2",
+      "byteOffset": 94176,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          13.165,
+          -16.240000000000002,
+          -4.905
+        ],
+        [
+          14.915,
+          -14.4,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Visible corner silver region only; through-hole/drill interpretation unknown. No PCB hole is cut from this ambiguous photograph.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-corner-silver-17",
+      "role": "component",
+      "color": "#bfc3c2",
+      "byteOffset": 108864,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          13.165,
+          14.4,
+          -4.905
+        ],
+        [
+          14.915,
+          16.240000000000002,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Visible corner silver region only; through-hole/drill interpretation unknown. No PCB hole is cut from this ambiguous photograph.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-pwr-housing",
+      "role": "component",
+      "color": "#d8dcd7",
+      "byteOffset": 123552,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          11.888386254893433,
+          7.181639773222852,
+          -6.4799999999999995
+        ],
+        [
+          14.688386254893434,
+          12.181639773222852,
+          -4.879999999999999
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-pwr-cap",
+      "role": "component",
+      "color": "#555a5a",
+      "byteOffset": 124416,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          14.950000000000001,
+          8.481639773222852,
+          -6.2299999999999995
+        ],
+        [
+          15.850000000000001,
+          10.881639773222853,
+          -5.129999999999999
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-boot-housing",
+      "role": "component",
+      "color": "#d8dcd7",
+      "byteOffset": 125280,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          11.931883427577208,
+          -1.802224160488443,
+          -6.4799999999999995
+        ],
+        [
+          14.731883427577209,
+          3.197775839511557,
+          -4.879999999999999
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-boot-cap",
+      "role": "component",
+      "color": "#555a5a",
+      "byteOffset": 126144,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          14.950000000000001,
+          -0.502224160488443,
+          -6.2299999999999995
+        ],
+        [
+          15.850000000000001,
+          1.897775839511557,
+          -5.129999999999999
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-reset-housing",
+      "role": "component",
+      "color": "#d8dcd7",
+      "byteOffset": 127008,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          11.801391909525881,
+          -10.960532054077628,
+          -6.4799999999999995
+        ],
+        [
+          14.60139190952588,
+          -5.960532054077628,
+          -4.879999999999999
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-reset-cap",
+      "role": "component",
+      "color": "#555a5a",
+      "byteOffset": 127872,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          14.950000000000001,
+          -9.660532054077628,
+          -6.2299999999999995
+        ],
+        [
+          15.850000000000001,
+          -7.260532054077627,
+          -5.129999999999999
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-usb-c-shell",
+      "role": "component",
+      "color": "#a9adae",
+      "byteOffset": 128736,
+      "vertexCount": 1200,
+      "boundsMm": [
+        [
+          -16.6,
+          -3.9499999999999997,
+          -7.9799999999999995
+        ],
+        [
+          -9.400000000000002,
+          4.6499999999999995,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own sourcephoto footprint/outwardside; actualZ,height/depth/contact profile unmeasured. Open visual envelope, not manufacturerCAD or mating fit.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-battery-body",
+      "role": "component",
+      "color": "#e9e5d8",
+      "byteOffset": 157536,
+      "vertexCount": 300,
+      "boundsMm": [
+        [
+          -13.510000000000002,
+          6.12,
+          -10.110000000000001
+        ],
+        [
+          -9.41,
+          14.02,
+          -4.880000000000001
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own31538 visiblewhite U-roof socketbody andsideprotrusion; estimatedheight/profile. Rearroofview is not an accepted mating-mouth direction. PH/MX namingconflict andphysicalentrynormal remainunknown.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-battery-nominal-contact-0",
+      "role": "component",
+      "color": "#b9b7a0",
+      "byteOffset": 164736,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -11.06,
+          9.345,
+          -7.6
+        ],
+        [
+          -9.860000000000001,
+          9.545,
+          -7.3999999999999995
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5",
+        "current-schematic",
+        "overview"
+      ],
+      "basis": "Two visiblemetal contacthints at statednominal1.25pitch. Shape/recess/orientation illustrative; not certifiedtips, polarity, matingseries or entrynormal.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-battery-nominal-contact-1",
+      "role": "component",
+      "color": "#b9b7a0",
+      "byteOffset": 165600,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -11.06,
+          10.595,
+          -7.6
+        ],
+        [
+          -9.860000000000001,
+          10.795,
+          -7.3999999999999995
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5",
+        "current-schematic",
+        "overview"
+      ],
+      "basis": "Two visiblemetal contacthints at statednominal1.25pitch. Shape/recess/orientation illustrative; not certifiedtips, polarity, matingseries or entrynormal.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-speaker-body",
+      "role": "component",
+      "color": "#e9e5d8",
+      "byteOffset": 166464,
+      "vertexCount": 300,
+      "boundsMm": [
+        [
+          -13.510000000000002,
+          -12.8,
+          -10.110000000000001
+        ],
+        [
+          -9.41,
+          -4.8999999999999995,
+          -4.880000000000001
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own31538 visiblewhite U-roof socketbody andsideprotrusion; estimatedheight/profile. Rearroofview is not an accepted mating-mouth direction. PH/MX namingconflict andphysicalentrynormal remainunknown.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-speaker-nominal-contact-0",
+      "role": "component",
+      "color": "#b9b7a0",
+      "byteOffset": 173664,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -11.06,
+          -9.575,
+          -7.6
+        ],
+        [
+          -9.860000000000001,
+          -9.375,
+          -7.3999999999999995
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5",
+        "current-schematic",
+        "overview"
+      ],
+      "basis": "Two visiblemetal contacthints at statednominal1.25pitch. Shape/recess/orientation illustrative; not certifiedtips, polarity, matingseries or entrynormal.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-speaker-nominal-contact-1",
+      "role": "component",
+      "color": "#b9b7a0",
+      "byteOffset": 174528,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -11.06,
+          -8.325,
+          -7.6
+        ],
+        [
+          -9.860000000000001,
+          -8.125,
+          -7.3999999999999995
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5",
+        "current-schematic",
+        "overview"
+      ],
+      "basis": "Two visiblemetal contacthints at statednominal1.25pitch. Shape/recess/orientation illustrative; not certifiedtips, polarity, matingseries or entrynormal.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-occupied-lcd-fpc-housing",
+      "role": "component",
+      "color": "#e8e4d6",
+      "byteOffset": 175392,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -6.5,
+          -14.3,
+          -6.4799999999999995
+        ],
+        [
+          6.5,
+          -9.700000000000001,
+          -4.879999999999999
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-lcd-fpc-lock",
+      "role": "component",
+      "color": "#24292b",
+      "byteOffset": 176256,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -6.05,
+          -15.1,
+          -6.63
+        ],
+        [
+          6.05,
+          -14.1,
+          -6.03
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-flex",
+      "role": "component",
+      "color": "#a26023",
+      "byteOffset": 177120,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -5.15,
+          -8.4,
+          -4.98
+        ],
+        [
+          5.15,
+          -5.800000000000001,
+          -4.9
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-bottom-flex--6.7",
+      "role": "component",
+      "color": "#b77b25",
+      "byteOffset": 177984,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -10.6,
+          -20.7,
+          -2.3299999999999996
+        ],
+        [
+          -2.8,
+          -18.7,
+          -2.2699999999999996
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-bottom-flex-6.7",
+      "role": "component",
+      "color": "#b77b25",
+      "byteOffset": 178848,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          2.8000000000000003,
+          -20.7,
+          -2.3299999999999996
+        ],
+        [
+          10.6,
+          -18.7,
+          -2.2699999999999996
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-pad-1",
+      "role": "component",
+      "color": "#babdb7",
+      "byteOffset": 179712,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          10.160058721183125,
+          -17.95189707806367,
+          -4.909999999999999
+        ],
+        [
+          11.110058721183124,
+          -16.151897078063673,
+          -4.879999999999999
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own published11-pad row; contactcentreXY photoestimate, pitchabout2.16±.15mm measuredapprox, not an asserted standard. No new routing permissions.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-pad-2",
+      "role": "component",
+      "color": "#babdb7",
+      "byteOffset": 194400,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          8.072194432361897,
+          -17.95189707806367,
+          -4.909999999999999
+        ],
+        [
+          9.022194432361896,
+          -16.151897078063673,
+          -4.879999999999999
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own published11-pad row; contactcentreXY photoestimate, pitchabout2.16±.15mm measuredapprox, not an asserted standard. No new routing permissions.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-pad-3",
+      "role": "component",
+      "color": "#babdb7",
+      "byteOffset": 209088,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          5.89733579817312,
+          -17.95189707806367,
+          -4.909999999999999
+        ],
+        [
+          6.847335798173119,
+          -16.151897078063673,
+          -4.879999999999999
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own published11-pad row; contactcentreXY photoestimate, pitchabout2.16±.15mm measuredapprox, not an asserted standard. No new routing permissions.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-pad-4",
+      "role": "component",
+      "color": "#babdb7",
+      "byteOffset": 223776,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          3.722477163984341,
+          -17.95189707806367,
+          -4.909999999999999
+        ],
+        [
+          4.6724771639843405,
+          -16.151897078063673,
+          -4.879999999999999
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own published11-pad row; contactcentreXY photoestimate, pitchabout2.16±.15mm measuredapprox, not an asserted standard. No new routing permissions.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-pad-5",
+      "role": "component",
+      "color": "#babdb7",
+      "byteOffset": 238464,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          1.5476185297955634,
+          -17.95189707806367,
+          -4.909999999999999
+        ],
+        [
+          2.4976185297955635,
+          -16.151897078063673,
+          -4.879999999999999
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own published11-pad row; contactcentreXY photoestimate, pitchabout2.16±.15mm measuredapprox, not an asserted standard. No new routing permissions.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-pad-6",
+      "role": "component",
+      "color": "#babdb7",
+      "byteOffset": 253152,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -0.6272401043932144,
+          -17.95189707806367,
+          -4.909999999999999
+        ],
+        [
+          0.32275989560678553,
+          -16.151897078063673,
+          -4.879999999999999
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own published11-pad row; contactcentreXY photoestimate, pitchabout2.16±.15mm measuredapprox, not an asserted standard. No new routing permissions.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-pad-7",
+      "role": "component",
+      "color": "#babdb7",
+      "byteOffset": 267840,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -2.8020987385819924,
+          -17.95189707806367,
+          -4.909999999999999
+        ],
+        [
+          -1.8520987385819923,
+          -16.151897078063673,
+          -4.879999999999999
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own published11-pad row; contactcentreXY photoestimate, pitchabout2.16±.15mm measuredapprox, not an asserted standard. No new routing permissions.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-pad-8",
+      "role": "component",
+      "color": "#babdb7",
+      "byteOffset": 282528,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -4.933460200086994,
+          -17.95189707806367,
+          -4.909999999999999
+        ],
+        [
+          -3.9834602000869945,
+          -16.151897078063673,
+          -4.879999999999999
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own published11-pad row; contactcentreXY photoestimate, pitchabout2.16±.15mm measuredapprox, not an asserted standard. No new routing permissions.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-pad-9",
+      "role": "component",
+      "color": "#babdb7",
+      "byteOffset": 297216,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -7.108318834275773,
+          -17.95189707806367,
+          -4.909999999999999
+        ],
+        [
+          -6.158318834275773,
+          -16.151897078063673,
+          -4.879999999999999
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own published11-pad row; contactcentreXY photoestimate, pitchabout2.16±.15mm measuredapprox, not an asserted standard. No new routing permissions.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-pad-10",
+      "role": "component",
+      "color": "#babdb7",
+      "byteOffset": 311904,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -9.28317746846455,
+          -17.95189707806367,
+          -4.909999999999999
+        ],
+        [
+          -8.33317746846455,
+          -16.151897078063673,
+          -4.879999999999999
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own published11-pad row; contactcentreXY photoestimate, pitchabout2.16±.15mm measuredapprox, not an asserted standard. No new routing permissions.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-pad-11",
+      "role": "component",
+      "color": "#babdb7",
+      "byteOffset": 326592,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -11.414538929969552,
+          -17.95189707806367,
+          -4.909999999999999
+        ],
+        [
+          -10.464538929969553,
+          -16.151897078063673,
+          -4.879999999999999
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own published11-pad row; contactcentreXY photoestimate, pitchabout2.16±.15mm measuredapprox, not an asserted standard. No new routing permissions.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-microphone-body",
+      "role": "component",
+      "color": "#aeb4b3",
+      "byteOffset": 341280,
+      "vertexCount": 1452,
+      "boundsMm": [
+        [
+          8.656589821661592,
+          -15.760793720017444,
+          -5.680000000000001
+        ],
+        [
+          11.656589821661592,
+          -12.760793720017444,
+          -4.880000000000001
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-microphone-well-floor",
+      "role": "component",
+      "color": "#181c1e",
+      "byteOffset": 376128,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          8.84566333188343,
+          -14.3535717400785,
+          -5.432
+        ],
+        [
+          9.205663331883429,
+          -13.993571740078501,
+          -5.430000000000001
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own visible microphone aperture; bore diameter/depth are illustrative, not measuredhiddenchannel. No PCBhole/acoustictransport inferred.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-onboard-antenna",
+      "role": "component",
+      "color": "#9d3e40",
+      "byteOffset": 390816,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          6.112222705524141,
+          16.313563017880504,
+          -5.430000000000001
+        ],
+        [
+          10.112222705524141,
+          18.313563017880504,
+          -4.880000000000001
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-passive-0",
+      "role": "component",
+      "color": "#777874",
+      "byteOffset": 391680,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          10.633036102653328,
+          -11.409136502398605,
+          -5.28
+        ],
+        [
+          11.333036102653328,
+          -10.309136502398605,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-passive-1",
+      "role": "component",
+      "color": "#777874",
+      "byteOffset": 392544,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          10.02407568508047,
+          -10.36247274313127,
+          -5.28
+        ],
+        [
+          10.72407568508047,
+          -9.262472743131271,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-passive-2",
+      "role": "component",
+      "color": "#777874",
+      "byteOffset": 393408,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          8.84965202261853,
+          -8.356367204535543,
+          -5.28
+        ],
+        [
+          9.54965202261853,
+          -7.256367204535543,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-passive-3",
+      "role": "component",
+      "color": "#777874",
+      "byteOffset": 394272,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          10.3285558938669,
+          -7.091648495420846,
+          -5.28
+        ],
+        [
+          11.0285558938669,
+          -5.991648495420845,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-passive-4",
+      "role": "component",
+      "color": "#777874",
+      "byteOffset": 395136,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          10.285058721183125,
+          2.4155473179241165,
+          -5.28
+        ],
+        [
+          10.985058721183124,
+          3.5155473179241166,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-passive-5",
+      "role": "component",
+      "color": "#777874",
+      "byteOffset": 396000,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          7.762222705524142,
+          2.8952682075883125,
+          -5.28
+        ],
+        [
+          8.462222705524141,
+          3.9952682075883126,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-passive-6",
+      "role": "component",
+      "color": "#777874",
+      "byteOffset": 396864,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          6.544301870378426,
+          3.026101177496729,
+          -5.28
+        ],
+        [
+          7.244301870378426,
+          4.126101177496729,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-passive-7",
+      "role": "component",
+      "color": "#777874",
+      "byteOffset": 397728,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          5.587364071335364,
+          11.661077191452245,
+          -5.28
+        ],
+        [
+          6.2873640713353645,
+          12.761077191452245,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-passive-8",
+      "role": "component",
+      "color": "#777874",
+      "byteOffset": 398592,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          4.9784036537625065,
+          13.710793720017444,
+          -5.28
+        ],
+        [
+          5.678403653762507,
+          14.810793720017443,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-passive-9",
+      "role": "component",
+      "color": "#777874",
+      "byteOffset": 399456,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          3.1080252283601566,
+          12.576907980811164,
+          -5.28
+        ],
+        [
+          3.8080252283601563,
+          13.676907980811164,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-passive-10",
+      "role": "component",
+      "color": "#777874",
+      "byteOffset": 400320,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          1.02016093953893,
+          12.969406890536415,
+          -5.28
+        ],
+        [
+          1.72016093953893,
+          14.069406890536415,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-passive-11",
+      "role": "component",
+      "color": "#777874",
+      "byteOffset": 401184,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          1.0636581122227056,
+          9.960248582642825,
+          -5.28
+        ],
+        [
+          1.7636581122227055,
+          11.060248582642824,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-passive-12",
+      "role": "component",
+      "color": "#777874",
+      "byteOffset": 402048,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -0.5022401043932144,
+          10.396358482337549,
+          -5.28
+        ],
+        [
+          0.19775989560678553,
+          11.496358482337548,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-passive-13",
+      "role": "component",
+      "color": "#777874",
+      "byteOffset": 402912,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -3.2860591561548502,
+          6.689424334932403,
+          -5.28
+        ],
+        [
+          -2.5860591561548505,
+          7.789424334932404,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-passive-14",
+      "role": "component",
+      "color": "#777874",
+      "byteOffset": 403776,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -4.8954545454545455,
+          6.951090274749237,
+          -5.28
+        ],
+        [
+          -4.195454545454545,
+          8.051090274749237,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-passive-15",
+      "role": "component",
+      "color": "#777874",
+      "byteOffset": 404640,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -7.809765115267508,
+          7.692477104230266,
+          -5.28
+        ],
+        [
+          -7.109765115267508,
+          8.792477104230267,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-passive-16",
+      "role": "component",
+      "color": "#777874",
+      "byteOffset": 405504,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -3.0685732927359726,
+          14.103292629742695,
+          -5.28
+        ],
+        [
+          -2.368573292735973,
+          15.203292629742695,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-passive-17",
+      "role": "component",
+      "color": "#777874",
+      "byteOffset": 406368,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -3.0685732927359726,
+          16.10939816833842,
+          -5.28
+        ],
+        [
+          -2.368573292735973,
+          17.20939816833842,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-passive-18",
+      "role": "component",
+      "color": "#777874",
+      "byteOffset": 407232,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -8.76670291431057,
+          -7.92025730484082,
+          -5.28
+        ],
+        [
+          -8.066702914310572,
+          -6.820257304840819,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-passive-19",
+      "role": "component",
+      "color": "#777874",
+      "byteOffset": 408096,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -8.592714223575468,
+          -10.36247274313127,
+          -5.28
+        ],
+        [
+          -7.892714223575468,
+          -9.262472743131271,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    },
+    {
+      "name": "estimated-visible-passive-20",
+      "role": "component",
+      "color": "#777874",
+      "byteOffset": 408960,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -7.896759460635059,
+          -5.216375926733536,
+          -5.28
+        ],
+        [
+          -7.196759460635059,
+          -4.116375926733536,
+          -4.88
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5"
+      ],
+      "basis": "Own source-photo XY estimate; depth and fine topology illustrative, not measured manufacturing geometry.",
+      "estimated": true
+    }
+  ],
+  "derivedParts": [],
+  "artifacts": {
+    "overview.html.gz": "374eaf79fe1b372faec14dabbcbba43f632cfc8efd30bfe5c2060e668e53dda0",
+    "resources.html.gz": "a7681bb3b7352cffba6ff22146437b022dad6f0519ca4ae694084e1120c81843",
+    "repository-tree.json.gz": "68037c0c198d169b53a87f73f858ffac3d0aaf8fb7730be1636aa55a8e4271f3",
+    "sku-selection.json": "e8d551a776f184798a71b44651d7fe10d1e96840899d7322f8ed8751139fbd91",
+    "dimension-photo.webp": "bf23e2863b616da10a4efaf048359fa64e82a56698c1114890dd71bb1872ba6e",
+    "photo-0.webp": "d45f2b3de3bca4686327b901ebaf80b6d45d9b2fe572039cd9cd1d7354cdc127",
+    "photo-1.webp": "cb9e3b34bc627309482c84eb2410e9658e1f62beb84ec467221ef62abf5cc711",
+    "geometry.bin.gz": "8983e285e75dd28d8f1f3b8a70d60348031eb9b55b23a0ca0ea0c77a97930b17",
+    "model-plan.json": "db553ef66e3c07f4333be5618e261767069bc685bf2cc67edf95e526e4cbebd7",
+    "source-manifest.json": "80de58c42c4ae16aabbd81ac52d027898e96b49a23bc074cf869abcbd8c5a960",
+    "SOURCE-RIGHTS.txt": "43191eff45f7a306045ec863a8b465a946be1589bc05fec630038831edccca22",
+    "visible-source-measurements.json": "5aaf8df5cee358d72b20d8acc2f0c1fc5b6db82b0a1bed85b2f3bcee8f8c888a",
+    "cn-store.html": "3b453feed859013c8b5031a8b80075e62c397002753b2af71187378a15a6408b",
+    "cn-photo-3.jpg": "153879be8784f443b9aea3afb9e800351db5d79684fcd73999212b461a26cf57",
+    "cn-photo-4.jpg": "1fc19c364e414f084abe0833f7201c5adbcf486c2af575153897a845ee18bce0",
+    "cn-photo-5.jpg": "08b7e53164939dd8712c614381494ca40d3e2f2dfc4eddc43779b3860691eaa6",
+    "current-schematic.pdf": "58190224821721df0cee3f1e008082bfd4deb7cbf2478fa9c360afb95be3e00e"
+  },
+  "provenance": {
+    "kind": "dimension-photo-reconstruction",
+    "sources": [
+      {
+        "id": "overview",
+        "requestedUrl": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.69",
+        "finalUrl": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.69",
+        "requestedAt": "2026-11-23T16:32:06.085272Z",
+        "fetchedAt": "2026-11-23T16:32:14.835583Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 47799,
+        "sha256": "cfe44d51ed1c4827d6c5bcbf6e5c3326735da2688f9758d5cc37f89388f75164",
+        "file": "overview.html.gz",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "url": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.69",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 15531,
+          "sha256": "374eaf79fe1b372faec14dabbcbba43f632cfc8efd30bfe5c2060e668e53dda0"
+        }
+      },
+      {
+        "id": "resources",
+        "requestedUrl": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.69/Resources-And-Documents",
+        "finalUrl": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.69/Resources-And-Documents",
+        "requestedAt": "2026-11-23T16:39:17.773526Z",
+        "fetchedAt": "2026-11-23T16:39:23.411275Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 35650,
+        "sha256": "3bcdb92377d4e1b3e32fb4e825b219c8bbbe47982b77561168a7276856177c98",
+        "file": "resources.html.gz",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "url": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.69/Resources-And-Documents",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 6933,
+          "sha256": "a7681bb3b7352cffba6ff22146437b022dad6f0519ca4ae694084e1120c81843"
+        }
+      },
+      {
+        "url": "https://github.com/waveshareteam/ESP32-C6-Touch-LCD-1.69/tree/48906a4a31a80ecd128bd83c9ebc36e257236e5f",
+        "bytes": 977400,
+        "sha256": "1cf52b535b2a0a7abec86d85d59d025b48c24fd9b3c2a2dffdef23ccc1ae4289",
+        "fetchedAt": "2026-11-23T16:46:46.663066+00:00",
+        "captureKind": "derived-git-ls-tree",
+        "sourceMethod": "git clone --depth 1 --filter=blob:none --no-checkout; git ls-tree -r HEAD; retained object database in scratch",
+        "commit": "48906a4a31a80ecd128bd83c9ebc36e257236e5f",
+        "id": "repository-tree",
+        "file": "repository-tree.json.gz",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 157399,
+          "sha256": "68037c0c198d169b53a87f73f858ffac3d0aaf8fb7730be1636aa55a8e4271f3"
+        }
+      },
+      {
+        "id": "product",
+        "file": "sku-selection.json",
+        "url": "https://www.waveshare.com/product/esp32-related/esp32-c6-touch-lcd-1.69.htm",
+        "bytes": 840,
+        "sha256": "e8d551a776f184798a71b44651d7fe10d1e96840899d7322f8ed8751139fbd91",
+        "captureKind": "derived-storefront-field-selection",
+        "fetchedAt": "2026-11-23T16:32:54.576222Z",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "notes": "Selected public SKU fields and source receipt; not original storefront HTTP response bytes."
+      },
+      {
+        "url": "https://docs.waveshare.com/assets/images/ESP32-C6-Touch-LCD-1.69-size-700c7a3021b4ceb963313ff8e7c3a0aa.webp",
+        "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-C6-Touch-LCD-1.69-size-700c7a3021b4ceb963313ff8e7c3a0aa.webp",
+        "requestedAt": "2026-11-23T19:05:03.557541Z",
+        "fetchedAt": "2026-11-23T19:05:07.749858Z",
+        "mediaType": "image/webp",
+        "bytes": 42148,
+        "sha256": "bf23e2863b616da10a4efaf048359fa64e82a56698c1114890dd71bb1872ba6e",
+        "status": "fetched",
+        "id": "dimension-photo",
+        "file": "dimension-photo.webp",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "imagePixels": [
+          800,
+          914
+        ]
+      },
+      {
+        "url": "https://docs.waveshare.com/assets/images/ESP32-C6-Touch-LCD-1.69-inter-8e4f74988083f8b9d7d89c9e675514ad.webp",
+        "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-C6-Touch-LCD-1.69-inter-8e4f74988083f8b9d7d89c9e675514ad.webp",
+        "requestedAt": "2026-11-23T19:05:03.556766Z",
+        "fetchedAt": "2026-11-23T19:05:07.772179Z",
+        "mediaType": "image/webp",
+        "bytes": 26374,
+        "sha256": "d45f2b3de3bca4686327b901ebaf80b6d45d9b2fe572039cd9cd1d7354cdc127",
+        "status": "fetched",
+        "id": "photo-0",
+        "file": "photo-0.webp",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "imagePixels": [
+          800,
+          444
+        ]
+      },
+      {
+        "url": "https://docs.waveshare.com/assets/images/ESP32-C6-Touch-LCD-1.69-intro-dd67bc8db283c3758229edc1076be3cc.webp",
+        "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-C6-Touch-LCD-1.69-intro-dd67bc8db283c3758229edc1076be3cc.webp",
+        "requestedAt": "2026-11-23T19:05:03.557073Z",
+        "fetchedAt": "2026-11-23T19:05:07.751540Z",
+        "mediaType": "image/webp",
+        "bytes": 48060,
+        "sha256": "cb9e3b34bc627309482c84eb2410e9658e1f62beb84ec467221ef62abf5cc711",
+        "status": "fetched",
+        "id": "photo-1",
+        "file": "photo-1.webp",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "imagePixels": [
+          800,
+          613
+        ]
+      },
+      {
+        "id": "cn-store",
+        "file": "cn-store.html",
+        "url": "https://www.waveshare.net/shop/ESP32-C6-Touch-LCD-1.69.htm",
+        "resolvedUrl": "https://www.waveshare.net/shop/ESP32-C6-Touch-LCD-1.69.htm",
+        "requestedAt": "2026-12-02T17:04:11.875185Z",
+        "fetchedAt": "2026-12-02T17:04:12.030571Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "captureKind": "owned-raw-http-body",
+        "contentType": "text/html",
+        "bytes": 92875,
+        "sha256": "3b453feed859013c8b5031a8b80075e62c397002753b2af71187378a15a6408b",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained; publicavailability is no newlicence grant. Originalbody and UTC retained."
+      },
+      {
+        "id": "cn-photo-3",
+        "file": "cn-photo-3.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.69/ESP32-C6-Touch-LCD-1.69-3.jpg?v=260610",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.69/ESP32-C6-Touch-LCD-1.69-3.jpg?v=260610",
+        "requestedAt": "2026-12-02T17:05:10.320565Z",
+        "fetchedAt": "2026-12-02T17:05:10.495875Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "captureKind": "owned-raw-http-body",
+        "contentType": "image/jpeg",
+        "bytes": 657781,
+        "sha256": "153879be8784f443b9aea3afb9e800351db5d79684fcd73999212b461a26cf57",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained; publicavailability is no newlicence grant. Originalbody and UTC retained."
+      },
+      {
+        "id": "cn-photo-4",
+        "file": "cn-photo-4.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.69/ESP32-C6-Touch-LCD-1.69-4.jpg?v=260610",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.69/ESP32-C6-Touch-LCD-1.69-4.jpg?v=260610",
+        "requestedAt": "2026-12-02T17:04:35.428195Z",
+        "fetchedAt": "2026-12-02T17:04:35.564895Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "captureKind": "owned-raw-http-body",
+        "contentType": "image/jpeg",
+        "bytes": 264586,
+        "sha256": "1fc19c364e414f084abe0833f7201c5adbcf486c2af575153897a845ee18bce0",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained; publicavailability is no newlicence grant. Originalbody and UTC retained."
+      },
+      {
+        "id": "cn-photo-5",
+        "file": "cn-photo-5.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.69/ESP32-C6-Touch-LCD-1.69-5.jpg?v=260610",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.69/ESP32-C6-Touch-LCD-1.69-5.jpg?v=260610",
+        "requestedAt": "2026-12-02T17:04:42.371322Z",
+        "fetchedAt": "2026-12-02T17:04:42.519470Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "captureKind": "owned-raw-http-body",
+        "contentType": "image/jpeg",
+        "bytes": 121001,
+        "sha256": "08b7e53164939dd8712c614381494ca40d3e2f2dfc4eddc43779b3860691eaa6",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained; publicavailability is no newlicence grant. Originalbody and UTC retained."
+      },
+      {
+        "id": "current-schematic",
+        "file": "current-schematic.pdf",
+        "url": "https://files.waveshare.com/wiki/ESP32-C6-Touch-LCD-1.69/ESP32-C6-Touch-LCD-1.69-Schematic.pdf",
+        "resolvedUrl": "https://files.waveshare.com/wiki/ESP32-C6-Touch-LCD-1.69/ESP32-C6-Touch-LCD-1.69-Schematic.pdf",
+        "requestedAt": "2026-12-02T05:42:29.625361Z",
+        "fetchedAt": "2026-12-02T05:42:30.719476Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "captureKind": "adopted-earlier-frozen-raw-http-body",
+        "contentType": "application/pdf",
+        "bytes": 503329,
+        "sha256": "58190224821721df0cee3f1e008082bfd4deb7cbf2478fa9c360afb95be3e00e",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained; publicavailability is no newlicence grant. Originalbody and UTC retained."
+      }
+    ],
+    "generator": "tools/build-waveshare-c6touch169-visible-20261203.py",
+    "generatorSha256": "4613cb98c875f4b569b31c98d93a0dbcaea1946a41f9595b45a5353663eca935",
+    "tessellation": {
+      "deflectionMm": 0.05,
+      "angleRadians": 0.25
+    },
+    "licenseFile": "SOURCE-RIGHTS.txt",
+    "materialBasis": "Published product photographs and explicit reconstruction estimates; unseen structures remain UNKNOWN.",
+    "visiblePhotometricReconstruction": {
+      "inputModelSha256": "f0c3127e386914ada142c5f67ce0b8e5ea4f27908496e09e23821ee8bdd9f36f",
+      "generator": "tools/build-waveshare-c6touch169-visible-20261203.py",
+      "generatorSha256": "4613cb98c875f4b569b31c98d93a0dbcaea1946a41f9595b45a5353663eca935",
+      "sourceMeasurementsSha256": "5aaf8df5cee358d72b20d8acc2f0c1fc5b6db82b0a1bed85b2f3bcee8f8c888a",
+      "originalBeforePlanSha256": "2f80c13640b89d7911ab8212a2dbfe88f1d47a152321be82ac92cad455151da9",
+      "newSuccessfulBodyCapturesAdopted": 4,
+      "newSuccessfulCaptureBodiesNotAdopted": 2,
+      "ownedCaptureRequestCount": 7,
+      "newSuccessfulOwnedCaptureCount": 6,
+      "earlierFrozenSchematicAdopted": 1,
+      "bodyAcquisitionUtcPreserved": true,
+      "sourcePixelFromModelXY": [
+        [
+          0,
+          22.93,
+          815
+        ],
+        [
+          -22.99,
+          0,
+          587.5
+        ]
+      ],
+      "originalSourceRecordsExactPrefix": true,
+      "newSourceRecordsAppended": 5,
+      "coordinateUncertaintyMm": 1.0,
+      "depthAndHeightUncertaintyMm": 1.0,
+      "holeInterpretationAccepted": false,
+      "manufacturingAccepted": false,
+      "freeFpcFrameUnknown": true,
+      "baselineGenerator": {
+        "path": "tools/build-waveshare-models.py",
+        "sha256": "2966cc7b65cff4a819cd53b2fbb39099edee0228967004cecd290090453728d3"
+      }
+    }
+  },
+  "sourceTransform": {
+    "matrixRows": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "scale": 1,
+    "note": "Front points toward +Z. Mechanical reconstruction is in millimetres; uncertain depth and hidden structures are not manufacturer measurements."
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C-estimated",
+      "parentPart": "estimated-usb-c-shell",
+      "positionMm": [
+        -16.6,
+        0.35,
+        -6.43
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -16.6,
+          -2.9314271166700068,
+          -5.3
+        ],
+        [
+          -16.6,
+          -1.2907135583350033,
+          -5.3
+        ],
+        [
+          -16.6,
+          0.35,
+          -5.3
+        ],
+        [
+          -16.6,
+          1.990713558335004,
+          -5.3
+        ],
+        [
+          -16.6,
+          3.631427116670007,
+          -5.3
+        ],
+        [
+          -16.6,
+          -3.5599999999999996,
+          -6.43
+        ],
+        [
+          -16.6,
+          -1.605,
+          -6.43
+        ],
+        [
+          -16.6,
+          0.35,
+          -6.43
+        ],
+        [
+          -16.6,
+          2.3049999999999997,
+          -6.43
+        ],
+        [
+          -16.6,
+          4.26,
+          -6.43
+        ],
+        [
+          -16.6,
+          -2.9314271166700068,
+          -7.56
+        ],
+        [
+          -16.6,
+          -1.2907135583350033,
+          -7.56
+        ],
+        [
+          -16.6,
+          0.35,
+          -7.56
+        ],
+        [
+          -16.6,
+          1.990713558335004,
+          -7.56
+        ],
+        [
+          -16.6,
+          3.631427116670007,
+          -7.56
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-photo-3",
+        "cn-photo-5",
+        "overview"
+      ],
+      "allowConnections": false,
+      "basis": "own31538-photograph-XY-side-approach-plus-explicit-estimated-Z-and-shell-dimensions",
+      "notes": "Estimated visual entry, XY±1.0mm and depth/height±1mm; sourcephoto supports visibleplacement but not hidden contact plane/mating. No electrical pin/polarity/vendorseries/transport permission."
+    },
+    {
+      "id": "battery-body-view",
+      "type": "2P-visible-body-reference",
+      "parentPart": "estimated-battery-body",
+      "positionMm": [
+        -12.06,
+        10.07,
+        -10.11
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -12.360000000000001,
+          9.47,
+          -10.11
+        ],
+        [
+          -12.360000000000001,
+          10.07,
+          -10.11
+        ],
+        [
+          -12.360000000000001,
+          10.67,
+          -10.11
+        ],
+        [
+          -12.06,
+          9.47,
+          -10.11
+        ],
+        [
+          -12.06,
+          10.07,
+          -10.11
+        ],
+        [
+          -12.06,
+          10.67,
+          -10.11
+        ],
+        [
+          -11.76,
+          9.47,
+          -10.11
+        ],
+        [
+          -11.76,
+          10.07,
+          -10.11
+        ],
+        [
+          -11.76,
+          10.67,
+          -10.11
+        ]
+      ],
+      "sourceIds": [
+        "cn-photo-3",
+        "cn-photo-5",
+        "current-schematic",
+        "overview"
+      ],
+      "allowConnections": false,
+      "basis": "own31538-visible-rear-body-surface-reference; not a mating-mouthframe",
+      "notes": "Camera-only visibleplasticbody reference. Thisnormal is the rearvisible bodysurface, NOT a claimedinsertion/outwardmatingnormal; physicalentrydirection remainsUNKNOWN. BodyXY±1mm/depth±1mm, exactBOM/key/polarity/PHvsMXseries unknown. Nine opaque bodysurface samples, not freeholepoints. No electrical/mating/transport permission."
+    },
+    {
+      "id": "speaker-body-view",
+      "type": "2P-visible-body-reference",
+      "parentPart": "estimated-speaker-body",
+      "positionMm": [
+        -12.06,
+        -8.85,
+        -10.11
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -12.360000000000001,
+          -9.45,
+          -10.11
+        ],
+        [
+          -12.360000000000001,
+          -8.85,
+          -10.11
+        ],
+        [
+          -12.360000000000001,
+          -8.25,
+          -10.11
+        ],
+        [
+          -12.06,
+          -9.45,
+          -10.11
+        ],
+        [
+          -12.06,
+          -8.85,
+          -10.11
+        ],
+        [
+          -12.06,
+          -8.25,
+          -10.11
+        ],
+        [
+          -11.76,
+          -9.45,
+          -10.11
+        ],
+        [
+          -11.76,
+          -8.85,
+          -10.11
+        ],
+        [
+          -11.76,
+          -8.25,
+          -10.11
+        ]
+      ],
+      "sourceIds": [
+        "cn-photo-3",
+        "cn-photo-5",
+        "current-schematic",
+        "overview"
+      ],
+      "allowConnections": false,
+      "basis": "own31538-visible-rear-body-surface-reference; not a mating-mouthframe",
+      "notes": "Camera-only visibleplasticbody reference. Thisnormal is the rearvisible bodysurface, NOT a claimedinsertion/outwardmatingnormal; physicalentrydirection remainsUNKNOWN. BodyXY±1mm/depth±1mm, exactBOM/key/polarity/PHvsMXseries unknown. Nine opaque bodysurface samples, not freeholepoints. No electrical/mating/transport permission."
+    },
+    {
+      "id": "rear-pad-row",
+      "type": "solder-pad-row-11",
+      "parentPart": "estimated-pcb-board",
+      "positionMm": [
+        -0.15224010439321445,
+        -17.05189707806367,
+        -4.91
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        -1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          10.635058721183125,
+          -17.05189707806367,
+          -4.91
+        ],
+        [
+          8.547194432361897,
+          -17.05189707806367,
+          -4.91
+        ],
+        [
+          6.372335798173119,
+          -17.05189707806367,
+          -4.91
+        ],
+        [
+          4.197477163984341,
+          -17.05189707806367,
+          -4.91
+        ],
+        [
+          2.0226185297955634,
+          -17.05189707806367,
+          -4.91
+        ],
+        [
+          -0.15224010439321445,
+          -17.05189707806367,
+          -4.91
+        ],
+        [
+          -2.3270987385819923,
+          -17.05189707806367,
+          -4.91
+        ],
+        [
+          -4.458460200086995,
+          -17.05189707806367,
+          -4.91
+        ],
+        [
+          -6.633318834275773,
+          -17.05189707806367,
+          -4.91
+        ],
+        [
+          -8.80817746846455,
+          -17.05189707806367,
+          -4.91
+        ],
+        [
+          -10.939538929969553,
+          -17.05189707806367,
+          -4.91
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "photo-0",
+        "cn-photo-3"
+      ],
+      "allowConnections": false,
+      "basis": "own31538-eleven-visible-rear-flat-contact-centres",
+      "notes": "Eleven actual distinct rear silver-pad observation points. Normal is rear face, not board edge. Label order from own pinout picture; no added host electrical endpoints, soldering/wiring/mating permission. PCB thickness.8 andglassseparation/contactZ estimated; these11points areactualflatcontact-surface targets, not voids."
+    },
+    {
+      "id": "microphone-aperture",
+      "type": "microphone-aperture-estimated",
+      "parentPart": "estimated-microphone-body",
+      "positionMm": [
+        9.025663331883429,
+        -14.1735717400785,
+        -5.68
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          9.025663331883429,
+          -14.1735717400785,
+          -5.68
+        ],
+        [
+          9.125663331883429,
+          -14.1735717400785,
+          -5.68
+        ],
+        [
+          9.025663331883429,
+          -14.073571740078501,
+          -5.68
+        ],
+        [
+          8.92566333188343,
+          -14.1735717400785,
+          -5.68
+        ],
+        [
+          9.025663331883429,
+          -14.2735717400785,
+          -5.68
+        ]
+      ],
+      "sourceIds": [
+        "cn-photo-3",
+        "photo-1",
+        "overview"
+      ],
+      "allowConnections": false,
+      "basis": "own31538-actual-offset-microphone-aperture-centre-and-estimated-body-depth",
+      "notes": "Readonly location of visible microphone aperture. EstimatedboreØ.4/depth.25mm, bodyZ unknown±1mm. No newaudio transport/route/wiring or hiddenchannel/PCBhole claim."
+    }
+  ]
+}
