@@ -1,0 +1,5204 @@
+{
+  "schemaVersion": "1",
+  "id": "waveshare-esp32-s3-touch-amoled-2-06-sku-31958",
+  "kind": "product",
+  "catalogId": "waveshare-esp32-s3-touch-amoled-2-06-sku-31958",
+  "title": "Waveshare ESP32-S3-Touch-AMOLED-2.06-EN",
+  "summary": "32MiB Flash /8MiB PSRAM，410×502 CO5300/FT3168手表。原版出厂BIN已通过原生ROM8秒启动、真实QSPI多色写入与无重启检查；其余能力保持partial。",
+  "summarySourceIds": [
+    "official-store",
+    "official-overview"
+  ],
+  "updatedAt": "2026-12-03T04:14:34.757246Z",
+  "hardwareRevision": "unspecified",
+  "identity": {
+    "listingId": "esp32-s3-touch-amoled-2.06",
+    "sku": "31958",
+    "storeOptions": {
+      "MX1.25 Lithium battery": "NOT Included"
+    },
+    "manufacturerProductNames": [
+      "ESP32-S3-Touch-AMOLED-2.06-EN"
+    ]
+  },
+  "facts": [
+    {
+      "id": "store-sku",
+      "label": "精确商店SKU",
+      "value": "31958",
+      "basis": "official",
+      "sourceIds": [
+        "official-store"
+      ]
+    },
+    {
+      "id": "store-options",
+      "label": "此SKU的选项",
+      "value": {
+        "MX1.25 Lithium battery": "NOT Included"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-store"
+      ]
+    },
+    {
+      "id": "model-name",
+      "label": "厂家命名",
+      "value": "ESP32-S3-Touch-AMOLED-2.06-EN",
+      "basis": "official",
+      "sourceIds": [
+        "official-store"
+      ]
+    },
+    {
+      "id": "physical-memory",
+      "label": "主控存储容量",
+      "value": {
+        "flashMiB": 32,
+        "psramMiB": 8
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-overview"
+      ],
+      "notes": "容量属于此SKU/已注明硬件版本；不从通用ESP32名称推断。"
+    },
+    {
+      "id": "display-spec",
+      "label": "屏幕规格",
+      "value": {
+        "width": 410,
+        "height": 502,
+        "type": "AMOLED",
+        "bus": "QSPI",
+        "controller": "CO5300",
+        "touch": true,
+        "attachment": "onboard"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-overview"
+      ]
+    },
+    {
+      "id": "board-wiring",
+      "label": "本次实现的源代码接线",
+      "value": {
+        "qspi": {
+          "clock": 11,
+          "data": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "cs": 12,
+          "reset": 8,
+          "te": 13,
+          "columnGap": 22
+        },
+        "touch": {
+          "kind": "FT3168",
+          "address": 56,
+          "reset": 9,
+          "irq": 38
+        },
+        "i2c": {
+          "sda": 15,
+          "scl": 14,
+          "axp2101": 52,
+          "qmi8658c": 107,
+          "rtc": 81,
+          "es8311": 24,
+          "es7210": 64
+        },
+        "power": {
+          "main": "AXP2101 DCDC1 =3300mV",
+          "audioAdc": "ALDO1 within1.6..3.6V",
+          "notGlassSupply": "ALDO2 is DSI_PWR_EN"
+        },
+        "sdmmc": [
+          2,
+          1,
+          3,
+          255,
+          255,
+          255
+        ],
+        "sdModeGate": 17
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-overview",
+        "board-source-0",
+        "board-source-1",
+        "board-source-2",
+        "board-source-3",
+        "board-source-4",
+        "board-source-5"
+      ]
+    },
+    {
+      "id": "factory-candidates",
+      "label": "官方原版镜像调查",
+      "value": [
+        {
+          "name": "ESP32-S3-Touch-AMOLED-2.06_FactoryOnly_20261016.bin",
+          "sha256": "a70e1c14228a6a8ae4f53b1a11fbe356c0043a5c64365820a6f32497a248aa51",
+          "bytes": 16777216,
+          "mergedS3ChecksumsPass": true
+        }
+      ],
+      "basis": "official",
+      "sourceIds": [
+        "official-overview",
+        "board-source-0",
+        "board-source-1",
+        "board-source-2",
+        "board-source-3",
+        "board-source-4",
+        "board-source-5"
+      ],
+      "notes": "原版出厂镜像未重打包，原生ROM执行8guest秒：0reboots、603 RAMWR、2439020 pixels、0 QSPI reject。4秒到8秒图像一致；未据此宣称整个应用交互、浏览器worker或实物验收。"
+    },
+    {
+      "id": "s3touch206-source-case-ports-20261203",
+      "label": "本型号原生口沿、屏面与估算外壳／表带观察",
+      "group": "mechanical",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "official-overview",
+        "visible-cn-en-store",
+        "visible-cn-photo-1",
+        "visible-cn-photo-2",
+        "visible-cn-photo-3",
+        "visible-cn-photo-4",
+        "visible-cn-photo-5",
+        "visible-cn-photo-6",
+        "visible-cn-store",
+        "visible-current-exact-overview",
+        "visible-current-exact-resources",
+        "visible-current-onboard-resources",
+        "visible-current-interface-map",
+        "visible-current-schematic"
+      ],
+      "value": {
+        "artifactKind": "Platform-derived own31957/31958 source653 CAD mouths, corrected AA projection and estimated finished case/bands",
+        "manufacturerStatement": false,
+        "materialCommit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+        "affectedCatalogIds": [
+          "waveshare-esp32-s3-touch-amoled-2-06",
+          "waveshare-esp32-s3-touch-amoled-2-06-sku-31958"
+        ],
+        "sharedPhysicalModelCount": 1,
+        "selectedCatalogId": "waveshare-esp32-s3-touch-amoled-2-06-sku-31958",
+        "sku": "31958",
+        "baseIncludesBatteryEnOmitsBattery": true,
+        "batteryPackInstalledPositionMm": null,
+        "finalModel": {
+          "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/payload/web/platform/assets/waveshare-esp32-s3-touch-amoled-2-06/model.json",
+          "sha256": "67852bac57f802309e0c66f763ca5a16d87966d1a4bf8b89989f5a58c1db3e32",
+          "bytes": 70822
+        },
+        "finalModelPlan": {
+          "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/payload/web/platform/assets/waveshare-esp32-s3-touch-amoled-2-06/model-plan.json",
+          "sha256": "a2e6b6a6de5e4c86b0384c233106635c7d95170d7aaaf3092efcc296a63be472",
+          "bytes": 193385
+        },
+        "finalGeometry": {
+          "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/payload/web/platform/assets/waveshare-esp32-s3-touch-amoled-2-06/geometry.bin.gz",
+          "sha256": "83949089f4c35d08f5f8efa6284912c6651c474112b378ee2ec35662fbc3911a",
+          "bytes": 10920635
+        },
+        "originalNativeSourceComponents": 653,
+        "originalNativeGroups": 5,
+        "originalNativeBytesUnchanged": true,
+        "newEstimatedParts": 11,
+        "explicitRoleCorrection": {
+          "part": "pcb-source",
+          "from": "component",
+          "to": "pcb",
+          "sourceGeometryAndColourUnchanged": true
+        },
+        "roleShellParts": [
+          "estimated-case-envelope"
+        ],
+        "sourceAaView": {
+          "index": 17,
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "pointMm": [
+            0.0,
+            0.0,
+            1.95
+          ],
+          "areaMm2": 1267.82030219984,
+          "centroidMm": [
+            -8.967109733481469e-17,
+            0.0,
+            1.95
+          ],
+          "boundsMm": [
+            [
+              -16.545,
+              -20.255,
+              1.95
+            ],
+            [
+              16.545,
+              20.255,
+              1.95
+            ]
+          ],
+          "wireCount": 1
+        },
+        "sourceHighRim": {
+          "index": 15,
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "pointMm": [
+            0.0,
+            0.0,
+            2.0
+          ],
+          "areaMm2": 109.27586702202223,
+          "centroidMm": [
+            2.3788690464556725e-15,
+            -5.544886816917313,
+            2.0
+          ],
+          "boundsMm": [
+            [
+              -16.895,
+              -21.735,
+              2.0
+            ],
+            [
+              16.895,
+              20.855,
+              2.0
+            ]
+          ],
+          "wireCount": 2
+        },
+        "finalFramebufferProjection": {
+          "shape": "rectangle",
+          "sizeMm": [
+            33.09,
+            40.51
+          ],
+          "cornerRadiusMm": 9.2,
+          "positionMm": [
+            0,
+            0,
+            1.958
+          ],
+          "basis": "Own native optical source component0 face17 AA33.09x40.51/R9.2 plane1.95 centreY0 plus .008 visual separation. Source face15 at2.0 is rim and centreY-.44 is outer envelope, not AA. Inner emissive/transmission physical stack remains unaccepted."
+        },
+        "sourceGlassSeat": {
+          "originalOpticalPart": "optical-assembly",
+          "sourceRawGeometrySha256": "099c12ab7cb539349f73e13d2a8bbabe1e7a286bde788b5e798c099cc93da73b",
+          "sourceConvexFootprintXYmm": [
+            [
+              -18.895000457763672,
+              -13.234999656677246
+            ],
+            [
+              -18.818443298339844,
+              -14.500635147094727
+            ],
+            [
+              -18.589889526367188,
+              -15.747814178466797
+            ],
+            [
+              -18.212671279907227,
+              -16.958351135253906
+            ],
+            [
+              -17.69228744506836,
+              -18.114593505859375
+            ],
+            [
+              -17.036331176757812,
+              -19.19968032836914
+            ],
+            [
+              -16.254362106323242,
+              -20.19778823852539
+            ],
+            [
+              -15.3577880859375,
+              -21.094362258911133
+            ],
+            [
+              -14.35968017578125,
+              -21.876331329345703
+            ],
+            [
+              -13.274593353271484,
+              -22.53228759765625
+            ],
+            [
+              -12.118350982666016,
+              -23.052671432495117
+            ],
+            [
+              -10.907814025878906,
+              -23.429889678955078
+            ],
+            [
+              -9.660634994506836,
+              -23.658443450927734
+            ],
+            [
+              -8.395000457763672,
+              -23.735000610351562
+            ],
+            [
+              8.395000457763672,
+              -23.735000610351562
+            ],
+            [
+              9.660634994506836,
+              -23.658443450927734
+            ],
+            [
+              10.907814025878906,
+              -23.429889678955078
+            ],
+            [
+              12.118350982666016,
+              -23.052671432495117
+            ],
+            [
+              13.274593353271484,
+              -22.53228759765625
+            ],
+            [
+              14.35968017578125,
+              -21.876331329345703
+            ],
+            [
+              15.3577880859375,
+              -21.094362258911133
+            ],
+            [
+              16.254362106323242,
+              -20.19778823852539
+            ],
+            [
+              17.036331176757812,
+              -19.19968032836914
+            ],
+            [
+              17.69228744506836,
+              -18.114593505859375
+            ],
+            [
+              18.212671279907227,
+              -16.958351135253906
+            ],
+            [
+              18.589889526367188,
+              -15.747814178466797
+            ],
+            [
+              18.818443298339844,
+              -14.500635147094727
+            ],
+            [
+              18.895000457763672,
+              -13.234999656677246
+            ],
+            [
+              18.895000457763672,
+              12.354999542236328
+            ],
+            [
+              18.818443298339844,
+              13.620635032653809
+            ],
+            [
+              18.589889526367188,
+              14.867814064025879
+            ],
+            [
+              18.212671279907227,
+              16.078351974487305
+            ],
+            [
+              17.69228744506836,
+              17.23459243774414
+            ],
+            [
+              17.036331176757812,
+              18.319679260253906
+            ],
+            [
+              16.254362106323242,
+              19.317787170410156
+            ],
+            [
+              15.3577880859375,
+              20.21436309814453
+            ],
+            [
+              14.35968017578125,
+              20.99633026123047
+            ],
+            [
+              13.274593353271484,
+              21.65228843688965
+            ],
+            [
+              12.118350982666016,
+              22.172670364379883
+            ],
+            [
+              10.907814025878906,
+              22.549888610839844
+            ],
+            [
+              9.660634994506836,
+              22.7784423828125
+            ],
+            [
+              8.395000457763672,
+              22.854999542236328
+            ],
+            [
+              -8.395000457763672,
+              22.854999542236328
+            ],
+            [
+              -9.660634994506836,
+              22.7784423828125
+            ],
+            [
+              -10.907814025878906,
+              22.549888610839844
+            ],
+            [
+              -12.118350982666016,
+              22.172670364379883
+            ],
+            [
+              -13.274593353271484,
+              21.65228843688965
+            ],
+            [
+              -14.35968017578125,
+              20.99633026123047
+            ],
+            [
+              -15.3577880859375,
+              20.21436309814453
+            ],
+            [
+              -16.254362106323242,
+              19.317787170410156
+            ],
+            [
+              -17.036331176757812,
+              18.319679260253906
+            ],
+            [
+              -17.69228744506836,
+              17.23459243774414
+            ],
+            [
+              -18.212671279907227,
+              16.078351974487305
+            ],
+            [
+              -18.589889526367188,
+              14.867814064025879
+            ],
+            [
+              -18.818443298339844,
+              13.620635032653809
+            ],
+            [
+              -18.895000457763672,
+              12.354999542236328
+            ]
+          ],
+          "insideEdgeSections": [
+            {
+              "edge": 0,
+              "midpointMm": [
+                -18.856721878051758,
+                -13.867817401885986
+              ],
+              "outwardNormalXY": [
+                -0.9981755391831996,
+                -0.06037874606456149
+              ],
+              "inside50umPointMm": [
+                -18.806813101092597,
+                -13.864798464582758
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 1,
+              "midpointMm": [
+                -18.704166412353516,
+                -15.124224662780762
+              ],
+              "outwardNormalXY": [
+                -0.9836199444127779,
+                -0.18025483337043643
+              ],
+              "inside50umPointMm": [
+                -18.654985415132877,
+                -15.11521192111224
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 2,
+              "midpointMm": [
+                -18.401280403137207,
+                -16.35308265686035
+              ],
+              "outwardNormalXY": [
+                -0.9547209393212802,
+                -0.29750282019082186
+              ],
+              "inside50umPointMm": [
+                -18.35354435617114,
+                -16.33820751585081
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 3,
+              "midpointMm": [
+                -17.952479362487793,
+                -17.53647232055664
+              ],
+              "outwardNormalXY": [
+                -0.9118994369404433,
+                -0.41041371432702206
+              ],
+              "inside50umPointMm": [
+                -17.90688439064077,
+                -17.515951634840288
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 4,
+              "midpointMm": [
+                -17.364309310913086,
+                -18.657136917114258
+              ],
+              "outwardNormalXY": [
+                -0.8557818251901965,
+                -0.5173368995868513
+              ],
+              "inside50umPointMm": [
+                -17.321520219653575,
+                -18.631270072134914
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 5,
+              "midpointMm": [
+                -16.645346641540527,
+                -19.698734283447266
+              ],
+              "outwardNormalXY": [
+                -0.7871829215121061,
+                -0.6167195862623998
+              ],
+              "inside50umPointMm": [
+                -16.605987495464923,
+                -19.667898304134145
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 6,
+              "midpointMm": [
+                -15.806075096130371,
+                -20.64607524871826
+              ],
+              "outwardNormalXY": [
+                -0.7071067811865476,
+                -0.7071067811865476
+              ],
+              "inside50umPointMm": [
+                -15.770719757071044,
+                -20.610719909658933
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 7,
+              "midpointMm": [
+                -14.858734130859375,
+                -21.485346794128418
+              ],
+              "outwardNormalXY": [
+                -0.6167195862623998,
+                -0.7871829215121061
+              ],
+              "inside50umPointMm": [
+                -14.827898151546256,
+                -21.445987648052814
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 8,
+              "midpointMm": [
+                -13.817136764526367,
+                -22.204309463500977
+              ],
+              "outwardNormalXY": [
+                -0.5173368995868513,
+                -0.8557818251901965
+              ],
+              "inside50umPointMm": [
+                -13.791269919547025,
+                -22.161520372241466
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 9,
+              "midpointMm": [
+                -12.69647216796875,
+                -22.792479515075684
+              ],
+              "outwardNormalXY": [
+                -0.41041371432702206,
+                -0.9118994369404433
+              ],
+              "inside50umPointMm": [
+                -12.6759514822524,
+                -22.74688454322866
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 10,
+              "midpointMm": [
+                -11.513082504272461,
+                -23.241280555725098
+              ],
+              "outwardNormalXY": [
+                -0.29750282019082186,
+                -0.9547209393212802
+              ],
+              "inside50umPointMm": [
+                -11.49820736326292,
+                -23.193544508759032
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 11,
+              "midpointMm": [
+                -10.284224510192871,
+                -23.544166564941406
+              ],
+              "outwardNormalXY": [
+                -0.18025483337043643,
+                -0.9836199444127779
+              ],
+              "inside50umPointMm": [
+                -10.275211768524349,
+                -23.494985567720768
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 12,
+              "midpointMm": [
+                -9.027817726135254,
+                -23.69672203063965
+              ],
+              "outwardNormalXY": [
+                -0.06037879139497734,
+                -0.9981755364412023
+              ],
+              "inside50umPointMm": [
+                -9.024798786565505,
+                -23.646813253817587
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 13,
+              "midpointMm": [
+                0.0,
+                -23.735000610351562
+              ],
+              "outwardNormalXY": [
+                0.0,
+                -1.0
+              ],
+              "inside50umPointMm": [
+                0.0,
+                -23.685000610351562
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.33623
+              ]
+            },
+            {
+              "edge": 14,
+              "midpointMm": [
+                9.027817726135254,
+                -23.69672203063965
+              ],
+              "outwardNormalXY": [
+                0.06037879139497734,
+                -0.9981755364412023
+              ],
+              "inside50umPointMm": [
+                9.024798786565505,
+                -23.646813253817587
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 15,
+              "midpointMm": [
+                10.284224510192871,
+                -23.544166564941406
+              ],
+              "outwardNormalXY": [
+                0.18025483337043643,
+                -0.9836199444127779
+              ],
+              "inside50umPointMm": [
+                10.275211768524349,
+                -23.494985567720768
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 16,
+              "midpointMm": [
+                11.513082504272461,
+                -23.241280555725098
+              ],
+              "outwardNormalXY": [
+                0.29750282019082186,
+                -0.9547209393212802
+              ],
+              "inside50umPointMm": [
+                11.49820736326292,
+                -23.193544508759032
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 17,
+              "midpointMm": [
+                12.69647216796875,
+                -22.792479515075684
+              ],
+              "outwardNormalXY": [
+                0.41041371432702206,
+                -0.9118994369404433
+              ],
+              "inside50umPointMm": [
+                12.6759514822524,
+                -22.74688454322866
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 18,
+              "midpointMm": [
+                13.817136764526367,
+                -22.204309463500977
+              ],
+              "outwardNormalXY": [
+                0.5173368995868513,
+                -0.8557818251901965
+              ],
+              "inside50umPointMm": [
+                13.791269919547025,
+                -22.161520372241466
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 19,
+              "midpointMm": [
+                14.858734130859375,
+                -21.485346794128418
+              ],
+              "outwardNormalXY": [
+                0.6167195862623998,
+                -0.7871829215121061
+              ],
+              "inside50umPointMm": [
+                14.827898151546256,
+                -21.445987648052814
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 20,
+              "midpointMm": [
+                15.806075096130371,
+                -20.64607524871826
+              ],
+              "outwardNormalXY": [
+                0.7071067811865476,
+                -0.7071067811865476
+              ],
+              "inside50umPointMm": [
+                15.770719757071044,
+                -20.610719909658933
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 21,
+              "midpointMm": [
+                16.645346641540527,
+                -19.698734283447266
+              ],
+              "outwardNormalXY": [
+                0.7871829215121061,
+                -0.6167195862623998
+              ],
+              "inside50umPointMm": [
+                16.605987495464923,
+                -19.667898304134145
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 22,
+              "midpointMm": [
+                17.364309310913086,
+                -18.657136917114258
+              ],
+              "outwardNormalXY": [
+                0.8557818251901965,
+                -0.5173368995868513
+              ],
+              "inside50umPointMm": [
+                17.321520219653575,
+                -18.631270072134914
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 23,
+              "midpointMm": [
+                17.952479362487793,
+                -17.53647232055664
+              ],
+              "outwardNormalXY": [
+                0.9118994369404433,
+                -0.41041371432702206
+              ],
+              "inside50umPointMm": [
+                17.90688439064077,
+                -17.515951634840288
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 24,
+              "midpointMm": [
+                18.401280403137207,
+                -16.35308265686035
+              ],
+              "outwardNormalXY": [
+                0.9547209393212802,
+                -0.29750282019082186
+              ],
+              "inside50umPointMm": [
+                18.35354435617114,
+                -16.33820751585081
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 25,
+              "midpointMm": [
+                18.704166412353516,
+                -15.124224662780762
+              ],
+              "outwardNormalXY": [
+                0.9836199444127779,
+                -0.18025483337043643
+              ],
+              "inside50umPointMm": [
+                18.654985415132877,
+                -15.11521192111224
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 26,
+              "midpointMm": [
+                18.856721878051758,
+                -13.867817401885986
+              ],
+              "outwardNormalXY": [
+                0.9981755391831996,
+                -0.06037874606456149
+              ],
+              "inside50umPointMm": [
+                18.806813101092597,
+                -13.864798464582758
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 27,
+              "midpointMm": [
+                18.895000457763672,
+                -0.440000057220459
+              ],
+              "outwardNormalXY": [
+                1.0,
+                -0.0
+              ],
+              "inside50umPointMm": [
+                18.84500045776367,
+                -0.440000057220459
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.33623
+              ]
+            },
+            {
+              "edge": 28,
+              "midpointMm": [
+                18.856721878051758,
+                12.987817287445068
+              ],
+              "outwardNormalXY": [
+                0.9981755391831996,
+                0.06037874606456149
+              ],
+              "inside50umPointMm": [
+                18.806813101092597,
+                12.98479835014184
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 29,
+              "midpointMm": [
+                18.704166412353516,
+                14.244224548339844
+              ],
+              "outwardNormalXY": [
+                0.9836199444127779,
+                0.18025483337043643
+              ],
+              "inside50umPointMm": [
+                18.654985415132877,
+                14.235211806671321
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 30,
+              "midpointMm": [
+                18.401280403137207,
+                15.473083019256592
+              ],
+              "outwardNormalXY": [
+                0.9547210058915303,
+                0.2975026065591103
+              ],
+              "inside50umPointMm": [
+                18.35354435284263,
+                15.458207888928635
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 31,
+              "midpointMm": [
+                17.952479362487793,
+                16.656472206115723
+              ],
+              "outwardNormalXY": [
+                0.9118991835601861,
+                0.41041427731289537
+              ],
+              "inside50umPointMm": [
+                17.906884403309785,
+                16.63595149225008
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 32,
+              "midpointMm": [
+                17.364309310913086,
+                17.777135848999023
+              ],
+              "outwardNormalXY": [
+                0.8557818251901965,
+                0.5173368995868513
+              ],
+              "inside50umPointMm": [
+                17.321520219653575,
+                17.75126900401968
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 33,
+              "midpointMm": [
+                16.645346641540527,
+                18.81873321533203
+              ],
+              "outwardNormalXY": [
+                0.7871829215121061,
+                0.6167195862623998
+              ],
+              "inside50umPointMm": [
+                16.605987495464923,
+                18.78789723601891
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 34,
+              "midpointMm": [
+                15.806075096130371,
+                19.766075134277344
+              ],
+              "outwardNormalXY": [
+                0.7071075333257852,
+                0.7071060290465098
+              ],
+              "inside50umPointMm": [
+                15.770719719464083,
+                19.730719832825017
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 35,
+              "midpointMm": [
+                14.858734130859375,
+                20.6053466796875
+              ],
+              "outwardNormalXY": [
+                0.6167186541244729,
+                0.787183651796008
+              ],
+              "inside50umPointMm": [
+                14.827898198153152,
+                20.565987497097698
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 36,
+              "midpointMm": [
+                13.817136764526367,
+                21.32430934906006
+              ],
+              "outwardNormalXY": [
+                0.5173380012638004,
+                0.8557811592039031
+              ],
+              "inside50umPointMm": [
+                13.791269864463176,
+                21.281520291099863
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 37,
+              "midpointMm": [
+                12.69647216796875,
+                21.912479400634766
+              ],
+              "outwardNormalXY": [
+                0.4104124634274408,
+                0.9118999999251121
+              ],
+              "inside50umPointMm": [
+                12.675951544797378,
+                21.86688440063851
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 38,
+              "midpointMm": [
+                11.513082504272461,
+                22.361279487609863
+              ],
+              "outwardNormalXY": [
+                0.29750282019082186,
+                0.9547209393212802
+              ],
+              "inside50umPointMm": [
+                11.49820736326292,
+                22.313543440643798
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 39,
+              "midpointMm": [
+                10.284224510192871,
+                22.664165496826172
+              ],
+              "outwardNormalXY": [
+                0.18025483337043643,
+                0.9836199444127779
+              ],
+              "inside50umPointMm": [
+                10.275211768524349,
+                22.614984499605534
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 40,
+              "midpointMm": [
+                9.027817726135254,
+                22.816720962524414
+              ],
+              "outwardNormalXY": [
+                0.06037879139497734,
+                0.9981755364412023
+              ],
+              "inside50umPointMm": [
+                9.024798786565505,
+                22.766812185702353
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 41,
+              "midpointMm": [
+                0.0,
+                22.854999542236328
+              ],
+              "outwardNormalXY": [
+                0.0,
+                1.0
+              ],
+              "inside50umPointMm": [
+                0.0,
+                22.804999542236327
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.33624
+              ]
+            },
+            {
+              "edge": 42,
+              "midpointMm": [
+                -9.027817726135254,
+                22.816720962524414
+              ],
+              "outwardNormalXY": [
+                -0.06037879139497734,
+                0.9981755364412023
+              ],
+              "inside50umPointMm": [
+                -9.024798786565505,
+                22.766812185702353
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 43,
+              "midpointMm": [
+                -10.284224510192871,
+                22.664165496826172
+              ],
+              "outwardNormalXY": [
+                -0.18025483337043643,
+                0.9836199444127779
+              ],
+              "inside50umPointMm": [
+                -10.275211768524349,
+                22.614984499605534
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 44,
+              "midpointMm": [
+                -11.513082504272461,
+                22.361279487609863
+              ],
+              "outwardNormalXY": [
+                -0.29750282019082186,
+                0.9547209393212802
+              ],
+              "inside50umPointMm": [
+                -11.49820736326292,
+                22.313543440643798
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 45,
+              "midpointMm": [
+                -12.69647216796875,
+                21.912479400634766
+              ],
+              "outwardNormalXY": [
+                -0.4104124634274408,
+                0.9118999999251121
+              ],
+              "inside50umPointMm": [
+                -12.675951544797378,
+                21.86688440063851
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 46,
+              "midpointMm": [
+                -13.817136764526367,
+                21.32430934906006
+              ],
+              "outwardNormalXY": [
+                -0.5173380012638004,
+                0.8557811592039031
+              ],
+              "inside50umPointMm": [
+                -13.791269864463176,
+                21.281520291099863
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 47,
+              "midpointMm": [
+                -14.858734130859375,
+                20.6053466796875
+              ],
+              "outwardNormalXY": [
+                -0.6167186541244729,
+                0.787183651796008
+              ],
+              "inside50umPointMm": [
+                -14.827898198153152,
+                20.565987497097698
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 48,
+              "midpointMm": [
+                -15.806075096130371,
+                19.766075134277344
+              ],
+              "outwardNormalXY": [
+                -0.7071075333257852,
+                0.7071060290465098
+              ],
+              "inside50umPointMm": [
+                -15.770719719464083,
+                19.730719832825017
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 49,
+              "midpointMm": [
+                -16.645346641540527,
+                18.81873321533203
+              ],
+              "outwardNormalXY": [
+                -0.7871829215121061,
+                0.6167195862623998
+              ],
+              "inside50umPointMm": [
+                -16.605987495464923,
+                18.78789723601891
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 50,
+              "midpointMm": [
+                -17.364309310913086,
+                17.777135848999023
+              ],
+              "outwardNormalXY": [
+                -0.8557818251901965,
+                0.5173368995868513
+              ],
+              "inside50umPointMm": [
+                -17.321520219653575,
+                17.75126900401968
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 51,
+              "midpointMm": [
+                -17.952479362487793,
+                16.656472206115723
+              ],
+              "outwardNormalXY": [
+                -0.9118991835601861,
+                0.41041427731289537
+              ],
+              "inside50umPointMm": [
+                -17.906884403309785,
+                16.63595149225008
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 52,
+              "midpointMm": [
+                -18.401280403137207,
+                15.473083019256592
+              ],
+              "outwardNormalXY": [
+                -0.9547210058915303,
+                0.2975026065591103
+              ],
+              "inside50umPointMm": [
+                -18.35354435284263,
+                15.458207888928635
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 53,
+              "midpointMm": [
+                -18.704166412353516,
+                14.244224548339844
+              ],
+              "outwardNormalXY": [
+                -0.9836199444127779,
+                0.18025483337043643
+              ],
+              "inside50umPointMm": [
+                -18.654985415132877,
+                14.235211806671321
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 54,
+              "midpointMm": [
+                -18.856721878051758,
+                12.987817287445068
+              ],
+              "outwardNormalXY": [
+                -0.9981755391831996,
+                0.06037874606456149
+              ],
+              "inside50umPointMm": [
+                -18.806813101092597,
+                12.98479835014184
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.3363
+              ]
+            },
+            {
+              "edge": 55,
+              "midpointMm": [
+                -18.895000457763672,
+                -0.440000057220459
+              ],
+              "outwardNormalXY": [
+                -1.0,
+                -0.0
+              ],
+              "inside50umPointMm": [
+                -18.84500045776367,
+                -0.440000057220459
+              ],
+              "sourceOpticalZintersectionsMm": [
+                0.9,
+                1.33623
+              ]
+            }
+          ],
+          "minimumSourceGlassEdgeBaseZmm": 0.9,
+          "proposedEstimatedSeatTopZmm": 0.89,
+          "seatClearanceMm": 0.01,
+          "proposedSeatThicknessMm": 0.3,
+          "cavityOffsetOutsideGlassMm": 0.1,
+          "seatInnerUnderlapMm": 0.05,
+          "seatOuterOffsetMm": 0.15,
+          "fineSeatGeometryEstimatedNotManufacturingFit": true
+        },
+        "estimatedSeatNotManufacturingTolerance": true,
+        "sourceCaseDimensions": {
+          "portraitSizeMm": [
+            42,
+            50.8
+          ],
+          "mainBodyDepthMm": 12.9,
+          "maximumIncludingNativeRimDepthMm": 13.6,
+          "nativeRimMaxZmm": 2,
+          "estimatedRearZmm": -11.6,
+          "sourceXYRegistrationYmm": -0.44,
+          "finePoseUncertaintyMm": 1.5,
+          "caseMaterialUnspecified": true,
+          "relatedProductCncTextNotAppliedToOwnSku": true
+        },
+        "sourceBandConstraints": {
+          "sourceSha256": "22166bdd8cffa2da0e9440b5d5fca30600af10bfebea4c5a851d1bfac21a629a",
+          "publishedOverallFlatMm": 250,
+          "publishedBandWidthMm": 22,
+          "publishedCaseAlongBandMm": 50.8,
+          "nominalLongVisibleFlatExtentEstimateMm": 116,
+          "nominalShortPlusBuckleVisibleFlatExtentEstimateMm": 83.2,
+          "manualSplitUncertaintyMm": 2,
+          "sumConstraintMm": 250,
+          "closedBendConfigurationEstimated": true,
+          "scan": [
+            {
+              "band": "long",
+              "scanPixelY": 625,
+              "restrictedXrange": [
+                140,
+                425
+              ],
+              "minRgbThreshold": 115,
+              "maxChannelSpread": 70,
+              "brightHoleSpansPx": [
+                [
+                  153,
+                  159
+                ],
+                [
+                  169,
+                  174
+                ],
+                [
+                  184,
+                  189
+                ],
+                [
+                  199,
+                  204
+                ],
+                [
+                  214,
+                  219
+                ],
+                [
+                  230,
+                  235
+                ],
+                [
+                  245,
+                  250
+                ],
+                [
+                  260,
+                  265
+                ],
+                [
+                  275,
+                  281
+                ],
+                [
+                  291,
+                  296
+                ],
+                [
+                  306,
+                  311
+                ],
+                [
+                  321,
+                  326
+                ],
+                [
+                  337,
+                  342
+                ],
+                [
+                  352,
+                  357
+                ],
+                [
+                  367,
+                  372
+                ],
+                [
+                  383,
+                  388
+                ],
+                [
+                  398,
+                  403
+                ]
+              ],
+              "count": 17
+            },
+            {
+              "band": "short",
+              "scanPixelY": null,
+              "restrictedXrange": [
+                680,
+                793
+              ],
+              "minRgbThreshold": 95,
+              "maxChannelSpread": 70,
+              "brightHoleSpansPx": [
+                [
+                  707,
+                  712
+                ],
+                [
+                  723,
+                  727
+                ],
+                [
+                  738,
+                  743
+                ],
+                [
+                  754,
+                  758
+                ],
+                [
+                  769,
+                  772
+                ],
+                [
+                  785,
+                  786
+                ]
+              ],
+              "count": 6,
+              "scanPixelYrange": [
+                615,
+                637
+              ],
+              "maxAcrossYThenThreshold": true,
+              "darkCandidateNearX694Unconfirmed": true
+            }
+          ],
+          "visibleHolesOnlyNotHiddenTotalCount": true,
+          "shortVisibleHoleCountConfirmed": 6,
+          "shortAdditionalDarkOrKeeperCoveredHolesUnknown": true,
+          "publishedFlatOverallNotClosedWristDiameter": true,
+          "curvedBandCentrelineConstraint": "Nominal116 long +69.2 short rubber +14 buckle +50.8 case=250mm. Closed bend radius35.5 and layered tail are estimates; source flat split±2mm, not wrist/installed fit acceptance."
+        },
+        "connectorAnchors": [
+          {
+            "id": "usb-metal",
+            "type": "USB-C-native-source-mouth",
+            "parentPart": "usb-source",
+            "positionMm": [
+              19.033726309738263,
+              -0.41443143969175417,
+              -3.3999991680090065
+            ],
+            "normal": [
+              0.999999999999999,
+              1.1924880638499988e-08,
+              4.371140912995996e-08
+            ],
+            "tangent": [
+              -1.1924880638499978e-08,
+              1.0,
+              -5.212533364154112e-16
+            ],
+            "mouthViewSamplesMm": [
+              [
+                19.03372640589054,
+                -4.0789197730250875,
+                -4.599999168009002
+              ],
+              [
+                19.033726384041266,
+                -2.2466772730250875,
+                -4.599999168009003
+              ],
+              [
+                19.03372636219199,
+                -0.4144347730250876,
+                -4.5999991680090035
+              ],
+              [
+                19.03372634034272,
+                1.4178077269749128,
+                -4.599999168009004
+              ],
+              [
+                19.033726318493446,
+                3.2500502269749125,
+                -4.599999168009005
+              ],
+              [
+                19.0337263587495,
+                -4.524429773025087,
+                -3.3999991680090034
+              ],
+              [
+                19.033726334243873,
+                -2.4694297730250874,
+                -3.3999991680090043
+              ],
+              [
+                19.033726309738242,
+                -0.41442977302508777,
+                -3.3999991680090056
+              ],
+              [
+                19.03372628523261,
+                1.6405702269749118,
+                -3.3999991680090065
+              ],
+              [
+                19.033726260726983,
+                3.6955702269749127,
+                -3.3999991680090074
+              ],
+              [
+                19.03372630077769,
+                -4.061689773025087,
+                -2.199999168009005
+              ],
+              [
+                19.03372627903112,
+                -2.2380597730250873,
+                -2.199999168009006
+              ],
+              [
+                19.033726257284552,
+                -0.4144297730250873,
+                -2.199999168009007
+              ],
+              [
+                19.03372623553798,
+                1.4092002269749127,
+                -2.199999168009008
+              ],
+              [
+                19.03372621379141,
+                3.2328302269749125,
+                -2.199999168009009
+              ]
+            ],
+            "sourceIds": [
+              "official-cad",
+              "current-onboard-resources",
+              "current-schematic"
+            ],
+            "allowConnections": false,
+            "basis": "Own31957/31958 source-bound observation frame; original native geometry untouched, no wiring/registry or exact mating acceptance.",
+            "notes": "Actual source native mouth profile;15 absolute local aperture points. Closed USB cover or case wall may block assembled view. Battery internal; never creates external holes or electrical endpoint. Current population/contact/mating acceptance separate."
+          },
+          {
+            "id": "tf-metal",
+            "type": "microSD-native-source-mouth",
+            "parentPart": "remaining-manufacturer-components",
+            "positionMm": [
+              -17.476886177684406,
+              -0.02039243060562023,
+              -2.3399992360606805
+            ],
+            "normal": [
+              -0.9999999999999981,
+              -4.371138828673992e-08,
+              4.371140912995992e-08
+            ],
+            "tangent": [
+              4.371138828673989e-08,
+              -0.9999999999999991,
+              -1.9106863770402287e-15
+            ],
+            "mouthViewSamplesMm": [
+              [
+                -17.47688642074166,
+                5.160109236061042,
+                -2.7199992360606706
+              ],
+              [
+                -17.476886320172575,
+                2.8593567360610437,
+                -2.719999236060675
+              ],
+              [
+                -17.47688621960349,
+                0.5586042360610463,
+                -2.7199992360606795
+              ],
+              [
+                -17.476886119034404,
+                -1.7421482639389516,
+                -2.7199992360606835
+              ],
+              [
+                -17.476886018465315,
+                -4.042900763938949,
+                -2.719999236060688
+              ],
+              [
+                -17.476886404131324,
+                5.160109236061042,
+                -2.3399992360606703
+              ],
+              [
+                -17.47688628458068,
+                2.425109236061044,
+                -2.3399992360606756
+              ],
+              [
+                -17.47688616503003,
+                -0.30989076393895326,
+                -2.3399992360606805
+              ],
+              [
+                -17.476886045479382,
+                -3.0448907639389513,
+                -2.339999236060686
+              ],
+              [
+                -17.476885925928737,
+                -5.779890763938948,
+                -2.339999236060691
+              ],
+              [
+                -17.476886387520988,
+                5.160109236061042,
+                -1.9599992360606708
+              ],
+              [
+                -17.476886267970343,
+                2.425109236061044,
+                -1.959999236060676
+              ],
+              [
+                -17.476886148419695,
+                -0.30989076393895326,
+                -1.9599992360606813
+              ],
+              [
+                -17.47688602886905,
+                -3.0448907639389513,
+                -1.9599992360606864
+              ],
+              [
+                -17.4768859093184,
+                -5.779890763938948,
+                -1.9599992360606917
+              ]
+            ],
+            "sourceIds": [
+              "official-cad",
+              "current-onboard-resources",
+              "current-schematic"
+            ],
+            "allowConnections": false,
+            "basis": "Own31957/31958 source-bound observation frame; original native geometry untouched, no wiring/registry or exact mating acceptance.",
+            "notes": "Actual source native mouth profile;15 absolute local aperture points. Closed USB cover or case wall may block assembled view. Battery internal; never creates external holes or electrical endpoint. Current population/contact/mating acceptance separate."
+          },
+          {
+            "id": "battery",
+            "type": "internal-battery-native-1.25mm-pitch",
+            "parentPart": "remaining-manufacturer-components",
+            "positionMm": [
+              -3.0929339335793338,
+              14.603440135196454,
+              -5.999999999999991
+            ],
+            "normal": [
+              -0.9999999999999991,
+              4.371138828673962e-08,
+              3.821369068379448e-15
+            ],
+            "tangent": [
+              -4.371138828673963e-08,
+              -0.9999999999999991,
+              1.6703734713487067e-22
+            ],
+            "mouthViewSamplesMm": [
+              [
+                -3.0929338677936977,
+                16.108440135196453,
+                -6.79999999999999
+              ],
+              [
+                -3.0929339006865173,
+                15.35594013519645,
+                -6.79999999999999
+              ],
+              [
+                -3.092933933579337,
+                14.603440135196452,
+                -6.79999999999999
+              ],
+              [
+                -3.0929339664721565,
+                13.850940135196453,
+                -6.79999999999999
+              ],
+              [
+                -3.0929339993649765,
+                13.098440135196451,
+                -6.79999999999999
+              ],
+              [
+                -3.092933866919467,
+                16.128440135196453,
+                -5.99999999999999
+              ],
+              [
+                -3.0929339002494003,
+                15.36594013519645,
+                -5.99999999999999
+              ],
+              [
+                -3.0929339335793338,
+                14.60344013519645,
+                -5.99999999999999
+              ],
+              [
+                -3.0929339669092673,
+                13.840940135196451,
+                -5.99999999999999
+              ],
+              [
+                -3.092934000239201,
+                13.07844013519645,
+                -5.99999999999999
+              ],
+              [
+                -3.0929338677936915,
+                16.108440135196453,
+                -5.1999999999999895
+              ],
+              [
+                -3.092933900686511,
+                15.35594013519645,
+                -5.1999999999999895
+              ],
+              [
+                -3.0929339335793307,
+                14.603440135196452,
+                -5.1999999999999895
+              ],
+              [
+                -3.0929339664721507,
+                13.850940135196453,
+                -5.1999999999999895
+              ],
+              [
+                -3.0929339993649703,
+                13.098440135196451,
+                -5.1999999999999895
+              ]
+            ],
+            "sourceIds": [
+              "official-cad",
+              "current-schematic",
+              "current-exact-overview"
+            ],
+            "allowConnections": false,
+            "basis": "Own31957/31958 source-bound observation frame; original native geometry untouched, no wiring/registry or exact mating acceptance.",
+            "notes": "Actual source native mouth profile;15 absolute local aperture points. Closed USB cover or case wall may block assembled view. Battery internal; never creates external holes or electrical endpoint. Current population/contact/mating acceptance separate."
+          },
+          {
+            "id": "rf-coax",
+            "type": "internal-RF-coax-native-series-unknown",
+            "parentPart": "remaining-manufacturer-components",
+            "positionMm": [
+              0,
+              20.81,
+              -1.4
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                0.3,
+                20.81,
+                -1.4
+              ],
+              [
+                0.21213203435596426,
+                21.022132034355963,
+                -1.4
+              ],
+              [
+                1.8369701987210297e-17,
+                21.11,
+                -1.4
+              ],
+              [
+                -0.21213203435596423,
+                21.022132034355963,
+                -1.4
+              ],
+              [
+                -0.3,
+                20.81,
+                -1.4
+              ],
+              [
+                -0.2121320343559643,
+                20.597867965644035,
+                -1.4
+              ],
+              [
+                -5.510910596163089e-17,
+                20.509999999999998,
+                -1.4
+              ],
+              [
+                0.2121320343559642,
+                20.597867965644035,
+                -1.4
+              ],
+              [
+                0.5,
+                20.81,
+                -1.4
+              ],
+              [
+                0.3535533905932738,
+                21.163553390593272,
+                -1.4
+              ],
+              [
+                3.061616997868383e-17,
+                21.31,
+                -1.4
+              ],
+              [
+                -0.35355339059327373,
+                21.163553390593272,
+                -1.4
+              ],
+              [
+                -0.5,
+                20.81,
+                -1.4
+              ],
+              [
+                -0.35355339059327384,
+                20.456446609406726,
+                -1.4
+              ],
+              [
+                -9.184850993605148e-17,
+                20.31,
+                -1.4
+              ],
+              [
+                0.3535533905932737,
+                20.456446609406726,
+                -1.4
+              ]
+            ],
+            "sourceIds": [
+              "official-cad",
+              "current-schematic"
+            ],
+            "allowConnections": false,
+            "basis": "Own31957/31958 source-bound observation frame; original native geometry untouched, no wiring/registry or exact mating acceptance.",
+            "notes": "Own native647 recess source frame only. Native645 meets lipZ=-1.4 and covers the recess above; optical0 also covers it. Individual-socket OUT classification is not whole-assembly clearance. Series/current installed pose/mating unknown. Do not hide/move carrier or flip normal to force visibility."
+          },
+          {
+            "id": "tf-case-access",
+            "type": "microSD-case-access-estimated",
+            "parentPart": "estimated-case-envelope",
+            "positionMm": [
+              -21,
+              -0.44,
+              -2.65
+            ],
+            "normal": [
+              -1,
+              0,
+              0
+            ],
+            "tangent": [
+              0,
+              -1,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                -21,
+                -5.94,
+                -3.55
+              ],
+              [
+                -21,
+                -3.19,
+                -3.55
+              ],
+              [
+                -21,
+                -0.44,
+                -3.55
+              ],
+              [
+                -21,
+                2.31,
+                -3.55
+              ],
+              [
+                -21,
+                5.06,
+                -3.55
+              ],
+              [
+                -21,
+                -5.94,
+                -2.65
+              ],
+              [
+                -21,
+                -3.19,
+                -2.65
+              ],
+              [
+                -21,
+                -0.44,
+                -2.65
+              ],
+              [
+                -21,
+                2.31,
+                -2.65
+              ],
+              [
+                -21,
+                5.06,
+                -2.65
+              ],
+              [
+                -21,
+                -5.94,
+                -1.75
+              ],
+              [
+                -21,
+                -3.19,
+                -1.75
+              ],
+              [
+                -21,
+                -0.44,
+                -1.75
+              ],
+              [
+                -21,
+                2.31,
+                -1.75
+              ],
+              [
+                -21,
+                5.06,
+                -1.75
+              ]
+            ],
+            "sourceIds": [
+              "mechanical-drawing",
+              "dimension-photo",
+              "current-onboard-resources",
+              "cn-photo-3",
+              "cn-photo-4",
+              "cn-photo-5",
+              "cn-photo-6"
+            ],
+            "allowConnections": false,
+            "basis": "Own31957/31958 source-bound observation frame; original native geometry untouched, no wiring/registry or exact mating acceptance.",
+            "notes": "Own published side slot and case photos, estimated geometry and±1.5mm registration. Case-opening focus only; separate native metal mouth exists. Slot clear does not certify metal insertion or mating."
+          },
+          {
+            "id": "usb-cover",
+            "type": "USB-closed-cover-surface-observation",
+            "parentPart": "estimated-closed-usb-cover",
+            "positionMm": [
+              21.428,
+              -0.44,
+              -2.8
+            ],
+            "normal": [
+              1,
+              0,
+              0
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                21.428,
+                -4.140000000000001,
+                -3.5
+              ],
+              [
+                21.428,
+                -2.29,
+                -3.5
+              ],
+              [
+                21.428,
+                -0.44,
+                -3.5
+              ],
+              [
+                21.428,
+                1.4100000000000001,
+                -3.5
+              ],
+              [
+                21.428,
+                3.2600000000000002,
+                -3.5
+              ],
+              [
+                21.428,
+                -4.140000000000001,
+                -2.8
+              ],
+              [
+                21.428,
+                -2.29,
+                -2.8
+              ],
+              [
+                21.428,
+                -0.44,
+                -2.8
+              ],
+              [
+                21.428,
+                1.4100000000000001,
+                -2.8
+              ],
+              [
+                21.428,
+                3.2600000000000002,
+                -2.8
+              ],
+              [
+                21.428,
+                -4.140000000000001,
+                -2.0999999999999996
+              ],
+              [
+                21.428,
+                -2.29,
+                -2.0999999999999996
+              ],
+              [
+                21.428,
+                -0.44,
+                -2.0999999999999996
+              ],
+              [
+                21.428,
+                1.4100000000000001,
+                -2.0999999999999996
+              ],
+              [
+                21.428,
+                3.2600000000000002,
+                -2.0999999999999996
+              ]
+            ],
+            "sourceIds": [
+              "mechanical-drawing",
+              "dimension-photo",
+              "current-onboard-resources",
+              "cn-photo-3",
+              "cn-photo-4",
+              "cn-photo-5",
+              "cn-photo-6"
+            ],
+            "allowConnections": false,
+            "basis": "Own31957/31958 source-bound observation frame; original native geometry untouched, no wiring/registry or exact mating acceptance.",
+            "notes": "Opaque CLOSED cover surface reference,3um visual separation from generated surfaceX21.425, not an open socket/mating reference. Underlying original USB8 source mouth is separately preserved and covered."
+          }
+        ],
+        "sourceMouths": {
+          "cadRawSha256": "9719b79fd4c1970f1ffbdfd1962787c20bd5d66ad7e61560f762bdecd6d97987",
+          "geometrySha256": "c28a4078d9531a81f0b5522ae1367ae6a68e0897fab4edf9b654a893ef20a578",
+          "sourceAnchors": [
+            {
+              "id": "usb-metal",
+              "sourceComponent": 8,
+              "sourceFace": {
+                "index": 4,
+                "normal": [
+                  0.999999999999999,
+                  1.1924880638499988e-08,
+                  4.371140912995996e-08
+                ],
+                "pointMm": [
+                  19.033726297442634,
+                  -4.784433349831946,
+                  -1.9265308615298595
+                ],
+                "areaMm2": 3.229684559001397,
+                "centroidMm": [
+                  19.033726310023795,
+                  -0.41443335251030455,
+                  -3.406530937663422
+                ],
+                "boundsMm": [
+                  [
+                    19.033726160823015,
+                    -4.884433349834945,
+                    -4.986530861532857
+                  ],
+                  [
+                    19.033726419182884,
+                    4.055566650171055,
+                    -1.8265308615268596
+                  ]
+                ],
+                "wireCount": 2
+              },
+              "normal": [
+                0.999999999999999,
+                1.1924880638499988e-08,
+                4.371140912995996e-08
+              ],
+              "tangent": [
+                -1.1924880638499978e-08,
+                1.0,
+                -5.212533364154112e-16
+              ],
+              "up": [
+                -4.371140912995997e-08,
+                0.0,
+                0.9999999999999991
+              ],
+              "positionMm": [
+                19.033726309738263,
+                -0.41443143969175417,
+                -3.3999991680090065
+              ],
+              "mouthViewSamplesMm": [
+                [
+                  19.03372640589054,
+                  -4.0789197730250875,
+                  -4.599999168009002
+                ],
+                [
+                  19.033726384041266,
+                  -2.2466772730250875,
+                  -4.599999168009003
+                ],
+                [
+                  19.03372636219199,
+                  -0.4144347730250876,
+                  -4.5999991680090035
+                ],
+                [
+                  19.03372634034272,
+                  1.4178077269749128,
+                  -4.599999168009004
+                ],
+                [
+                  19.033726318493446,
+                  3.2500502269749125,
+                  -4.599999168009005
+                ],
+                [
+                  19.0337263587495,
+                  -4.524429773025087,
+                  -3.3999991680090034
+                ],
+                [
+                  19.033726334243873,
+                  -2.4694297730250874,
+                  -3.3999991680090043
+                ],
+                [
+                  19.033726309738242,
+                  -0.41442977302508777,
+                  -3.3999991680090056
+                ],
+                [
+                  19.03372628523261,
+                  1.6405702269749118,
+                  -3.3999991680090065
+                ],
+                [
+                  19.033726260726983,
+                  3.6955702269749127,
+                  -3.3999991680090074
+                ],
+                [
+                  19.03372630077769,
+                  -4.061689773025087,
+                  -2.199999168009005
+                ],
+                [
+                  19.03372627903112,
+                  -2.2380597730250873,
+                  -2.199999168009006
+                ],
+                [
+                  19.033726257284552,
+                  -0.4144297730250873,
+                  -2.199999168009007
+                ],
+                [
+                  19.03372623553798,
+                  1.4092002269749127,
+                  -2.199999168009008
+                ],
+                [
+                  19.03372621379141,
+                  3.2328302269749125,
+                  -2.199999168009009
+                ]
+              ],
+              "checks": [
+                {
+                  "absoluteParentLocalMm": [
+                    19.03372640589054,
+                    -4.0789197730250875,
+                    -4.599999168009002
+                  ],
+                  "tangentUpMm": [
+                    -4.07892,
+                    -4.6
+                  ],
+                  "voidIntervalMm": [
+                    -4.27892,
+                    3.45005
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -8.45785,
+                    -2.45785,
+                    12.53373,
+                    15.93373,
+                    17.93373,
+                    18.80009
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    19.033726384041266,
+                    -2.2466772730250875,
+                    -4.599999168009003
+                  ],
+                  "tangentUpMm": [
+                    -2.2466775,
+                    -4.6
+                  ],
+                  "voidIntervalMm": [
+                    -4.27892,
+                    3.45005
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -8.45785,
+                    -2.45785,
+                    -0.33935,
+                    2.31065,
+                    12.53373,
+                    13.69924
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    19.03372636219199,
+                    -0.4144347730250876,
+                    -4.5999991680090035
+                  ],
+                  "tangentUpMm": [
+                    -0.4144350000000001,
+                    -4.6
+                  ],
+                  "voidIntervalMm": [
+                    -4.27892,
+                    3.45005
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    12.53373,
+                    13.18373,
+                    13.23373,
+                    13.73373,
+                    13.86295,
+                    14.28026
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    19.03372634034272,
+                    1.4178077269749128,
+                    -4.599999168009004
+                  ],
+                  "tangentUpMm": [
+                    1.4178075000000003,
+                    -4.6
+                  ],
+                  "voidIntervalMm": [
+                    -4.27892,
+                    3.45005
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -8.55292,
+                    -8.52792,
+                    -7.89792,
+                    -7.87292,
+                    12.53373,
+                    13.69924
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    19.033726318493446,
+                    3.2500502269749125,
+                    -4.599999168009005
+                  ],
+                  "tangentUpMm": [
+                    3.25005,
+                    -4.6
+                  ],
+                  "voidIntervalMm": [
+                    -4.27892,
+                    3.45005
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    12.53373,
+                    15.93373,
+                    17.93373,
+                    18.80009
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    19.0337263587495,
+                    -4.524429773025087,
+                    -3.3999991680090034
+                  ],
+                  "tangentUpMm": [
+                    -4.52443,
+                    -3.4
+                  ],
+                  "voidIntervalMm": [
+                    -4.72443,
+                    3.89557
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -17.90945,
+                    -17.17689,
+                    -15.17689,
+                    -3.67689,
+                    13.71373,
+                    14.26873
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    19.033726334243873,
+                    -2.4694297730250874,
+                    -3.3999991680090043
+                  ],
+                  "tangentUpMm": [
+                    -2.46943,
+                    -3.4
+                  ],
+                  "voidIntervalMm": [
+                    -4.72443,
+                    3.89557
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -17.53619,
+                    -9.87689,
+                    -7.87689,
+                    -4.07689,
+                    -3.8742,
+                    -3.17569,
+                    7.33113,
+                    7.66113,
+                    8.1495,
+                    8.4795,
+                    12.53373,
+                    18.88373
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    19.033726309738242,
+                    -0.41442977302508777,
+                    -3.3999991680090056
+                  ],
+                  "tangentUpMm": [
+                    -0.4144300000000003,
+                    -3.4
+                  ],
+                  "voidIntervalMm": [
+                    -4.72443,
+                    3.89557
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -17.47689,
+                    -9.87689,
+                    -7.87689,
+                    -4.07689,
+                    -3.8742,
+                    -3.17569,
+                    -1.15167,
+                    -0.84687,
+                    2.04182,
+                    6.04182,
+                    12.53373,
+                    18.88373
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    19.03372628523261,
+                    1.6405702269749118,
+                    -3.3999991680090065
+                  ],
+                  "tangentUpMm": [
+                    1.6405699999999994,
+                    -3.4
+                  ],
+                  "voidIntervalMm": [
+                    -4.72443,
+                    3.89557
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -17.47689,
+                    -9.87689,
+                    -7.87689,
+                    -3.67689,
+                    2.04182,
+                    6.04182,
+                    7.3437,
+                    7.6485,
+                    8.16189,
+                    8.46669,
+                    12.53373,
+                    18.88373
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    19.033726260726983,
+                    3.6955702269749127,
+                    -3.3999991680090074
+                  ],
+                  "tangentUpMm": [
+                    3.69557,
+                    -3.4
+                  ],
+                  "voidIntervalMm": [
+                    -4.72443,
+                    3.89557
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -17.47689,
+                    -3.67689,
+                    1.56048,
+                    1.86528,
+                    2.32248,
+                    2.62728,
+                    3.50912,
+                    3.83912,
+                    4.27112,
+                    4.60112,
+                    5.04592,
+                    5.35072,
+                    5.80792,
+                    6.11272,
+                    9.02108,
+                    9.35108,
+                    9.80848,
+                    10.13848,
+                    13.71373,
+                    14.26872
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    19.03372630077769,
+                    -4.061689773025087,
+                    -2.199999168009005
+                  ],
+                  "tangentUpMm": [
+                    -4.06169,
+                    -2.2
+                  ],
+                  "voidIntervalMm": [
+                    -4.26169,
+                    3.43283
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -4.47689,
+                    -3.52689,
+                    -2.0,
+                    -1.09088,
+                    -1.0,
+                    7.5,
+                    8.5,
+                    12.64775,
+                    18.80481
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    19.03372627903112,
+                    -2.2380597730250873,
+                    -2.199999168009006
+                  ],
+                  "tangentUpMm": [
+                    -2.23806,
+                    -2.2
+                  ],
+                  "voidIntervalMm": [
+                    -4.26169,
+                    3.43283
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -3.67689,
+                    -3.52689,
+                    -2.0,
+                    -1.09088,
+                    -1.0,
+                    7.5,
+                    8.5,
+                    13.28937,
+                    13.88373
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    19.033726257284552,
+                    -0.4144297730250873,
+                    -2.199999168009007
+                  ],
+                  "tangentUpMm": [
+                    -0.41442999999999985,
+                    -2.2
+                  ],
+                  "voidIntervalMm": [
+                    -4.26169,
+                    3.43283
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -3.67689,
+                    -3.52689,
+                    -1.80927,
+                    -1.09088,
+                    8.5,
+                    12.53373,
+                    14.27719
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    19.03372623553798,
+                    1.4092002269749127,
+                    -2.199999168009008
+                  ],
+                  "tangentUpMm": [
+                    1.4092000000000002,
+                    -2.2
+                  ],
+                  "voidIntervalMm": [
+                    -4.26169,
+                    3.43283
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -4.47689,
+                    -3.52689,
+                    7.5,
+                    8.5,
+                    13.28937,
+                    13.88373
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    19.03372621379141,
+                    3.2328302269749125,
+                    -2.199999168009009
+                  ],
+                  "tangentUpMm": [
+                    3.23283,
+                    -2.2
+                  ],
+                  "voidIntervalMm": [
+                    -4.26169,
+                    3.43283
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -3.67689,
+                    -3.52689,
+                    7.5,
+                    8.5,
+                    12.64775,
+                    18.80482
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                }
+              ],
+              "nearClear": 15,
+              "fullNativeOutsideClear": 15,
+              "caseNotYetIncludedInTheseNativeChecks": true,
+              "finiteCameraNotClaimed": true
+            },
+            {
+              "id": "tf-metal",
+              "sourceComponent": 642,
+              "sourceFace": {
+                "index": 259,
+                "normal": [
+                  -0.9999999999999981,
+                  -4.371138828673992e-08,
+                  4.371140912995992e-08
+                ],
+                "pointMm": [
+                  -17.476886289826126,
+                  2.2351089033628404,
+                  -2.650001396782555
+                ],
+                "areaMm2": 4.731000000003545,
+                "centroidMm": [
+                  -17.476886324392872,
+                  2.55524911332531,
+                  -3.120655944799112
+                ],
+                "boundsMm": [
+                  [
+                    -17.476886482811924,
+                    -1.329891096637258,
+                    -3.500001396782554
+                  ],
+                  [
+                    -17.47688614492288,
+                    5.8001089033628395,
+                    -1.8000013967825363
+                  ]
+                ],
+                "wireCount": 1
+              },
+              "normal": [
+                -0.9999999999999981,
+                -4.371138828673992e-08,
+                4.371140912995992e-08
+              ],
+              "tangent": [
+                4.371138828673989e-08,
+                -0.9999999999999991,
+                -1.9106863770402287e-15
+              ],
+              "up": [
+                4.371140912995997e-08,
+                0.0,
+                0.9999999999999991
+              ],
+              "positionMm": [
+                -17.476886177684406,
+                -0.02039243060562023,
+                -2.3399992360606805
+              ],
+              "mouthViewSamplesMm": [
+                [
+                  -17.47688642074166,
+                  5.160109236061042,
+                  -2.7199992360606706
+                ],
+                [
+                  -17.476886320172575,
+                  2.8593567360610437,
+                  -2.719999236060675
+                ],
+                [
+                  -17.47688621960349,
+                  0.5586042360610463,
+                  -2.7199992360606795
+                ],
+                [
+                  -17.476886119034404,
+                  -1.7421482639389516,
+                  -2.7199992360606835
+                ],
+                [
+                  -17.476886018465315,
+                  -4.042900763938949,
+                  -2.719999236060688
+                ],
+                [
+                  -17.476886404131324,
+                  5.160109236061042,
+                  -2.3399992360606703
+                ],
+                [
+                  -17.47688628458068,
+                  2.425109236061044,
+                  -2.3399992360606756
+                ],
+                [
+                  -17.47688616503003,
+                  -0.30989076393895326,
+                  -2.3399992360606805
+                ],
+                [
+                  -17.476886045479382,
+                  -3.0448907639389513,
+                  -2.339999236060686
+                ],
+                [
+                  -17.476885925928737,
+                  -5.779890763938948,
+                  -2.339999236060691
+                ],
+                [
+                  -17.476886387520988,
+                  5.160109236061042,
+                  -1.9599992360606708
+                ],
+                [
+                  -17.476886267970343,
+                  2.425109236061044,
+                  -1.959999236060676
+                ],
+                [
+                  -17.476886148419695,
+                  -0.30989076393895326,
+                  -1.9599992360606813
+                ],
+                [
+                  -17.47688602886905,
+                  -3.0448907639389513,
+                  -1.9599992360606864
+                ],
+                [
+                  -17.4768859093184,
+                  -5.779890763938948,
+                  -1.9599992360606917
+                ]
+              ],
+              "checks": [
+                {
+                  "absoluteParentLocalMm": [
+                    -17.47688642074166,
+                    5.160109236061042,
+                    -2.7199992360606706
+                  ],
+                  "tangentUpMm": [
+                    -5.1601099999999995,
+                    -2.72
+                  ],
+                  "voidIntervalMm": [
+                    -5.36011,
+                    4.2429
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    8.99689,
+                    17.11688
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -17.476886320172575,
+                    2.8593567360610437,
+                    -2.719999236060675
+                  ],
+                  "tangentUpMm": [
+                    -2.8593574999999998,
+                    -2.72
+                  ],
+                  "voidIntervalMm": [
+                    -5.36011,
+                    4.2429
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -14.43373,
+                    -12.53373,
+                    6.94323,
+                    7.70874,
+                    9.0272,
+                    9.22947,
+                    9.87689,
+                    17.11688
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -17.47688621960349,
+                    0.5586042360610463,
+                    -2.7199992360606795
+                  ],
+                  "tangentUpMm": [
+                    -0.558605,
+                    -2.72
+                  ],
+                  "voidIntervalMm": [
+                    -5.36011,
+                    4.2429
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -14.43373,
+                    -12.53373,
+                    -6.04182,
+                    -2.04182,
+                    9.87689,
+                    17.11688
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -17.476886119034404,
+                    -1.7421482639389516,
+                    -2.7199992360606835
+                  ],
+                  "tangentUpMm": [
+                    1.7421474999999997,
+                    -2.72
+                  ],
+                  "voidIntervalMm": [
+                    -5.36011,
+                    4.2429
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -13.88373,
+                    -13.1375,
+                    -6.04182,
+                    -2.04182,
+                    3.67689,
+                    4.47689,
+                    5.37689,
+                    17.13834
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -17.476886018465315,
+                    -4.042900763938949,
+                    -2.719999236060688
+                  ],
+                  "tangentUpMm": [
+                    4.0428999999999995,
+                    -2.72
+                  ],
+                  "voidIntervalMm": [
+                    -5.36011,
+                    4.2429
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -14.43373,
+                    -12.53373,
+                    3.67689,
+                    17.40933
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -17.476886404131324,
+                    5.160109236061042,
+                    -2.3399992360606703
+                  ],
+                  "tangentUpMm": [
+                    -5.1601099999999995,
+                    -2.34
+                  ],
+                  "voidIntervalMm": [
+                    -5.36011,
+                    5.97989
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    6.20325,
+                    6.43783,
+                    7.49809,
+                    7.82444
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -17.47688628458068,
+                    2.425109236061044,
+                    -2.3399992360606756
+                  ],
+                  "tangentUpMm": [
+                    -2.4251099999999997,
+                    -2.34
+                  ],
+                  "voidIntervalMm": [
+                    -5.36011,
+                    5.97989
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -14.4172,
+                    -12.53373,
+                    3.52689,
+                    4.47689
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -17.47688616503003,
+                    -0.30989076393895326,
+                    -2.3399992360606805
+                  ],
+                  "tangentUpMm": [
+                    0.3098900000000002,
+                    -2.34
+                  ],
+                  "voidIntervalMm": [
+                    -5.36011,
+                    5.97989
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -14.4172,
+                    -12.53373,
+                    3.52689,
+                    3.67689,
+                    8.68303,
+                    9.07072
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -17.476886045479382,
+                    -3.0448907639389513,
+                    -2.339999236060686
+                  ],
+                  "tangentUpMm": [
+                    3.0448900000000005,
+                    -2.34
+                  ],
+                  "voidIntervalMm": [
+                    -5.36011,
+                    5.97989
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -14.4172,
+                    -12.53373,
+                    3.52689,
+                    4.47689
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -17.476885925928737,
+                    -5.779890763938948,
+                    -2.339999236060691
+                  ],
+                  "tangentUpMm": [
+                    5.77989,
+                    -2.34
+                  ],
+                  "voidIntervalMm": [
+                    -5.36011,
+                    5.97989
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    3.67689,
+                    6.8196,
+                    13.67689,
+                    14.07689
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -17.476886387520988,
+                    5.160109236061042,
+                    -1.9599992360606708
+                  ],
+                  "tangentUpMm": [
+                    -5.1601099999999995,
+                    -1.96
+                  ],
+                  "voidIntervalMm": [
+                    -5.36011,
+                    5.97989
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -8.5,
+                    -7.5,
+                    3.71689,
+                    4.47689
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -17.476886267970343,
+                    2.425109236061044,
+                    -1.959999236060676
+                  ],
+                  "tangentUpMm": [
+                    -2.4251099999999997,
+                    -1.96
+                  ],
+                  "voidIntervalMm": [
+                    -5.36011,
+                    5.97989
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -19.03373,
+                    -12.53488,
+                    -8.5,
+                    -7.5,
+                    3.52689,
+                    3.67689,
+                    3.71689,
+                    4.47689
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -17.476886148419695,
+                    -0.30989076393895326,
+                    -1.9599992360606813
+                  ],
+                  "tangentUpMm": [
+                    0.3098900000000002,
+                    -1.96
+                  ],
+                  "voidIntervalMm": [
+                    -5.36011,
+                    5.97989
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -19.03373,
+                    -12.60873,
+                    -8.5,
+                    1.72152,
+                    3.52689,
+                    3.67689,
+                    3.71689,
+                    4.47689
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -17.47688602886905,
+                    -3.0448907639389513,
+                    -1.9599992360606864
+                  ],
+                  "tangentUpMm": [
+                    3.0448900000000005,
+                    -1.96
+                  ],
+                  "voidIntervalMm": [
+                    -5.36011,
+                    5.97989
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -19.03373,
+                    -12.66848,
+                    -8.5,
+                    -7.5,
+                    1.0,
+                    2.0,
+                    3.52689,
+                    3.67689,
+                    3.71689,
+                    4.47689
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -17.4768859093184,
+                    -5.779890763938948,
+                    -1.9599992360606917
+                  ],
+                  "tangentUpMm": [
+                    5.77989,
+                    -1.96
+                  ],
+                  "voidIntervalMm": [
+                    -5.36011,
+                    5.97989
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -8.5,
+                    -7.5,
+                    1.0,
+                    2.0,
+                    3.71689,
+                    4.17689,
+                    10.18757,
+                    14.07689
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                }
+              ],
+              "nearClear": 15,
+              "fullNativeOutsideClear": 15,
+              "caseNotYetIncludedInTheseNativeChecks": true,
+              "finiteCameraNotClaimed": true
+            },
+            {
+              "id": "battery",
+              "sourceComponent": 272,
+              "sourceFace": {
+                "index": 1,
+                "normal": [
+                  -0.9999999999999991,
+                  4.371138828673962e-08,
+                  3.821369068379448e-15
+                ],
+                "pointMm": [
+                  -3.092934026465934,
+                  12.478442274465284,
+                  -4.450998980079726
+                ],
+                "areaMm2": 1.8649999999999989,
+                "centroidMm": [
+                  -3.0929340122113924,
+                  12.804548287644424,
+                  -5.76708474245537
+                ],
+                "boundsMm": [
+                  [
+                    -3.0929340319298575,
+                    12.35344229194983,
+                    -7.450998991007556
+                  ],
+                  [
+                    -3.092933940135942,
+                    14.453442309434369,
+                    -4.4509989276260855
+                  ]
+                ],
+                "wireCount": 1
+              },
+              "normal": [
+                -0.9999999999999991,
+                4.371138828673962e-08,
+                3.821369068379448e-15
+              ],
+              "tangent": [
+                -4.371138828673963e-08,
+                -0.9999999999999991,
+                1.6703734713487067e-22
+              ],
+              "up": [
+                3.821369068379452e-15,
+                0.0,
+                1.0000000000000002
+              ],
+              "positionMm": [
+                -3.0929339335793338,
+                14.603440135196454,
+                -5.999999999999991
+              ],
+              "mouthViewSamplesMm": [
+                [
+                  -3.0929338677936977,
+                  16.108440135196453,
+                  -6.79999999999999
+                ],
+                [
+                  -3.0929339006865173,
+                  15.35594013519645,
+                  -6.79999999999999
+                ],
+                [
+                  -3.092933933579337,
+                  14.603440135196452,
+                  -6.79999999999999
+                ],
+                [
+                  -3.0929339664721565,
+                  13.850940135196453,
+                  -6.79999999999999
+                ],
+                [
+                  -3.0929339993649765,
+                  13.098440135196451,
+                  -6.79999999999999
+                ],
+                [
+                  -3.092933866919467,
+                  16.128440135196453,
+                  -5.99999999999999
+                ],
+                [
+                  -3.0929339002494003,
+                  15.36594013519645,
+                  -5.99999999999999
+                ],
+                [
+                  -3.0929339335793338,
+                  14.60344013519645,
+                  -5.99999999999999
+                ],
+                [
+                  -3.0929339669092673,
+                  13.840940135196451,
+                  -5.99999999999999
+                ],
+                [
+                  -3.092934000239201,
+                  13.07844013519645,
+                  -5.99999999999999
+                ],
+                [
+                  -3.0929338677936915,
+                  16.108440135196453,
+                  -5.1999999999999895
+                ],
+                [
+                  -3.092933900686511,
+                  15.35594013519645,
+                  -5.1999999999999895
+                ],
+                [
+                  -3.0929339335793307,
+                  14.603440135196452,
+                  -5.1999999999999895
+                ],
+                [
+                  -3.0929339664721507,
+                  13.850940135196453,
+                  -5.1999999999999895
+                ],
+                [
+                  -3.0929339993649703,
+                  13.098440135196451,
+                  -5.1999999999999895
+                ]
+              ],
+              "checks": [
+                {
+                  "absoluteParentLocalMm": [
+                    -3.0929338677936977,
+                    16.108440135196453,
+                    -6.79999999999999
+                  ],
+                  "tangentUpMm": [
+                    -16.10844,
+                    -6.8
+                  ],
+                  "voidIntervalMm": [
+                    -16.30844,
+                    -12.89844
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -1.00707,
+                    0.09293
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -3.0929339006865173,
+                    15.35594013519645,
+                    -6.79999999999999
+                  ],
+                  "tangentUpMm": [
+                    -15.35594,
+                    -6.8
+                  ],
+                  "voidIntervalMm": [
+                    -16.30844,
+                    -12.89844
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -1.00707,
+                    0.09293
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -3.092933933579337,
+                    14.603440135196452,
+                    -6.79999999999999
+                  ],
+                  "tangentUpMm": [
+                    -14.60344,
+                    -6.8
+                  ],
+                  "voidIntervalMm": [
+                    -16.30844,
+                    -12.89844
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -1.00707,
+                    0.09293
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -3.0929339664721565,
+                    13.850940135196453,
+                    -6.79999999999999
+                  ],
+                  "tangentUpMm": [
+                    -13.850940000000001,
+                    -6.8
+                  ],
+                  "voidIntervalMm": [
+                    -16.30844,
+                    -12.89844
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -1.00707,
+                    0.09293
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -3.0929339993649765,
+                    13.098440135196451,
+                    -6.79999999999999
+                  ],
+                  "tangentUpMm": [
+                    -13.09844,
+                    -6.8
+                  ],
+                  "voidIntervalMm": [
+                    -16.30844,
+                    -12.89844
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -1.00707,
+                    0.09293
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -3.092933866919467,
+                    16.128440135196453,
+                    -5.99999999999999
+                  ],
+                  "tangentUpMm": [
+                    -16.12844,
+                    -6.0
+                  ],
+                  "voidIntervalMm": [
+                    -16.32844,
+                    -12.87844
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -1.00707,
+                    0.09293
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -3.0929339002494003,
+                    15.36594013519645,
+                    -5.99999999999999
+                  ],
+                  "tangentUpMm": [
+                    -15.36594,
+                    -6.0
+                  ],
+                  "voidIntervalMm": [
+                    -16.32844,
+                    -12.87844
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -1.00707,
+                    2.40545
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -3.0929339335793338,
+                    14.60344013519645,
+                    -5.99999999999999
+                  ],
+                  "tangentUpMm": [
+                    -14.603439999999999,
+                    -6.0
+                  ],
+                  "voidIntervalMm": [
+                    -16.32844,
+                    -12.87844
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -1.00707,
+                    0.09293
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -3.0929339669092673,
+                    13.840940135196451,
+                    -5.99999999999999
+                  ],
+                  "tangentUpMm": [
+                    -13.84094,
+                    -6.0
+                  ],
+                  "voidIntervalMm": [
+                    -16.32844,
+                    -12.87844
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -1.00707,
+                    2.40542
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -3.092934000239201,
+                    13.07844013519645,
+                    -5.99999999999999
+                  ],
+                  "tangentUpMm": [
+                    -13.078439999999999,
+                    -6.0
+                  ],
+                  "voidIntervalMm": [
+                    -16.32844,
+                    -12.87844
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -1.00707,
+                    0.09293
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -3.0929338677936915,
+                    16.108440135196453,
+                    -5.1999999999999895
+                  ],
+                  "tangentUpMm": [
+                    -16.10844,
+                    -5.2
+                  ],
+                  "voidIntervalMm": [
+                    -16.30844,
+                    -12.89844
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -16.4945,
+                    -14.1445,
+                    -1.00707,
+                    0.09293
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -3.092933900686511,
+                    15.35594013519645,
+                    -5.1999999999999895
+                  ],
+                  "tangentUpMm": [
+                    -15.35594,
+                    -5.2
+                  ],
+                  "voidIntervalMm": [
+                    -16.30844,
+                    -12.89844
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -16.4945,
+                    -14.1445,
+                    -1.80707,
+                    -1.23306,
+                    -1.00707,
+                    0.09293
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -3.0929339335793307,
+                    14.603440135196452,
+                    -5.1999999999999895
+                  ],
+                  "tangentUpMm": [
+                    -14.60344,
+                    -5.2
+                  ],
+                  "voidIntervalMm": [
+                    -16.30844,
+                    -12.89844
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -16.4945,
+                    -14.1445,
+                    -1.00707,
+                    0.09293
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -3.0929339664721507,
+                    13.850940135196453,
+                    -5.1999999999999895
+                  ],
+                  "tangentUpMm": [
+                    -13.850940000000001,
+                    -5.2
+                  ],
+                  "voidIntervalMm": [
+                    -16.30844,
+                    -12.89844
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -1.80707,
+                    -1.23306,
+                    -1.00707,
+                    0.09293
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                },
+                {
+                  "absoluteParentLocalMm": [
+                    -3.0929339993649703,
+                    13.098440135196451,
+                    -5.1999999999999895
+                  ],
+                  "tangentUpMm": [
+                    -13.09844,
+                    -5.2
+                  ],
+                  "voidIntervalMm": [
+                    -16.30844,
+                    -12.89844
+                  ],
+                  "allNativeNormalCrossingsMm": [
+                    -1.00707,
+                    0.09293
+                  ],
+                  "near19umInwardBlockersQmm": [],
+                  "completeOutsideBlockersQmm": []
+                }
+              ],
+              "nearClear": 15,
+              "fullNativeOutsideClear": 15,
+              "caseNotYetIncludedInTheseNativeChecks": true,
+              "finiteCameraNotClaimed": true
+            }
+          ]
+        },
+        "batteryContactTips": [
+          {
+            "index": 59,
+            "normal": [
+              -0.9999999999999991,
+              4.371138828673962e-08,
+              3.821369068379448e-15
+            ],
+            "pointMm": [
+              -2.5929338406925346,
+              16.72844225260957,
+              -4.450998608533109
+            ],
+            "areaMm2": 0.10000000000000012,
+            "centroidMm": [
+              -2.592933906259617,
+              15.2284423684447,
+              -5.775998739667204
+            ],
+            "boundsMm": [
+              [
+                -2.5929339106307556,
+                15.128442346589017,
+                -6.025998748409477
+              ],
+              [
+                -2.592933901888478,
+                15.328442390300383,
+                -5.525998730924932
+              ]
+            ],
+            "wireCount": 1
+          },
+          {
+            "index": 68,
+            "normal": [
+              -0.9999999999999991,
+              4.371138828673962e-08,
+              3.821369068379448e-15
+            ],
+            "pointMm": [
+              -2.592934026465935,
+              12.47844225260959,
+              -4.450998980079728
+            ],
+            "areaMm2": 0.10000000000000012,
+            "centroidMm": [
+              -2.5929339608988524,
+              13.978442368444705,
+              -5.775998848945622
+            ],
+            "boundsMm": [
+              [
+                -2.592933965269991,
+                13.878442346589022,
+                -6.0259988576878944
+              ],
+              [
+                -2.5929339565277134,
+                14.078442390300388,
+                -5.525998840203349
+              ]
+            ],
+            "wireCount": 1
+          }
+        ],
+        "batteryContactPitchMm": 1.2500000000000007,
+        "nominalBatterySeriesNotExactManufacturer": "MX1.25; actual1.25pitch CAD, exact manufacturer/housing-series/mating not certified.",
+        "rfWholeNativeCoverClosure": {
+          "originalGeometrySha256": "c28a4078d9531a81f0b5522ae1367ae6a68e0897fab4edf9b654a893ef20a578",
+          "testedRfMouthSampleMm": [
+            0.3,
+            20.81,
+            -1.4
+          ],
+          "actualWholeNativeTrianglesAtLip": [
+            {
+              "triangleIndex": 554015,
+              "part": "remaining-manufacturer-components",
+              "zMm": -1.399999976158142,
+              "barycentric": [
+                0.042348625633214565,
+                0.5444389777332718
+              ],
+              "verticesMm": [
+                [
+                  -4.547894064958118e-16,
+                  21.709999084472656,
+                  -1.399999976158142
+                ],
+                [
+                  0.5112582445144653,
+                  21.55068588256836,
+                  -1.399999976158142
+                ],
+                [
+                  0.5112582445144653,
+                  20.06931495666504,
+                  -1.399999976158142
+                ]
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                -1.0
+              ]
+            }
+          ],
+          "independentWholeSourceSolidStates": [
+            {
+              "component": 0,
+              "pointMm": [
+                0.3,
+                20.81,
+                -1.419
+              ],
+              "state": "TopAbs_State.TopAbs_OUT"
+            },
+            {
+              "component": 0,
+              "pointMm": [
+                0.3,
+                20.81,
+                -1.4
+              ],
+              "state": "TopAbs_State.TopAbs_OUT"
+            },
+            {
+              "component": 0,
+              "pointMm": [
+                0.3,
+                20.81,
+                -1.381
+              ],
+              "state": "TopAbs_State.TopAbs_OUT"
+            },
+            {
+              "component": 0,
+              "pointMm": [
+                0.3,
+                20.81,
+                -1.3
+              ],
+              "state": "TopAbs_State.TopAbs_OUT"
+            },
+            {
+              "component": 0,
+              "pointMm": [
+                0.3,
+                20.81,
+                -0.4
+              ],
+              "state": "TopAbs_State.TopAbs_OUT"
+            },
+            {
+              "component": 0,
+              "pointMm": [
+                0.3,
+                20.81,
+                0.1
+              ],
+              "state": "TopAbs_State.TopAbs_IN"
+            },
+            {
+              "component": 645,
+              "pointMm": [
+                0.3,
+                20.81,
+                -1.419
+              ],
+              "state": "TopAbs_State.TopAbs_OUT"
+            },
+            {
+              "component": 645,
+              "pointMm": [
+                0.3,
+                20.81,
+                -1.4
+              ],
+              "state": "TopAbs_State.TopAbs_ON"
+            },
+            {
+              "component": 645,
+              "pointMm": [
+                0.3,
+                20.81,
+                -1.381
+              ],
+              "state": "TopAbs_State.TopAbs_IN"
+            },
+            {
+              "component": 645,
+              "pointMm": [
+                0.3,
+                20.81,
+                -1.3
+              ],
+              "state": "TopAbs_State.TopAbs_IN"
+            },
+            {
+              "component": 645,
+              "pointMm": [
+                0.3,
+                20.81,
+                -0.4
+              ],
+              "state": "TopAbs_State.TopAbs_ON"
+            },
+            {
+              "component": 645,
+              "pointMm": [
+                0.3,
+                20.81,
+                0.1
+              ],
+              "state": "TopAbs_State.TopAbs_OUT"
+            },
+            {
+              "component": 647,
+              "pointMm": [
+                0.3,
+                20.81,
+                -1.419
+              ],
+              "state": "TopAbs_State.TopAbs_OUT"
+            },
+            {
+              "component": 647,
+              "pointMm": [
+                0.3,
+                20.81,
+                -1.4
+              ],
+              "state": "TopAbs_State.TopAbs_OUT"
+            },
+            {
+              "component": 647,
+              "pointMm": [
+                0.3,
+                20.81,
+                -1.381
+              ],
+              "state": "TopAbs_State.TopAbs_OUT"
+            },
+            {
+              "component": 647,
+              "pointMm": [
+                0.3,
+                20.81,
+                -1.3
+              ],
+              "state": "TopAbs_State.TopAbs_OUT"
+            },
+            {
+              "component": 647,
+              "pointMm": [
+                0.3,
+                20.81,
+                -0.4
+              ],
+              "state": "TopAbs_State.TopAbs_OUT"
+            },
+            {
+              "component": 647,
+              "pointMm": [
+                0.3,
+                20.81,
+                0.1
+              ],
+              "state": "TopAbs_State.TopAbs_OUT"
+            }
+          ],
+          "allOriginalSourceGeometryUnchanged": true,
+          "noNormalFlipOrCarrierHiddenOrMoved": true,
+          "ownCoaxApertureVoidNotWholeAssemblyClear": true,
+          "shortRayMayStartInsideOpaque645AndMissItsBoundary": true
+        },
+        "ownVoidNotWholeClear": true,
+        "usbCoverClosedNotInsertionClear": true,
+        "primaryTfFocusCaseOnlyNotMetalMating": true,
+        "internalSourceBoundary": {
+          "battery": {
+            "sourceComponent": 272,
+            "sourcePoseKnownInCad": true,
+            "trueMouthNormal": [
+              -1,
+              0,
+              0
+            ],
+            "contactCount": 2,
+            "actualCadPitchMm": 1.25,
+            "currentProductionInstalledPoseAndManufacturerSeriesStillUnknown": true
+          },
+          "rfCoax": {
+            "sourceComponent": 647,
+            "sourcePoseKnownInCad": true,
+            "trueMouthNormal": [
+              0,
+              0,
+              1
+            ],
+            "sourceSeriesUnknown": true,
+            "coveredByOpticalAndCase": true
+          },
+          "screenFpc": {
+            "occupied": true,
+            "carrierAndMouthFrame": null
+          },
+          "motorPadPair": {
+            "contacts": 2,
+            "native3dAnchor": null
+          },
+          "speakerPadPair": {
+            "contacts": 2,
+            "native3dAnchor": null
+          },
+          "debugPads": {
+            "signals": [
+              "VBUS",
+              "GND",
+              "D+GPIO20",
+              "D-GPIO19",
+              "GPIO15",
+              "GPIO14",
+              "RXD",
+              "TXD",
+              "GND",
+              "3V3"
+            ],
+            "native3dAnchor": null
+          }
+        },
+        "newSourceBindings": [
+          {
+            "modelSourceId": "cn-en-store",
+            "knowledgeSourceId": "visible-cn-en-store",
+            "record": {
+              "id": "visible-cn-en-store",
+              "title": "cn-en-store.html",
+              "url": "https://www.waveshare.net/shop/ESP32-S3-Touch-AMOLED-2.06-EN.htm",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/shop/ESP32-S3-Touch-AMOLED-2.06-EN.htm",
+              "fetchedAt": "2026-12-03T00:32:21.315178Z",
+              "sha256": "63d7d3cd3f9d252c546f062c627a32eefec23a4991739f3e9e71db64c76a94a2",
+              "bytes": 188249,
+              "archiveName": "cn-en-store.html",
+              "mediaType": "text/html",
+              "httpStatus": 200,
+              "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/payload/web/platform/assets/waveshare-esp32-s3-touch-amoled-2-06/cn-en-store.html",
+              "sha256": "63d7d3cd3f9d252c546f062c627a32eefec23a4991739f3e9e71db64c76a94a2",
+              "bytes": 188249
+            },
+            "originalRequestedAt": "2026-12-03T00:32:21.137679Z",
+            "originalFetchedAt": "2026-12-03T00:32:21.315178Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "cn-photo-1",
+            "knowledgeSourceId": "visible-cn-photo-1",
+            "record": {
+              "id": "visible-cn-photo-1",
+              "title": "cn-photo-1.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-1.jpg",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-1.jpg",
+              "fetchedAt": "2026-12-03T00:37:17.294663Z",
+              "sha256": "8a4f1be1840e9911c1de33e71f6d36b9f3cf8a96ac65218a1688b572869a72b4",
+              "bytes": 237200,
+              "archiveName": "cn-photo-1.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/payload/web/platform/assets/waveshare-esp32-s3-touch-amoled-2-06/cn-photo-1.jpg",
+              "sha256": "8a4f1be1840e9911c1de33e71f6d36b9f3cf8a96ac65218a1688b572869a72b4",
+              "bytes": 237200
+            },
+            "originalRequestedAt": "2026-12-03T00:37:17.175352Z",
+            "originalFetchedAt": "2026-12-03T00:37:17.294663Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "cn-photo-2",
+            "knowledgeSourceId": "visible-cn-photo-2",
+            "record": {
+              "id": "visible-cn-photo-2",
+              "title": "cn-photo-2.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-2.jpg",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-2.jpg",
+              "fetchedAt": "2026-12-03T00:37:17.346265Z",
+              "sha256": "2478f751c1d9bfb82e0a58a6e6dfbed188b435d1510d3f35c0fc429761bea03b",
+              "bytes": 145354,
+              "archiveName": "cn-photo-2.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/payload/web/platform/assets/waveshare-esp32-s3-touch-amoled-2-06/cn-photo-2.jpg",
+              "sha256": "2478f751c1d9bfb82e0a58a6e6dfbed188b435d1510d3f35c0fc429761bea03b",
+              "bytes": 145354
+            },
+            "originalRequestedAt": "2026-12-03T00:37:17.175927Z",
+            "originalFetchedAt": "2026-12-03T00:37:17.346265Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "cn-photo-3",
+            "knowledgeSourceId": "visible-cn-photo-3",
+            "record": {
+              "id": "visible-cn-photo-3",
+              "title": "cn-photo-3.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-3.jpg?v=2605061",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-3.jpg?v=2605061",
+              "fetchedAt": "2026-12-03T00:32:21.295512Z",
+              "sha256": "4b476dbc18a939a5e4c560ce985643a194559bdb92adcd7cc329d0fd1193a042",
+              "bytes": 157067,
+              "archiveName": "cn-photo-3.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/payload/web/platform/assets/waveshare-esp32-s3-touch-amoled-2-06/cn-photo-3.jpg",
+              "sha256": "4b476dbc18a939a5e4c560ce985643a194559bdb92adcd7cc329d0fd1193a042",
+              "bytes": 157067
+            },
+            "originalRequestedAt": "2026-12-03T00:32:21.137195Z",
+            "originalFetchedAt": "2026-12-03T00:32:21.295512Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "cn-photo-4",
+            "knowledgeSourceId": "visible-cn-photo-4",
+            "record": {
+              "id": "visible-cn-photo-4",
+              "title": "cn-photo-4.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-4.jpg?v=260506",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-4.jpg?v=260506",
+              "fetchedAt": "2026-12-03T00:32:21.337115Z",
+              "sha256": "6255e8aa0af168ce7f2a3bdeeb33532ecb2e7e42406a781452fdfbd1eeb63a67",
+              "bytes": 142705,
+              "archiveName": "cn-photo-4.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/payload/web/platform/assets/waveshare-esp32-s3-touch-amoled-2-06/cn-photo-4.jpg",
+              "sha256": "6255e8aa0af168ce7f2a3bdeeb33532ecb2e7e42406a781452fdfbd1eeb63a67",
+              "bytes": 142705
+            },
+            "originalRequestedAt": "2026-12-03T00:32:21.137501Z",
+            "originalFetchedAt": "2026-12-03T00:32:21.337115Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "cn-photo-5",
+            "knowledgeSourceId": "visible-cn-photo-5",
+            "record": {
+              "id": "visible-cn-photo-5",
+              "title": "cn-photo-5.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-5.jpg",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-5.jpg",
+              "fetchedAt": "2026-12-03T00:32:21.293122Z",
+              "sha256": "1f7fac4dfca69ed91fad130f07c97bcac8b4032963f0c2281e28ef84a168edb1",
+              "bytes": 92928,
+              "archiveName": "cn-photo-5.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/payload/web/platform/assets/waveshare-esp32-s3-touch-amoled-2-06/cn-photo-5.jpg",
+              "sha256": "1f7fac4dfca69ed91fad130f07c97bcac8b4032963f0c2281e28ef84a168edb1",
+              "bytes": 92928
+            },
+            "originalRequestedAt": "2026-12-03T00:32:21.137575Z",
+            "originalFetchedAt": "2026-12-03T00:32:21.293122Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "cn-photo-6",
+            "knowledgeSourceId": "visible-cn-photo-6",
+            "record": {
+              "id": "visible-cn-photo-6",
+              "title": "cn-photo-6.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-6.jpg?v=260506",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-6.jpg?v=260506",
+              "fetchedAt": "2026-12-03T00:32:21.350864Z",
+              "sha256": "c54c6d9ac9776ff193e556131dc7d35eb4c6b0335b5f172a7abfcd8a4fcb7fb1",
+              "bytes": 163537,
+              "archiveName": "cn-photo-6.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/payload/web/platform/assets/waveshare-esp32-s3-touch-amoled-2-06/cn-photo-6.jpg",
+              "sha256": "c54c6d9ac9776ff193e556131dc7d35eb4c6b0335b5f172a7abfcd8a4fcb7fb1",
+              "bytes": 163537
+            },
+            "originalRequestedAt": "2026-12-03T00:32:21.137627Z",
+            "originalFetchedAt": "2026-12-03T00:32:21.350864Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "cn-store",
+            "knowledgeSourceId": "visible-cn-store",
+            "record": {
+              "id": "visible-cn-store",
+              "title": "cn-store.html",
+              "url": "https://www.waveshare.net/shop/ESP32-S3-Touch-AMOLED-2.06.htm",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/shop/ESP32-S3-Touch-AMOLED-2.06.htm",
+              "fetchedAt": "2026-12-03T00:31:47.038717Z",
+              "sha256": "c1bf47db24251bdcbc18870d0311d80f435fe284ea696082473f8c1a788e3690",
+              "bytes": 168712,
+              "archiveName": "cn-store.html",
+              "mediaType": "text/html",
+              "httpStatus": 200,
+              "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/payload/web/platform/assets/waveshare-esp32-s3-touch-amoled-2-06/cn-store.html",
+              "sha256": "c1bf47db24251bdcbc18870d0311d80f435fe284ea696082473f8c1a788e3690",
+              "bytes": 168712
+            },
+            "originalRequestedAt": "2026-12-03T00:31:46.882642Z",
+            "originalFetchedAt": "2026-12-03T00:31:47.038717Z",
+            "captureKind": "owned-raw-http-body"
+          },
+          {
+            "modelSourceId": "current-exact-overview",
+            "knowledgeSourceId": "visible-current-exact-overview",
+            "record": {
+              "id": "visible-current-exact-overview",
+              "title": "current-exact-overview.html",
+              "url": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06",
+              "fetchedAt": "2026-12-02T05:36:48.413758Z",
+              "sha256": "2c072ff739affcce267ae323e2fc5ee3238d4138b49176edb49db1cce804a10b",
+              "bytes": 74680,
+              "archiveName": "current-exact-overview.html",
+              "mediaType": "text/html; charset=utf-8",
+              "httpStatus": 200,
+              "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/payload/web/platform/assets/waveshare-esp32-s3-touch-amoled-2-06/current-exact-overview.html",
+              "sha256": "2c072ff739affcce267ae323e2fc5ee3238d4138b49176edb49db1cce804a10b",
+              "bytes": 74680
+            },
+            "originalRequestedAt": "2026-12-02T05:36:47.988220Z",
+            "originalFetchedAt": "2026-12-02T05:36:48.413758Z",
+            "captureKind": "adopted-earlier-frozen-raw-http-body"
+          },
+          {
+            "modelSourceId": "current-exact-resources",
+            "knowledgeSourceId": "visible-current-exact-resources",
+            "record": {
+              "id": "visible-current-exact-resources",
+              "title": "current-exact-resources.html",
+              "url": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06/Resources-And-Documents",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06/Resources-And-Documents",
+              "fetchedAt": "2026-12-02T05:36:48.527746Z",
+              "sha256": "74f22118600681f9c870a40061f5d5cd0912610b320a88a824da284919f15247",
+              "bytes": 102702,
+              "archiveName": "current-exact-resources.html",
+              "mediaType": "text/html; charset=utf-8",
+              "httpStatus": 200,
+              "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/payload/web/platform/assets/waveshare-esp32-s3-touch-amoled-2-06/current-exact-resources.html",
+              "sha256": "74f22118600681f9c870a40061f5d5cd0912610b320a88a824da284919f15247",
+              "bytes": 102702
+            },
+            "originalRequestedAt": "2026-12-02T05:36:48.229897Z",
+            "originalFetchedAt": "2026-12-02T05:36:48.527746Z",
+            "captureKind": "adopted-earlier-frozen-raw-http-body"
+          },
+          {
+            "modelSourceId": "current-onboard-resources",
+            "knowledgeSourceId": "visible-current-onboard-resources",
+            "record": {
+              "id": "visible-current-onboard-resources",
+              "title": "current-onboard-resources.webp",
+              "url": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-AMOLED-2.06-details-intro-23528f4631181e78d6fe0ccf3a9029e3.webp",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-AMOLED-2.06-details-intro-23528f4631181e78d6fe0ccf3a9029e3.webp",
+              "fetchedAt": "2026-12-02T05:42:30.937566Z",
+              "sha256": "f7b51ab8b451ff5df110cb436f310bb101376b5262ab16724033f63803b8aebe",
+              "bytes": 15390,
+              "archiveName": "current-onboard-resources.webp",
+              "mediaType": "image/webp",
+              "httpStatus": 200,
+              "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/payload/web/platform/assets/waveshare-esp32-s3-touch-amoled-2-06/current-onboard-resources.webp",
+              "sha256": "f7b51ab8b451ff5df110cb436f310bb101376b5262ab16724033f63803b8aebe",
+              "bytes": 15390
+            },
+            "originalRequestedAt": "2026-12-02T05:42:30.720176Z",
+            "originalFetchedAt": "2026-12-02T05:42:30.937566Z",
+            "captureKind": "adopted-earlier-frozen-raw-http-body"
+          },
+          {
+            "modelSourceId": "current-interface-map",
+            "knowledgeSourceId": "visible-current-interface-map",
+            "record": {
+              "id": "visible-current-interface-map",
+              "title": "current-interface-map.webp",
+              "url": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-AMOLED-2.06-details-inter-41ffaa4cd3c631aa34ca153e4e4778b6.webp",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-AMOLED-2.06-details-inter-41ffaa4cd3c631aa34ca153e4e4778b6.webp",
+              "fetchedAt": "2026-12-02T05:42:31.415386Z",
+              "sha256": "be8aedc41129a5e5352587632bf75aa85204e334e27f0acd64851650b443a0ef",
+              "bytes": 56274,
+              "archiveName": "current-interface-map.webp",
+              "mediaType": "image/webp",
+              "httpStatus": 200,
+              "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/payload/web/platform/assets/waveshare-esp32-s3-touch-amoled-2-06/current-interface-map.webp",
+              "sha256": "be8aedc41129a5e5352587632bf75aa85204e334e27f0acd64851650b443a0ef",
+              "bytes": 56274
+            },
+            "originalRequestedAt": "2026-12-02T05:42:30.937803Z",
+            "originalFetchedAt": "2026-12-02T05:42:31.415386Z",
+            "captureKind": "adopted-earlier-frozen-raw-http-body"
+          },
+          {
+            "modelSourceId": "current-schematic",
+            "knowledgeSourceId": "visible-current-schematic",
+            "record": {
+              "id": "visible-current-schematic",
+              "title": "current-schematic.pdf",
+              "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/main/hardware/schematic/ESP32-S3-Touch-AMOLED-2.06-Schematic-V1.0.pdf",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/main/hardware/schematic/ESP32-S3-Touch-AMOLED-2.06-Schematic-V1.0.pdf",
+              "fetchedAt": "2026-12-02T05:42:32.456905Z",
+              "sha256": "6d531fb458863c666210c92294a07204d675bcb7997a54fc219d92fadbbacf9d",
+              "bytes": 1347665,
+              "archiveName": "current-schematic.pdf",
+              "mediaType": "application/octet-stream",
+              "httpStatus": 200,
+              "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+            },
+            "rawBodyOwner": {
+              "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/payload/web/platform/assets/waveshare-esp32-s3-touch-amoled-2-06/current-schematic.pdf",
+              "sha256": "6d531fb458863c666210c92294a07204d675bcb7997a54fc219d92fadbbacf9d",
+              "bytes": 1347665
+            },
+            "originalRequestedAt": "2026-12-02T05:42:31.399825Z",
+            "originalFetchedAt": "2026-12-02T05:42:32.456905Z",
+            "captureKind": "adopted-earlier-frozen-raw-http-body"
+          }
+        ],
+        "legacyBodyDebt": {
+          "beforeSha256": "fbceb6e3e1c19b4ffa50eae0f368b9b7db5515a9e7842124c322b87a01e55d64",
+          "originalSourceRows": 11,
+          "originalFetchedRows": 9,
+          "baselineUnlocatedFetchedRowsInOwnedBefore": 9,
+          "newSourcesLocateOldRows": [],
+          "remainingRowsInBoundedLocalRegistry": 9,
+          "notGlobalCasClosure": true
+        },
+        "baselineUnresolvedFetchedKbRows": 9,
+        "remainingUnresolvedFetchedKbRows": 9,
+        "newOwnedHttpRequests": 8,
+        "newSuccessfulOwnedCaptures": 8,
+        "newSuccessfulBodiesAdopted": 8,
+        "adoptedEarlierFrozenBodies": 5,
+        "unusedOwnedSuccessfulBodies": 0,
+        "failedOwnedHttpRequests": 0,
+        "newFetchedSourceRecords": 13,
+        "newElectricalEndpoints": 0,
+        "newRuntimeBridgeTransportOrWiringPermissions": 0,
+        "actualBrowserSummary": {
+          "affectedCatalogIds": [
+            "waveshare-esp32-s3-touch-amoled-2-06",
+            "waveshare-esp32-s3-touch-amoled-2-06-sku-31958"
+          ],
+          "sharedPhysicalModelCount": 1,
+          "fixedCoherentCoreCommit": "8107aec7159c502402390518ddb869e8e4cbcf3e",
+          "actualLoadedModulesPerVariant": 161,
+          "actualFactorySha256": "3c42e2628839c8c7d74e5c156362b3eb3a139c67aae0c524860653661de8a462",
+          "actualModelSha256": "67852bac57f802309e0c66f763ca5a16d87966d1a4bf8b89989f5a58c1db3e32",
+          "actualModelPlanSha256": "a2e6b6a6de5e4c86b0384c233106635c7d95170d7aaaf3092efcc296a63be472",
+          "actualGeometrySha256": "83949089f4c35d08f5f8efa6284912c6651c474112b378ee2ec35662fbc3911a",
+          "actualGeometryBytes": 10920635,
+          "nativeSourceComponents": 653,
+          "originalNativeGroups": 5,
+          "newEstimatedParts": 11,
+          "explicitSourcePcbRoleCorrection": true,
+          "sourceAnchorCount": 6,
+          "absoluteMouthSamples": 91,
+          "rotationAndExplosionPoses": 8,
+          "finiteCases": 36,
+          "finiteClear": 18,
+          "actualFiniteGpuSamples": 546,
+          "falseFiniteClear": 0,
+          "fullNormal100mmBlockedSamples": 46,
+          "twoInputBeforeGpuRows": 160,
+          "twoInputAfterGpuRows": 160,
+          "strictInteriorAfterGpuPass": 148,
+          "preSeatFourEdgesActualGapRetained": true,
+          "actualGlassPerimeterAfterNoFarRearLeakSamples": 336,
+          "actualHighRimTriangles": 112,
+          "estimatedSupportActualNativeSampledInteriors": 0,
+          "actualViewerFloat32PartsCompared": 16,
+          "ordinaryEnSelectionsPerVariant": 6,
+          "ordinaryInspection100Then0": true,
+          "oneShellThreePalettesOtherFifteenMaterialsExact": true,
+          "newElectricalEndpoints": 0,
+          "newWiringChoices": 0,
+          "prospectiveCatalogSchemaBeforeErrors": 0,
+          "prospectiveCatalogSchemaAfterErrors": 0,
+          "newOwnedHttpCaptures": 8,
+          "earlierFrozenBodyAdoptions": 5,
+          "newFetchedSourceRecordsPerModel": 13,
+          "unresolvedOldKbFetchedLocalRowsPerVariant": 9,
+          "newFirmwareExecution": false,
+          "wholeProductAccepted": false
+        },
+        "evidence": {
+          "asset-change-plan.json": {
+            "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/asset-change-plan.json",
+            "sha256": "4b413716ff597b66cf12856a2d8b8ea77faa84045118ad26fd97b7b330131415",
+            "bytes": 10557
+          },
+          "catalog-change-plan.json": {
+            "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/catalog-change-plan.json",
+            "sha256": "dc1fce85f0042e711522bcb4aea38044f909d81ee7d6293e82d2c95d7f3550ef",
+            "bytes": 82544
+          },
+          "source-checks.json": {
+            "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/source-checks.json",
+            "sha256": "d5741733538e989fc14dc12aaabd30952792d2825dbcd6e4337aefd99caea4eb",
+            "bytes": 880
+          },
+          "source-measurements.json": {
+            "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/source-measurements.json",
+            "sha256": "d6c163e77b6eff9f3e5355d55b9ef586ba1d093495bac44d794d1f10e89a9aaa",
+            "bytes": 125103
+          },
+          "browser-summary.json": {
+            "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/browser-summary.json",
+            "sha256": "3151ece948d0c8fc8f58d8dca9942fb68dc4ea9acd85b7daf16b93d9436f8d4a",
+            "bytes": 1877
+          },
+          "browser-checks.json": {
+            "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/browser-checks.json",
+            "sha256": "1a8e2e0bb2c8b813cba0fe95a2e6949fe8f3d5c562554c8dc7d222d07192fcd9",
+            "bytes": 487688
+          },
+          "workbench-main-en.json": {
+            "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/workbench-main-en.json",
+            "sha256": "57841652095b8a393659ece1c63e9972827d99b5215b9e30624e626de8df62ac",
+            "bytes": 31587
+          },
+          "workbench-envariant-en.json": {
+            "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/workbench-envariant-en.json",
+            "sha256": "bf4f7b6da1a1432676fd6fcbb17ce2b9884f3d7975004c2894e0067b9d34a3ba",
+            "bytes": 31677
+          },
+          "glass-seat-palette-browser.json": {
+            "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/glass-seat-palette-browser.json",
+            "sha256": "346c5e6d054d44ba436dda85b662c4667b66a6cb821c042e6a1f575fdb0acd32",
+            "bytes": 119418
+          },
+          "glass-seat-source-checks.json": {
+            "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/glass-seat-source-checks.json",
+            "sha256": "034114e43d1f3326b8e74485f427cc28d47dd6a18223c202827dcefcc91750e3",
+            "bytes": 203068
+          },
+          "independent-source-replay.json": {
+            "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/independent-source-replay.json",
+            "sha256": "094ef41f9c57ca3b2ef94e4d178151ff4e41df0bcae48f3107482e03771b31f4",
+            "bytes": 83063
+          },
+          "replay-checks.json": {
+            "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/replay-checks.json",
+            "sha256": "eb5a2505a7c3f6376dd081b4fb5f166d70ce82a43c697b61a5e28a062cd93357",
+            "bytes": 6495
+          },
+          "negative-and-limitations.json": {
+            "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/negative-and-limitations.json",
+            "sha256": "3389a6cf26faf1e1037a418b0638e83366c6a4b6b423ad609a14a033aacac67f",
+            "bytes": 1996
+          },
+          "public-evidence-manifest.json": {
+            "commit": "41d18f692f265ec1e1bee2eaa449cfdb2bfb65a7",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/s3touchamoled206-case-ports/public-evidence-manifest.json",
+            "sha256": "c299ce29b91cf4922ac2f4b9f9eb3892e0606361b2e4635b9497cd3c923f2d30",
+            "bytes": 10529
+          }
+        },
+        "limits": {
+          "originalNative653Untouched": true,
+          "sourcePhysicalBoundaries": [
+            "RF own recess is OUT, but original native645 covers all16 samples immediately above lip; short front-face ray from inside cover is not clearance.",
+            "Closed USB plug and finished shell intentionally block original metal USB and internal BAT; no new wire permissions.",
+            "TF front lock ear is .7mm ahead of main metal mouth; mouth datum is actual main lip, not ear.",
+            "Original battery tail/backwall and TF plastic floor candidate points classified IN and rejected.",
+            "Native FPC/speaker/motor/debug pad actual3D carriers/contact frames and current production population remain unknown.",
+            "Wiki TF SPI pin/mode vs historical catalog SDMMC scope conflict preserved, no runtime transport update."
+          ],
+          "estimatedExteriorBoundaries": [
+            "All11 exterior/band parts are estimates from own31957/31958 sources, material unspecified, no related1.43 CNC attribution.",
+            "Body42x50.8x12.9 versus original optical-rim-to-rear13.6 distinct. Fine case registration/depth approximately±1.5mm, not manufacturing tolerance.",
+            "Old smooth loft44.79x53.588 overshoot and buried actuators rejected; actual corrected body envelope verified.",
+            "Band published250mm/22mm retained; length split116+69.2+14+50.8 and curled pose estimated, no wrist or closure fit.",
+            "17 long holes and6 short holes independently counted; single-row threshold5 negative and additional dark/covered holes unknown.",
+            "Initial cavity had genuine four-edge leaks. Source56vertex glass outline now constrains cavity/support. 0.01mm computational gap below nativeglassbase.9 is not measured manufacturing clearance."
+          ],
+          "sourceRights": "Original manufacturer rights and unknown redistribution licence remain; no source-rights cleansing.",
+          "bodyDebt": "Each original KB has9 fetched rows unlocated within owned bounded source inputs, unchanged after adoption; not a global CAS claim.",
+          "wholeProductAccepted": false
+        },
+        "wholeProductAccepted": false
+      },
+      "method": "核对31957／31958自身商品页、尺寸／原理图与原生653组件，独立STEP口沿／法向／空腔分类及原生float32重放。真AA源面Z1.95加.008视觉分离，保留原高边框Z2与AA尺寸；按玻璃56点轮廓补估算支撑，保留原缺缝负例。完整8107运行时36有限相机546GPU样点、8旋转展开、91口沿、两款普通界面及161模块实核，原CAD不移件／隐藏／缩放。",
+      "uncertainty": "外壳细壁／深度／照片配准约±1.5mm，带长拆分和佩戴姿态估算，非制造／插合认证。RF自身空腔被原生645覆盖且光学层遮挡，短线段漏检不代表有限相机可见。USB盖关闭，BAT壳内；精确电池系列／极性到触点／同轴系列／当前版本未知。FPC、马达／扬声器和调试焊盘三维载体／法向未定；TF来源SPI与旧SDMMC范围冲突保留，无新固件执行。",
+      "notes": "旧facts/sources/assets/runtime/revisions/unknowns/UTC原样保留，只新增派生事实与13个真实body来源。8个新实取加5个早期body不等于13次新抓取。每份旧9条本地body债仍9，不外推全局CAS缺件或版权清零。新增观察项不进入电气图；整机仍partial。"
+    }
+  ],
+  "revisions": [],
+  "sources": [
+    {
+      "id": "official-store",
+      "title": "官方商品页与精确SKU选项",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-s3-touch-amoled-2.06.htm",
+      "kind": "storefront",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:32:54Z",
+      "sha256": "60c12732273e6bd21c7d066c80baf403bf276e4d19e2f931959e61d0be0dc8bb",
+      "bytes": 327830,
+      "archiveName": "store-response-not-retained.html",
+      "notes": "原HTTP响应的字节哈希；原始商店HTML含匿名会话值，Git仅保留无会话值的SKU抽取与收据。",
+      "resolvedUrl": "https://www.waveshare.com/product/esp32-related/esp32-s3-touch-amoled-2.06.htm"
+    },
+    {
+      "id": "official-overview",
+      "title": "官方型号、容量、接口与屏幕规格",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06",
+      "kind": "documentation",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:33:27Z",
+      "sha256": "fa70dc38a1c3582fcd6800461b2b688136a98efca998a6b217524fa4903cd2af",
+      "bytes": 73770,
+      "archiveName": "esp32-s3-touch-amoled-2-06-overview.html",
+      "notes": "原始文档响应收据；可核对厂家URL与curated inventory。",
+      "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06"
+    },
+    {
+      "id": "board-source-0",
+      "title": "固定提交：README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/3de8684cc3b27a8b6aa920157ecf399287528181/README.md",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:45:45Z",
+      "sha256": "7a60a5ba88a174382354d70cc73400bda6ece58d4c02928fb54a9f580dc260d0",
+      "bytes": 5167,
+      "archiveName": "7a60a5ba88a17438-README.md.gz",
+      "notes": "原始内容以gzip保留于docs/research/waveshare-s3-20261123；压缩包与源字节分别有SHA-256。",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/3de8684cc3b27a8b6aa920157ecf399287528181/README.md",
+      "revision": {
+        "gitCommit": "3de8684cc3b27a8b6aa920157ecf399287528181"
+      }
+    },
+    {
+      "id": "board-source-1",
+      "title": "固定提交：examples/arduino/libraries/board_config/pin_config.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/3de8684cc3b27a8b6aa920157ecf399287528181/examples/arduino/libraries/board_config/pin_config.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:45:45Z",
+      "sha256": "31cd73b827854c1409b16e439193d8c45f3020227323e3bd1f81deb8ae8c50a0",
+      "bytes": 419,
+      "archiveName": "31cd73b827854c14-pin_config.h.gz",
+      "notes": "原始内容以gzip保留于docs/research/waveshare-s3-20261123；压缩包与源字节分别有SHA-256。",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/3de8684cc3b27a8b6aa920157ecf399287528181/examples/arduino/libraries/board_config/pin_config.h",
+      "revision": {
+        "gitCommit": "3de8684cc3b27a8b6aa920157ecf399287528181"
+      }
+    },
+    {
+      "id": "board-source-2",
+      "title": "固定提交：examples/factory/components/waveshare__esp32_s3_touch_amoled_2_06/include/bsp/display.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/3de8684cc3b27a8b6aa920157ecf399287528181/examples/factory/components/waveshare__esp32_s3_touch_amoled_2_06/include/bsp/display.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:45:45Z",
+      "sha256": "2a04c92f686a84456a25820337ab4a7f09c0d7f30b8b0112b8d3b53134e9c3a1",
+      "bytes": 3440,
+      "archiveName": "2a04c92f686a8445-display.h.gz",
+      "notes": "原始内容以gzip保留于docs/research/waveshare-s3-20261123；压缩包与源字节分别有SHA-256。",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/3de8684cc3b27a8b6aa920157ecf399287528181/examples/factory/components/waveshare__esp32_s3_touch_amoled_2_06/include/bsp/display.h",
+      "revision": {
+        "gitCommit": "3de8684cc3b27a8b6aa920157ecf399287528181"
+      }
+    },
+    {
+      "id": "board-source-3",
+      "title": "固定提交：examples/factory/components/waveshare__esp32_s3_touch_amoled_2_06/include/bsp/esp32_s3_touch_amoled_2_06.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/3de8684cc3b27a8b6aa920157ecf399287528181/examples/factory/components/waveshare__esp32_s3_touch_amoled_2_06/include/bsp/esp32_s3_touch_amoled_2_06.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:45:45Z",
+      "sha256": "ab85b6b1685d12fdb581d53fd21f27aa3397d27e2b42a54844175ced13c4dca5",
+      "bytes": 10885,
+      "archiveName": "ab85b6b1685d12fd-esp32_s3_touch_amoled_2_06.h.gz",
+      "notes": "原始内容以gzip保留于docs/research/waveshare-s3-20261123；压缩包与源字节分别有SHA-256。",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/3de8684cc3b27a8b6aa920157ecf399287528181/examples/factory/components/waveshare__esp32_s3_touch_amoled_2_06/include/bsp/esp32_s3_touch_amoled_2_06.h",
+      "revision": {
+        "gitCommit": "3de8684cc3b27a8b6aa920157ecf399287528181"
+      }
+    },
+    {
+      "id": "board-source-4",
+      "title": "固定提交：firmware/README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/3de8684cc3b27a8b6aa920157ecf399287528181/firmware/README.md",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:45:45Z",
+      "sha256": "2dbeac5f56969b04bcb156b199d07681438a42067a4cf4a974d6df48b8b19f9e",
+      "bytes": 669,
+      "archiveName": "2dbeac5f56969b04-README.md.gz",
+      "notes": "原始内容以gzip保留于docs/research/waveshare-s3-20261123；压缩包与源字节分别有SHA-256。",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/3de8684cc3b27a8b6aa920157ecf399287528181/firmware/README.md",
+      "revision": {
+        "gitCommit": "3de8684cc3b27a8b6aa920157ecf399287528181"
+      }
+    },
+    {
+      "id": "board-source-5",
+      "title": "固定提交：firmware/README_ZH.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/3de8684cc3b27a8b6aa920157ecf399287528181/firmware/README_ZH.md",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:45:45Z",
+      "sha256": "f1d59db4b472041a4024d6b89d32b205a8fee7c18c4e48468e090fb4542737a2",
+      "bytes": 662,
+      "archiveName": "f1d59db4b472041a-README_ZH.md.gz",
+      "notes": "原始内容以gzip保留于docs/research/waveshare-s3-20261123；压缩包与源字节分别有SHA-256。",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/3de8684cc3b27a8b6aa920157ecf399287528181/firmware/README_ZH.md",
+      "revision": {
+        "gitCommit": "3de8684cc3b27a8b6aa920157ecf399287528181"
+      }
+    },
+    {
+      "id": "uiflow-tree",
+      "title": "UIFlow 固定板树调查",
+      "url": "https://github.com/m5stack/uiflow-micropython/tree/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6",
+      "kind": "pinned-source-tree-inspection",
+      "status": "linked",
+      "notes": "完整固定提交板树的生成检查收据见 docs/platform/research/waveshare-shared-ecosystem-sources；不是HTTP原文。"
+    },
+    {
+      "id": "xiaozhi-tree",
+      "title": "小智固定板树调查",
+      "url": "https://github.com/78/xiaozhi-esp32/tree/92d400d6374bbe750e0a0188fa969fc4042820c2/main/boards/waveshare",
+      "kind": "pinned-source-tree-inspection",
+      "status": "linked",
+      "notes": "精确目标目录与型号关联须独立检查；不使用generic镜像替换。"
+    },
+    {
+      "id": "firmware-a70e1c14228a",
+      "title": "ESP32-S3-Touch-AMOLED-2.06_FactoryOnly_20261016.bin",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/3de8684cc3b27a8b6aa920157ecf399287528181/firmware/ESP32-S3-Touch-AMOLED-2.06_FactoryOnly_20261016.bin",
+      "kind": "original-manufacturer-binary",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T16:52:26Z",
+      "sha256": "a70e1c14228a6a8ae4f53b1a11fbe356c0043a5c64365820a6f32497a248aa51",
+      "bytes": 16777216,
+      "archiveName": "ESP32-S3-Touch-AMOLED-2.06_FactoryOnly_20261016.bin",
+      "notes": "下载并检查原始镜像字节，BIN未收入Git；结构检查详情在firmware-manifest.json。",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/3de8684cc3b27a8b6aa920157ecf399287528181/firmware/ESP32-S3-Touch-AMOLED-2.06_FactoryOnly_20261016.bin",
+      "revision": {
+        "gitCommit": "3de8684cc3b27a8b6aa920157ecf399287528181"
+      }
+    },
+    {
+      "id": "visible-cn-en-store",
+      "title": "cn-en-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-S3-Touch-AMOLED-2.06-EN.htm",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/shop/ESP32-S3-Touch-AMOLED-2.06-EN.htm",
+      "fetchedAt": "2026-12-03T00:32:21.315178Z",
+      "sha256": "63d7d3cd3f9d252c546f062c627a32eefec23a4991739f3e9e71db64c76a94a2",
+      "bytes": 188249,
+      "archiveName": "cn-en-store.html",
+      "mediaType": "text/html",
+      "httpStatus": 200,
+      "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-cn-photo-1",
+      "title": "cn-photo-1.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-1.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-1.jpg",
+      "fetchedAt": "2026-12-03T00:37:17.294663Z",
+      "sha256": "8a4f1be1840e9911c1de33e71f6d36b9f3cf8a96ac65218a1688b572869a72b4",
+      "bytes": 237200,
+      "archiveName": "cn-photo-1.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-cn-photo-2",
+      "title": "cn-photo-2.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-2.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-2.jpg",
+      "fetchedAt": "2026-12-03T00:37:17.346265Z",
+      "sha256": "2478f751c1d9bfb82e0a58a6e6dfbed188b435d1510d3f35c0fc429761bea03b",
+      "bytes": 145354,
+      "archiveName": "cn-photo-2.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-cn-photo-3",
+      "title": "cn-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-3.jpg?v=2605061",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-3.jpg?v=2605061",
+      "fetchedAt": "2026-12-03T00:32:21.295512Z",
+      "sha256": "4b476dbc18a939a5e4c560ce985643a194559bdb92adcd7cc329d0fd1193a042",
+      "bytes": 157067,
+      "archiveName": "cn-photo-3.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-cn-photo-4",
+      "title": "cn-photo-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-4.jpg?v=260506",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-4.jpg?v=260506",
+      "fetchedAt": "2026-12-03T00:32:21.337115Z",
+      "sha256": "6255e8aa0af168ce7f2a3bdeeb33532ecb2e7e42406a781452fdfbd1eeb63a67",
+      "bytes": 142705,
+      "archiveName": "cn-photo-4.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-cn-photo-5",
+      "title": "cn-photo-5.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-5.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-5.jpg",
+      "fetchedAt": "2026-12-03T00:32:21.293122Z",
+      "sha256": "1f7fac4dfca69ed91fad130f07c97bcac8b4032963f0c2281e28ef84a168edb1",
+      "bytes": 92928,
+      "archiveName": "cn-photo-5.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-cn-photo-6",
+      "title": "cn-photo-6.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-6.jpg?v=260506",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-6.jpg?v=260506",
+      "fetchedAt": "2026-12-03T00:32:21.350864Z",
+      "sha256": "c54c6d9ac9776ff193e556131dc7d35eb4c6b0335b5f172a7abfcd8a4fcb7fb1",
+      "bytes": 163537,
+      "archiveName": "cn-photo-6.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-cn-store",
+      "title": "cn-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-S3-Touch-AMOLED-2.06.htm",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/shop/ESP32-S3-Touch-AMOLED-2.06.htm",
+      "fetchedAt": "2026-12-03T00:31:47.038717Z",
+      "sha256": "c1bf47db24251bdcbc18870d0311d80f435fe284ea696082473f8c1a788e3690",
+      "bytes": 168712,
+      "archiveName": "cn-store.html",
+      "mediaType": "text/html",
+      "httpStatus": 200,
+      "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-current-exact-overview",
+      "title": "current-exact-overview.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06",
+      "fetchedAt": "2026-12-02T05:36:48.413758Z",
+      "sha256": "2c072ff739affcce267ae323e2fc5ee3238d4138b49176edb49db1cce804a10b",
+      "bytes": 74680,
+      "archiveName": "current-exact-overview.html",
+      "mediaType": "text/html; charset=utf-8",
+      "httpStatus": 200,
+      "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-current-exact-resources",
+      "title": "current-exact-resources.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06/Resources-And-Documents",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06/Resources-And-Documents",
+      "fetchedAt": "2026-12-02T05:36:48.527746Z",
+      "sha256": "74f22118600681f9c870a40061f5d5cd0912610b320a88a824da284919f15247",
+      "bytes": 102702,
+      "archiveName": "current-exact-resources.html",
+      "mediaType": "text/html; charset=utf-8",
+      "httpStatus": 200,
+      "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-current-onboard-resources",
+      "title": "current-onboard-resources.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-AMOLED-2.06-details-intro-23528f4631181e78d6fe0ccf3a9029e3.webp",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-AMOLED-2.06-details-intro-23528f4631181e78d6fe0ccf3a9029e3.webp",
+      "fetchedAt": "2026-12-02T05:42:30.937566Z",
+      "sha256": "f7b51ab8b451ff5df110cb436f310bb101376b5262ab16724033f63803b8aebe",
+      "bytes": 15390,
+      "archiveName": "current-onboard-resources.webp",
+      "mediaType": "image/webp",
+      "httpStatus": 200,
+      "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-current-interface-map",
+      "title": "current-interface-map.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-AMOLED-2.06-details-inter-41ffaa4cd3c631aa34ca153e4e4778b6.webp",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-AMOLED-2.06-details-inter-41ffaa4cd3c631aa34ca153e4e4778b6.webp",
+      "fetchedAt": "2026-12-02T05:42:31.415386Z",
+      "sha256": "be8aedc41129a5e5352587632bf75aa85204e334e27f0acd64851650b443a0ef",
+      "bytes": 56274,
+      "archiveName": "current-interface-map.webp",
+      "mediaType": "image/webp",
+      "httpStatus": 200,
+      "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    },
+    {
+      "id": "visible-current-schematic",
+      "title": "current-schematic.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/main/hardware/schematic/ESP32-S3-Touch-AMOLED-2.06-Schematic-V1.0.pdf",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/main/hardware/schematic/ESP32-S3-Touch-AMOLED-2.06-Schematic-V1.0.pdf",
+      "fetchedAt": "2026-12-02T05:42:32.456905Z",
+      "sha256": "6d531fb458863c666210c92294a07204d675bcb7997a54fc219d92fadbbacf9d",
+      "bytes": 1347665,
+      "archiveName": "current-schematic.pdf",
+      "mediaType": "application/octet-stream",
+      "httpStatus": 200,
+      "notes": "Exact31957/31958 identity and shared-case source: original body/URL/query/UTC retained. Both exact store pages share gallery references; base includes battery and EN omits it. Photo/video observation does not establish hidden installed pose, metal mating, current PCB population or new redistribution rights."
+    }
+  ],
+  "assets": [],
+  "unknowns": [
+    {
+      "id": "physical-acceptance",
+      "label": "实物验收",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [],
+      "notes": "未连接实物，未声明通过。"
+    },
+    {
+      "id": "unimplemented-scope",
+      "label": "未覆盖范围",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [],
+      "notes": "FT3168为初始化与单触点数字子集；电池/充电模拟、RF、音频PCM、RTC闹钟及PWR物理关机未完成。；厂家STEP为裸板与屏幕653组件，已逐一导出并保持原尺度；50.80×42.00×13.60mm外壳与表带仅作官方尺寸参考，不强制缩放CAD匹配外壳。；本型号尚未完成实物验证。目录、数字外设测试、原厂固件原生执行和浏览器worker验收是不同证据层；逐项范围见知识页。；商品页顺序用作带屏优先的工作队列，不能据此认定发布日期。"
+    }
+  ],
+  "collectionNotes": [
+    "Native board tests: exact QSPI lanes/window/reset/supply, touch/RTC/audio digital controls and SD mode gate PASS.",
+    "Original manufacturer ROM factory image: 8guest seconds,0reboots,603RAMWR,2439020pixels,0rejectedQSPI; pinned source3de8684cc3b27a8b6aa920157ecf399287528181.",
+    "Exact storefront SKU registration with the stated digital subsets. Partial does not mean whole-device or physical acceptance.",
+    "精确SKU包内电池、外壳、排针和天线差异保持独立身份；共用数字路径不表示机械与RF等价。",
+    "UIFlow/小智是固定Git板树的范围化调查，生成检查收据不冒称HTTP响应：{\"uiflow\": \"固定提交a61a29409f09f1f4bebae05e15c4bd6dcc4956b6板树中无Waveshare命名目录；此检索范围不证明不存在第三方移植。\", \"xiaozhi\": \"固定板树有esp32-s3-touch-amoled-2.06目标，已保留config.h/config.json/板类源码；源码目标不等于精确SKU原厂BIN兼容承诺。\"}"
+  ]
+}

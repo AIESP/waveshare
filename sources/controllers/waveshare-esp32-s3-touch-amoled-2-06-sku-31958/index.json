@@ -69,6 +69,159 @@
       "title": "固定提交：firmware/README_ZH.md",
       "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/3de8684cc3b27a8b6aa920157ecf399287528181/firmware/README_ZH.md",
       "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "ports-official-archive",
+      "title": "source.zip",
+      "url": "https://www.waveshare.net/w/upload/e/ef/ESP32-S3-Touch-AMOLED-2.06-SIZE.zip",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:47:27.408081Z",
+      "sha256": "b35ac925c90b5520fa6698cc239b11c0ca322b4b980a90101edbf8aac4b75da9",
+      "notes": "Exact own31957/31958 shared-case reference, original URL/query/body/UTC retained. Native CAD, estimated case/strap and current installed/mating acceptance remain separate."
+    },
+    {
+      "id": "ports-official-cad",
+      "title": "source.stp.gz",
+      "url": "https://www.waveshare.net/w/upload/e/ef/ESP32-S3-Touch-AMOLED-2.06-SIZE.zip",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:47:27.408081Z",
+      "sha256": "9719b79fd4c1970f1ffbdfd1962787c20bd5d66ad7e61560f762bdecd6d97987",
+      "notes": "Exact own31957/31958 shared-case reference, original URL/query/body/UTC retained. Native CAD, estimated case/strap and current installed/mating acceptance remain separate. This is an archive member inherited from the original container capture, not a separate HTTP fetch; source sha256/bytes identify the decoded member, with retained gzip separately declared in model provenance."
+    },
+    {
+      "id": "ports-mechanical-drawing",
+      "title": "mechanical-drawing.pdf",
+      "url": "https://www.waveshare.net/w/upload/e/ef/ESP32-S3-Touch-AMOLED-2.06-SIZE.zip",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:47:27.408081Z",
+      "sha256": "168fdde4cfd188363a69df572661052ce09f72dfeeb5d760e74082f8616ee71f",
+      "notes": "Exact own31957/31958 shared-case reference, original URL/query/body/UTC retained. Native CAD, estimated case/strap and current installed/mating acceptance remain separate. This is an archive member inherited from the original container capture, not a separate HTTP fetch; source sha256/bytes identify the decoded member, with retained gzip separately declared in model provenance."
+    },
+    {
+      "id": "ports-dimension-photo",
+      "title": "dimension-photo.jpg",
+      "url": "https://www.waveshare.com/img/devkit/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-details-size.jpg?v=26050702",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:50:23.691684Z",
+      "sha256": "22166bdd8cffa2da0e9440b5d5fca30600af10bfebea4c5a851d1bfac21a629a",
+      "notes": "Exact own31957/31958 shared-case reference, original URL/query/body/UTC retained. Native CAD, estimated case/strap and current installed/mating acceptance remain separate."
+    },
+    {
+      "id": "ports-cn-en-store",
+      "title": "cn-en-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-S3-Touch-AMOLED-2.06-EN.htm",
+      "checkedAt": "2026-12-03",
+      "fetchedAt": "2026-12-03T00:32:21.315178Z",
+      "sha256": "63d7d3cd3f9d252c546f062c627a32eefec23a4991739f3e9e71db64c76a94a2",
+      "notes": "Exact own31957/31958 shared-case reference, original URL/query/body/UTC retained. Native CAD, estimated case/strap and current installed/mating acceptance remain separate."
+    },
+    {
+      "id": "ports-cn-photo-1",
+      "title": "cn-photo-1.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-1.jpg",
+      "checkedAt": "2026-12-03",
+      "fetchedAt": "2026-12-03T00:37:17.294663Z",
+      "sha256": "8a4f1be1840e9911c1de33e71f6d36b9f3cf8a96ac65218a1688b572869a72b4",
+      "notes": "Exact own31957/31958 shared-case reference, original URL/query/body/UTC retained. Native CAD, estimated case/strap and current installed/mating acceptance remain separate."
+    },
+    {
+      "id": "ports-cn-photo-2",
+      "title": "cn-photo-2.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-2.jpg",
+      "checkedAt": "2026-12-03",
+      "fetchedAt": "2026-12-03T00:37:17.346265Z",
+      "sha256": "2478f751c1d9bfb82e0a58a6e6dfbed188b435d1510d3f35c0fc429761bea03b",
+      "notes": "Exact own31957/31958 shared-case reference, original URL/query/body/UTC retained. Native CAD, estimated case/strap and current installed/mating acceptance remain separate."
+    },
+    {
+      "id": "ports-cn-photo-3",
+      "title": "cn-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-3.jpg?v=2605061",
+      "checkedAt": "2026-12-03",
+      "fetchedAt": "2026-12-03T00:32:21.295512Z",
+      "sha256": "4b476dbc18a939a5e4c560ce985643a194559bdb92adcd7cc329d0fd1193a042",
+      "notes": "Exact own31957/31958 shared-case reference, original URL/query/body/UTC retained. Native CAD, estimated case/strap and current installed/mating acceptance remain separate."
+    },
+    {
+      "id": "ports-cn-photo-4",
+      "title": "cn-photo-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-4.jpg?v=260506",
+      "checkedAt": "2026-12-03",
+      "fetchedAt": "2026-12-03T00:32:21.337115Z",
+      "sha256": "6255e8aa0af168ce7f2a3bdeeb33532ecb2e7e42406a781452fdfbd1eeb63a67",
+      "notes": "Exact own31957/31958 shared-case reference, original URL/query/body/UTC retained. Native CAD, estimated case/strap and current installed/mating acceptance remain separate."
+    },
+    {
+      "id": "ports-cn-photo-5",
+      "title": "cn-photo-5.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-5.jpg",
+      "checkedAt": "2026-12-03",
+      "fetchedAt": "2026-12-03T00:32:21.293122Z",
+      "sha256": "1f7fac4dfca69ed91fad130f07c97bcac8b4032963f0c2281e28ef84a168edb1",
+      "notes": "Exact own31957/31958 shared-case reference, original URL/query/body/UTC retained. Native CAD, estimated case/strap and current installed/mating acceptance remain separate."
+    },
+    {
+      "id": "ports-cn-photo-6",
+      "title": "cn-photo-6.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-2.06/ESP32-S3-Touch-AMOLED-2.06-6.jpg?v=260506",
+      "checkedAt": "2026-12-03",
+      "fetchedAt": "2026-12-03T00:32:21.350864Z",
+      "sha256": "c54c6d9ac9776ff193e556131dc7d35eb4c6b0335b5f172a7abfcd8a4fcb7fb1",
+      "notes": "Exact own31957/31958 shared-case reference, original URL/query/body/UTC retained. Native CAD, estimated case/strap and current installed/mating acceptance remain separate."
+    },
+    {
+      "id": "ports-cn-store",
+      "title": "cn-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-S3-Touch-AMOLED-2.06.htm",
+      "checkedAt": "2026-12-03",
+      "fetchedAt": "2026-12-03T00:31:47.038717Z",
+      "sha256": "c1bf47db24251bdcbc18870d0311d80f435fe284ea696082473f8c1a788e3690",
+      "notes": "Exact own31957/31958 shared-case reference, original URL/query/body/UTC retained. Native CAD, estimated case/strap and current installed/mating acceptance remain separate."
+    },
+    {
+      "id": "ports-current-exact-overview",
+      "title": "current-exact-overview.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T05:36:48.413758Z",
+      "sha256": "2c072ff739affcce267ae323e2fc5ee3238d4138b49176edb49db1cce804a10b",
+      "notes": "Exact own31957/31958 shared-case reference, original URL/query/body/UTC retained. Native CAD, estimated case/strap and current installed/mating acceptance remain separate."
+    },
+    {
+      "id": "ports-current-exact-resources",
+      "title": "current-exact-resources.html",
+      "url": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06/Resources-And-Documents",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T05:36:48.527746Z",
+      "sha256": "74f22118600681f9c870a40061f5d5cd0912610b320a88a824da284919f15247",
+      "notes": "Exact own31957/31958 shared-case reference, original URL/query/body/UTC retained. Native CAD, estimated case/strap and current installed/mating acceptance remain separate."
+    },
+    {
+      "id": "ports-current-onboard-resources",
+      "title": "current-onboard-resources.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-AMOLED-2.06-details-intro-23528f4631181e78d6fe0ccf3a9029e3.webp",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T05:42:30.937566Z",
+      "sha256": "f7b51ab8b451ff5df110cb436f310bb101376b5262ab16724033f63803b8aebe",
+      "notes": "Exact own31957/31958 shared-case reference, original URL/query/body/UTC retained. Native CAD, estimated case/strap and current installed/mating acceptance remain separate."
+    },
+    {
+      "id": "ports-current-interface-map",
+      "title": "current-interface-map.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-AMOLED-2.06-details-inter-41ffaa4cd3c631aa34ca153e4e4778b6.webp",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T05:42:31.415386Z",
+      "sha256": "be8aedc41129a5e5352587632bf75aa85204e334e27f0acd64851650b443a0ef",
+      "notes": "Exact own31957/31958 shared-case reference, original URL/query/body/UTC retained. Native CAD, estimated case/strap and current installed/mating acceptance remain separate."
+    },
+    {
+      "id": "ports-current-schematic",
+      "title": "current-schematic.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/main/hardware/schematic/ESP32-S3-Touch-AMOLED-2.06-Schematic-V1.0.pdf",
+      "checkedAt": "2026-12-02",
+      "fetchedAt": "2026-12-02T05:42:32.456905Z",
+      "sha256": "6d531fb458863c666210c92294a07204d675bcb7997a54fc219d92fadbbacf9d",
+      "notes": "Exact own31957/31958 shared-case reference, original URL/query/body/UTC retained. Native CAD, estimated case/strap and current installed/mating acceptance remain separate."
     }
   ],
   "model": {

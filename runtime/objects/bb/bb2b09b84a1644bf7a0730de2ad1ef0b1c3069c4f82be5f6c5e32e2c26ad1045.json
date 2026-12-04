@@ -1,0 +1,380 @@
+{
+  "affectedCatalogIds": [
+    "waveshare-esp32-c6-lcd-1-54",
+    "waveshare-esp32-c6-lcd-1-54-en",
+    "waveshare-esp32-c6-touch-lcd-1-54",
+    "waveshare-esp32-c6-touch-lcd-1-54-en"
+  ],
+  "skus": [
+    "34658",
+    "34660",
+    "34659",
+    "34661"
+  ],
+  "beforeModelSha256": "27495e300d449ccd6c3e36225461d2ebf0888f2f21e3cad9ec7c277b9387f377",
+  "beforeGeometrySha256": "85d2060830d3187438776904eb7a11cccd2d13ed8795235788144513929ff859",
+  "roleTouchTruth": {
+    "waveshare-esp32-c6-lcd-1-54": {
+      "sku": "34658",
+      "runtimeTouch": false,
+      "displayTouch": false
+    },
+    "waveshare-esp32-c6-lcd-1-54-en": {
+      "sku": "34660",
+      "runtimeTouch": false,
+      "displayTouch": false
+    },
+    "waveshare-esp32-c6-touch-lcd-1-54": {
+      "sku": "34659",
+      "runtimeTouch": true,
+      "displayTouch": true
+    },
+    "waveshare-esp32-c6-touch-lcd-1-54-en": {
+      "sku": "34661",
+      "runtimeTouch": true,
+      "displayTouch": true
+    }
+  },
+  "sourceSharedProductScope": {
+    "overviewUrl": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.54",
+    "bodySha256": "a9004e4de47a3681681156b795c2f3c97ec354bd46ea07e6cbc3c56474ced2e8",
+    "explicitFourSkuTable": true,
+    "scopeExtract": "oice interaction and continuous upgrades. tip The main difference between the ESP32-C6-LCD-1.54 and ESP32-C6-Touch-LCD-1.54 products is whether the screen has touch functionality; all other features are identical. SKU Product 34658 ESP32-C6-LCD-1.54 34660 ESP32-C6-LCD-1.54-EN 34659 ESP32-C",
+    "allOtherFeaturesIdenticalClaimOnlyNotNewWiringOrProductionAcceptance": true
+  },
+  "ownPrintedDimensions": {
+    "outerMm": [
+      46,
+      46,
+      22.5
+    ],
+    "cornerRadiusMm": 5.8,
+    "coverMm": [
+      40.15,
+      40.15
+    ],
+    "viewWindowMm": [
+      28.12,
+      28.12
+    ],
+    "activeAreaMm": [
+      27.72,
+      27.72
+    ],
+    "buttonPitchMm": 10,
+    "buttonFromRearMm": 9.6,
+    "rearScrewPitchMm": [
+      37,
+      34
+    ],
+    "tfDepthFromFrontMm": 8.3,
+    "usbDepthFromFrontMm": 8.6
+  },
+  "originalFramebuffer": {
+    "shape": "rectangle",
+    "sizeMm": [
+      27.72,
+      27.72
+    ],
+    "positionMm": [
+      0,
+      0,
+      0.008
+    ]
+  },
+  "aaVaCoverNotInterchanged": true,
+  "portDepthDatumInference": {
+    "frontZmm": 0,
+    "rearZmm": -22.5,
+    "tfZmm": -8.3,
+    "usbZmm": -8.6,
+    "basis": "Orthographic side/front alignment and own front oblique identify the dimensioned front-cover edge; fine profile/depth/registration±1mm remains estimate, not an internal layer or mating measurement."
+  },
+  "speakerGrille": {
+    "apertureCount": 6,
+    "nativeSideNormal": [
+      1,
+      0,
+      0
+    ],
+    "centreZmmEstimated": -15.0,
+    "centresAlongYmm": [
+      -5.5,
+      -3.3,
+      -1.1,
+      1.1,
+      3.3,
+      5.5
+    ],
+    "openingHeightMmEstimated": [
+      1.5,
+      4.1,
+      6.2,
+      2.6,
+      4.1,
+      1.5
+    ],
+    "widthMmEstimated": 1.35,
+    "sourcePhoto": "cn-photo-4",
+    "cropPixels": [
+      530,
+      680,
+      780,
+      840
+    ],
+    "notSevenSymmetricSlots": true,
+    "underlyingSpeakerPlacementAndAcousticDuctUnknown": true
+  },
+  "roundCaseOpenings": [
+    {
+      "id": "tf-side-round",
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "positionMm": [
+        -23,
+        16,
+        -8.3
+      ]
+    },
+    {
+      "id": "speaker-side-upper-round",
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "positionMm": [
+        23,
+        16,
+        -15
+      ]
+    },
+    {
+      "id": "speaker-side-lower-round",
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "positionMm": [
+        23,
+        -16,
+        -15
+      ]
+    },
+    {
+      "id": "usb-side-round",
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "positionMm": [
+        18,
+        -23,
+        -19.5
+      ]
+    }
+  ],
+  "roundOpeningRadiusMmEstimated": 0.65,
+  "roundOpeningFunctionAndInnerAcousticAlignmentUnknown": true,
+  "rearLabelCrop": {
+    "oldSource": "back-photo",
+    "sourcePictureUnchanged": true,
+    "oldUvProjectionUnchanged": {
+      "file": "back-photo.jpg",
+      "projection": "xy",
+      "side": "back",
+      "boundsMm": [
+        -47.90419161676647,
+        -47.66467065868264,
+        47.90419161676647,
+        48.143712574850305
+      ],
+      "minNormalZ": 0.99
+    },
+    "centreXYmm": [
+      -0.18,
+      -0.06
+    ],
+    "sizeMm": [
+      30.6,
+      31.0
+    ],
+    "roundedRadiusMmEstimated": 1.0,
+    "basis": "Clip original source geometry to visible printed sticker only; do not paint original photographed white enclosure across recolorable3D shell."
+  },
+  "rearGalleryStates": {
+    "screwsInstalled": "cn-photo-5",
+    "openCounterbores": "cn-photo-4",
+    "modeledDefault": "assembled screws, head/recess profile estimated; no perSKU screw absence inferred"
+  },
+  "neutralPcb": {
+    "required": true,
+    "actualInstalledPositionMm": null,
+    "labelSide": "both",
+    "sourceBasis": "Only fit envelope inside own46mm case; actual outline/layout/depth unknown."
+  },
+  "rawBodyReceiptInputs": [
+    {
+      "id": "cn-dimensions",
+      "archiveName": "cn-dimensions.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-details-size.jpg?v=240814",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-details-size.jpg?v=240814",
+      "requestedAt": "2026-12-03T05:53:02.812091Z",
+      "fetchedAt": "2026-12-03T05:53:02.928946Z",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "sha256": "cec627b2e1df0d284cfd6bf9ad9a5bf55c4f65aa4e4310c5ecad1e7d0a6e41da",
+      "bytes": 110694,
+      "captureKind": "owned-new-http-body",
+      "scope": "Exact34658/34660/34659/34661 reference; source-role and pose checked separately."
+    },
+    {
+      "id": "cn-onboard",
+      "archiveName": "cn-onboard.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-details-1.jpg?v=240814",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-details-1.jpg?v=240814",
+      "requestedAt": "2026-12-03T05:53:02.812395Z",
+      "fetchedAt": "2026-12-03T05:53:03.073093Z",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "sha256": "c44a9aa0b9e89780d49814c1233689231abf0bf00ddb49ed691533c867e688ef",
+      "bytes": 94384,
+      "captureKind": "owned-new-http-body",
+      "scope": "Exact34658/34660/34659/34661 reference; source-role and pose checked separately."
+    },
+    {
+      "id": "cn-overall",
+      "archiveName": "cn-overall.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-details-intro.jpg?v=240814",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-details-intro.jpg?v=240814",
+      "requestedAt": "2026-12-03T05:53:02.812478Z",
+      "fetchedAt": "2026-12-03T05:53:02.919606Z",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "sha256": "10f9320c0c974c2e8f7db605647126490cce4fd927e7092e0d9fa582ba8e9b7e",
+      "bytes": 180151,
+      "captureKind": "owned-new-http-body",
+      "scope": "Exact34658/34660/34659/34661 reference; source-role and pose checked separately."
+    },
+    {
+      "id": "cn-photo-1",
+      "archiveName": "cn-photo-1.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-1.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-1.jpg",
+      "requestedAt": "2026-12-03T05:51:21.235121Z",
+      "fetchedAt": "2026-12-03T05:51:21.417201Z",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "sha256": "9725daa8d80acfa4c92abcb5fa663e7a7f8037d3b71f97b0b8915069db976466",
+      "bytes": 116853,
+      "captureKind": "owned-new-http-body",
+      "scope": "Exact34658/34660/34659/34661 reference; source-role and pose checked separately."
+    },
+    {
+      "id": "cn-photo-3",
+      "archiveName": "cn-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-3.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-3.jpg",
+      "requestedAt": "2026-12-03T05:51:21.235512Z",
+      "fetchedAt": "2026-12-03T05:51:21.448321Z",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "sha256": "f81994fabd4068b5cc5e359752b5a6ac5ca371915b8b06359c2d1188cdd2bb15",
+      "bytes": 81573,
+      "captureKind": "owned-new-http-body",
+      "scope": "Exact34658/34660/34659/34661 reference; source-role and pose checked separately."
+    },
+    {
+      "id": "cn-photo-4",
+      "archiveName": "cn-photo-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-4.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-4.jpg",
+      "requestedAt": "2026-12-03T05:51:21.235601Z",
+      "fetchedAt": "2026-12-03T05:51:21.667615Z",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "sha256": "b5feb3c87b4b8c17fd8f8596daee1ba17d817d5d5a6664e1fba95e67e4eb1b76",
+      "bytes": 172258,
+      "captureKind": "owned-new-http-body",
+      "scope": "Exact34658/34660/34659/34661 reference; source-role and pose checked separately."
+    },
+    {
+      "id": "cn-photo-5",
+      "archiveName": "cn-photo-5.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-5.jpg",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-5.jpg",
+      "requestedAt": "2026-12-03T05:51:21.235685Z",
+      "fetchedAt": "2026-12-03T05:51:21.473884Z",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "sha256": "0ee680acbda723d7fc159644bcce6920855b797fe2eeb806db2eb6fae028c77c",
+      "bytes": 186638,
+      "captureKind": "owned-new-http-body",
+      "scope": "Exact34658/34660/34659/34661 reference; source-role and pose checked separately."
+    },
+    {
+      "id": "cn-store",
+      "archiveName": "cn-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-C6-LCD-1.54.htm",
+      "resolvedUrl": "https://www.waveshare.net/shop/ESP32-C6-LCD-1.54.htm",
+      "requestedAt": "2026-12-03T05:50:51.822145Z",
+      "fetchedAt": "2026-12-03T05:50:52.020951Z",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "sha256": "c6bdd0671f17795b5ec547ad97aa07caf9a55486f4e38bf00ffce1d8c7d017ab",
+      "bytes": 155851,
+      "captureKind": "owned-new-http-body",
+      "scope": "Exact34658/34660/34659/34661 reference; source-role and pose checked separately."
+    },
+    {
+      "id": "current-overview",
+      "archiveName": "current-overview.html",
+      "url": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.54",
+      "resolvedUrl": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.54",
+      "requestedAt": "2026-12-03T05:50:51.822438Z",
+      "fetchedAt": "2026-12-03T05:50:52.238164Z",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "a9004e4de47a3681681156b795c2f3c97ec354bd46ea07e6cbc3c56474ced2e8",
+      "bytes": 51664,
+      "captureKind": "owned-new-http-body",
+      "scope": "Exact34658/34660/34659/34661 reference; source-role and pose checked separately."
+    },
+    {
+      "id": "current-resources",
+      "archiveName": "current-resources.html",
+      "url": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.54/Resources-And-Documents",
+      "resolvedUrl": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.54/Resources-And-Documents",
+      "requestedAt": "2026-12-03T05:50:51.822506Z",
+      "fetchedAt": "2026-12-03T05:50:52.608980Z",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "92b938da25e2c44acc9ca0b4d60b6fb0bf47675acda285230bb1091cd00d135b",
+      "bytes": 37373,
+      "captureKind": "owned-new-http-body",
+      "scope": "Exact34658/34660/34659/34661 reference; source-role and pose checked separately."
+    }
+  ],
+  "newHttpCaptures": 10,
+  "sourceNoCadInRecordedScope": {
+    "status": "no-matching-CAD-in-recorded-scope",
+    "inspected": [
+      "overview",
+      "resources",
+      "product",
+      "repository-tree"
+    ],
+    "repositoryCommit": "ac1aee955f29a1c7e7d9ac5feb89ae2462b3a13a",
+    "repositoryTreeTruncated": false,
+    "repositoryTreeEntries": 5986,
+    "result": "Canonical resources and the complete pinned official repository tree were inspected for CAD/STEP/mechanical files. No matching solid assembly was exposed in this recorded scope. This is not a global assertion that no CAD exists."
+  },
+  "noNeighbourGeometryOrPcbPose": true,
+  "newElectricalEndpoints": 0,
+  "wholeProductAccepted": false
+}

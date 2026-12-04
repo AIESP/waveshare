@@ -45,6 +45,60 @@
       "title": "firmware/ESP32-C6-Touch-LCD-2.8_FactoryOnly_20261029.bin",
       "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-2.8/83640b2ccd5521ccd3916cea898526340dfda0f8/firmware/ESP32-C6-Touch-LCD-2.8_FactoryOnly_20261029.bin",
       "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "ports-official-cad",
+      "title": "source.stp.gz",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-2.8/83640b2ccd5521ccd3916cea898526340dfda0f8/hardware/mechanical/ESP32-C6-Touch-LCD-2.8.stp",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:51:06.559907Z",
+      "sha256": "b8dc05675cd2432e62445a340c19f02300098f11e35060bb91393d332d0e83b0",
+      "notes": "Existing exact35065/35066 model source projected into visual catalog references. Original raw-body identity/UTC retained; gzip storage identity remains separately bound in model source retained descriptor. Not a new fetch, source-version/mating or redistribution-rights acceptance."
+    },
+    {
+      "id": "ports-mechanical-drawing",
+      "title": "mechanical.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-2.8/83640b2ccd5521ccd3916cea898526340dfda0f8/hardware/mechanical/ESP32-C6-Touch-LCD-2.8.pdf",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:44:12.362998Z",
+      "sha256": "3a453ce244f5c71ab1aa1babe79eec7df5e568e48e5e21935b73123d04f6f4d0",
+      "notes": "Existing exact35065/35066 model source projected into visual catalog references. Original raw-body identity/UTC retained; gzip storage identity remains separately bound in model source retained descriptor. Not a new fetch, source-version/mating or redistribution-rights acceptance."
+    },
+    {
+      "id": "ports-schematic",
+      "title": "schematic.pdf.gz",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-2.8/83640b2ccd5521ccd3916cea898526340dfda0f8/hardware/schematic/ESP32-C6-Touch-LCD-2.8.pdf",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:44:12.270953Z",
+      "sha256": "4e85169130ddccb0f1143be49a8113636a544b1c186404dc85a5630fbf95f857",
+      "notes": "Existing exact35065/35066 model source projected into visual catalog references. Original raw-body identity/UTC retained; gzip storage identity remains separately bound in model source retained descriptor. Not a new fetch, source-version/mating or redistribution-rights acceptance."
+    },
+    {
+      "id": "ports-back-photo",
+      "title": "back-photo.jpg",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-touch-lcd-2.8-3.jpg",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:56:30.338987Z",
+      "sha256": "dd2369fcb2290e1b4aeb0c9b1f68731b3c0961315b6d3831bcca341875b026fe",
+      "notes": "Existing exact35065/35066 model source projected into visual catalog references. Original raw-body identity/UTC retained; gzip storage identity remains separately bound in model source retained descriptor. Not a new fetch, source-version/mating or redistribution-rights acceptance."
+    },
+    {
+      "id": "ports-angle-photo",
+      "title": "angle-photo.jpg",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-touch-lcd-2.8-4.jpg",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:56:30.334974Z",
+      "sha256": "adafb139d6ee584a088579a018c83a85134a15cced4d2402d196e5e04f2cc398",
+      "notes": "Existing exact35065/35066 model source projected into visual catalog references. Original raw-body identity/UTC retained; gzip storage identity remains separately bound in model source retained descriptor. Not a new fetch, source-version/mating or redistribution-rights acceptance."
+    },
+    {
+      "id": "ports-dimension-photo",
+      "title": "dimension-photo.webp",
+      "url": "https://docs.waveshare.com/assets/images/C6-2.8-SIZE-966eb11a81cbe33007ab1f2d6b4498fd.webp",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:44:19.239310Z",
+      "sha256": "70a1e035bd070fecb76bcd4f4234db1161490d2b3af870aa5f8c265cfc4477cc",
+      "notes": "Existing exact35065/35066 model source projected into visual catalog references. Original raw-body identity/UTC retained; gzip storage identity remains separately bound in model source retained descriptor. Not a new fetch, source-version/mating or redistribution-rights acceptance."
     }
   ],
   "model": {

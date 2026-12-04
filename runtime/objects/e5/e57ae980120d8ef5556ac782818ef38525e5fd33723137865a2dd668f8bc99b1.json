@@ -1,0 +1,2088 @@
+{
+  "id": "waveshare-esp32-c6-lcd-1-54",
+  "dimensions": {
+    "enclosure": {
+      "sizeMm": [
+        46,
+        46,
+        22.5
+      ],
+      "cornerRadiusMm": 5.8,
+      "sourceIds": [
+        "dimension-photo"
+      ]
+    },
+    "display": {
+      "activeSizeMm": [
+        27.72,
+        27.72
+      ],
+      "sourceIds": [
+        "overview"
+      ],
+      "drawingWindowMm": [
+        28.12,
+        28.12
+      ],
+      "scope": "Published active area is distinct from drawing window."
+    },
+    "pcb": {
+      "sizeMm": null,
+      "basis": "unknown"
+    }
+  },
+  "presentation": {
+    "screen": {
+      "shape": "rectangle",
+      "sizeMm": [
+        27.72,
+        27.72
+      ],
+      "positionMm": [
+        0,
+        0,
+        0.008
+      ]
+    },
+    "inspectionGroups": [
+      {
+        "id": "front-optics",
+        "parts": [
+          "front-frame",
+          "display-glass",
+          "display-viewing-face",
+          "live-display"
+        ],
+        "offsetMm": [
+          60,
+          0,
+          15
+        ],
+        "sourceIds": [
+          "dimension-photo",
+          "cn-dimensions",
+          "cn-photo-1",
+          "cn-photo-3",
+          "cn-photo-4",
+          "cn-photo-5"
+        ],
+        "notes": "Diagnostic only, not actual assembly travel."
+      },
+      {
+        "id": "rear-cover-open",
+        "parts": [
+          "rear-cover",
+          "rear-photo",
+          "estimated-rear-screw--18.5--17",
+          "estimated-rear-screw--18.5-17",
+          "estimated-rear-screw-18.5--17",
+          "estimated-rear-screw-18.5-17"
+        ],
+        "offsetMm": [
+          -60,
+          0,
+          -15
+        ],
+        "sourceIds": [
+          "dimension-photo",
+          "cn-dimensions",
+          "cn-photo-1",
+          "cn-photo-3",
+          "cn-photo-4",
+          "cn-photo-5"
+        ],
+        "notes": "Diagnostic rear access exposes UNKNOWN back, not physical screw removal/installation guidance."
+      }
+    ]
+  },
+  "limitations": [
+    "This model is a dimension/photo reconstruction, not manufacturer CAD.",
+    "Unmeasured depths, corner radii and connector contact geometry are explicit illustrative estimates; no fit, drop-in enclosure or hardware acceptance claim.",
+    "Source photographs are unchanged. Any display artwork shown in them is reference only; the live screen receives the simulator framebuffer.",
+    "All four official SKUs use the shared documented46×46×22.5 mm external enclosure. Touch is present only on34659/34661; sharing a mechanical model does not add touch to34658/34660.",
+    "The source gallery depicts the non-touch label. It is kept as the manufacturer shared-page reference and does not assert a shipping label for the touch variant.",
+    "Internal PCB, battery, microphone and speaker mechanics are UNKNOWN; no shell interior component is invented.",
+    "Rear speaker slots and side USB/TF openings are visible in photos but unmeasured. This bounded exterior reconstruction does not reproduce their fit or opening depth.",
+    "10 mm button spacing is dimensioned. BOOT9 and user18 are modeled; center PWR is a separate power circuit and remains visibly unbound.",
+    "Original blind case wall now has own TF/USB/six-grille/four visible round apertures; outer46x46x22.5/R5.8/cover40.15 retained. Port depths8.30/8.60 reference front edge from orthographic/oblique alignment; fine cut/profile±1mm, round-hole Z±2mm illustrative. No underlying metal/mating/acoustic alignment claim.",
+    "Rear original photo/UV is clipped to sticker only so recolorable shell and screw recesses stay real geometry. Gallery photo4 shows open counterbores, photo5 installed screws; default assembled estimate has four cross-grooved heads. No new shipping assembly/label guarantee.",
+    "Source six-grille count is not a symmetric seven-hole template. Round opening functions remain unassigned; internal battery/mic/speaker/PCB mechanics unknown, no artificial inner fit/BOM. Mandatory neutralUNKNOWN PCB both faces, actual installed position null.",
+    "27.72AA/FB.008 retained; printed28.12 viewing mask and40.15 cover separated at originaltop0, no framebuffer enlargement/raise. Cases share geometry per explicit fourSKU official page but touch true only34659/34661; all runtime/control pin fields untouched. Observation anchors have no wiring/registry/bridge permissions.",
+    "Independent own1.54 photo3/viewingmask and photo4/rear37×34mounting pitch registration corrects TFroundY and speakerupper/lowerroundY/Z. Oldspeaker centres had85/49px source reprojection errors despite finitevisibilitypass. Sourcecamera assumptions/USB~11px cross-check residual and full sensitivity remain;nominals±3mm estimates,not manufacturer fit. Original visible-source-measurements/bfb proof retained as historical input, newround-registration supersedes those3centres only. No neighbour2.16/S3DXF coordinates used. USBround/TF/USBcase slots/grille/optics/PCB/label/keys/screws unchanged. Rearcoverboss may block inward depth;not hidden or removed."
+  ],
+  "referencePhotos": [
+    {
+      "sourceId": "dimension-photo",
+      "file": "dimension-photo.webp",
+      "views": "Original manufacturer image, unchanged."
+    },
+    {
+      "sourceId": "back-photo",
+      "file": "back-photo.jpg",
+      "views": "Original manufacturer image, unchanged."
+    },
+    {
+      "sourceId": "front-photo",
+      "file": "front-photo.jpg",
+      "views": "Original manufacturer image, unchanged."
+    },
+    {
+      "sourceId": "angle-photo",
+      "file": "angle-photo.jpg",
+      "views": "Original manufacturer image, unchanged."
+    }
+  ],
+  "method": "dimension-photo-reconstruction",
+  "sourceSearch": {
+    "status": "no-matching-CAD-in-recorded-scope",
+    "inspected": [
+      "overview",
+      "resources",
+      "product",
+      "repository-tree"
+    ],
+    "repositoryCommit": "ac1aee955f29a1c7e7d9ac5feb89ae2462b3a13a",
+    "repositoryTreeTruncated": false,
+    "repositoryTreeEntries": 5986,
+    "result": "Canonical resources and the complete pinned official repository tree were inspected for CAD/STEP/mechanical files. No matching solid assembly was exposed in this recorded scope. This is not a global assertion that no CAD exists."
+  },
+  "schemaVersion": "1",
+  "unit": "mm",
+  "strideFloats": 6,
+  "binary": "geometry.bin.gz",
+  "binaryCompression": "gzip",
+  "parts": [
+    {
+      "name": "rear-photo",
+      "role": "photo-appearance",
+      "color": "#253e5f",
+      "estimated": true,
+      "byteOffset": 0,
+      "vertexCount": 378,
+      "boundsMm": [
+        [
+          -15.48,
+          -15.56,
+          -22.509999999999998
+        ],
+        [
+          15.120000000000001,
+          15.44,
+          -22.509999999999998
+        ]
+      ],
+      "texture": {
+        "file": "back-photo.jpg",
+        "projection": "xy",
+        "side": "back",
+        "boundsMm": [
+          -47.90419161676647,
+          -47.66467065868264,
+          47.90419161676647,
+          48.143712574850305
+        ],
+        "minNormalZ": 0.99
+      },
+      "basis": "Original unchanged gallery source/UV clipped to printed sticker only, not photograph of entire white shell. Shared page gallery label is nonTouch; not a shipping label certification for touch SKUs.",
+      "sourceIds": [
+        "back-photo",
+        "current-overview"
+      ]
+    },
+    {
+      "name": "boot-key",
+      "role": "component",
+      "color": "#dedfda",
+      "estimated": true,
+      "byteOffset": 9072,
+      "vertexCount": 1248,
+      "boundsMm": [
+        [
+          -12.398925837480409,
+          22.75,
+          -15.299731444344657
+        ],
+        [
+          -7.6,
+          24.049999999999997,
+          -10.500268555655344
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-dimensions",
+        "cn-photo-1",
+        "cn-photo-3",
+        "cn-photo-4",
+        "cn-photo-5"
+      ],
+      "basis": "Own printed10mm spacing and9.6mm from rear reference keep centreZ-12.9; visible round caps replace old cuboids. Radius/protrusion estimate, existingBOOT9/user18 only and PWR stays unbound.",
+      "controlId": "boot"
+    },
+    {
+      "name": "power-key",
+      "role": "component",
+      "color": "#dedfda",
+      "estimated": true,
+      "byteOffset": 39024,
+      "vertexCount": 1248,
+      "boundsMm": [
+        [
+          -2.3989258374804083,
+          22.75,
+          -15.299731444344657
+        ],
+        [
+          2.4,
+          24.049999999999997,
+          -10.500268555655344
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-dimensions",
+        "cn-photo-1",
+        "cn-photo-3",
+        "cn-photo-4",
+        "cn-photo-5"
+      ],
+      "basis": "Own printed10mm spacing and9.6mm from rear reference keep centreZ-12.9; visible round caps replace old cuboids. Radius/protrusion estimate, existingBOOT9/user18 only and PWR stays unbound."
+    },
+    {
+      "name": "user-key",
+      "role": "component",
+      "color": "#dedfda",
+      "estimated": true,
+      "byteOffset": 68976,
+      "vertexCount": 1248,
+      "boundsMm": [
+        [
+          7.601074162519591,
+          22.75,
+          -15.299731444344657
+        ],
+        [
+          12.4,
+          24.049999999999997,
+          -10.500268555655344
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-dimensions",
+        "cn-photo-1",
+        "cn-photo-3",
+        "cn-photo-4",
+        "cn-photo-5"
+      ],
+      "basis": "Own printed10mm spacing and9.6mm from rear reference keep centreZ-12.9; visible round caps replace old cuboids. Radius/protrusion estimate, existingBOOT9/user18 only and PWR stays unbound.",
+      "controlId": "user"
+    },
+    {
+      "name": "case-wall",
+      "role": "shell",
+      "color": "#f2f2ed",
+      "estimated": true,
+      "byteOffset": 98928,
+      "vertexCount": 22800,
+      "boundsMm": [
+        [
+          -23.0,
+          -23.0,
+          -21.5
+        ],
+        [
+          23.0,
+          23.0,
+          -1.0
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-dimensions",
+        "cn-photo-1",
+        "cn-photo-3",
+        "cn-photo-4",
+        "cn-photo-5"
+      ],
+      "basis": "Own46mm four-SKU source-case estimate; fine wall/profile/aperture dimensions±1mm, unmeasured round-hole depth±2mm, not manufacturer CAD/mating or internal assembly acceptance."
+    },
+    {
+      "name": "front-frame",
+      "role": "shell",
+      "color": "#f2f2ed",
+      "estimated": true,
+      "byteOffset": 646128,
+      "vertexCount": 1248,
+      "boundsMm": [
+        [
+          -23.0,
+          -23.0,
+          -1.0
+        ],
+        [
+          23.0,
+          23.0,
+          0.0
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-dimensions",
+        "cn-photo-1",
+        "cn-photo-3",
+        "cn-photo-4",
+        "cn-photo-5"
+      ],
+      "basis": "Own46mm four-SKU source-case estimate; fine wall/profile/aperture dimensions±1mm, unmeasured round-hole depth±2mm, not manufacturer CAD/mating or internal assembly acceptance."
+    },
+    {
+      "name": "estimated-rear-screw--18.5--17",
+      "role": "component",
+      "color": "#737970",
+      "estimated": true,
+      "byteOffset": 676080,
+      "vertexCount": 2652,
+      "boundsMm": [
+        [
+          -20.14926151326778,
+          -18.64981536798695,
+          -21.8
+        ],
+        [
+          -16.85,
+          -15.350184632013049,
+          -19.7
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-dimensions",
+        "cn-photo-1",
+        "cn-photo-3",
+        "cn-photo-4",
+        "cn-photo-5"
+      ],
+      "basis": "Own installed screw photo5 and open counterbore photo4 are distinct gallery assembly states. Assembled default has estimated actual cross grooves; head/depth/shaft/thread/fit unaccepted."
+    },
+    {
+      "name": "estimated-rear-screw--18.5-17",
+      "role": "component",
+      "color": "#737970",
+      "estimated": true,
+      "byteOffset": 739728,
+      "vertexCount": 2652,
+      "boundsMm": [
+        [
+          -20.14926151326778,
+          15.350184632013049,
+          -21.8
+        ],
+        [
+          -16.85,
+          18.64981536798695,
+          -19.7
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-dimensions",
+        "cn-photo-1",
+        "cn-photo-3",
+        "cn-photo-4",
+        "cn-photo-5"
+      ],
+      "basis": "Own installed screw photo5 and open counterbore photo4 are distinct gallery assembly states. Assembled default has estimated actual cross grooves; head/depth/shaft/thread/fit unaccepted."
+    },
+    {
+      "name": "estimated-rear-screw-18.5--17",
+      "role": "component",
+      "color": "#737970",
+      "estimated": true,
+      "byteOffset": 803376,
+      "vertexCount": 2652,
+      "boundsMm": [
+        [
+          16.85073848673222,
+          -18.64981536798695,
+          -21.8
+        ],
+        [
+          20.15,
+          -15.350184632013049,
+          -19.7
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-dimensions",
+        "cn-photo-1",
+        "cn-photo-3",
+        "cn-photo-4",
+        "cn-photo-5"
+      ],
+      "basis": "Own installed screw photo5 and open counterbore photo4 are distinct gallery assembly states. Assembled default has estimated actual cross grooves; head/depth/shaft/thread/fit unaccepted."
+    },
+    {
+      "name": "estimated-rear-screw-18.5-17",
+      "role": "component",
+      "color": "#737970",
+      "estimated": true,
+      "byteOffset": 867024,
+      "vertexCount": 2652,
+      "boundsMm": [
+        [
+          16.85073848673222,
+          15.350184632013049,
+          -21.8
+        ],
+        [
+          20.15,
+          18.64981536798695,
+          -19.7
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-dimensions",
+        "cn-photo-1",
+        "cn-photo-3",
+        "cn-photo-4",
+        "cn-photo-5"
+      ],
+      "basis": "Own installed screw photo5 and open counterbore photo4 are distinct gallery assembly states. Assembled default has estimated actual cross grooves; head/depth/shaft/thread/fit unaccepted."
+    },
+    {
+      "name": "rear-cover",
+      "role": "shell",
+      "color": "#f2f2ed",
+      "estimated": true,
+      "byteOffset": 930672,
+      "vertexCount": 18300,
+      "boundsMm": [
+        [
+          -23.0,
+          -23.0,
+          -22.5
+        ],
+        [
+          23.0,
+          23.0,
+          -19.0
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-dimensions",
+        "cn-photo-1",
+        "cn-photo-3",
+        "cn-photo-4",
+        "cn-photo-5"
+      ],
+      "basis": "Own46mm four-SKU source-case estimate; fine wall/profile/aperture dimensions±1mm, unmeasured round-hole depth±2mm, not manufacturer CAD/mating or internal assembly acceptance."
+    },
+    {
+      "name": "display-glass",
+      "role": "display-stack",
+      "color": "#dadcd8",
+      "estimated": true,
+      "byteOffset": 1369872,
+      "vertexCount": 2160,
+      "boundsMm": [
+        [
+          -20.075,
+          -20.075,
+          -0.7
+        ],
+        [
+          20.075,
+          20.075,
+          0.0
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-dimensions",
+        "cn-photo-1",
+        "cn-photo-3",
+        "cn-photo-4",
+        "cn-photo-5"
+      ],
+      "basis": "Original40.15mm cover outline/depth/top0 retained with own printed28.12 nominal viewing mask separated. Fine laminate/transmission/emissive stack unknown."
+    },
+    {
+      "name": "display-viewing-face",
+      "role": "display-stack",
+      "color": "#101713",
+      "estimated": true,
+      "byteOffset": 1421712,
+      "vertexCount": 1524,
+      "boundsMm": [
+        [
+          -14.06,
+          -14.06,
+          -0.7
+        ],
+        [
+          14.06,
+          14.06,
+          0.0
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-dimensions",
+        "cn-photo-1",
+        "cn-photo-3",
+        "cn-photo-4",
+        "cn-photo-5"
+      ],
+      "basis": "Own printed28.12 viewing mask at same originaltop0; original27.72AA/FB.008 kept, no AA enlargement or framebuffer raise."
+    }
+  ],
+  "derivedParts": [
+    {
+      "id": "pcb-main",
+      "kind": "pcb-placeholder",
+      "color": "#648083",
+      "geometry": {
+        "sizeMm": [
+          38,
+          38,
+          1.6
+        ],
+        "centerMm": [
+          0,
+          0,
+          -7
+        ],
+        "labelSide": "both",
+        "labelSizeMm": [
+          28,
+          6
+        ]
+      },
+      "sourceIds": [
+        "dimension-photo"
+      ],
+      "basis": "Neutral38mm fit envelope retained inside own case; actual PCB outline/layout/installation unknown. Diagnostic exposure only, no source board pose borrowed.",
+      "role": "pcb",
+      "actualInstalledPositionMm": null
+    }
+  ],
+  "artifacts": {
+    "overview.html.gz": "475f02e770eb459cd6760a920f9813c5a717d4f6eecf978e0e4a20b9ac17f2a6",
+    "resources.html.gz": "b434b1bcce8ec310b76bf00a19facf396424425a35b30cc3f44c80cc9405a515",
+    "repository-tree.json.gz": "136b3390a4e977483014c20ee4888c521a0b88454aa77cf4525e4f787d504d19",
+    "sku-selection.json": "219059c682ee3e706a25484884a58d2a6c9329577e4e4a0f442e4b99a6e8a9c1",
+    "dimension-photo.webp": "56015f2ee370e542b437e15cad946d15fc484c5c92f6a6ba8233bc3ba43110f0",
+    "back-photo.jpg": "c5b51f4bd7204ebfe2cca9fb2e01f8f6b0b38e773ea03f11144a0138d9aa4b06",
+    "front-photo.jpg": "5e2bc053f175fe6bb227d4476235cdfaf0974ccc25f2fa4381bfb85df9c6dc84",
+    "angle-photo.jpg": "7155280964637253dc973314136a444aaacfdf9eb9a5238afa19dd9cad7a259a",
+    "geometry.bin.gz": "f0e2f6c3e39799a6e5b4f5b28167a8a8f678b17a08d1c1d5fa8639a1649d06d7",
+    "model-plan.json": "601311d3a812c85147e46760569ae34bb15ede6de2dd9bc8d9ac86e0ead3f318",
+    "source-manifest.json": "2824d47e6554f258bbf75b1206ba70bb6d65ab4b33fefd7b20eec63161f15643",
+    "SOURCE-RIGHTS.txt": "43191eff45f7a306045ec863a8b465a946be1589bc05fec630038831edccca22",
+    "cn-dimensions.jpg": "cec627b2e1df0d284cfd6bf9ad9a5bf55c4f65aa4e4310c5ecad1e7d0a6e41da",
+    "cn-onboard.jpg": "c44a9aa0b9e89780d49814c1233689231abf0bf00ddb49ed691533c867e688ef",
+    "cn-overall.jpg": "10f9320c0c974c2e8f7db605647126490cce4fd927e7092e0d9fa582ba8e9b7e",
+    "cn-photo-1.jpg": "9725daa8d80acfa4c92abcb5fa663e7a7f8037d3b71f97b0b8915069db976466",
+    "cn-photo-3.jpg": "f81994fabd4068b5cc5e359752b5a6ac5ca371915b8b06359c2d1188cdd2bb15",
+    "cn-photo-4.jpg": "b5feb3c87b4b8c17fd8f8596daee1ba17d817d5d5a6664e1fba95e67e4eb1b76",
+    "cn-photo-5.jpg": "0ee680acbda723d7fc159644bcce6920855b797fe2eeb806db2eb6fae028c77c",
+    "cn-store.html": "c6bdd0671f17795b5ec547ad97aa07caf9a55486f4e38bf00ffce1d8c7d017ab",
+    "current-overview.html": "a9004e4de47a3681681156b795c2f3c97ec354bd46ea07e6cbc3c56474ced2e8",
+    "current-resources.html": "92b938da25e2c44acc9ca0b4d60b6fb0bf47675acda285230bb1091cd00d135b",
+    "visible-source-measurements.json": "bb2b09b84a1644bf7a0730de2ad1ef0b1c3069c4f82be5f6c5e32e2c26ad1045",
+    "round-source-photo-registration.json": "11d515714506103cb7bf47172bba238a9419b287ac0ea65550a3fba6139ba2af",
+    "round-registration-checks.json": "4854fdf46804993872b81457bdf86008053ddeb573ee434b39a871700b50207a"
+  },
+  "provenance": {
+    "kind": "dimension-photo-reconstruction",
+    "sources": [
+      {
+        "id": "overview",
+        "requestedUrl": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.54",
+        "finalUrl": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.54",
+        "requestedAt": "2026-11-23T16:32:06.081110Z",
+        "fetchedAt": "2026-11-23T16:32:14.576391Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 51200,
+        "sha256": "afee5250847bdb15d22f147c4ff9602de1ce3162931f0991f9bf3ccb9479485d",
+        "file": "overview.html.gz",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "url": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.54",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 12335,
+          "sha256": "475f02e770eb459cd6760a920f9813c5a717d4f6eecf978e0e4a20b9ac17f2a6"
+        }
+      },
+      {
+        "id": "resources",
+        "requestedUrl": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.54/Resources-And-Documents",
+        "finalUrl": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.54/Resources-And-Documents",
+        "requestedAt": "2026-11-23T16:35:12.750444Z",
+        "fetchedAt": "2026-11-23T16:35:19.211658Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 36764,
+        "sha256": "2b0e6c73bd700cd8e5087c6c9b72d2541714be17995692ddd403c2d0df62fd03",
+        "file": "resources.html.gz",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "url": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.54/Resources-And-Documents",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 7089,
+          "sha256": "b434b1bcce8ec310b76bf00a19facf396424425a35b30cc3f44c80cc9405a515"
+        }
+      },
+      {
+        "url": "https://api.github.com/repos/waveshareteam/ESP32-C6-Touch-LCD-1.54/git/trees/ac1aee955f29a1c7e7d9ac5feb89ae2462b3a13a?recursive=1",
+        "resolvedUrl": "https://api.github.com/repos/waveshareteam/ESP32-C6-Touch-LCD-1.54/git/trees/ac1aee955f29a1c7e7d9ac5feb89ae2462b3a13a?recursive=1",
+        "requestedAt": "2026-11-23T16:39:13.493442Z",
+        "fetchedAt": "2026-11-23T16:39:20.484075Z",
+        "mediaType": "application/json; charset=utf-8",
+        "bytes": 1987441,
+        "sha256": "5b04db3ffe0130613d714fc5c63b4ff7b24b2410be42b9590011e61a95385f8e",
+        "status": "fetched",
+        "id": "repository-tree",
+        "file": "repository-tree.json.gz",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "retained": {
+          "encoding": "gzip",
+          "bytes": 244517,
+          "sha256": "136b3390a4e977483014c20ee4888c521a0b88454aa77cf4525e4f787d504d19"
+        }
+      },
+      {
+        "id": "product",
+        "file": "sku-selection.json",
+        "url": "https://www.waveshare.com/product/esp32-related/esp32-c6-lcd-1.54.htm",
+        "bytes": 1381,
+        "sha256": "219059c682ee3e706a25484884a58d2a6c9329577e4e4a0f442e4b99a6e8a9c1",
+        "captureKind": "derived-storefront-field-selection",
+        "fetchedAt": "2026-11-23T16:31:38.607983Z",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "notes": "Selected public SKU fields and source receipt; not original storefront HTTP response bytes."
+      },
+      {
+        "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-1.54-details-size-adc679c4817aebbb597d0e186ac36306.webp",
+        "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-1.54-details-size-adc679c4817aebbb597d0e186ac36306.webp",
+        "requestedAt": "2026-11-23T16:44:14.865502Z",
+        "fetchedAt": "2026-11-23T16:44:19.375322Z",
+        "mediaType": "image/webp",
+        "bytes": 29300,
+        "sha256": "56015f2ee370e542b437e15cad946d15fc484c5c92f6a6ba8233bc3ba43110f0",
+        "status": "fetched",
+        "id": "dimension-photo",
+        "file": "dimension-photo.webp",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "imagePixels": [
+          960,
+          880
+        ]
+      },
+      {
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-1.54-5.jpg",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-1.54-5.jpg",
+        "requestedAt": "2026-11-23T16:56:30.299849Z",
+        "fetchedAt": "2026-11-23T16:56:38.634940Z",
+        "mediaType": "image/jpeg",
+        "bytes": 49942,
+        "sha256": "c5b51f4bd7204ebfe2cca9fb2e01f8f6b0b38e773ea03f11144a0138d9aa4b06",
+        "status": "fetched",
+        "id": "back-photo",
+        "file": "back-photo.jpg",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "imagePixels": [
+          800,
+          800
+        ]
+      },
+      {
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-1.54-3.jpg",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-1.54-3.jpg",
+        "requestedAt": "2026-11-23T16:56:25.198054Z",
+        "fetchedAt": "2026-11-23T16:56:31.239330Z",
+        "mediaType": "image/jpeg",
+        "bytes": 21855,
+        "sha256": "5e2bc053f175fe6bb227d4476235cdfaf0974ccc25f2fa4381bfb85df9c6dc84",
+        "status": "fetched",
+        "id": "front-photo",
+        "file": "front-photo.jpg",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "imagePixels": [
+          800,
+          800
+        ]
+      },
+      {
+        "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-1.54-4.jpg",
+        "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-1.54-4.jpg",
+        "requestedAt": "2026-11-23T16:56:25.261919Z",
+        "fetchedAt": "2026-11-23T16:56:31.277586Z",
+        "mediaType": "image/jpeg",
+        "bytes": 41604,
+        "sha256": "7155280964637253dc973314136a444aaacfdf9eb9a5238afa19dd9cad7a259a",
+        "status": "fetched",
+        "id": "angle-photo",
+        "file": "angle-photo.jpg",
+        "role": "reference-only",
+        "rights": "Manufacturer source rights retained. Public availability is not evidence of an MIT redistribution licence. Original photographs are unchanged. Model code is repository code; referenced assets retain their original rights.",
+        "imagePixels": [
+          800,
+          800
+        ]
+      },
+      {
+        "id": "cn-dimensions",
+        "file": "cn-dimensions.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-details-size.jpg?v=240814",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-details-size.jpg?v=240814",
+        "requestedAt": "2026-12-03T05:53:02.812091Z",
+        "fetchedAt": "2026-12-03T05:53:02.928946Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "contentType": "image/jpeg",
+        "bytes": 110694,
+        "sha256": "cec627b2e1df0d284cfd6bf9ad9a5bf55c4f65aa4e4310c5ecad1e7d0a6e41da",
+        "captureKind": "owned-raw-http-body",
+        "role": "reference-only",
+        "rights": "Manufacturer rights retained; public availability is not a new redistribution licence.",
+        "notes": "Shared source explicitly identifies34658/34660/34659/34661; only touch-capability truth differs, not promoted by shared geometry. Manufacturer gallery assembly/label states retained, no current shipping/inner assembly/mating proof."
+      },
+      {
+        "id": "cn-onboard",
+        "file": "cn-onboard.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-details-1.jpg?v=240814",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-details-1.jpg?v=240814",
+        "requestedAt": "2026-12-03T05:53:02.812395Z",
+        "fetchedAt": "2026-12-03T05:53:03.073093Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "contentType": "image/jpeg",
+        "bytes": 94384,
+        "sha256": "c44a9aa0b9e89780d49814c1233689231abf0bf00ddb49ed691533c867e688ef",
+        "captureKind": "owned-raw-http-body",
+        "role": "reference-only",
+        "rights": "Manufacturer rights retained; public availability is not a new redistribution licence.",
+        "notes": "Shared source explicitly identifies34658/34660/34659/34661; only touch-capability truth differs, not promoted by shared geometry. Manufacturer gallery assembly/label states retained, no current shipping/inner assembly/mating proof."
+      },
+      {
+        "id": "cn-overall",
+        "file": "cn-overall.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-details-intro.jpg?v=240814",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-details-intro.jpg?v=240814",
+        "requestedAt": "2026-12-03T05:53:02.812478Z",
+        "fetchedAt": "2026-12-03T05:53:02.919606Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "contentType": "image/jpeg",
+        "bytes": 180151,
+        "sha256": "10f9320c0c974c2e8f7db605647126490cce4fd927e7092e0d9fa582ba8e9b7e",
+        "captureKind": "owned-raw-http-body",
+        "role": "reference-only",
+        "rights": "Manufacturer rights retained; public availability is not a new redistribution licence.",
+        "notes": "Shared source explicitly identifies34658/34660/34659/34661; only touch-capability truth differs, not promoted by shared geometry. Manufacturer gallery assembly/label states retained, no current shipping/inner assembly/mating proof."
+      },
+      {
+        "id": "cn-photo-1",
+        "file": "cn-photo-1.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-1.jpg",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-1.jpg",
+        "requestedAt": "2026-12-03T05:51:21.235121Z",
+        "fetchedAt": "2026-12-03T05:51:21.417201Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "contentType": "image/jpeg",
+        "bytes": 116853,
+        "sha256": "9725daa8d80acfa4c92abcb5fa663e7a7f8037d3b71f97b0b8915069db976466",
+        "captureKind": "owned-raw-http-body",
+        "role": "reference-only",
+        "rights": "Manufacturer rights retained; public availability is not a new redistribution licence.",
+        "notes": "Shared source explicitly identifies34658/34660/34659/34661; only touch-capability truth differs, not promoted by shared geometry. Manufacturer gallery assembly/label states retained, no current shipping/inner assembly/mating proof."
+      },
+      {
+        "id": "cn-photo-3",
+        "file": "cn-photo-3.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-3.jpg",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-3.jpg",
+        "requestedAt": "2026-12-03T05:51:21.235512Z",
+        "fetchedAt": "2026-12-03T05:51:21.448321Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "contentType": "image/jpeg",
+        "bytes": 81573,
+        "sha256": "f81994fabd4068b5cc5e359752b5a6ac5ca371915b8b06359c2d1188cdd2bb15",
+        "captureKind": "owned-raw-http-body",
+        "role": "reference-only",
+        "rights": "Manufacturer rights retained; public availability is not a new redistribution licence.",
+        "notes": "Shared source explicitly identifies34658/34660/34659/34661; only touch-capability truth differs, not promoted by shared geometry. Manufacturer gallery assembly/label states retained, no current shipping/inner assembly/mating proof."
+      },
+      {
+        "id": "cn-photo-4",
+        "file": "cn-photo-4.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-4.jpg",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-4.jpg",
+        "requestedAt": "2026-12-03T05:51:21.235601Z",
+        "fetchedAt": "2026-12-03T05:51:21.667615Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "contentType": "image/jpeg",
+        "bytes": 172258,
+        "sha256": "b5feb3c87b4b8c17fd8f8596daee1ba17d817d5d5a6664e1fba95e67e4eb1b76",
+        "captureKind": "owned-raw-http-body",
+        "role": "reference-only",
+        "rights": "Manufacturer rights retained; public availability is not a new redistribution licence.",
+        "notes": "Shared source explicitly identifies34658/34660/34659/34661; only touch-capability truth differs, not promoted by shared geometry. Manufacturer gallery assembly/label states retained, no current shipping/inner assembly/mating proof."
+      },
+      {
+        "id": "cn-photo-5",
+        "file": "cn-photo-5.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-5.jpg",
+        "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-5.jpg",
+        "requestedAt": "2026-12-03T05:51:21.235685Z",
+        "fetchedAt": "2026-12-03T05:51:21.473884Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "contentType": "image/jpeg",
+        "bytes": 186638,
+        "sha256": "0ee680acbda723d7fc159644bcce6920855b797fe2eeb806db2eb6fae028c77c",
+        "captureKind": "owned-raw-http-body",
+        "role": "reference-only",
+        "rights": "Manufacturer rights retained; public availability is not a new redistribution licence.",
+        "notes": "Shared source explicitly identifies34658/34660/34659/34661; only touch-capability truth differs, not promoted by shared geometry. Manufacturer gallery assembly/label states retained, no current shipping/inner assembly/mating proof."
+      },
+      {
+        "id": "cn-store",
+        "file": "cn-store.html",
+        "url": "https://www.waveshare.net/shop/ESP32-C6-LCD-1.54.htm",
+        "resolvedUrl": "https://www.waveshare.net/shop/ESP32-C6-LCD-1.54.htm",
+        "requestedAt": "2026-12-03T05:50:51.822145Z",
+        "fetchedAt": "2026-12-03T05:50:52.020951Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "contentType": "text/html",
+        "bytes": 155851,
+        "sha256": "c6bdd0671f17795b5ec547ad97aa07caf9a55486f4e38bf00ffce1d8c7d017ab",
+        "captureKind": "owned-raw-http-body",
+        "role": "reference-only",
+        "rights": "Manufacturer rights retained; public availability is not a new redistribution licence.",
+        "notes": "Shared source explicitly identifies34658/34660/34659/34661; only touch-capability truth differs, not promoted by shared geometry. Manufacturer gallery assembly/label states retained, no current shipping/inner assembly/mating proof."
+      },
+      {
+        "id": "current-overview",
+        "file": "current-overview.html",
+        "url": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.54",
+        "resolvedUrl": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.54",
+        "requestedAt": "2026-12-03T05:50:51.822438Z",
+        "fetchedAt": "2026-12-03T05:50:52.238164Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 51664,
+        "sha256": "a9004e4de47a3681681156b795c2f3c97ec354bd46ea07e6cbc3c56474ced2e8",
+        "captureKind": "owned-raw-http-body",
+        "role": "reference-only",
+        "rights": "Manufacturer rights retained; public availability is not a new redistribution licence.",
+        "notes": "Shared source explicitly identifies34658/34660/34659/34661; only touch-capability truth differs, not promoted by shared geometry. Manufacturer gallery assembly/label states retained, no current shipping/inner assembly/mating proof."
+      },
+      {
+        "id": "current-resources",
+        "file": "current-resources.html",
+        "url": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.54/Resources-And-Documents",
+        "resolvedUrl": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.54/Resources-And-Documents",
+        "requestedAt": "2026-12-03T05:50:51.822506Z",
+        "fetchedAt": "2026-12-03T05:50:52.608980Z",
+        "httpStatus": 200,
+        "status": "fetched",
+        "contentType": "text/html; charset=utf-8",
+        "bytes": 37373,
+        "sha256": "92b938da25e2c44acc9ca0b4d60b6fb0bf47675acda285230bb1091cd00d135b",
+        "captureKind": "owned-raw-http-body",
+        "role": "reference-only",
+        "rights": "Manufacturer rights retained; public availability is not a new redistribution licence.",
+        "notes": "Shared source explicitly identifies34658/34660/34659/34661; only touch-capability truth differs, not promoted by shared geometry. Manufacturer gallery assembly/label states retained, no current shipping/inner assembly/mating proof."
+      }
+    ],
+    "generator": "tools/rebuild-waveshare-c6lcd154-round-registration-20261203.py",
+    "generatorSha256": "6d8c003daf205a3271b800099170291b0ed428f2ffde0a0a799b9b3cfbc012db",
+    "tessellation": {
+      "deflectionMm": 0.05,
+      "angleRadians": 0.25
+    },
+    "licenseFile": "SOURCE-RIGHTS.txt",
+    "materialBasis": "Published product photographs and explicit reconstruction estimates; unseen structures remain UNKNOWN.",
+    "fourRoleCaseReconstruction": {
+      "inputModelSha256": "27495e300d449ccd6c3e36225461d2ebf0888f2f21e3cad9ec7c277b9387f377",
+      "inputGeometrySha256": "85d2060830d3187438776904eb7a11cccd2d13ed8795235788144513929ff859",
+      "affectedCatalogIds": [
+        "waveshare-esp32-c6-lcd-1-54",
+        "waveshare-esp32-c6-lcd-1-54-en",
+        "waveshare-esp32-c6-touch-lcd-1-54",
+        "waveshare-esp32-c6-touch-lcd-1-54-en"
+      ],
+      "generator": "tools/build-waveshare-c6lcd154-fourrole-case-20261203.py",
+      "generatorSha256": "3b9840306d4a5e4f90eb78dc4cc56a0f8e4920df8c2deac68e4c99c4d50a86bd",
+      "primitiveBuilderSha256": "35e45bc46e704659176d9a430d8e6ebacae83a21a33b0d47dbc82696346fd8ef",
+      "sourceMeasurementsSha256": "bb2b09b84a1644bf7a0730de2ad1ef0b1c3069c4f82be5f6c5e32e2c26ad1045",
+      "nativePartsEstimated": 13,
+      "shellParts": [
+        "case-wall",
+        "front-frame",
+        "rear-cover"
+      ],
+      "sourceObservationAnchors": 7,
+      "absoluteOpeningSamples": 80,
+      "unknownPcbBothFaces": true,
+      "actualInstalledPcbPositionMm": null,
+      "originalFramebufferExact": true,
+      "originalRawRearPhotoAndUvExact": true,
+      "oldSourcePrefixUtcExact": true,
+      "newHttpCaptures": 10,
+      "newElectricalEndpoints": 0,
+      "wholeProductAccepted": false
+    },
+    "roundPhotoRegistrationCorrection": {
+      "beforeModelSha256": "c4fe9bc67834388d8caede5233d38039e2cf5b2ab470615db153656173a4e34f",
+      "beforePlanSha256": "afebf5fc603bce95d1aee6bbf870662b4fd2967c9a81020a7a1d10b405d12083",
+      "beforeGeometrySha256": "feadfd1bf4d51c85784fcec5f9779b9e4d097a36251c6fc992511ff599b26bd0",
+      "beforeMaterialCommit": "bfb6bd9bfa0502354739ed998ad8249f426de8f2",
+      "beforeKnowledgeCommit": "998df0fedcafc2218178989b1036a8de56333600",
+      "generator": "tools/rebuild-waveshare-c6lcd154-round-registration-20261203.py",
+      "generatorSha256": "6d8c003daf205a3271b800099170291b0ed428f2ffde0a0a799b9b3cfbc012db",
+      "primitiveBuilderSha256": "35e45bc46e704659176d9a430d8e6ebacae83a21a33b0d47dbc82696346fd8ef",
+      "registrationFixtureSha256": "11d515714506103cb7bf47172bba238a9419b287ac0ea65550a3fba6139ba2af",
+      "registrationReportSha256": "4854fdf46804993872b81457bdf86008053ddeb573ee434b39a871700b50207a",
+      "changedWallOnlyNativeBytes": true,
+      "otherNativeBuffersExact": [
+        {
+          "name": "rear-photo",
+          "sha256": "404bd97eac62e734172e40479bf34b1057c05a358a96b1c0214942d08ee8d0cc",
+          "bytes": 9072,
+          "allOriginalFloat32VerticesAndNormalsExact": true
+        },
+        {
+          "name": "boot-key",
+          "sha256": "ea2c2060904daf6c10b20b29e3b47eff97a114caad8f1000041cdd58060b66e9",
+          "bytes": 29952,
+          "allOriginalFloat32VerticesAndNormalsExact": true
+        },
+        {
+          "name": "power-key",
+          "sha256": "a743a071b53ca54d9130f1069674bf416bc733b0a040fbf07ebad67dfc8255f7",
+          "bytes": 29952,
+          "allOriginalFloat32VerticesAndNormalsExact": true
+        },
+        {
+          "name": "user-key",
+          "sha256": "3edc55fdeb2a6eec0428c5dcc90894f6869e1b33a60f14f3e9bdb02dddb16abc",
+          "bytes": 29952,
+          "allOriginalFloat32VerticesAndNormalsExact": true
+        },
+        {
+          "name": "front-frame",
+          "sha256": "069142fb5a479b37275b33b32761adb05d92cfdf95b1053c665ef53174dc8b2e",
+          "bytes": 29952,
+          "allOriginalFloat32VerticesAndNormalsExact": true
+        },
+        {
+          "name": "estimated-rear-screw--18.5--17",
+          "sha256": "34de322d33b17658cf44d7d5b125b555627a920427fab1c0974a6992b71b6be1",
+          "bytes": 63648,
+          "allOriginalFloat32VerticesAndNormalsExact": true
+        },
+        {
+          "name": "estimated-rear-screw--18.5-17",
+          "sha256": "284fd3871b2123e03e9916820fadaf4df9b858a25ccef859edd1e6a77c19c51e",
+          "bytes": 63648,
+          "allOriginalFloat32VerticesAndNormalsExact": true
+        },
+        {
+          "name": "estimated-rear-screw-18.5--17",
+          "sha256": "e6cc41740bac5f501a87e588375a7feb2610b7db45f4d2fc9032c73d0aca407d",
+          "bytes": 63648,
+          "allOriginalFloat32VerticesAndNormalsExact": true
+        },
+        {
+          "name": "estimated-rear-screw-18.5-17",
+          "sha256": "f4c0a67ab55b5a6cd81cd861f80e9daa634e6d10d5c273f63c7ecd175e0b2add",
+          "bytes": 63648,
+          "allOriginalFloat32VerticesAndNormalsExact": true
+        },
+        {
+          "name": "rear-cover",
+          "sha256": "a9b699814213fbf3f1cfa42f55b8ac0bfd013967c7bb6f22ac50712c98ad7586",
+          "bytes": 439200,
+          "allOriginalFloat32VerticesAndNormalsExact": true
+        },
+        {
+          "name": "display-glass",
+          "sha256": "dcfd03f1fb15148d86d8e5d3d995f7b6478707b7a5a714c98eb46ae7760bbcde",
+          "bytes": 51840,
+          "allOriginalFloat32VerticesAndNormalsExact": true
+        },
+        {
+          "name": "display-viewing-face",
+          "sha256": "67e5a54f02b3b9a1335c7abcbefbb74ab0d87de897190bb79651ecc81b4d5ab2",
+          "bytes": 36576,
+          "allOriginalFloat32VerticesAndNormalsExact": true
+        }
+      ],
+      "changedSourceRoundAnchors": [
+        {
+          "id": "tf-side-round",
+          "before": {
+            "id": "tf-side-round",
+            "type": "round-case-opening-function-unknown",
+            "parentPart": "case-wall",
+            "positionMm": [
+              -23.003,
+              16.0,
+              -8.3
+            ],
+            "normal": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                -23.003,
+                16.0,
+                -8.3
+              ],
+              [
+                -23.003,
+                16.2,
+                -8.3
+              ],
+              [
+                -23.003,
+                15.8,
+                -8.3
+              ],
+              [
+                -23.003,
+                16.0,
+                -8.5
+              ],
+              [
+                -23.003,
+                16.0,
+                -8.100000000000001
+              ]
+            ],
+            "sourceIds": [
+              "dimension-photo",
+              "cn-dimensions",
+              "cn-photo-1",
+              "cn-photo-3",
+              "cn-photo-4",
+              "cn-photo-5"
+            ],
+            "allowConnections": false,
+            "basis": "Own visible round case aperture, position/profile approximate±2mm; axis follows case-face bore, not calibrated acoustic alignment.",
+            "notes": "Function and underlying carrier unknown. Do not label as microphone/expansion/electrical socket solely from visible hole."
+          },
+          "after": {
+            "id": "tf-side-round",
+            "type": "round-case-opening-function-unknown",
+            "parentPart": "case-wall",
+            "positionMm": [
+              -23.003,
+              13.1,
+              -8.3
+            ],
+            "normal": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                -23.003,
+                13.1,
+                -8.3
+              ],
+              [
+                -23.003,
+                13.299999999999999,
+                -8.3
+              ],
+              [
+                -23.003,
+                12.9,
+                -8.3
+              ],
+              [
+                -23.003,
+                13.1,
+                -8.5
+              ],
+              [
+                -23.003,
+                13.1,
+                -8.100000000000001
+              ]
+            ],
+            "sourceIds": [
+              "dimension-photo",
+              "cn-dimensions",
+              "cn-photo-1",
+              "cn-photo-3",
+              "cn-photo-4",
+              "cn-photo-5"
+            ],
+            "allowConnections": false,
+            "basis": "Own visible round case aperture, position/profile approximate±2mm; axis follows case-face bore, not calibrated acoustic alignment. Ownphoto3/4 independent plane registration supersedes prior coarse round centre; printedmouth cross-checks and principal/corner sensitivity retained.",
+            "notes": "Function and underlying carrier unknown. Do not label as microphone/expansion/electrical socket solely from visible hole. Corrected nominal only;±3mm photo/camera uncertainty, no acoustic/contact/mating claim. Oldfrozen centre and finitepass remain archived negatives."
+          },
+          "nominalDeltaMm": [
+            0.0,
+            -2.9000000000000004,
+            0.0
+          ]
+        },
+        {
+          "id": "speaker-side-upper-round",
+          "before": {
+            "id": "speaker-side-upper-round",
+            "type": "round-case-opening-function-unknown",
+            "parentPart": "case-wall",
+            "positionMm": [
+              23.003,
+              16.0,
+              -15.0
+            ],
+            "normal": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                23.003,
+                16.0,
+                -15.0
+              ],
+              [
+                23.003,
+                16.2,
+                -15.0
+              ],
+              [
+                23.003,
+                15.8,
+                -15.0
+              ],
+              [
+                23.003,
+                16.0,
+                -14.8
+              ],
+              [
+                23.003,
+                16.0,
+                -15.2
+              ]
+            ],
+            "sourceIds": [
+              "dimension-photo",
+              "cn-dimensions",
+              "cn-photo-1",
+              "cn-photo-3",
+              "cn-photo-4",
+              "cn-photo-5"
+            ],
+            "allowConnections": false,
+            "basis": "Own visible round case aperture, position/profile approximate±2mm; axis follows case-face bore, not calibrated acoustic alignment.",
+            "notes": "Function and underlying carrier unknown. Do not label as microphone/expansion/electrical socket solely from visible hole."
+          },
+          "after": {
+            "id": "speaker-side-upper-round",
+            "type": "round-case-opening-function-unknown",
+            "parentPart": "case-wall",
+            "positionMm": [
+              23.003,
+              13.1,
+              -8.9
+            ],
+            "normal": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                23.003,
+                13.1,
+                -8.9
+              ],
+              [
+                23.003,
+                13.299999999999999,
+                -8.9
+              ],
+              [
+                23.003,
+                12.9,
+                -8.9
+              ],
+              [
+                23.003,
+                13.1,
+                -8.700000000000001
+              ],
+              [
+                23.003,
+                13.1,
+                -9.1
+              ]
+            ],
+            "sourceIds": [
+              "dimension-photo",
+              "cn-dimensions",
+              "cn-photo-1",
+              "cn-photo-3",
+              "cn-photo-4",
+              "cn-photo-5"
+            ],
+            "allowConnections": false,
+            "basis": "Own visible round case aperture, position/profile approximate±2mm; axis follows case-face bore, not calibrated acoustic alignment. Ownphoto3/4 independent plane registration supersedes prior coarse round centre; printedmouth cross-checks and principal/corner sensitivity retained.",
+            "notes": "Function and underlying carrier unknown. Do not label as microphone/expansion/electrical socket solely from visible hole. Corrected nominal only;±3mm photo/camera uncertainty, no acoustic/contact/mating claim. Oldfrozen centre and finitepass remain archived negatives."
+          },
+          "nominalDeltaMm": [
+            0.0,
+            -2.9000000000000004,
+            6.1
+          ]
+        },
+        {
+          "id": "speaker-side-lower-round",
+          "before": {
+            "id": "speaker-side-lower-round",
+            "type": "round-case-opening-function-unknown",
+            "parentPart": "case-wall",
+            "positionMm": [
+              23.003,
+              -16.0,
+              -15.0
+            ],
+            "normal": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                23.003,
+                -16.0,
+                -15.0
+              ],
+              [
+                23.003,
+                -15.8,
+                -15.0
+              ],
+              [
+                23.003,
+                -16.2,
+                -15.0
+              ],
+              [
+                23.003,
+                -16.0,
+                -14.8
+              ],
+              [
+                23.003,
+                -16.0,
+                -15.2
+              ]
+            ],
+            "sourceIds": [
+              "dimension-photo",
+              "cn-dimensions",
+              "cn-photo-1",
+              "cn-photo-3",
+              "cn-photo-4",
+              "cn-photo-5"
+            ],
+            "allowConnections": false,
+            "basis": "Own visible round case aperture, position/profile approximate±2mm; axis follows case-face bore, not calibrated acoustic alignment.",
+            "notes": "Function and underlying carrier unknown. Do not label as microphone/expansion/electrical socket solely from visible hole."
+          },
+          "after": {
+            "id": "speaker-side-lower-round",
+            "type": "round-case-opening-function-unknown",
+            "parentPart": "case-wall",
+            "positionMm": [
+              23.003,
+              -16.5,
+              -20.1
+            ],
+            "normal": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "mouthViewSamplesMm": [
+              [
+                23.003,
+                -16.5,
+                -20.1
+              ],
+              [
+                23.003,
+                -16.3,
+                -20.1
+              ],
+              [
+                23.003,
+                -16.7,
+                -20.1
+              ],
+              [
+                23.003,
+                -16.5,
+                -19.900000000000002
+              ],
+              [
+                23.003,
+                -16.5,
+                -20.3
+              ]
+            ],
+            "sourceIds": [
+              "dimension-photo",
+              "cn-dimensions",
+              "cn-photo-1",
+              "cn-photo-3",
+              "cn-photo-4",
+              "cn-photo-5"
+            ],
+            "allowConnections": false,
+            "basis": "Own visible round case aperture, position/profile approximate±2mm; axis follows case-face bore, not calibrated acoustic alignment. Ownphoto3/4 independent plane registration supersedes prior coarse round centre; printedmouth cross-checks and principal/corner sensitivity retained.",
+            "notes": "Function and underlying carrier unknown. Do not label as microphone/expansion/electrical socket solely from visible hole. Corrected nominal only;±3mm photo/camera uncertainty, no acoustic/contact/mating claim. Oldfrozen centre and finitepass remain archived negatives."
+          },
+          "nominalDeltaMm": [
+            0.0,
+            -0.5,
+            -5.100000000000001
+          ]
+        }
+      ],
+      "allOriginalSourceRowsUrlsUtcPrecisionExact": true,
+      "allOtherFramesNormalsTangentsParentsTypesIdsAndPermissionsExact": true,
+      "screenOpticsPcbLabelKeysScrewsShellRoleDefinitionsExact": true,
+      "newHttpFetches": 0,
+      "newElectricalEndpoints": 0,
+      "sourceUncertaintyMm": 3,
+      "wholeProductAccepted": false
+    }
+  },
+  "sourceTransform": {
+    "matrixRows": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "scale": 1,
+    "note": "Front points toward +Z. Mechanical reconstruction is in millimetres; uncertain depth and hidden structures are not manufacturer measurements."
+  },
+  "photoRegistration": {},
+  "connectorAnchors": [
+    {
+      "id": "tf-case-access",
+      "type": "microSD-case-access-estimated",
+      "parentPart": "case-wall",
+      "positionMm": [
+        -23.003,
+        0.0,
+        -8.3
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -23.003,
+          -4.284,
+          -7.8500000000000005
+        ],
+        [
+          -23.003,
+          -4.284,
+          -8.3
+        ],
+        [
+          -23.003,
+          -4.284,
+          -8.75
+        ],
+        [
+          -23.003,
+          -2.142,
+          -7.8500000000000005
+        ],
+        [
+          -23.003,
+          -2.142,
+          -8.3
+        ],
+        [
+          -23.003,
+          -2.142,
+          -8.75
+        ],
+        [
+          -23.003,
+          0.0,
+          -7.8500000000000005
+        ],
+        [
+          -23.003,
+          0.0,
+          -8.3
+        ],
+        [
+          -23.003,
+          0.0,
+          -8.75
+        ],
+        [
+          -23.003,
+          2.1420000000000003,
+          -7.8500000000000005
+        ],
+        [
+          -23.003,
+          2.1420000000000003,
+          -8.3
+        ],
+        [
+          -23.003,
+          2.1420000000000003,
+          -8.75
+        ],
+        [
+          -23.003,
+          4.284,
+          -7.8500000000000005
+        ],
+        [
+          -23.003,
+          4.284,
+          -8.3
+        ],
+        [
+          -23.003,
+          4.284,
+          -8.75
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-dimensions",
+        "cn-photo-1",
+        "cn-photo-3",
+        "cn-photo-4",
+        "cn-photo-5"
+      ],
+      "allowConnections": false,
+      "basis": "Own dimensioned exterior entrance and complete board-axis normal, carrier-local absolute mm.",
+      "notes": "Case opening focus only; depth datum inferred from orthographic/oblique source. No underlying metal/contact/mating frame, current internal PCB installation or wiring permission."
+    },
+    {
+      "id": "usb-case-access",
+      "type": "USB-C-case-access-estimated",
+      "parentPart": "case-wall",
+      "positionMm": [
+        0.0,
+        -23.003,
+        -8.6
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -3.128,
+          -23.003,
+          -9.4
+        ],
+        [
+          -3.128,
+          -23.003,
+          -8.6
+        ],
+        [
+          -3.128,
+          -23.003,
+          -7.8
+        ],
+        [
+          -1.564,
+          -23.003,
+          -9.4
+        ],
+        [
+          -1.564,
+          -23.003,
+          -8.6
+        ],
+        [
+          -1.564,
+          -23.003,
+          -7.8
+        ],
+        [
+          0.0,
+          -23.003,
+          -9.4
+        ],
+        [
+          0.0,
+          -23.003,
+          -8.6
+        ],
+        [
+          0.0,
+          -23.003,
+          -7.8
+        ],
+        [
+          1.564,
+          -23.003,
+          -9.4
+        ],
+        [
+          1.564,
+          -23.003,
+          -8.6
+        ],
+        [
+          1.564,
+          -23.003,
+          -7.8
+        ],
+        [
+          3.128,
+          -23.003,
+          -9.4
+        ],
+        [
+          3.128,
+          -23.003,
+          -8.6
+        ],
+        [
+          3.128,
+          -23.003,
+          -7.8
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-dimensions",
+        "cn-photo-1",
+        "cn-photo-3",
+        "cn-photo-4",
+        "cn-photo-5"
+      ],
+      "allowConnections": false,
+      "basis": "Own dimensioned exterior entrance and complete board-axis normal, carrier-local absolute mm.",
+      "notes": "Case opening focus only; depth datum inferred from orthographic/oblique source. No underlying metal/contact/mating frame, current internal PCB installation or wiring permission."
+    },
+    {
+      "id": "speaker-grille",
+      "type": "six-aperture-case-grille-estimated",
+      "parentPart": "case-wall",
+      "positionMm": [
+        23.003,
+        0,
+        -15.0
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          23.003,
+          -5.5,
+          -15.0
+        ],
+        [
+          23.003,
+          -5.35,
+          -15.0
+        ],
+        [
+          23.003,
+          -5.65,
+          -15.0
+        ],
+        [
+          23.003,
+          -5.5,
+          -14.7
+        ],
+        [
+          23.003,
+          -5.5,
+          -15.3
+        ],
+        [
+          23.003,
+          -3.3,
+          -15.0
+        ],
+        [
+          23.003,
+          -3.15,
+          -15.0
+        ],
+        [
+          23.003,
+          -3.4499999999999997,
+          -15.0
+        ],
+        [
+          23.003,
+          -3.3,
+          -14.18
+        ],
+        [
+          23.003,
+          -3.3,
+          -15.82
+        ],
+        [
+          23.003,
+          -1.1,
+          -15.0
+        ],
+        [
+          23.003,
+          -0.9500000000000001,
+          -15.0
+        ],
+        [
+          23.003,
+          -1.25,
+          -15.0
+        ],
+        [
+          23.003,
+          -1.1,
+          -13.76
+        ],
+        [
+          23.003,
+          -1.1,
+          -16.240000000000002
+        ],
+        [
+          23.003,
+          1.1,
+          -15.0
+        ],
+        [
+          23.003,
+          1.25,
+          -15.0
+        ],
+        [
+          23.003,
+          0.9500000000000001,
+          -15.0
+        ],
+        [
+          23.003,
+          1.1,
+          -14.48
+        ],
+        [
+          23.003,
+          1.1,
+          -15.52
+        ],
+        [
+          23.003,
+          3.3,
+          -15.0
+        ],
+        [
+          23.003,
+          3.4499999999999997,
+          -15.0
+        ],
+        [
+          23.003,
+          3.15,
+          -15.0
+        ],
+        [
+          23.003,
+          3.3,
+          -14.18
+        ],
+        [
+          23.003,
+          3.3,
+          -15.82
+        ],
+        [
+          23.003,
+          5.5,
+          -15.0
+        ],
+        [
+          23.003,
+          5.65,
+          -15.0
+        ],
+        [
+          23.003,
+          5.35,
+          -15.0
+        ],
+        [
+          23.003,
+          5.5,
+          -14.7
+        ],
+        [
+          23.003,
+          5.5,
+          -15.3
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-dimensions",
+        "cn-photo-1",
+        "cn-photo-3",
+        "cn-photo-4",
+        "cn-photo-5"
+      ],
+      "allowConnections": false,
+      "basis": "Own six distinct photographed grille openings;30 absolute samples across separate holes, centre datum may lie on bridge.",
+      "notes": "Acoustic grille only, not underlying speaker/connector/contact. Fine depth/profile and inner acoustic alignment unknown."
+    },
+    {
+      "id": "tf-side-round",
+      "type": "round-case-opening-function-unknown",
+      "parentPart": "case-wall",
+      "positionMm": [
+        -23.003,
+        13.1,
+        -8.3
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -23.003,
+          13.1,
+          -8.3
+        ],
+        [
+          -23.003,
+          13.299999999999999,
+          -8.3
+        ],
+        [
+          -23.003,
+          12.9,
+          -8.3
+        ],
+        [
+          -23.003,
+          13.1,
+          -8.5
+        ],
+        [
+          -23.003,
+          13.1,
+          -8.100000000000001
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-dimensions",
+        "cn-photo-1",
+        "cn-photo-3",
+        "cn-photo-4",
+        "cn-photo-5"
+      ],
+      "allowConnections": false,
+      "basis": "Own visible round case aperture, position/profile approximate±2mm; axis follows case-face bore, not calibrated acoustic alignment. Ownphoto3/4 independent plane registration supersedes prior coarse round centre; printedmouth cross-checks and principal/corner sensitivity retained.",
+      "notes": "Function and underlying carrier unknown. Do not label as microphone/expansion/electrical socket solely from visible hole. Corrected nominal only;±3mm photo/camera uncertainty, no acoustic/contact/mating claim. Oldfrozen centre and finitepass remain archived negatives."
+    },
+    {
+      "id": "speaker-side-upper-round",
+      "type": "round-case-opening-function-unknown",
+      "parentPart": "case-wall",
+      "positionMm": [
+        23.003,
+        13.1,
+        -8.9
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          23.003,
+          13.1,
+          -8.9
+        ],
+        [
+          23.003,
+          13.299999999999999,
+          -8.9
+        ],
+        [
+          23.003,
+          12.9,
+          -8.9
+        ],
+        [
+          23.003,
+          13.1,
+          -8.700000000000001
+        ],
+        [
+          23.003,
+          13.1,
+          -9.1
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-dimensions",
+        "cn-photo-1",
+        "cn-photo-3",
+        "cn-photo-4",
+        "cn-photo-5"
+      ],
+      "allowConnections": false,
+      "basis": "Own visible round case aperture, position/profile approximate±2mm; axis follows case-face bore, not calibrated acoustic alignment. Ownphoto3/4 independent plane registration supersedes prior coarse round centre; printedmouth cross-checks and principal/corner sensitivity retained.",
+      "notes": "Function and underlying carrier unknown. Do not label as microphone/expansion/electrical socket solely from visible hole. Corrected nominal only;±3mm photo/camera uncertainty, no acoustic/contact/mating claim. Oldfrozen centre and finitepass remain archived negatives."
+    },
+    {
+      "id": "speaker-side-lower-round",
+      "type": "round-case-opening-function-unknown",
+      "parentPart": "case-wall",
+      "positionMm": [
+        23.003,
+        -16.5,
+        -20.1
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          23.003,
+          -16.5,
+          -20.1
+        ],
+        [
+          23.003,
+          -16.3,
+          -20.1
+        ],
+        [
+          23.003,
+          -16.7,
+          -20.1
+        ],
+        [
+          23.003,
+          -16.5,
+          -19.900000000000002
+        ],
+        [
+          23.003,
+          -16.5,
+          -20.3
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-dimensions",
+        "cn-photo-1",
+        "cn-photo-3",
+        "cn-photo-4",
+        "cn-photo-5"
+      ],
+      "allowConnections": false,
+      "basis": "Own visible round case aperture, position/profile approximate±2mm; axis follows case-face bore, not calibrated acoustic alignment. Ownphoto3/4 independent plane registration supersedes prior coarse round centre; printedmouth cross-checks and principal/corner sensitivity retained.",
+      "notes": "Function and underlying carrier unknown. Do not label as microphone/expansion/electrical socket solely from visible hole. Corrected nominal only;±3mm photo/camera uncertainty, no acoustic/contact/mating claim. Oldfrozen centre and finitepass remain archived negatives."
+    },
+    {
+      "id": "usb-side-round",
+      "type": "round-case-opening-function-unknown",
+      "parentPart": "case-wall",
+      "positionMm": [
+        18.0,
+        -23.003,
+        -19.5
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          18.0,
+          -23.003,
+          -19.5
+        ],
+        [
+          18.2,
+          -23.003,
+          -19.5
+        ],
+        [
+          17.8,
+          -23.003,
+          -19.5
+        ],
+        [
+          18.0,
+          -23.003,
+          -19.3
+        ],
+        [
+          18.0,
+          -23.003,
+          -19.7
+        ]
+      ],
+      "sourceIds": [
+        "dimension-photo",
+        "cn-dimensions",
+        "cn-photo-1",
+        "cn-photo-3",
+        "cn-photo-4",
+        "cn-photo-5"
+      ],
+      "allowConnections": false,
+      "basis": "Own visible round case aperture, position/profile approximate±2mm; axis follows case-face bore, not calibrated acoustic alignment.",
+      "notes": "Function and underlying carrier unknown. Do not label as microphone/expansion/electrical socket solely from visible hole."
+    }
+  ]
+}

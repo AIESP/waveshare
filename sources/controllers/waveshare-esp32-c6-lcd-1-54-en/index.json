@@ -45,6 +45,168 @@
       "title": "firmware/ESP32-C6-LCD-1.54_FactoryOnly_20260529.bin",
       "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-Touch-LCD-1.54/ac1aee955f29a1c7e7d9ac5feb89ae2462b3a13a/firmware/ESP32-C6-LCD-1.54_FactoryOnly_20260529.bin",
       "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "ports-overview",
+      "title": "overview.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.54",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:32:14.576391Z",
+      "sha256": "afee5250847bdb15d22f147c4ff9602de1ce3162931f0991f9bf3ccb9479485d",
+      "notes": "Own34658/34660/34659/34661 model source reference. Original body/UTC and stored gzip identity remain separately bound in provenance;10 new HTTP bodies and8 existing model declarations are distinct. Original derived storefront selection is not an HTTP body. No production/mating or new rights acceptance."
+    },
+    {
+      "id": "ports-resources",
+      "title": "resources.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.54/Resources-And-Documents",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:35:19.211658Z",
+      "sha256": "2b0e6c73bd700cd8e5087c6c9b72d2541714be17995692ddd403c2d0df62fd03",
+      "notes": "Own34658/34660/34659/34661 model source reference. Original body/UTC and stored gzip identity remain separately bound in provenance;10 new HTTP bodies and8 existing model declarations are distinct. Original derived storefront selection is not an HTTP body. No production/mating or new rights acceptance."
+    },
+    {
+      "id": "ports-repository-tree",
+      "title": "repository-tree.json.gz",
+      "url": "https://api.github.com/repos/waveshareteam/ESP32-C6-Touch-LCD-1.54/git/trees/ac1aee955f29a1c7e7d9ac5feb89ae2462b3a13a?recursive=1",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:39:20.484075Z",
+      "sha256": "5b04db3ffe0130613d714fc5c63b4ff7b24b2410be42b9590011e61a95385f8e",
+      "notes": "Own34658/34660/34659/34661 model source reference. Original body/UTC and stored gzip identity remain separately bound in provenance;10 new HTTP bodies and8 existing model declarations are distinct. Original derived storefront selection is not an HTTP body. No production/mating or new rights acceptance."
+    },
+    {
+      "id": "ports-product",
+      "title": "sku-selection.json",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-c6-lcd-1.54.htm",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:31:38.607983Z",
+      "sha256": "219059c682ee3e706a25484884a58d2a6c9329577e4e4a0f442e4b99a6e8a9c1",
+      "notes": "Own34658/34660/34659/34661 model source reference. Original body/UTC and stored gzip identity remain separately bound in provenance;10 new HTTP bodies and8 existing model declarations are distinct. Original derived storefront selection is not an HTTP body. No production/mating or new rights acceptance."
+    },
+    {
+      "id": "ports-dimension-photo",
+      "title": "dimension-photo.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-C6-LCD-1.54-details-size-adc679c4817aebbb597d0e186ac36306.webp",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:44:19.375322Z",
+      "sha256": "56015f2ee370e542b437e15cad946d15fc484c5c92f6a6ba8233bc3ba43110f0",
+      "notes": "Own34658/34660/34659/34661 model source reference. Original body/UTC and stored gzip identity remain separately bound in provenance;10 new HTTP bodies and8 existing model declarations are distinct. Original derived storefront selection is not an HTTP body. No production/mating or new rights acceptance."
+    },
+    {
+      "id": "ports-back-photo",
+      "title": "back-photo.jpg",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-1.54-5.jpg",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:56:38.634940Z",
+      "sha256": "c5b51f4bd7204ebfe2cca9fb2e01f8f6b0b38e773ea03f11144a0138d9aa4b06",
+      "notes": "Own34658/34660/34659/34661 model source reference. Original body/UTC and stored gzip identity remain separately bound in provenance;10 new HTTP bodies and8 existing model declarations are distinct. Original derived storefront selection is not an HTTP body. No production/mating or new rights acceptance."
+    },
+    {
+      "id": "ports-front-photo",
+      "title": "front-photo.jpg",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-1.54-3.jpg",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:56:31.239330Z",
+      "sha256": "5e2bc053f175fe6bb227d4476235cdfaf0974ccc25f2fa4381bfb85df9c6dc84",
+      "notes": "Own34658/34660/34659/34661 model source reference. Original body/UTC and stored gzip identity remain separately bound in provenance;10 new HTTP bodies and8 existing model declarations are distinct. Original derived storefront selection is not an HTTP body. No production/mating or new rights acceptance."
+    },
+    {
+      "id": "ports-angle-photo",
+      "title": "angle-photo.jpg",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-1.54-4.jpg",
+      "checkedAt": "2026-11-23",
+      "fetchedAt": "2026-11-23T16:56:31.277586Z",
+      "sha256": "7155280964637253dc973314136a444aaacfdf9eb9a5238afa19dd9cad7a259a",
+      "notes": "Own34658/34660/34659/34661 model source reference. Original body/UTC and stored gzip identity remain separately bound in provenance;10 new HTTP bodies and8 existing model declarations are distinct. Original derived storefront selection is not an HTTP body. No production/mating or new rights acceptance."
+    },
+    {
+      "id": "ports-cn-dimensions",
+      "title": "cn-dimensions.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-details-size.jpg?v=240814",
+      "checkedAt": "2026-12-03",
+      "fetchedAt": "2026-12-03T05:53:02.928946Z",
+      "sha256": "cec627b2e1df0d284cfd6bf9ad9a5bf55c4f65aa4e4310c5ecad1e7d0a6e41da",
+      "notes": "Own34658/34660/34659/34661 model source reference. Original body/UTC and stored gzip identity remain separately bound in provenance;10 new HTTP bodies and8 existing model declarations are distinct. Original derived storefront selection is not an HTTP body. No production/mating or new rights acceptance."
+    },
+    {
+      "id": "ports-cn-onboard",
+      "title": "cn-onboard.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-details-1.jpg?v=240814",
+      "checkedAt": "2026-12-03",
+      "fetchedAt": "2026-12-03T05:53:03.073093Z",
+      "sha256": "c44a9aa0b9e89780d49814c1233689231abf0bf00ddb49ed691533c867e688ef",
+      "notes": "Own34658/34660/34659/34661 model source reference. Original body/UTC and stored gzip identity remain separately bound in provenance;10 new HTTP bodies and8 existing model declarations are distinct. Original derived storefront selection is not an HTTP body. No production/mating or new rights acceptance."
+    },
+    {
+      "id": "ports-cn-overall",
+      "title": "cn-overall.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-details-intro.jpg?v=240814",
+      "checkedAt": "2026-12-03",
+      "fetchedAt": "2026-12-03T05:53:02.919606Z",
+      "sha256": "10f9320c0c974c2e8f7db605647126490cce4fd927e7092e0d9fa582ba8e9b7e",
+      "notes": "Own34658/34660/34659/34661 model source reference. Original body/UTC and stored gzip identity remain separately bound in provenance;10 new HTTP bodies and8 existing model declarations are distinct. Original derived storefront selection is not an HTTP body. No production/mating or new rights acceptance."
+    },
+    {
+      "id": "ports-cn-photo-1",
+      "title": "cn-photo-1.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-1.jpg",
+      "checkedAt": "2026-12-03",
+      "fetchedAt": "2026-12-03T05:51:21.417201Z",
+      "sha256": "9725daa8d80acfa4c92abcb5fa663e7a7f8037d3b71f97b0b8915069db976466",
+      "notes": "Own34658/34660/34659/34661 model source reference. Original body/UTC and stored gzip identity remain separately bound in provenance;10 new HTTP bodies and8 existing model declarations are distinct. Original derived storefront selection is not an HTTP body. No production/mating or new rights acceptance."
+    },
+    {
+      "id": "ports-cn-photo-3",
+      "title": "cn-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-3.jpg",
+      "checkedAt": "2026-12-03",
+      "fetchedAt": "2026-12-03T05:51:21.448321Z",
+      "sha256": "f81994fabd4068b5cc5e359752b5a6ac5ca371915b8b06359c2d1188cdd2bb15",
+      "notes": "Own34658/34660/34659/34661 model source reference. Original body/UTC and stored gzip identity remain separately bound in provenance;10 new HTTP bodies and8 existing model declarations are distinct. Original derived storefront selection is not an HTTP body. No production/mating or new rights acceptance."
+    },
+    {
+      "id": "ports-cn-photo-4",
+      "title": "cn-photo-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-4.jpg",
+      "checkedAt": "2026-12-03",
+      "fetchedAt": "2026-12-03T05:51:21.667615Z",
+      "sha256": "b5feb3c87b4b8c17fd8f8596daee1ba17d817d5d5a6664e1fba95e67e4eb1b76",
+      "notes": "Own34658/34660/34659/34661 model source reference. Original body/UTC and stored gzip identity remain separately bound in provenance;10 new HTTP bodies and8 existing model declarations are distinct. Original derived storefront selection is not an HTTP body. No production/mating or new rights acceptance."
+    },
+    {
+      "id": "ports-cn-photo-5",
+      "title": "cn-photo-5.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.54/ESP32-C6-LCD-1.54-5.jpg",
+      "checkedAt": "2026-12-03",
+      "fetchedAt": "2026-12-03T05:51:21.473884Z",
+      "sha256": "0ee680acbda723d7fc159644bcce6920855b797fe2eeb806db2eb6fae028c77c",
+      "notes": "Own34658/34660/34659/34661 model source reference. Original body/UTC and stored gzip identity remain separately bound in provenance;10 new HTTP bodies and8 existing model declarations are distinct. Original derived storefront selection is not an HTTP body. No production/mating or new rights acceptance."
+    },
+    {
+      "id": "ports-cn-store",
+      "title": "cn-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-C6-LCD-1.54.htm",
+      "checkedAt": "2026-12-03",
+      "fetchedAt": "2026-12-03T05:50:52.020951Z",
+      "sha256": "c6bdd0671f17795b5ec547ad97aa07caf9a55486f4e38bf00ffce1d8c7d017ab",
+      "notes": "Own34658/34660/34659/34661 model source reference. Original body/UTC and stored gzip identity remain separately bound in provenance;10 new HTTP bodies and8 existing model declarations are distinct. Original derived storefront selection is not an HTTP body. No production/mating or new rights acceptance."
+    },
+    {
+      "id": "ports-current-overview",
+      "title": "current-overview.html",
+      "url": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.54",
+      "checkedAt": "2026-12-03",
+      "fetchedAt": "2026-12-03T05:50:52.238164Z",
+      "sha256": "a9004e4de47a3681681156b795c2f3c97ec354bd46ea07e6cbc3c56474ced2e8",
+      "notes": "Own34658/34660/34659/34661 model source reference. Original body/UTC and stored gzip identity remain separately bound in provenance;10 new HTTP bodies and8 existing model declarations are distinct. Original derived storefront selection is not an HTTP body. No production/mating or new rights acceptance."
+    },
+    {
+      "id": "ports-current-resources",
+      "title": "current-resources.html",
+      "url": "https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.54/Resources-And-Documents",
+      "checkedAt": "2026-12-03",
+      "fetchedAt": "2026-12-03T05:50:52.608980Z",
+      "sha256": "92b938da25e2c44acc9ca0b4d60b6fb0bf47675acda285230bb1091cd00d135b",
+      "notes": "Own34658/34660/34659/34661 model source reference. Original body/UTC and stored gzip identity remain separately bound in provenance;10 new HTTP bodies and8 existing model declarations are distinct. Original derived storefront selection is not an HTTP body. No production/mating or new rights acceptance."
     }
   ],
   "model": {

@@ -1,0 +1,1860 @@
+{
+  "schemaVersion": "1",
+  "id": "waveshare-esp32-c6-lcd-2-73-en",
+  "kind": "product",
+  "catalogId": "waveshare-esp32-c6-lcd-2-73-en",
+  "title": "Waveshare ESP32-C6-LCD-2.73-EN",
+  "summary": "2.73 英寸 320×320 ILI9488，16 MiB Flash、无PSRAM；无触摸。",
+  "summarySourceIds": [
+    "electrical-0",
+    "electrical-1",
+    "electrical-2",
+    "electrical-3",
+    "electrical-4",
+    "electrical-5",
+    "electrical-6",
+    "electrical-7",
+    "electrical-8",
+    "electrical-9",
+    "electrical-10",
+    "electrical-11",
+    "electrical-12",
+    "electrical-13",
+    "electrical-14",
+    "electrical-15",
+    "electrical-16",
+    "electrical-17",
+    "overview"
+  ],
+  "updatedAt": "2026-12-03T05:35:12.305941Z",
+  "hardwareRevision": "unspecified",
+  "facts": [
+    {
+      "id": "hardware",
+      "label": "精确SKU硬件与接线",
+      "value": {
+        "sku": "35302",
+        "storeOptions": {
+          "Version Options": "without Lithium Batt"
+        },
+        "flashMiB": 16,
+        "psramMiB": 0,
+        "display": {
+          "width": 320,
+          "height": 320,
+          "type": "TFT LCD",
+          "controller": "ILI9488",
+          "bus": "SPI2",
+          "diagonalInches": 2.73,
+          "touch": false
+        },
+        "spi": {
+          "CLK": 0,
+          "MOSI": 1,
+          "CS": 8,
+          "DC": 19,
+          "RST": "CH32 EX0",
+          "BL": "CH32 PWM register5"
+        },
+        "i2c": {
+          "SDA": 20,
+          "SCL": 2
+        },
+        "sd": {
+          "CLK": 0,
+          "MOSI": 1,
+          "MISO": 18,
+          "CS": 10
+        },
+        "components": [
+          "CH32V006@0x24 16-bit little-endian registers",
+          "QMI8658C@0x6b",
+          "PCF85063A@0x51"
+        ],
+        "buttons": [
+          {
+            "id": "prev",
+            "name": "PREV / KEY_L",
+            "type": "button",
+            "pin": 4,
+            "activeLow": true,
+            "defaultKeyCode": "ArrowLeft"
+          },
+          {
+            "id": "next",
+            "name": "NEXT / KEY_R",
+            "type": "button",
+            "pin": 5,
+            "activeLow": true,
+            "defaultKeyCode": "ArrowRight"
+          },
+          {
+            "id": "boot",
+            "name": "BOOT",
+            "type": "button",
+            "pin": 9,
+            "activeLow": true,
+            "defaultKeyCode": "Space"
+          }
+        ]
+      },
+      "basis": "official",
+      "sourceIds": [
+        "electrical-0",
+        "electrical-1",
+        "electrical-2",
+        "electrical-3",
+        "electrical-4",
+        "electrical-5",
+        "electrical-6",
+        "electrical-7",
+        "electrical-8",
+        "electrical-9",
+        "electrical-10",
+        "electrical-11",
+        "electrical-12",
+        "electrical-13",
+        "electrical-14",
+        "electrical-15",
+        "electrical-16",
+        "electrical-17",
+        "overview",
+        "product"
+      ]
+    },
+    {
+      "id": "factory-layout",
+      "label": "原厂镜像字节与分区验证",
+      "value": {
+        "sha256": "089fbbd1a5f5ebb9e33d83e19d4fff894c01c17ecf5bd6a610684da44c9b7f44",
+        "bytes": 3421536,
+        "layout": {
+          "loadOffset": 0,
+          "chipId": 13,
+          "bootloaderChecksumAndDigestValid": true,
+          "partitionTableOffset": 32768,
+          "partitionTableMd5Valid": true,
+          "partitions": [
+            {
+              "type": 1,
+              "subtype": 2,
+              "offset": 36864,
+              "bytes": 16384,
+              "label": "nvs",
+              "flags": 0
+            },
+            {
+              "type": 1,
+              "subtype": 0,
+              "offset": 53248,
+              "bytes": 8192,
+              "label": "otadata",
+              "flags": 0
+            },
+            {
+              "type": 1,
+              "subtype": 1,
+              "offset": 61440,
+              "bytes": 4096,
+              "label": "phy_init",
+              "flags": 0
+            },
+            {
+              "type": 0,
+              "subtype": 0,
+              "offset": 131072,
+              "bytes": 5120000,
+              "label": "factory",
+              "flags": 0,
+              "imageChipId": 13,
+              "imageChecksumsValid": true
+            },
+            {
+              "type": 0,
+              "subtype": 16,
+              "offset": 5308416,
+              "bytes": 3670016,
+              "label": "ota_0",
+              "flags": 0
+            },
+            {
+              "type": 1,
+              "subtype": 130,
+              "offset": 8978432,
+              "bytes": 6291456,
+              "label": "assets",
+              "flags": 0
+            }
+          ],
+          "fitsFlashMiB": 16,
+          "headerFlashSizeCode": 4,
+          "minimumChipRevision": 0,
+          "minimumFullRevision": 0,
+          "maximumFullRevision": 99
+        },
+        "evidencePath": "docs/evidence/waveshare-c6-new-lcd-2026-11-23/factory-image-verification.json"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "factory"
+      ]
+    },
+    {
+      "id": "ecosystem-investigation",
+      "label": "原厂、小智与UIFlow调查",
+      "value": {
+        "officialFactory": "exact downloaded merged image; checksums pass; application partial",
+        "xiaozhiExactBoardPaths": [],
+        "xiaozhiBinaryVerified": false,
+        "uiflowExactNamedBoardPaths": [],
+        "uiflowBinaryVerified": false,
+        "note": "Exact path presence is source support, not a verified flashable image; lack of a matching named path is limited to the pinned inspected tree."
+      },
+      "basis": "official",
+      "sourceIds": [
+        "factory",
+        "resources",
+        "xiaozhi-tree",
+        "uiflow-tree"
+      ]
+    },
+    {
+      "id": "source-conflicts",
+      "label": "厂家资料冲突及采用依据",
+      "value": [
+        "The overview calls its expander CH32V003; exact schematic identifiesCH32V006K8U7 and BSP uses16-bit register writes. Runtime deliberately implementsCH32V006 rather than8-bitV003.",
+        "Current overview saysESP32-C6-WROOM-1-N16/16 MiB; retained schematic namesN8. Runtime follows current N16 capacity, preserving the revision conflict rather than claiming one schematic proves both.",
+        "ILI9488 physical/GRAM320×480 has320×320 visible window and uses RGB666; this is not an ST7789 alias."
+      ],
+      "basis": "official",
+      "sourceIds": [
+        "electrical-0",
+        "electrical-1",
+        "electrical-2",
+        "electrical-3",
+        "electrical-4",
+        "electrical-5",
+        "electrical-6",
+        "electrical-7",
+        "electrical-8",
+        "electrical-9",
+        "electrical-10",
+        "electrical-11",
+        "electrical-12",
+        "electrical-13",
+        "electrical-14",
+        "electrical-15",
+        "electrical-16",
+        "electrical-17",
+        "overview"
+      ]
+    },
+    {
+      "id": "c6lcd273-visible-ports-key-binding-20261203",
+      "label": "本SKU可见孔口估算、双面UNKNOWN及KEY_R／KEY_L承载绑定修正",
+      "group": "mechanical",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "dimension-photo",
+        "back-photo",
+        "angle-photo",
+        "electrical-17",
+        "visible-cn-en-store",
+        "visible-cn-photo-1",
+        "visible-cn-photo-2",
+        "visible-cn-photo-3",
+        "visible-cn-photo-4",
+        "visible-cn-photo-5",
+        "visible-cn-store",
+        "visible-current-resources"
+      ],
+      "value": {
+        "artifactKind": "Platform-derived own35303/35302 visible reconstruction and physical key-binding correction",
+        "manufacturerStatement": false,
+        "materialCommit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+        "affectedCatalogIds": [
+          "waveshare-esp32-c6-lcd-2-73",
+          "waveshare-esp32-c6-lcd-2-73-en"
+        ],
+        "selectedCatalogId": "waveshare-esp32-c6-lcd-2-73-en",
+        "sku": "35302",
+        "sharedPhysicalModelCount": 1,
+        "finalModel": {
+          "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/payload/web/platform/assets/waveshare-esp32-c6-lcd-2-73/model.json",
+          "sha256": "736ef92b67a25590820d1516b244c3df5ff713ecc9d35f3253f7093cc9c9c849",
+          "bytes": 257260
+        },
+        "finalModelPlan": {
+          "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/payload/web/platform/assets/waveshare-esp32-c6-lcd-2-73/model-plan.json",
+          "sha256": "aac0c24417df7432968779629f2320494b80dfdd3238f9129bbd112769203413",
+          "bytes": 870971
+        },
+        "finalGeometry": {
+          "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/payload/web/platform/assets/waveshare-esp32-c6-lcd-2-73/geometry.bin.gz",
+          "sha256": "7c3350ce28edc2b3fa3478394a0b4b143819f2b27938492dcdcbaaf1a46ac81e",
+          "bytes": 168923
+        },
+        "all29NativePartsEstimatedNotManufacturerCad": true,
+        "originalPhotoUvFramebufferAndFourKeyCarrierBytesUnchanged": true,
+        "physicalKeyBindingCorrection": [
+          {
+            "beforeName": "prev-key",
+            "afterName": "source-key-r",
+            "controlId": "next",
+            "sameCarrierGeometrySha256": "4dddc3f2fcf8d6c9e2146adaa315c229bca9b3aa6db7989bab4df26a1b488a57",
+            "bytes": 864,
+            "unchangedVerticesBoundsAndUv": true
+          },
+          {
+            "beforeName": "next-key",
+            "afterName": "source-key-l",
+            "controlId": "prev",
+            "sameCarrierGeometrySha256": "c7b989226cb165a9980142d3e3824b430c6d284c1d66ffb7ac348727d0615d58",
+            "bytes": 864,
+            "unchangedVerticesBoundsAndUv": true
+          }
+        ],
+        "existingRuntimePrevGpio4NextGpio5Boot9Exact": true,
+        "sourcePhotoLabelsOldAndNewSameInitialMisreadRejected": true,
+        "keySourceNegative": {
+          "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/thumbnail-read-negative.json",
+          "sha256": "b303dde6f5a6ced2907eb9e55328a09f3241505d85119e56f9503640a4fc1bc0",
+          "bytes": 1150
+        },
+        "ch32V006TextVersusV003N8SchematicConflict": {
+          "ownCnText": "CH32V006",
+          "pinnedSchematic": "CH32V003",
+          "oldN8VsCurrentN16ConflictRetained": true,
+          "noShippingRevisionOrReleaseDateClaim": true
+        },
+        "sourceOwnDimensions": {
+          "outerMm": [
+            68,
+            68
+          ],
+          "aaMm": [
+            48.96,
+            48.96
+          ],
+          "mountPitchMm": [
+            62,
+            62
+          ],
+          "mountHoleDiameterMm": 2.2
+        },
+        "photoRegistration": {
+          "sourceId": "back-photo",
+          "sourceSha256": "a6652e19267eec666db2c0c1742b4213b8b2e9d9dc2ef17a61db441f93dd5e65",
+          "imageSizePixels": [
+            800,
+            800
+          ],
+          "centrePixel": [
+            399.5,
+            398.0
+          ],
+          "pixelsPerMm": 6.4,
+          "backXFlipped": true,
+          "xyUncertaintyMm": 1.0,
+          "heightDepthUncertaintyMm": 1.0,
+          "fineRadiusWallEstimateNotManufacturingTolerance": true,
+          "noSourcePhotoOrExistingUvRepositioned": true
+        },
+        "connectorAnchors": [
+          {
+            "id": "tf",
+            "type": "microSD-mouth-estimated",
+            "parentPart": "estimated-tf-housing",
+            "positionMm": [
+              15.078125,
+              31.72175,
+              -7.3
+            ],
+            "normal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "tangent": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "sourceIds": [
+              "back-photo",
+              "angle-photo",
+              "cn-photo-4",
+              "cn-photo-5",
+              "dimension-photo",
+              "ports-schematic"
+            ],
+            "allowConnections": false,
+            "basis": "Own35303/35302 photo/dimension-derived entrance estimate, complete board-axis normal; absolute parent-local mm.",
+            "notes": "XY approximately±1mm, depth/profile±1mm; physical current production, insertion travel/contact/series/pin1/polarity unknown. Generated aperture samples validate the estimate, not manufacturer CAD.",
+            "declaredSampleCount": 15
+          },
+          {
+            "id": "usb",
+            "type": "USB-C-mouth-estimated",
+            "parentPart": "estimated-usb-housing",
+            "positionMm": [
+              -0.234375,
+              -35.003,
+              -8.05
+            ],
+            "normal": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "tangent": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "sourceIds": [
+              "back-photo",
+              "angle-photo",
+              "cn-photo-4",
+              "cn-photo-5",
+              "dimension-photo",
+              "ports-schematic"
+            ],
+            "allowConnections": false,
+            "basis": "Own35303/35302 photo/dimension-derived entrance estimate, complete board-axis normal; absolute parent-local mm.",
+            "notes": "XY approximately±1mm, depth/profile±1mm; physical current production, insertion travel/contact/series/pin1/polarity unknown. Generated aperture samples validate the estimate, not manufacturer CAD.",
+            "declaredSampleCount": 15
+          },
+          {
+            "id": "uart",
+            "type": "SH1.0-4P-mouth-estimated",
+            "parentPart": "estimated-uart-housing",
+            "positionMm": [
+              19.765625,
+              -33.674875,
+              -7.95
+            ],
+            "normal": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "tangent": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "sourceIds": [
+              "back-photo",
+              "angle-photo",
+              "cn-photo-4",
+              "cn-photo-5",
+              "dimension-photo",
+              "ports-schematic"
+            ],
+            "allowConnections": false,
+            "basis": "Own35303/35302 photo/dimension-derived entrance estimate, complete board-axis normal; absolute parent-local mm.",
+            "notes": "XY approximately±1mm, depth/profile±1mm; physical current production, insertion travel/contact/series/pin1/polarity unknown. Generated aperture samples validate the estimate, not manufacturer CAD.",
+            "declaredSampleCount": 15
+          },
+          {
+            "id": "i2c",
+            "type": "SH1.0-4P-mouth-estimated",
+            "parentPart": "estimated-i2c-housing",
+            "positionMm": [
+              -20.546875,
+              -33.674875,
+              -7.95
+            ],
+            "normal": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "tangent": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "sourceIds": [
+              "back-photo",
+              "angle-photo",
+              "cn-photo-4",
+              "cn-photo-5",
+              "dimension-photo",
+              "ports-schematic"
+            ],
+            "allowConnections": false,
+            "basis": "Own35303/35302 photo/dimension-derived entrance estimate, complete board-axis normal; absolute parent-local mm.",
+            "notes": "XY approximately±1mm, depth/profile±1mm; physical current production, insertion travel/contact/series/pin1/polarity unknown. Generated aperture samples validate the estimate, not manufacturer CAD.",
+            "declaredSampleCount": 15
+          },
+          {
+            "id": "battery",
+            "type": "MX1.25-2P-mouth-estimated",
+            "parentPart": "estimated-battery-housing",
+            "positionMm": [
+              -22.265625,
+              -19.6845,
+              -8.05
+            ],
+            "normal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "tangent": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "sourceIds": [
+              "back-photo",
+              "angle-photo",
+              "cn-photo-4",
+              "cn-photo-5",
+              "dimension-photo",
+              "ports-schematic"
+            ],
+            "allowConnections": false,
+            "basis": "Own35303/35302 photo/dimension-derived entrance estimate, complete board-axis normal; absolute parent-local mm.",
+            "notes": "XY approximately±1mm, depth/profile±1mm; physical current production, insertion travel/contact/series/pin1/polarity unknown. Generated aperture samples validate the estimate, not manufacturer CAD.",
+            "declaredSampleCount": 15
+          },
+          {
+            "id": "rtc-body",
+            "type": "SH1.0-2P-body-entry-unknown",
+            "parentPart": "estimated-rtc-body",
+            "positionMm": [
+              23.046875,
+              -20.78125,
+              -9.353
+            ],
+            "sourceIds": [
+              "back-photo",
+              "cn-photo-4",
+              "cn-photo-5",
+              "ports-schematic"
+            ],
+            "allowConnections": false,
+            "basis": "Own source photographed body cap position only, entry plane/normal unestablished.",
+            "notes": "No normal/tangent/aperture samples; unknown direction must remain unknown/read-only. Body depth illustrative±1mm, not actual mouth/mating or installation datum.",
+            "declaredSampleCount": 0
+          },
+          {
+            "id": "gpio-left",
+            "type": "bare-16-holebank-2.54mm-estimated",
+            "parentPart": "estimated-gpio-left-holebank",
+            "positionMm": [
+              30.078125,
+              6.015624999999998,
+              -6.453
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "sourceIds": [
+              "back-photo",
+              "cn-photo-4",
+              "dimension-photo",
+              "cn-store",
+              "ports-schematic"
+            ],
+            "allowConnections": false,
+            "basis": "All16 own bare-hole locations,80 actual inner samples, absolute parent-local mm.",
+            "notes": "Source16/2.54mm nominal count/pitch; bore/profile/height estimates, no inserted pins, pin1 contact calibration or wiring permission.",
+            "declaredSampleCount": 80
+          },
+          {
+            "id": "gpio-right",
+            "type": "bare-16-holebank-2.54mm-estimated",
+            "parentPart": "estimated-gpio-right-holebank",
+            "positionMm": [
+              -30.546875,
+              6.015624999999998,
+              -6.453
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "tangent": [
+              0,
+              1,
+              0
+            ],
+            "sourceIds": [
+              "back-photo",
+              "cn-photo-4",
+              "dimension-photo",
+              "cn-store",
+              "ports-schematic"
+            ],
+            "allowConnections": false,
+            "basis": "All16 own bare-hole locations,80 actual inner samples, absolute parent-local mm.",
+            "notes": "Source16/2.54mm nominal count/pitch; bore/profile/height estimates, no inserted pins, pin1 contact calibration or wiring permission.",
+            "declaredSampleCount": 80
+          },
+          {
+            "id": "swd",
+            "type": "2-pad-surface-observation-estimated",
+            "parentPart": "estimated-swd-pads",
+            "positionMm": [
+              1.5625,
+              32.96875,
+              -6.458
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "sourceIds": [
+              "back-photo",
+              "cn-photo-4",
+              "ports-schematic"
+            ],
+            "allowConnections": false,
+            "basis": "Own visible two-pad surface reference, not an open aperture.",
+            "notes": "Surface/XY/depth illustrative; exact probing/contact/polarity/transport not accepted. Samples are within separate pad discs, centre datum may lie between them.",
+            "declaredSampleCount": 18
+          },
+          {
+            "id": "gpio21-22",
+            "type": "2-pad-surface-observation-estimated",
+            "parentPart": "estimated-gpio21-22-pads",
+            "positionMm": [
+              -26.5625,
+              33.046875,
+              -6.458
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "tangent": [
+              1,
+              0,
+              0
+            ],
+            "sourceIds": [
+              "back-photo",
+              "cn-photo-4",
+              "ports-schematic"
+            ],
+            "allowConnections": false,
+            "basis": "Own visible two-pad surface reference, not an open aperture.",
+            "notes": "Surface/XY/depth illustrative; exact probing/contact/polarity/transport not accepted. Samples are within separate pad discs, centre datum may lie between them.",
+            "declaredSampleCount": 18
+          }
+        ],
+        "rtcBodyNormalTangentApertureUnknown": true,
+        "testPadsSurfaceOnly": true,
+        "two16BareHoleBanksNoSolderedHeaders": true,
+        "actualPcbInstalledPositionMm": null,
+        "unknownPcb": {
+          "id": "pcb-main",
+          "kind": "pcb-placeholder",
+          "role": "pcb",
+          "actualInstalledPositionMm": null,
+          "geometry": {
+            "sizeMm": [
+              68,
+              68,
+              1.6
+            ],
+            "shape": "polygon",
+            "centerMm": [
+              0,
+              0,
+              -5.6
+            ],
+            "labelSide": "both",
+            "labelSizeMm": [
+              30,
+              6
+            ],
+            "labelOffsetMm": [
+              0,
+              0
+            ]
+          },
+          "fullEstimatedOutlineAndHolesAuthoritativeInFinalModel": true
+        },
+        "occupiedLcdFpcNotFreeUserInterface": true,
+        "newSourceBindings": [
+          {
+            "modelSourceId": "cn-en-store",
+            "knowledgeSourceId": "visible-cn-en-store",
+            "record": {
+              "id": "visible-cn-en-store",
+              "title": "cn-en-store.html",
+              "url": "https://www.waveshare.net/shop/ESP32-C6-LCD-2.73-EN.htm",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/shop/ESP32-C6-LCD-2.73-EN.htm",
+              "fetchedAt": "2026-12-03T04:44:32.719040Z",
+              "sha256": "d0c8679d34c33b20e6c97785a5051907233f5df844f80e161050dd10ca1edb97",
+              "bytes": 152813,
+              "archiveName": "cn-en-store.html",
+              "mediaType": "text/html",
+              "httpStatus": 200,
+              "notes": "Exact35303/35302 original body/URL/UTC retained; XY/depth/series/pin1/current shipping/mating remain bounded/unknown. Front artwork is reference, not simulator framebuffer. Manufacturer rights retained."
+            },
+            "rawBodyOwner": {
+              "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/payload/web/platform/assets/waveshare-esp32-c6-lcd-2-73/cn-en-store.html",
+              "sha256": "d0c8679d34c33b20e6c97785a5051907233f5df844f80e161050dd10ca1edb97",
+              "bytes": 152813
+            },
+            "originalRequestedAt": "2026-12-03T04:44:32.323355Z",
+            "originalFetchedAt": "2026-12-03T04:44:32.719040Z"
+          },
+          {
+            "modelSourceId": "cn-photo-1",
+            "knowledgeSourceId": "visible-cn-photo-1",
+            "record": {
+              "id": "visible-cn-photo-1",
+              "title": "cn-photo-1.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-1.jpg",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-1.jpg",
+              "fetchedAt": "2026-12-03T04:50:50.714567Z",
+              "sha256": "36f2b8778ed252b1ad43d4da420248b8860a5f86680da243bfcd711f1a747ee4",
+              "bytes": 168145,
+              "archiveName": "cn-photo-1.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Exact35303/35302 original body/URL/UTC retained; XY/depth/series/pin1/current shipping/mating remain bounded/unknown. Front artwork is reference, not simulator framebuffer. Manufacturer rights retained."
+            },
+            "rawBodyOwner": {
+              "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/payload/web/platform/assets/waveshare-esp32-c6-lcd-2-73/cn-photo-1.jpg",
+              "sha256": "36f2b8778ed252b1ad43d4da420248b8860a5f86680da243bfcd711f1a747ee4",
+              "bytes": 168145
+            },
+            "originalRequestedAt": "2026-12-03T04:50:50.615621Z",
+            "originalFetchedAt": "2026-12-03T04:50:50.714567Z"
+          },
+          {
+            "modelSourceId": "cn-photo-2",
+            "knowledgeSourceId": "visible-cn-photo-2",
+            "record": {
+              "id": "visible-cn-photo-2",
+              "title": "cn-photo-2.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-2.jpg",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-2.jpg",
+              "fetchedAt": "2026-12-03T04:50:50.778056Z",
+              "sha256": "7c251df3e4a38c7186c74bdc72ead0296e957817ba84eb87fd360a8e2ee977a1",
+              "bytes": 34833,
+              "archiveName": "cn-photo-2.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Exact35303/35302 original body/URL/UTC retained; XY/depth/series/pin1/current shipping/mating remain bounded/unknown. Front artwork is reference, not simulator framebuffer. Manufacturer rights retained."
+            },
+            "rawBodyOwner": {
+              "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/payload/web/platform/assets/waveshare-esp32-c6-lcd-2-73/cn-photo-2.jpg",
+              "sha256": "7c251df3e4a38c7186c74bdc72ead0296e957817ba84eb87fd360a8e2ee977a1",
+              "bytes": 34833
+            },
+            "originalRequestedAt": "2026-12-03T04:50:50.615943Z",
+            "originalFetchedAt": "2026-12-03T04:50:50.778056Z"
+          },
+          {
+            "modelSourceId": "cn-photo-3",
+            "knowledgeSourceId": "visible-cn-photo-3",
+            "record": {
+              "id": "visible-cn-photo-3",
+              "title": "cn-photo-3.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-3.jpg",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-3.jpg",
+              "fetchedAt": "2026-12-03T04:45:07.455304Z",
+              "sha256": "880788e1032b9f4875f6b221b029c6c9b49f1d6683e4416b1565bc56bc084fa6",
+              "bytes": 94832,
+              "archiveName": "cn-photo-3.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Exact35303/35302 original body/URL/UTC retained; XY/depth/series/pin1/current shipping/mating remain bounded/unknown. Front artwork is reference, not simulator framebuffer. Manufacturer rights retained."
+            },
+            "rawBodyOwner": {
+              "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/payload/web/platform/assets/waveshare-esp32-c6-lcd-2-73/cn-photo-3.jpg",
+              "sha256": "880788e1032b9f4875f6b221b029c6c9b49f1d6683e4416b1565bc56bc084fa6",
+              "bytes": 94832
+            },
+            "originalRequestedAt": "2026-12-03T04:45:07.324476Z",
+            "originalFetchedAt": "2026-12-03T04:45:07.455304Z"
+          },
+          {
+            "modelSourceId": "cn-photo-4",
+            "knowledgeSourceId": "visible-cn-photo-4",
+            "record": {
+              "id": "visible-cn-photo-4",
+              "title": "cn-photo-4.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-4.jpg",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-4.jpg",
+              "fetchedAt": "2026-12-03T04:45:07.430210Z",
+              "sha256": "133e151dee99c58ac46b21645dee619d1b04c0483eb8d4a8677b9db3452a3403",
+              "bytes": 320590,
+              "archiveName": "cn-photo-4.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Exact35303/35302 original body/URL/UTC retained; XY/depth/series/pin1/current shipping/mating remain bounded/unknown. Front artwork is reference, not simulator framebuffer. Manufacturer rights retained."
+            },
+            "rawBodyOwner": {
+              "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/payload/web/platform/assets/waveshare-esp32-c6-lcd-2-73/cn-photo-4.jpg",
+              "sha256": "133e151dee99c58ac46b21645dee619d1b04c0483eb8d4a8677b9db3452a3403",
+              "bytes": 320590
+            },
+            "originalRequestedAt": "2026-12-03T04:45:07.324802Z",
+            "originalFetchedAt": "2026-12-03T04:45:07.430210Z"
+          },
+          {
+            "modelSourceId": "cn-photo-5",
+            "knowledgeSourceId": "visible-cn-photo-5",
+            "record": {
+              "id": "visible-cn-photo-5",
+              "title": "cn-photo-5.jpg",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-5.jpg",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-5.jpg",
+              "fetchedAt": "2026-12-03T04:45:07.445608Z",
+              "sha256": "16d0dbe18bca35e3910780effd811ce08261f6ccd683fc94a841daa4eb3f44bd",
+              "bytes": 282367,
+              "archiveName": "cn-photo-5.jpg",
+              "mediaType": "image/jpeg",
+              "httpStatus": 200,
+              "notes": "Exact35303/35302 original body/URL/UTC retained; XY/depth/series/pin1/current shipping/mating remain bounded/unknown. Front artwork is reference, not simulator framebuffer. Manufacturer rights retained."
+            },
+            "rawBodyOwner": {
+              "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/payload/web/platform/assets/waveshare-esp32-c6-lcd-2-73/cn-photo-5.jpg",
+              "sha256": "16d0dbe18bca35e3910780effd811ce08261f6ccd683fc94a841daa4eb3f44bd",
+              "bytes": 282367
+            },
+            "originalRequestedAt": "2026-12-03T04:45:07.324889Z",
+            "originalFetchedAt": "2026-12-03T04:45:07.445608Z"
+          },
+          {
+            "modelSourceId": "cn-store",
+            "knowledgeSourceId": "visible-cn-store",
+            "record": {
+              "id": "visible-cn-store",
+              "title": "cn-store.html",
+              "url": "https://www.waveshare.net/shop/ESP32-C6-LCD-2.73.htm",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/shop/ESP32-C6-LCD-2.73.htm",
+              "fetchedAt": "2026-12-03T04:44:32.537050Z",
+              "sha256": "89e9b4aab9c2840c4ba63f4515e1bd340125081d567839530bda46bcdc98648f",
+              "bytes": 152921,
+              "archiveName": "cn-store.html",
+              "mediaType": "text/html",
+              "httpStatus": 200,
+              "notes": "Exact35303/35302 original body/URL/UTC retained; XY/depth/series/pin1/current shipping/mating remain bounded/unknown. Front artwork is reference, not simulator framebuffer. Manufacturer rights retained."
+            },
+            "rawBodyOwner": {
+              "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/payload/web/platform/assets/waveshare-esp32-c6-lcd-2-73/cn-store.html",
+              "sha256": "89e9b4aab9c2840c4ba63f4515e1bd340125081d567839530bda46bcdc98648f",
+              "bytes": 152921
+            },
+            "originalRequestedAt": "2026-12-03T04:44:32.323038Z",
+            "originalFetchedAt": "2026-12-03T04:44:32.537050Z"
+          },
+          {
+            "modelSourceId": "current-resources",
+            "knowledgeSourceId": "visible-current-resources",
+            "record": {
+              "id": "visible-current-resources",
+              "title": "current-resources.html",
+              "url": "https://docs.waveshare.com/ESP32-C6-LCD-2.73/Resources-And-Documents",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://docs.waveshare.com/ESP32-C6-LCD-2.73/Resources-And-Documents",
+              "fetchedAt": "2026-12-03T04:44:32.761828Z",
+              "sha256": "2f649163afe5feb8f844bd6ee1a61de9dcc381981043db318192d14622dead7b",
+              "bytes": 36245,
+              "archiveName": "current-resources.html",
+              "mediaType": "text/html; charset=utf-8",
+              "httpStatus": 200,
+              "notes": "Exact35303/35302 original body/URL/UTC retained; XY/depth/series/pin1/current shipping/mating remain bounded/unknown. Front artwork is reference, not simulator framebuffer. Manufacturer rights retained."
+            },
+            "rawBodyOwner": {
+              "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/payload/web/platform/assets/waveshare-esp32-c6-lcd-2-73/current-resources.html",
+              "sha256": "2f649163afe5feb8f844bd6ee1a61de9dcc381981043db318192d14622dead7b",
+              "bytes": 36245
+            },
+            "originalRequestedAt": "2026-12-03T04:44:32.323425Z",
+            "originalFetchedAt": "2026-12-03T04:44:32.761828Z"
+          }
+        ],
+        "inheritedOriginalSchematic": {
+          "existingKnowledgeSourceId": "electrical-17",
+          "modelDeclaration": {
+            "id": "ports-schematic",
+            "file": "ports-schematic.pdf.gz",
+            "originalKbRow": {
+              "id": "electrical-17",
+              "title": "hardware/ESP32-C6-LCD-2.73.pdf",
+              "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/hardware/ESP32-C6-LCD-2.73.pdf",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/hardware/ESP32-C6-LCD-2.73.pdf",
+              "fetchedAt": "2026-11-23T16:44:08Z",
+              "bytes": 181336,
+              "sha256": "7e8d2864323e59802c7f860d5b22cea6ddbbe590db8d3d5240fd7ff80c2a133a",
+              "archiveName": "ESP32-C6-LCD-2.73_files_hardware_ESP32-C6-LCD-2.73.pdf.gz",
+              "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-LCD-2.73_files_hardware_ESP32-C6-LCD-2.73.pdf.gz"
+            },
+            "storedSha256": "9abaa5b9a4a62da63ebfd62c781afb2f97452f6b5da7d72e2b22648b8c6e415f",
+            "storedBytes": 174495,
+            "originalRowTimestampPrecisionPreserved": true,
+            "newHttpCapture": false
+          },
+          "notNewHttpSourceRow": true
+        },
+        "oldModelSourceDeclarationsPreserved": 8,
+        "newOwnHttpCaptures": 8,
+        "newFetchedSourceRows": 8,
+        "legacyBodyDebt": {
+          "beforeSha256": "b97d465851037f76ee300f66d40c698430aebef21a4cdff11fd9d5a6ba41cf04",
+          "fetchedRows": 26,
+          "boundedLocatedRows": 25,
+          "remainingUnlocatedRows": 1,
+          "fullLedger": {
+            "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/legacy-body-debt.json",
+            "sha256": "8ac738ba033eacff6c1f3bdcb5369fa172604cd0e27559b3384956ae2c816dbf",
+            "bytes": 94460
+          }
+        },
+        "newElectricalEndpoints": 0,
+        "newRuntimeBridgeTransportOrWiringPermissions": 0,
+        "actualBrowserSummary": {
+          "affectedCatalogIds": [
+            "waveshare-esp32-c6-lcd-2-73",
+            "waveshare-esp32-c6-lcd-2-73-en"
+          ],
+          "sharedPhysicalModelCount": 1,
+          "actualModelSha256": "736ef92b67a25590820d1516b244c3df5ff713ecc9d35f3253f7093cc9c9c849",
+          "actualModelPlanSha256": "aac0c24417df7432968779629f2320494b80dfdd3238f9129bbd112769203413",
+          "actualGeometrySha256": "7c3350ce28edc2b3fa3478394a0b4b143819f2b27938492dcdcbaaf1a46ac81e",
+          "actualGeometryBytes": 168923,
+          "photoEstimatedNativeParts": 29,
+          "originalPhotoUvFramebufferAndFourKeyCarrierBytesUnchanged": true,
+          "keyBindingOnlyCorrection": [
+            {
+              "beforeName": "prev-key",
+              "afterName": "source-key-r",
+              "controlId": "next",
+              "sameCarrierGeometrySha256": "4dddc3f2fcf8d6c9e2146adaa315c229bca9b3aa6db7989bab4df26a1b488a57",
+              "bytes": 864,
+              "unchangedVerticesBoundsAndUv": true
+            },
+            {
+              "beforeName": "next-key",
+              "afterName": "source-key-l",
+              "controlId": "prev",
+              "sameCarrierGeometrySha256": "c7b989226cb165a9980142d3e3824b430c6d284c1d66ffb7ac348727d0615d58",
+              "bytes": 864,
+              "unchangedVerticesBoundsAndUv": true
+            }
+          ],
+          "neutralPcbUnknownBothFaces": true,
+          "actualPcbInstalledPositionMm": null,
+          "sourceObservationAnchors": 10,
+          "knownEstimatedDirectionAnchors": 9,
+          "rtcBodyDirectionAndApertureUnknown": true,
+          "absoluteApertureAndSurfaceSamples": 271,
+          "apertureNear19umSamples": 235,
+          "padSurfaceApproachEndpointSamples": 36,
+          "full100mmModelNormalBlockedSamples": 9,
+          "rotationAndInspectionPoses": 8,
+          "finiteCasesKnownDirectionOnly": 54,
+          "finiteClear": 54,
+          "actualFiniteGpuSamples": 1626,
+          "falseFiniteClear": 0,
+          "rtcFiniteClearNotClaimed": true,
+          "actualViewerFloat32PartsCompared": 29,
+          "actualBareHolesThroughPcbAndPhoto": 32,
+          "solderedHeadersInvented": 0,
+          "estimatedCoverFourEdgesNoLeakSamples": 728,
+          "twoInputNormalObliqueFramebufferGpuRows": 116,
+          "strictFramebufferGpuRowsPass": 100,
+          "unknownBothFacesUntintedAcrossThreePalettes": true,
+          "actualUiEnChoicesPerVariant": 10,
+          "actualLoadedModulesPerVariant": 161,
+          "fixedCoherentCoreCommit": "8107aec7159c502402390518ddb869e8e4cbcf3e",
+          "actualFactorySha256": "3c42e2628839c8c7d74e5c156362b3eb3a139c67aae0c524860653661de8a462",
+          "newOwnHttpBodyCaptures": 8,
+          "inheritedExistingKbSchematicBody": 1,
+          "allOldSourcePrefixUtcAndPrecisionExact": true,
+          "sourceOriginalModelBodyDeclarations": 8,
+          "newElectricalEndpoints": 0,
+          "originalTfHostPortScopeAndRuntimeControlPinsExact": true,
+          "prospectiveCatalogSchemaBeforeErrors": 0,
+          "prospectiveCatalogSchemaAfterErrors": 0,
+          "newFirmwareExecution": false,
+          "manufacturingMatingCurrentVersionAndInnerEmissiveUnknown": true,
+          "wholeProductAccepted": false
+        },
+        "evidence": {
+          "asset-change-plan.json": {
+            "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/asset-change-plan.json",
+            "sha256": "385f37c4dd6973e68dafcaceebb2190e9760d1ba49495da10897e3b04be8eefa",
+            "bytes": 7602
+          },
+          "catalog-change-plan.json": {
+            "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/catalog-change-plan.json",
+            "sha256": "1a85c34f8afe4924bd6a8af56bc8c946b15a750aa3f897107d9219ed29f7e4fb",
+            "bytes": 97486
+          },
+          "source-measurements.json": {
+            "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/source-measurements.json",
+            "sha256": "1ae294e32ae257536cef9a6274007724706e7e766ca03e9f1c86fd08cbaed44e",
+            "bytes": 14295
+          },
+          "source-byte-checks.json": {
+            "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/source-byte-checks.json",
+            "sha256": "ab192287e27ad8cc20e65c4fb8fdff0ccdbd988f1662b4dcc9d9a70661048140",
+            "bytes": 7601
+          },
+          "legacy-body-debt.json": {
+            "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/legacy-body-debt.json",
+            "sha256": "8ac738ba033eacff6c1f3bdcb5369fa172604cd0e27559b3384956ae2c816dbf",
+            "bytes": 94460
+          },
+          "browser-summary.json": {
+            "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/browser-summary.json",
+            "sha256": "e2b8a4ffa92ae957881b8cf6db2d5b23348c6fef1406e11c731d3e8fc338d8a7",
+            "bytes": 2721
+          },
+          "browser-checks.json": {
+            "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/browser-checks.json",
+            "sha256": "28ef1fc9dee4ba758f0f28a7430108cbdeb4c7cc9c91f2fa1c94c9f2450427b6",
+            "bytes": 1089538
+          },
+          "optical-unknown-browser.json": {
+            "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/optical-unknown-browser.json",
+            "sha256": "5a6b4ab4c2ef9af3b279bfdbf0cceda1e586a64d3b0e177fa1b1c5c7e59d9949",
+            "bytes": 156720
+          },
+          "actual-bare-hole-rays.json": {
+            "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/actual-bare-hole-rays.json",
+            "sha256": "d46153cd2048ee5711cf0f4d3cf079588cda2365fe40b22e56aee3697be3f365",
+            "bytes": 7090
+          },
+          "workbench-main-en.json": {
+            "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/workbench-main-en.json",
+            "sha256": "b7caf7b6f7644a65809b98384ede0e5aa74a313d0d33abdf8e6b5f4f3f5e82fa",
+            "bytes": 34172
+          },
+          "workbench-envariant-en.json": {
+            "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/workbench-envariant-en.json",
+            "sha256": "da7c73eef13b5364be51c3cd878e586c60637b0cb9d9599add55dd72b0de4445",
+            "bytes": 34211
+          },
+          "replay-checks.json": {
+            "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/replay-checks.json",
+            "sha256": "9460513c13ec391659967b4c507df9c4bb0a5014dea7013fe8d242fbc04bf99b",
+            "bytes": 6852
+          },
+          "thumbnail-read-negative.json": {
+            "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/thumbnail-read-negative.json",
+            "sha256": "b303dde6f5a6ced2907eb9e55328a09f3241505d85119e56f9503640a4fc1bc0",
+            "bytes": 1150
+          },
+          "surface-field-correction-negative.json": {
+            "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/surface-field-correction-negative.json",
+            "sha256": "05704f10a3f32ffc33e22f572461b76ae6e969f2b17354b5ec46247e09b3a5dd",
+            "bytes": 615
+          },
+          "initial-picker-interception-negative.json": {
+            "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/initial-picker-interception-negative.json",
+            "sha256": "fce520ceee8048e8a99dbf18263fa41d7ecb2d7314e3343c2f5ece27d2267a5d",
+            "bytes": 547
+          },
+          "negative-and-limitations.json": {
+            "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/negative-and-limitations.json",
+            "sha256": "b1d70050ff1f6a7ed8fd677acb471f8de2c282716a8aa85697c547aa2c1b1b6c",
+            "bytes": 2272
+          },
+          "public-evidence-manifest.json": {
+            "commit": "dcb078be240aa5d057db2fc8ae01eb5332ee0845",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/c6lcd273-visible-ports/public-evidence-manifest.json",
+            "sha256": "44295628b6a3b4f0c148ff62c4140af90bacf96e33f666a302ab9084c878bc4f",
+            "bytes": 7623
+          }
+        },
+        "limits": {
+          "geometryEstimates": "No manufacturer CAD in recorded finite source scope. Existing source photo/UV retained, package image is appearance and never proof of heights.29 shapes include coarse housings/shields/flex/post estimates, fine walls/bore/PCB thickness/depth approximately±1mm, no manufacturing fit or hidden BOM claim.",
+          "rtc": "Body cap position only; no normal/tangent/aperture samples or free wiring. Must not replace unknown direction with a generic connector normal.",
+          "holes": "Two16-hole banks are bare with nominal2.54mm from own product text. Actual32 model holes tested across photo/PCB; bore/plating/tip/inserted pin dimensions unknown.",
+          "controls": "Initial hypothesis of changed source KEY labels was rejected; both photos leftKEY_R/rightKEY_L. Actual old model binding corrected with unchanged vertices/picture/runtimeGPIO4/5, not a rewiring or firmware claim.",
+          "documentVersion": "Own currentCN CH32V006 vs pinned246d34 schematicCH32V003/N8 remains separate unknown; no shipping revision/date acceptance.",
+          "rayScopes": "235 aperture19um approach points,36 surface99um approach+actualendpoint points are distinct.9 full100mm BAT normal blockers retained.54 finite generic cases/1626points clear in estimated model, not hardware insertion/real occlusion certification. RTC excluded from direction/finiteclear.",
+          "unknownBoard": "Both UNKNOWN labels readable with original optical diagnostic displacement, actualPCBposition null. Visible FPC remains occupied, not a user socket. Remaining small-component image appearance is not complete PCB geometry.",
+          "optics": "Own printed front68/AA48.96/62mount pitch retained; cover top0 andFB.008 visual separation estimates unchanged. Inner emissive/transmission and exact laminate depths unknown.",
+          "sourceClosure": "8 newHTTP bodies +1 inherited oldKB schematic +8 oldmodel declarations distinct. Original source raw/gzip hash andUTC precision retained. EacholdKB26fetched25boundedbodieslocated1remote-onlyfactory debt; not global CAS or copyright closure.",
+          "historicalFixture": "source-measurements.keyCorrection retains initial source proposal status verbatim; final pass statements are independently bound to actual current model/geometry SHA.",
+          "wholeProductAccepted": false
+        },
+        "wholeProductAccepted": false
+      },
+      "method": "自身照片与68／AA48.96／62mm安装孔距约束估算29部件，保留原图／UV／屏与按键顶点。两图均左KEY_R右KEY_L，纠正载体controlId到next5／prev4，不改runtime脚。32真裸孔、271入口／表面点、54有限相机1626GPU、728盖边、116双色100严格点、两款普通EN各10项／161实际8107模块独立核验，RTC不造法向。",
+      "uncertainty": "无厂家CAD；XY／高度／细壁约±1mm，真实PCB安装／布局／余小件高度、接触／针1／极性／精确系列／插合未知。RTC仅外形表面，入口方向与孔沿未知；BAT法向为约±15°照片轴估算。焊盘为表面，16孔不等已焊排针。CH32V006正文与固定V003/N8原理图的真实版本冲突保留，初次缩略图标签换版误判已排除。",
+      "notes": "旧facts／sources／assets／runtime／revisions／unknowns和UTC精度全部保留，新增8个真实HTTP来源与1派生事实；旧原理图body复用不新造抓取。既有TF只增视觉映射，9新display-only观察不进接线图／registry／bridge。每份旧26fetched有界25原文核到，factory remote-only债仍1；不外推全局CAS／版权清零或整机完成。"
+    }
+  ],
+  "revisions": [],
+  "sources": [
+    {
+      "id": "overview",
+      "title": "overview.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C6-LCD-2.73",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.waveshare.com/ESP32-C6-LCD-2.73",
+      "fetchedAt": "2026-11-23T16:32:01Z",
+      "bytes": 46028,
+      "sha256": "ec35fc4cd72225bf2ddab31abe2544d419c9cc4efa8d0a01be873264d52e98d0",
+      "archiveName": "overview.html.gz",
+      "notes": "Retained in web/platform/assets/waveshare-esp32-c6-lcd-2-73/overview.html.gz"
+    },
+    {
+      "id": "resources",
+      "title": "resources.html.gz",
+      "url": "https://docs.waveshare.com/ESP32-C6-LCD-2.73/Resources-And-Documents",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.waveshare.com/ESP32-C6-LCD-2.73/Resources-And-Documents",
+      "fetchedAt": "2026-11-23T16:35:19Z",
+      "bytes": 35644,
+      "sha256": "d045126c9347e887e58adc14a903ba1ca1c77507a92fbbdadd3e6888f66a08c8",
+      "archiveName": "resources.html.gz",
+      "notes": "Retained in web/platform/assets/waveshare-esp32-c6-lcd-2-73/resources.html.gz"
+    },
+    {
+      "id": "repository-tree",
+      "title": "repository-tree.json.gz",
+      "url": "https://api.github.com/repos/waveshareteam/ESP32-C6-LCD-2.73/git/trees/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc?recursive=1",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://api.github.com/repos/waveshareteam/ESP32-C6-LCD-2.73/git/trees/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc?recursive=1",
+      "fetchedAt": "2026-11-23T16:39:20Z",
+      "bytes": 689234,
+      "sha256": "0079a4ea966d5418504ab7530937c03c6c0d9296409ecfcfc1a0873e4048cbd8",
+      "archiveName": "repository-tree.json.gz",
+      "notes": "Retained in web/platform/assets/waveshare-esp32-c6-lcd-2-73/repository-tree.json.gz"
+    },
+    {
+      "id": "dimension-photo",
+      "title": "dimension-photo.jpg",
+      "url": "https://www.waveshare.com/img/devkit/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-details-size.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.com/img/devkit/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-details-size.jpg",
+      "fetchedAt": "2026-11-23T16:53:12Z",
+      "bytes": 80450,
+      "sha256": "c4853506ce66add646d6302d0cc6eaecb42817ec591b9c252639194d528eac3e",
+      "archiveName": "dimension-photo.jpg",
+      "notes": "Retained in web/platform/assets/waveshare-esp32-c6-lcd-2-73/dimension-photo.jpg"
+    },
+    {
+      "id": "back-photo",
+      "title": "back-photo.jpg",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-2.73-4.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-2.73-4.jpg",
+      "fetchedAt": "2026-11-23T16:56:25Z",
+      "bytes": 79699,
+      "sha256": "a6652e19267eec666db2c0c1742b4213b8b2e9d9dc2ef17a61db441f93dd5e65",
+      "archiveName": "back-photo.jpg",
+      "notes": "Retained in web/platform/assets/waveshare-esp32-c6-lcd-2-73/back-photo.jpg"
+    },
+    {
+      "id": "angle-photo",
+      "title": "angle-photo.jpg",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-2.73-5.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-2.73-5.jpg",
+      "fetchedAt": "2026-11-23T16:56:25Z",
+      "bytes": 74502,
+      "sha256": "6bdfae3c36937a7a8eb523463a0b52b0cb85d6d482df37d37b036feeb2f2c2cb",
+      "archiveName": "angle-photo.jpg",
+      "notes": "Retained in web/platform/assets/waveshare-esp32-c6-lcd-2-73/angle-photo.jpg"
+    },
+    {
+      "id": "front-photo",
+      "title": "front-photo.jpg",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-2.73-3.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-2.73-3.jpg",
+      "fetchedAt": "2026-11-23T16:56:24Z",
+      "bytes": 29129,
+      "sha256": "0c9a56b493ce8c67ddf60cbe9e36ca5861e91e27b71264ddc0b3f6bb5d7f3e35",
+      "archiveName": "front-photo.jpg",
+      "notes": "Retained in web/platform/assets/waveshare-esp32-c6-lcd-2-73/front-photo.jpg"
+    },
+    {
+      "id": "product",
+      "title": "Official exact-SKU storefront selection",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-c6-lcd-2.73.htm",
+      "kind": "manufacturer-product",
+      "status": "linked",
+      "notes": "Public SKU selection and original-page receipt retained in model source manifest. Full storefront response remains scratch because it contains anonymous session fields; the selection is not presented as raw response bytes."
+    },
+    {
+      "id": "electrical-0",
+      "title": "README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/README.md",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/README.md",
+      "fetchedAt": "2026-11-23T16:39:26Z",
+      "bytes": 193,
+      "sha256": "2161ac356696b3fa0f3e7714009cd26392c4133e3ee586f1709f27b4bbd5cb26",
+      "archiveName": "ESP32-C6-LCD-2.73_files_README.md.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-LCD-2.73_files_README.md.gz"
+    },
+    {
+      "id": "electrical-1",
+      "title": "example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/esp_lcd_ili9488.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/esp_lcd_ili9488.c",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/esp_lcd_ili9488.c",
+      "fetchedAt": "2026-11-23T16:42:03Z",
+      "bytes": 16076,
+      "sha256": "364522b7a2b7ab7cc653efb6cd9d856781a824323bb51938f54b628b1de41929",
+      "archiveName": "ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_atanisoft__esp_lcd_ili9488_esp_lcd_ili9488.c.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_atanisoft__esp_lcd_ili9488_esp_lcd_ili9488.c.gz"
+    },
+    {
+      "id": "electrical-2",
+      "title": "example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/examples/lvgl_for_i8080/main/images/esp_logo.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/examples/lvgl_for_i8080/main/images/esp_logo.c",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/examples/lvgl_for_i8080/main/images/esp_logo.c",
+      "fetchedAt": "2026-11-23T16:42:10Z",
+      "bytes": 665334,
+      "sha256": "b4d98b2448b553ddc39f0feae8be67c443c08c9a180af710c6e6ea3c19310c26",
+      "archiveName": "ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_atanisoft__esp_lcd_ili9488_examples_lvgl_for_i8080_main_images_esp_logo.c.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_atanisoft__esp_lcd_ili9488_examples_lvgl_for_i8080_main_images_esp_logo.c.gz"
+    },
+    {
+      "id": "electrical-3",
+      "title": "example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/examples/lvgl_for_i8080/main/images/esp_text.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/examples/lvgl_for_i8080/main/images/esp_text.c",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/examples/lvgl_for_i8080/main/images/esp_text.c",
+      "fetchedAt": "2026-11-23T16:42:16Z",
+      "bytes": 692534,
+      "sha256": "d6f0bd5993498e233f079c9e65f73fe1cf8bbf787eb03526a18b6a66eb38363e",
+      "archiveName": "ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_atanisoft__esp_lcd_ili9488_examples_lvgl_for_i8080_main_images_esp_text.c.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_atanisoft__esp_lcd_ili9488_examples_lvgl_for_i8080_main_images_esp_text.c.gz"
+    },
+    {
+      "id": "electrical-4",
+      "title": "example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/examples/lvgl_for_i8080/main/lvgl_demo_ui.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/examples/lvgl_for_i8080/main/lvgl_demo_ui.c",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/examples/lvgl_for_i8080/main/lvgl_demo_ui.c",
+      "fetchedAt": "2026-11-23T16:42:22Z",
+      "bytes": 3021,
+      "sha256": "74fd791876cef0f062cd66011235663a6be8a5478d45e0fc0acab619a4adee60",
+      "archiveName": "ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_atanisoft__esp_lcd_ili9488_examples_lvgl_for_i8080_main_lvgl_demo_ui.c.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_atanisoft__esp_lcd_ili9488_examples_lvgl_for_i8080_main_lvgl_demo_ui.c.gz"
+    },
+    {
+      "id": "electrical-5",
+      "title": "example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/examples/lvgl_for_i8080/main/lvgl_example_main.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/examples/lvgl_for_i8080/main/lvgl_example_main.c",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/examples/lvgl_for_i8080/main/lvgl_example_main.c",
+      "fetchedAt": "2026-11-23T16:42:29Z",
+      "bytes": 8154,
+      "sha256": "cea942e1444a70c872a94d3d6657bbba4a0f1c633e7a3baca208ab2656c9f6ce",
+      "archiveName": "ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_atanisoft__esp_lcd_ili9488_examples_lvgl_for_i8080_main_lvgl_example_main.c.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_atanisoft__esp_lcd_ili9488_examples_lvgl_for_i8080_main_lvgl_example_main.c.gz"
+    },
+    {
+      "id": "electrical-6",
+      "title": "example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/include/esp_lcd_ili9488.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/include/esp_lcd_ili9488.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/include/esp_lcd_ili9488.h",
+      "fetchedAt": "2026-11-23T16:42:38Z",
+      "bytes": 1278,
+      "sha256": "8aea3f79a3309501a36336f0daf88108b04671562c1f6fc369badae41aa2291a",
+      "archiveName": "ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_atanisoft__esp_lcd_ili9488_include_esp_lcd_ili9488.h.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_atanisoft__esp_lcd_ili9488_include_esp_lcd_ili9488.h.gz"
+    },
+    {
+      "id": "electrical-7",
+      "title": "example/ESP-IDF-V553/01_factory/components/io_extension/io_extension.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/io_extension/io_extension.c",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/io_extension/io_extension.c",
+      "fetchedAt": "2026-11-23T16:44:03Z",
+      "bytes": 7782,
+      "sha256": "80acac11b0e69fd402f71012fc5511ef939a31971281716a131f897f66837be5",
+      "archiveName": "ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_io_extension_io_extension.c.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_io_extension_io_extension.c.gz"
+    },
+    {
+      "id": "electrical-8",
+      "title": "example/ESP-IDF-V553/01_factory/components/io_extension/io_extension.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/io_extension/io_extension.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/io_extension/io_extension.h",
+      "fetchedAt": "2026-11-23T16:44:03Z",
+      "bytes": 3232,
+      "sha256": "9b7bcf4242559bcccb9ff9ac846d78cce93577f5d6b951bb87036d4e31bfdb88",
+      "archiveName": "ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_io_extension_io_extension.h.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_io_extension_io_extension.h.gz"
+    },
+    {
+      "id": "electrical-9",
+      "title": "example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/esp32_c6_lcd_2_73.c",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/esp32_c6_lcd_2_73.c",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/esp32_c6_lcd_2_73.c",
+      "fetchedAt": "2026-11-23T16:44:03Z",
+      "bytes": 18455,
+      "sha256": "7025c470981bf3803b81249dc7e384f3f6f5b64601f37f930dffc9e10bfc5a65",
+      "archiveName": "ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_waveshare__esp32_c6_lcd_2_73_esp32_c6_lcd_2_73.c.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_waveshare__esp32_c6_lcd_2_73_esp32_c6_lcd_2_73.c.gz"
+    },
+    {
+      "id": "electrical-10",
+      "title": "example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/include/bsp/config.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/include/bsp/config.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/include/bsp/config.h",
+      "fetchedAt": "2026-11-23T16:42:45Z",
+      "bytes": 575,
+      "sha256": "9c2b3229543db1cebb75cdc9a1411f24480543b410cc12a6263553dcbfcc9dec",
+      "archiveName": "ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_waveshare__esp32_c6_lcd_2_73_include_bsp_config.h.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_waveshare__esp32_c6_lcd_2_73_include_bsp_config.h.gz"
+    },
+    {
+      "id": "electrical-11",
+      "title": "example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/include/bsp/display.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/include/bsp/display.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/include/bsp/display.h",
+      "fetchedAt": "2026-11-23T16:42:52Z",
+      "bytes": 3526,
+      "sha256": "6a89529c032fed4f7a3ce0206e09a900c9568e9e7cea84f4e8f7ac46ad09b28a",
+      "archiveName": "ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_waveshare__esp32_c6_lcd_2_73_include_bsp_display.h.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_waveshare__esp32_c6_lcd_2_73_include_bsp_display.h.gz"
+    },
+    {
+      "id": "electrical-12",
+      "title": "example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/include/bsp/esp-bsp.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/include/bsp/esp-bsp.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/include/bsp/esp-bsp.h",
+      "fetchedAt": "2026-11-23T16:42:59Z",
+      "bytes": 48,
+      "sha256": "8c2ceb08058db5ae179eb623561f0280a89094ab6095931653001805c6f6d341",
+      "archiveName": "ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_waveshare__esp32_c6_lcd_2_73_include_bsp_esp-bsp.h.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_waveshare__esp32_c6_lcd_2_73_include_bsp_esp-bsp.h.gz"
+    },
+    {
+      "id": "electrical-13",
+      "title": "example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/include/bsp/esp32_c6_lcd_2_73.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/include/bsp/esp32_c6_lcd_2_73.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/include/bsp/esp32_c6_lcd_2_73.h",
+      "fetchedAt": "2026-11-23T16:43:06Z",
+      "bytes": 14387,
+      "sha256": "09eed12d5c4cca49a86cb29047df1ee92b56f4ee1a19c0e035c7ab3e1a958339",
+      "archiveName": "ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_waveshare__esp32_c6_lcd_2_73_include_bsp_esp32_c6_lcd_2_73.h.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_waveshare__esp32_c6_lcd_2_73_include_bsp_esp32_c6_lcd_2_73.h.gz"
+    },
+    {
+      "id": "electrical-14",
+      "title": "example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/include/bsp/touch.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/include/bsp/touch.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/include/bsp/touch.h",
+      "fetchedAt": "2026-11-23T16:43:13Z",
+      "bytes": 257,
+      "sha256": "0cc79612f24bee5fe2040b059facdfd0dcc0f2334176ad53a3c9ff9914626904",
+      "archiveName": "ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_waveshare__esp32_c6_lcd_2_73_include_bsp_touch.h.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_waveshare__esp32_c6_lcd_2_73_include_bsp_touch.h.gz"
+    },
+    {
+      "id": "electrical-15",
+      "title": "example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/priv_include/bsp_err_check.h",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/priv_include/bsp_err_check.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/priv_include/bsp_err_check.h",
+      "fetchedAt": "2026-11-23T16:43:19Z",
+      "bytes": 1501,
+      "sha256": "9270b22036dfca465fc493152099afec5ea455e45fea02c71b8d653723fecaa9",
+      "archiveName": "ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_waveshare__esp32_c6_lcd_2_73_priv_include_bsp_err_check.h.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-LCD-2.73_files_example_ESP-IDF-V553_01_factory_components_waveshare__esp32_c6_lcd_2_73_priv_include_bsp_err_check.h.gz"
+    },
+    {
+      "id": "electrical-16",
+      "title": "firmware/README.md",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/firmware/README.md",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/firmware/README.md",
+      "fetchedAt": "2026-11-23T16:52:28Z",
+      "bytes": 2102,
+      "sha256": "a6d798c0d93f0fc40bba00a92701225429cfef48beda568135506ee13cb6f4bf",
+      "archiveName": "ESP32-C6-LCD-2.73_files_firmware_README.md.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-LCD-2.73_files_firmware_README.md.gz"
+    },
+    {
+      "id": "electrical-17",
+      "title": "hardware/ESP32-C6-LCD-2.73.pdf",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/hardware/ESP32-C6-LCD-2.73.pdf",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/hardware/ESP32-C6-LCD-2.73.pdf",
+      "fetchedAt": "2026-11-23T16:44:08Z",
+      "bytes": 181336,
+      "sha256": "7e8d2864323e59802c7f860d5b22cea6ddbbe590db8d3d5240fd7ff80c2a133a",
+      "archiveName": "ESP32-C6-LCD-2.73_files_hardware_ESP32-C6-LCD-2.73.pdf.gz",
+      "notes": "Original response bytes retained at docs/platform/research/waveshare-c6-new-lcd-sources/ESP32-C6-LCD-2.73_files_hardware_ESP32-C6-LCD-2.73.pdf.gz"
+    },
+    {
+      "id": "xiaozhi-tree",
+      "title": "78/xiaozhi-esp32 exact board-path inventory",
+      "url": "https://github.com/78/xiaozhi-esp32/tree/92d400d6374bbe750e0a0188fa969fc4042820c2",
+      "kind": "upstream-source-tree",
+      "status": "linked",
+      "notes": "Pinned Git tree inspected at 2026-11-23T16:55:27Z; method=public filtered git clone and git ls-tree -r --name-only HEAD. Shared investigation receipt: docs/platform/research/waveshare-shared-ecosystem-sources/xiaozhi-esp32-board-tree.json"
+    },
+    {
+      "id": "uiflow-tree",
+      "title": "m5stack/uiflow-micropython exact board-path inventory",
+      "url": "https://github.com/m5stack/uiflow-micropython/tree/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6",
+      "kind": "upstream-source-tree",
+      "status": "linked",
+      "notes": "Pinned Git tree inspected at 2026-11-23T16:55:27Z; method=public filtered git clone and git ls-tree -r --name-only HEAD. Shared investigation receipt: docs/platform/research/waveshare-shared-ecosystem-sources/uiflow-micropython-board-tree.json"
+    },
+    {
+      "id": "factory",
+      "title": "firmware/ESP32-C6-LCD-2.73_FactoryOnly_20260724.bin",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/firmware/ESP32-C6-LCD-2.73_FactoryOnly_20260724.bin",
+      "kind": "manufacturer-firmware",
+      "status": "fetched",
+      "resolvedUrl": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/firmware/ESP32-C6-LCD-2.73_FactoryOnly_20260724.bin",
+      "fetchedAt": "2026-11-23T16:51:05Z",
+      "bytes": 3421536,
+      "sha256": "089fbbd1a5f5ebb9e33d83e19d4fff894c01c17ecf5bd6a610684da44c9b7f44",
+      "archiveName": "ESP32-C6-LCD-2.73_FactoryOnly_20260724.bin",
+      "notes": "Original binary validated in scratch and kept remote-only. Retained checksum/partition evidence is docs/evidence/waveshare-c6-new-lcd-2026-11-23/factory-image-verification.json."
+    },
+    {
+      "id": "visible-cn-en-store",
+      "title": "cn-en-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-C6-LCD-2.73-EN.htm",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/shop/ESP32-C6-LCD-2.73-EN.htm",
+      "fetchedAt": "2026-12-03T04:44:32.719040Z",
+      "sha256": "d0c8679d34c33b20e6c97785a5051907233f5df844f80e161050dd10ca1edb97",
+      "bytes": 152813,
+      "archiveName": "cn-en-store.html",
+      "mediaType": "text/html",
+      "httpStatus": 200,
+      "notes": "Exact35303/35302 original body/URL/UTC retained; XY/depth/series/pin1/current shipping/mating remain bounded/unknown. Front artwork is reference, not simulator framebuffer. Manufacturer rights retained."
+    },
+    {
+      "id": "visible-cn-photo-1",
+      "title": "cn-photo-1.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-1.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-1.jpg",
+      "fetchedAt": "2026-12-03T04:50:50.714567Z",
+      "sha256": "36f2b8778ed252b1ad43d4da420248b8860a5f86680da243bfcd711f1a747ee4",
+      "bytes": 168145,
+      "archiveName": "cn-photo-1.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Exact35303/35302 original body/URL/UTC retained; XY/depth/series/pin1/current shipping/mating remain bounded/unknown. Front artwork is reference, not simulator framebuffer. Manufacturer rights retained."
+    },
+    {
+      "id": "visible-cn-photo-2",
+      "title": "cn-photo-2.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-2.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-2.jpg",
+      "fetchedAt": "2026-12-03T04:50:50.778056Z",
+      "sha256": "7c251df3e4a38c7186c74bdc72ead0296e957817ba84eb87fd360a8e2ee977a1",
+      "bytes": 34833,
+      "archiveName": "cn-photo-2.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Exact35303/35302 original body/URL/UTC retained; XY/depth/series/pin1/current shipping/mating remain bounded/unknown. Front artwork is reference, not simulator framebuffer. Manufacturer rights retained."
+    },
+    {
+      "id": "visible-cn-photo-3",
+      "title": "cn-photo-3.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-3.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-3.jpg",
+      "fetchedAt": "2026-12-03T04:45:07.455304Z",
+      "sha256": "880788e1032b9f4875f6b221b029c6c9b49f1d6683e4416b1565bc56bc084fa6",
+      "bytes": 94832,
+      "archiveName": "cn-photo-3.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Exact35303/35302 original body/URL/UTC retained; XY/depth/series/pin1/current shipping/mating remain bounded/unknown. Front artwork is reference, not simulator framebuffer. Manufacturer rights retained."
+    },
+    {
+      "id": "visible-cn-photo-4",
+      "title": "cn-photo-4.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-4.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-4.jpg",
+      "fetchedAt": "2026-12-03T04:45:07.430210Z",
+      "sha256": "133e151dee99c58ac46b21645dee619d1b04c0483eb8d4a8677b9db3452a3403",
+      "bytes": 320590,
+      "archiveName": "cn-photo-4.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Exact35303/35302 original body/URL/UTC retained; XY/depth/series/pin1/current shipping/mating remain bounded/unknown. Front artwork is reference, not simulator framebuffer. Manufacturer rights retained."
+    },
+    {
+      "id": "visible-cn-photo-5",
+      "title": "cn-photo-5.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-5.jpg",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-5.jpg",
+      "fetchedAt": "2026-12-03T04:45:07.445608Z",
+      "sha256": "16d0dbe18bca35e3910780effd811ce08261f6ccd683fc94a841daa4eb3f44bd",
+      "bytes": 282367,
+      "archiveName": "cn-photo-5.jpg",
+      "mediaType": "image/jpeg",
+      "httpStatus": 200,
+      "notes": "Exact35303/35302 original body/URL/UTC retained; XY/depth/series/pin1/current shipping/mating remain bounded/unknown. Front artwork is reference, not simulator framebuffer. Manufacturer rights retained."
+    },
+    {
+      "id": "visible-cn-store",
+      "title": "cn-store.html",
+      "url": "https://www.waveshare.net/shop/ESP32-C6-LCD-2.73.htm",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/shop/ESP32-C6-LCD-2.73.htm",
+      "fetchedAt": "2026-12-03T04:44:32.537050Z",
+      "sha256": "89e9b4aab9c2840c4ba63f4515e1bd340125081d567839530bda46bcdc98648f",
+      "bytes": 152921,
+      "archiveName": "cn-store.html",
+      "mediaType": "text/html",
+      "httpStatus": 200,
+      "notes": "Exact35303/35302 original body/URL/UTC retained; XY/depth/series/pin1/current shipping/mating remain bounded/unknown. Front artwork is reference, not simulator framebuffer. Manufacturer rights retained."
+    },
+    {
+      "id": "visible-current-resources",
+      "title": "current-resources.html",
+      "url": "https://docs.waveshare.com/ESP32-C6-LCD-2.73/Resources-And-Documents",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.waveshare.com/ESP32-C6-LCD-2.73/Resources-And-Documents",
+      "fetchedAt": "2026-12-03T04:44:32.761828Z",
+      "sha256": "2f649163afe5feb8f844bd6ee1a61de9dcc381981043db318192d14622dead7b",
+      "bytes": 36245,
+      "archiveName": "current-resources.html",
+      "mediaType": "text/html; charset=utf-8",
+      "httpStatus": 200,
+      "notes": "Exact35303/35302 original body/URL/UTC retained; XY/depth/series/pin1/current shipping/mating remain bounded/unknown. Front artwork is reference, not simulator framebuffer. Manufacturer rights retained."
+    }
+  ],
+  "assets": [
+    {
+      "id": "overview",
+      "sourceId": "overview",
+      "role": "source-document",
+      "url": "https://docs.waveshare.com/ESP32-C6-LCD-2.73"
+    },
+    {
+      "id": "resources",
+      "sourceId": "resources",
+      "role": "source-document",
+      "url": "https://docs.waveshare.com/ESP32-C6-LCD-2.73/Resources-And-Documents"
+    },
+    {
+      "id": "repository-tree",
+      "sourceId": "repository-tree",
+      "role": "source-document",
+      "url": "https://api.github.com/repos/waveshareteam/ESP32-C6-LCD-2.73/git/trees/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc?recursive=1"
+    },
+    {
+      "id": "dimension-photo",
+      "sourceId": "dimension-photo",
+      "role": "source-document",
+      "url": "https://www.waveshare.com/img/devkit/ESP32-C6-LCD-2.73/ESP32-C6-LCD-2.73-details-size.jpg"
+    },
+    {
+      "id": "back-photo",
+      "sourceId": "back-photo",
+      "role": "source-document",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-2.73-4.jpg"
+    },
+    {
+      "id": "angle-photo",
+      "sourceId": "angle-photo",
+      "role": "source-document",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-2.73-5.jpg"
+    },
+    {
+      "id": "front-photo",
+      "sourceId": "front-photo",
+      "role": "source-document",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-c6-lcd-2.73-3.jpg"
+    },
+    {
+      "id": "product",
+      "sourceId": "product",
+      "role": "source-document",
+      "url": "https://www.waveshare.com/product/esp32-related/esp32-c6-lcd-2.73.htm"
+    },
+    {
+      "id": "electrical-0",
+      "sourceId": "electrical-0",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/README.md"
+    },
+    {
+      "id": "electrical-1",
+      "sourceId": "electrical-1",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/esp_lcd_ili9488.c"
+    },
+    {
+      "id": "electrical-2",
+      "sourceId": "electrical-2",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/examples/lvgl_for_i8080/main/images/esp_logo.c"
+    },
+    {
+      "id": "electrical-3",
+      "sourceId": "electrical-3",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/examples/lvgl_for_i8080/main/images/esp_text.c"
+    },
+    {
+      "id": "electrical-4",
+      "sourceId": "electrical-4",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/examples/lvgl_for_i8080/main/lvgl_demo_ui.c"
+    },
+    {
+      "id": "electrical-5",
+      "sourceId": "electrical-5",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/examples/lvgl_for_i8080/main/lvgl_example_main.c"
+    },
+    {
+      "id": "electrical-6",
+      "sourceId": "electrical-6",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/atanisoft__esp_lcd_ili9488/include/esp_lcd_ili9488.h"
+    },
+    {
+      "id": "electrical-7",
+      "sourceId": "electrical-7",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/io_extension/io_extension.c"
+    },
+    {
+      "id": "electrical-8",
+      "sourceId": "electrical-8",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/io_extension/io_extension.h"
+    },
+    {
+      "id": "electrical-9",
+      "sourceId": "electrical-9",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/esp32_c6_lcd_2_73.c"
+    },
+    {
+      "id": "electrical-10",
+      "sourceId": "electrical-10",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/include/bsp/config.h"
+    },
+    {
+      "id": "electrical-11",
+      "sourceId": "electrical-11",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/include/bsp/display.h"
+    },
+    {
+      "id": "electrical-12",
+      "sourceId": "electrical-12",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/include/bsp/esp-bsp.h"
+    },
+    {
+      "id": "electrical-13",
+      "sourceId": "electrical-13",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/include/bsp/esp32_c6_lcd_2_73.h"
+    },
+    {
+      "id": "electrical-14",
+      "sourceId": "electrical-14",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/include/bsp/touch.h"
+    },
+    {
+      "id": "electrical-15",
+      "sourceId": "electrical-15",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/example/ESP-IDF-V553/01_factory/components/waveshare__esp32_c6_lcd_2_73/priv_include/bsp_err_check.h"
+    },
+    {
+      "id": "electrical-16",
+      "sourceId": "electrical-16",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/firmware/README.md"
+    },
+    {
+      "id": "electrical-17",
+      "sourceId": "electrical-17",
+      "role": "source-document",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/hardware/ESP32-C6-LCD-2.73.pdf"
+    },
+    {
+      "id": "xiaozhi-tree",
+      "sourceId": "xiaozhi-tree",
+      "role": "source-document",
+      "url": "https://github.com/78/xiaozhi-esp32/tree/92d400d6374bbe750e0a0188fa969fc4042820c2"
+    },
+    {
+      "id": "uiflow-tree",
+      "sourceId": "uiflow-tree",
+      "role": "source-document",
+      "url": "https://github.com/m5stack/uiflow-micropython/tree/a61a29409f09f1f4bebae05e15c4bd6dcc4956b6"
+    },
+    {
+      "id": "factory",
+      "sourceId": "factory",
+      "role": "firmware-download",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C6-LCD-2.73/246d34db826194faa8cc56ac8e8b7fa96dbf0fcc/firmware/ESP32-C6-LCD-2.73_FactoryOnly_20260724.bin"
+    }
+  ],
+  "unknowns": [
+    {
+      "id": "release-date",
+      "label": "真实硬件发布日期",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "overview",
+        "product"
+      ]
+    },
+    {
+      "id": "full-app-acceptance",
+      "label": "完整原厂应用验收",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "factory"
+      ],
+      "notes": "Native 5-second bounded run: waveshare-c6-lcd273.log; 4032 RGB colors. No browser/WebGL or hardware acceptance inferred."
+    },
+    {
+      "id": "hardware-depth",
+      "label": "未出版内部/深度尺寸",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "resources"
+      ],
+      "notes": "Exact source/model limits are retained in waveshare-esp32-c6-lcd-2-73/model-plan.json."
+    }
+  ],
+  "collectionNotes": [
+    "部分适配：数字显示/复位/触摸/BOOT和精确总线接线已实现；原厂完整交互、无线和实物尚未验收。",
+    "使用原始厂家合并镜像、真实ESP32-C6 ROM；五秒执行记录有0异常，板级像素测试独立于原厂UI。",
+    "音频PCM、模拟电源/充电/电池ADC、SHTC3、外部扩展、物理扫描/色彩和传感器姿态未逐项验收。",
+    "3D来源与未确认内部结构见模型；重建模型的估计厚度不作为厂家尺寸。",
+    "TF数字卡接口已接入；本次原厂记录未插卡，不把无卡错误声明为卡槽不存在。",
+    "原厂启动产生多色帧，但完整应用仍保持验证中。",
+    "16MiB按当前N16官方概要配置；旧原理图N8冲突已明确记录，不能据同名板自动接受所有历史版本。",
+    "The overview calls its expander CH32V003; exact schematic identifiesCH32V006K8U7 and BSP uses16-bit register writes. Runtime deliberately implementsCH32V006 rather than8-bitV003.",
+    "Current overview saysESP32-C6-WROOM-1-N16/16 MiB; retained schematic namesN8. Runtime follows current N16 capacity, preserving the revision conflict rather than claiming one schematic proves both.",
+    "ILI9488 physical/GRAM320×480 has320×320 visible window and uses RGB666; this is not an ST7789 alias."
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "materialBeforeCommit": "bfb6bd9bfa0502354739ed998ad8249f426de8f2",
+  "knowledgeBeforeCommit": "998df0fedcafc2218178989b1036a8de56333600",
+  "affectedCatalogIds": [
+    "waveshare-esp32-c6-lcd-1-54",
+    "waveshare-esp32-c6-lcd-1-54-en",
+    "waveshare-esp32-c6-touch-lcd-1-54",
+    "waveshare-esp32-c6-touch-lcd-1-54-en"
+  ],
+  "photos": [
+    {
+      "file": "cn-photo-3.jpg",
+      "sourceSha256": "f81994fabd4068b5cc5e359752b5a6ac5ca371915b8b06359c2d1188cdd2bb15",
+      "planeLandmarksWorldXYmm": [
+        [
+          14.06,
+          14.06
+        ],
+        [
+          -14.06,
+          14.06
+        ],
+        [
+          -14.06,
+          -14.06
+        ],
+        [
+          14.06,
+          -14.06
+        ]
+      ],
+      "planeLandmarksImagePx": [
+        [
+          747,
+          295
+        ],
+        [
+          529,
+          520
+        ],
+        [
+          862,
+          683
+        ],
+        [
+          1074,
+          452
+        ]
+      ],
+      "planeZmm": 0,
+      "assumedPrincipalPointPx": [
+        800,
+        600
+      ],
+      "features": [
+        {
+          "id": "tf-case-access",
+          "observedImagePx": [
+            613,
+            757
+          ],
+          "faceAxis": 0,
+          "faceValueMm": -23,
+          "oldOrDimensionedPositionMm": [
+            -23,
+            0,
+            -8.3
+          ],
+          "role": "independent-mouth-check"
+        },
+        {
+          "id": "usb-case-access",
+          "observedImagePx": [
+            1068,
+            699
+          ],
+          "faceAxis": 1,
+          "faceValueMm": -23,
+          "oldOrDimensionedPositionMm": [
+            0,
+            -23,
+            -8.6
+          ],
+          "role": "independent-mouth-check"
+        },
+        {
+          "id": "tf-side-round",
+          "observedImagePx": [
+            467,
+            682
+          ],
+          "faceAxis": 0,
+          "faceValueMm": -23,
+          "oldOrDimensionedPositionMm": [
+            -23,
+            16,
+            -8.3
+          ],
+          "role": "round-observation"
+        }
+      ]
+    },
+    {
+      "file": "cn-photo-4.jpg",
+      "sourceSha256": "b5feb3c87b4b8c17fd8f8596daee1ba17d817d5d5a6664e1fba95e67e4eb1b76",
+      "planeLandmarksWorldXYmm": [
+        [
+          -18.5,
+          17
+        ],
+        [
+          -18.5,
+          -17
+        ],
+        [
+          18.5,
+          -17
+        ],
+        [
+          18.5,
+          17
+        ]
+      ],
+      "planeLandmarksImagePx": [
+        [
+          716,
+          234
+        ],
+        [
+          1141,
+          398
+        ],
+        [
+          897,
+          740
+        ],
+        [
+          459,
+          561
+        ]
+      ],
+      "planeZmm": -22.5,
+      "assumedPrincipalPointPx": [
+        800,
+        600
+      ],
+      "features": [
+        {
+          "id": "usb-case-access",
+          "observedImagePx": [
+            1084,
+            728
+          ],
+          "faceAxis": 1,
+          "faceValueMm": -23,
+          "oldOrDimensionedPositionMm": [
+            0,
+            -23,
+            -8.6
+          ],
+          "role": "independent-mouth-check"
+        },
+        {
+          "id": "speaker-side-upper-round",
+          "observedImagePx": [
+            479,
+            761
+          ],
+          "faceAxis": 0,
+          "faceValueMm": 23,
+          "oldOrDimensionedPositionMm": [
+            23,
+            16,
+            -15
+          ],
+          "role": "round-observation"
+        },
+        {
+          "id": "speaker-side-lower-round",
+          "observedImagePx": [
+            855,
+            803
+          ],
+          "faceAxis": 0,
+          "faceValueMm": 23,
+          "oldOrDimensionedPositionMm": [
+            23,
+            -16,
+            -15
+          ],
+          "role": "round-observation"
+        },
+        {
+          "id": "usb-side-round",
+          "observedImagePx": [
+            973,
+            790
+          ],
+          "faceAxis": 1,
+          "faceValueMm": -23,
+          "oldOrDimensionedPositionMm": [
+            18,
+            -23,
+            -19.5
+          ],
+          "role": "round-observation"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Photo centres/crops/roundness and intrinsics unmeasured; source bodies exact but pixel landmarks manually observed±2px.",
+    "Plane fitting residuals and heldoutUSB depth mismatch roughly2mm retained; new nominal round profiles are estimates,uncertainty±3mm,not manufacturing tolerances.",
+    "Only own1.54printed28.12 viewing square/37×34screw pitch and own photos are numerical inputs. C6AMOLED2.16 prompted review but supplies no pose numbers.",
+    "Four symmetric holes alone cannot settle handedness; actual heldoutuniqueTF/USB reprojections and +KEY/BOOT label semantics choose originalworldhand.",
+    "Ordinary visible mouth focus only, no acoustic/connector/pin1/mating/internal access claim."
+  ]
+}
