@@ -15504,7 +15504,7 @@
         "path": "objects/5d/5d78ae47a2ccd819a4c34a164d36ee6efdb39f987a8f2cc7a43a828cf902aa13.pdf"
       }
     }
-  ],
+  ,{"path":"web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku32604-current-cn-sku32604.html","addedAfterImport":true,"sha256":"0d41c58b256e01977486f6cd81d2f8648d71b7628a8758f2cf0e3f040805533a","bytes":39602,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"waveshare-sources","path":"objects/0d/0d41c58b256e01977486f6cd81d2f8648d71b7628a8758f2cf0e3f040805533a.html"}},{"path":"web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku32604-own32-back.jpg","addedAfterImport":true,"sha256":"a71f4e62f13096b2f075a9cd95e487564feada83cdab929882b6331b371d030e","bytes":152469,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"waveshare-sources","path":"objects/a7/a71f4e62f13096b2f075a9cd95e487564feada83cdab929882b6331b371d030e.jpg"}},{"path":"web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku32604-own32-front.jpg","addedAfterImport":true,"sha256":"188e78bd596358070072674ac0283ae8fbf1a84734e7ac624ceccc1ff9d4ac6c","bytes":200318,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"waveshare-sources","path":"objects/18/188e78bd596358070072674ac0283ae8fbf1a84734e7ac624ceccc1ff9d4ac6c.jpg"}},{"path":"web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku32604-own32-no-ipex-front.jpg","addedAfterImport":true,"sha256":"e97724da242d67e29122fd48657ffcee7dfd6af4b2b9186c7e89624a63474e60","bytes":31266,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"waveshare-sources","path":"objects/e9/e97724da242d67e29122fd48657ffcee7dfd6af4b2b9186c7e89624a63474e60.jpg"}},{"path":"web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku32604-own32-side.jpg","addedAfterImport":true,"sha256":"ddc46e713e5e457bb3efcc287d928046df4f84e9d5d7d7750e276aa38d0ea19e","bytes":62954,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"waveshare-sources","path":"objects/dd/ddc46e713e5e457bb3efcc287d928046df4f84e9d5d7d7750e276aa38d0ea19e.jpg"}}],
   "dependencies": [
     "waveshare-runtime"
   ],
@@ -16126,8 +16126,8 @@
     },
     {
       "path": "controllers/waveshare-esp32-p4-module-32mb/index.json",
-      "sha256": "ba35888f34c9f56af163622d882abb3f3f54fab4554b19f3cdcb30e4e5d17250",
-      "bytes": 1765
+      "sha256": "f237408b4abd19fb5b19646e5e80a26406f27b017e175219d3fe3510320c9d47",
+      "bytes": 5617
     },
     {
       "path": "controllers/waveshare-esp32-p4-module-dev-kit-a/index.json",
@@ -17604,5 +17604,5 @@
       "sha256": "f034ff1d96415865652448561779c0f852d1ae2adaf57736417b1b081719581b",
       "bytes": 911369
     }
-  ]
+  ,{"path":"shared/source-archives-round20-three-candidates.json","sha256":"e3016d064927b558e03f2dd3f12c5e7c52c8b2632542e923b18f7f131b409da3","bytes":19440}]
 }

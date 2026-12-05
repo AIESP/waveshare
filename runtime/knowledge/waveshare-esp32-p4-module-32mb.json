@@ -9,7 +9,7 @@
     "overview",
     "storefront"
   ],
-  "updatedAt": "2026-11-23T19:12:17Z",
+  "updatedAt": "2026-12-05T00:10:52Z",
   "hardwareRevision": "unspecified",
   "facts": [
     {
@@ -100,6 +100,587 @@
       ],
       "method": "Native CAD bounds and explicit manufacturer dimensional/photo reconstruction; no source scaling. Unknown placement, package differences and aperture/pixelaspect conflicts remain recorded.",
       "notes": "No hardware-fit or browser/WebGL acceptance is implied by the retained CAD or CPU geometry checks. Factory display execution is independently recorded in product limitations; a model screen only shows the actual emulator framebuffer. This asset depicts the exact retained manufacturer assembly. Materials and unidentified component semantics are approximate; dimensions and all native relative placements remain unscaled. Packaged cameras, external display, speaker, PoE add-on, antenna cables and other optional accessories absent from sourceCAD are not fabricated as included geometry. Exact packaging remains in product knowledge. BOOT uses a verified product input control where present. No GPIO hit target is placed on an uncalibrated native component; bare modules do not gain a nonexistent button or codec. No Ethernet/radio/DSI/CSI/analog hardware or firmware execution is established by this mechanical model. Native source has no explicit16/32MiB SKUlabel. Its cornercomponent281 has a socket-like nativegeometry; comparison to officialno-IPEX photos showing an unpopulated RFfootprint supports selecting this component only for theIPEX option. This is visualcomponentclassification, not an identified connectorpart or certifiedSKUrevision. No-IPEX variant explicitly omits281; other281sourcecomponents remain unchanged. Manufacturer-datasheetPDF contains schematics, not placementdimensions. No-IPEX selection omits only the optionalcorner socket-likecomponent281. Empty pads and unresolvedfinepackage detail are not replaced with fabricatedantenna geometry."
+    },
+    {
+      "id": "p4module32604-own32-native88-and3af-browser-20261205",
+      "label": "32604自身32MB焊盘版本、原生CAD和独立只读观察",
+      "group": "mechanical",
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "model-manufacturer-cad",
+        "surface32604-capture-current-cn-sku32604",
+        "surface32604-capture-own32-no-ipex-front",
+        "surface32604-capture-own32-front",
+        "surface32604-capture-own32-back",
+        "surface32604-capture-own32-side",
+        "surface32604-retained-current-overview",
+        "surface32604-retained-current-resources",
+        "surface32604-retained-current-land-pattern",
+        "surface32604-retained-current-dimensions",
+        "surface32604-retained-current-pinout"
+      ],
+      "value": {
+        "sku": "32604",
+        "catalogId": "waveshare-esp32-p4-module-32mb",
+        "configuration": "32MiBFlash/32MiBPSRAM/WithoutIPEX",
+        "materialCommit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+        "sourceCpuCommit": "990e3df655da04219631a418faf4b6af21c92eb1",
+        "finalModel": {
+          "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/payload/web/platform/assets/waveshare-p4-module-no-ipex-mechanical/model-32604.json",
+          "sha256": "92a33487699aa8efec698fb1b693f554bae3fb61b40bb61d8b88df76433c48e6",
+          "bytes": 201272
+        },
+        "finalGeometry": {
+          "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/payload/web/platform/assets/waveshare-p4-module-no-ipex-mechanical/geometry-32604.bin.gz",
+          "sha256": "18576a65e0917347995f1bdd5745b750a6b7109ffcec030b3dd7cfa06b520fef",
+          "bytes": 1262931
+        },
+        "finalPlan": {
+          "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/payload/web/platform/assets/waveshare-p4-module-no-ipex-mechanical/model-plan-32604.json",
+          "sha256": "f42b935d12da249612b1a412067e3f9342a2eee61b7c400146482aa4d9d31765",
+          "bytes": 134528
+        },
+        "nativeTotalSourceIndices": 282,
+        "nativeSelectedSourceIndices": 281,
+        "onlyOptional281OmittedOnOwn32PhotoEvidence": true,
+        "nativeMaterialGroupsNotBom": 33,
+        "pcbTrianglePartition": [
+          1740,
+          1576
+        ],
+        "other31NativeBuffersUnchanged": true,
+        "physicalContacts": 88,
+        "nativeWallSamples": 264,
+        "rfPhotoOnlySamples": 3,
+        "rfZ0NotMetalHeight": true,
+        "rfXyUncertaintyMm": 0.7,
+        "sourceAndCarrierGeometryUnknownsRetained": true,
+        "calibrationPositionsAndNormals": {
+          "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+          "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/calibration-records.json",
+          "sha256": "f091bde7189f14470c8df317fa27e079ab7773ffff8591fc3e24182c323749a7",
+          "bytes": 117718
+        },
+        "newSourceBindings": [
+          {
+            "source": {
+              "id": "surface32604-capture-current-cn-sku32604",
+              "title": "current-cn-sku32604",
+              "url": "https://www.waveshare.net/shop/ESP32-P4-Module-32MB.htm",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/shop/ESP32-P4-Module-32MB.htm",
+              "fetchedAt": "2026-12-04T23:39:23.054291Z",
+              "sha256": "0d41c58b256e01977486f6cd81d2f8648d71b7628a8758f2cf0e3f040805533a",
+              "bytes": 39602,
+              "mediaType": "text/html",
+              "archiveName": "sku32604-current-cn-sku32604.html",
+              "httpStatus": 200,
+              "notes": "Own32604 actualHTTPoriginal; rights retained."
+            },
+            "rawBodyOwner": {
+              "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/payload/web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku32604-current-cn-sku32604.html",
+              "sha256": "0d41c58b256e01977486f6cd81d2f8648d71b7628a8758f2cf0e3f040805533a",
+              "bytes": 39602
+            },
+            "actualNewHttp": true,
+            "requestedAt": "2026-12-04T23:39:22.939736Z"
+          },
+          {
+            "source": {
+              "id": "surface32604-capture-own32-no-ipex-front",
+              "title": "own32-no-ipex-front",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-details-2-2.jpg?v=26052803",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-details-2-2.jpg?v=26052803",
+              "fetchedAt": "2026-12-04T23:39:23.187260Z",
+              "sha256": "e97724da242d67e29122fd48657ffcee7dfd6af4b2b9186c7e89624a63474e60",
+              "bytes": 31266,
+              "mediaType": "image/jpeg",
+              "archiveName": "sku32604-own32-no-ipex-front.jpg",
+              "httpStatus": 200,
+              "notes": "Own32604 actualHTTPoriginal; rights retained."
+            },
+            "rawBodyOwner": {
+              "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/payload/web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku32604-own32-no-ipex-front.jpg",
+              "sha256": "e97724da242d67e29122fd48657ffcee7dfd6af4b2b9186c7e89624a63474e60",
+              "bytes": 31266
+            },
+            "actualNewHttp": true,
+            "requestedAt": "2026-12-04T23:39:23.054594Z"
+          },
+          {
+            "source": {
+              "id": "surface32604-capture-own32-front",
+              "title": "own32-front",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-32MB-1.jpg?v=26091501",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-32MB-1.jpg?v=26091501",
+              "fetchedAt": "2026-12-04T23:39:53.532179Z",
+              "sha256": "188e78bd596358070072674ac0283ae8fbf1a84734e7ac624ceccc1ff9d4ac6c",
+              "bytes": 200318,
+              "mediaType": "image/jpeg",
+              "archiveName": "sku32604-own32-front.jpg",
+              "httpStatus": 200,
+              "notes": "Own32604 actualHTTPoriginal; rights retained."
+            },
+            "rawBodyOwner": {
+              "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/payload/web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku32604-own32-front.jpg",
+              "sha256": "188e78bd596358070072674ac0283ae8fbf1a84734e7ac624ceccc1ff9d4ac6c",
+              "bytes": 200318
+            },
+            "actualNewHttp": true,
+            "requestedAt": "2026-12-04T23:39:53.407224Z"
+          },
+          {
+            "source": {
+              "id": "surface32604-capture-own32-back",
+              "title": "own32-back",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-32MB-2.jpg?v=26091501",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-32MB-2.jpg?v=26091501",
+              "fetchedAt": "2026-12-04T23:39:53.684712Z",
+              "sha256": "a71f4e62f13096b2f075a9cd95e487564feada83cdab929882b6331b371d030e",
+              "bytes": 152469,
+              "mediaType": "image/jpeg",
+              "archiveName": "sku32604-own32-back.jpg",
+              "httpStatus": 200,
+              "notes": "Own32604 actualHTTPoriginal; rights retained."
+            },
+            "rawBodyOwner": {
+              "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/payload/web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku32604-own32-back.jpg",
+              "sha256": "a71f4e62f13096b2f075a9cd95e487564feada83cdab929882b6331b371d030e",
+              "bytes": 152469
+            },
+            "actualNewHttp": true,
+            "requestedAt": "2026-12-04T23:39:53.532447Z"
+          },
+          {
+            "source": {
+              "id": "surface32604-capture-own32-side",
+              "title": "own32-side",
+              "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-32MB-5.jpg?v=26091501",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-32MB-5.jpg?v=26091501",
+              "fetchedAt": "2026-12-04T23:39:53.808678Z",
+              "sha256": "ddc46e713e5e457bb3efcc287d928046df4f84e9d5d7d7750e276aa38d0ea19e",
+              "bytes": 62954,
+              "mediaType": "image/jpeg",
+              "archiveName": "sku32604-own32-side.jpg",
+              "httpStatus": 200,
+              "notes": "Own32604 actualHTTPoriginal; rights retained."
+            },
+            "rawBodyOwner": {
+              "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/payload/web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku32604-own32-side.jpg",
+              "sha256": "ddc46e713e5e457bb3efcc287d928046df4f84e9d5d7d7750e276aa38d0ea19e",
+              "bytes": 62954
+            },
+            "actualNewHttp": true,
+            "requestedAt": "2026-12-04T23:39:53.684950Z"
+          },
+          {
+            "source": {
+              "id": "surface32604-retained-current-overview",
+              "title": "current-overview",
+              "url": "https://docs.waveshare.com/ESP32-P4-Module",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://docs.waveshare.com/ESP32-P4-Module",
+              "fetchedAt": "2026-12-04T22:08:22.817475Z",
+              "sha256": "bbfb9ca02cb03378ca293e78e8f712a87804895b8a18ebe6a132981679b9953a",
+              "bytes": 40333,
+              "mediaType": "text/html; charset=utf-8",
+              "archiveName": "current-overview.html",
+              "httpStatus": 200,
+              "notes": "Original17e ownerbody/clock reused, no newHTTPacquisition or copy."
+            },
+            "rawBodyOwner": {
+              "commit": "17e0366b0eabb461f2b9312d81cbf2617ebd6e2c",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module28101-20261205/payload/web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku28101-current-overview.html",
+              "sha256": "bbfb9ca02cb03378ca293e78e8f712a87804895b8a18ebe6a132981679b9953a",
+              "bytes": 40333
+            },
+            "actualNewHttp": false,
+            "requestedAt": "2026-12-04T22:08:22.518519Z"
+          },
+          {
+            "source": {
+              "id": "surface32604-retained-current-resources",
+              "title": "current-resources",
+              "url": "https://docs.waveshare.com/ESP32-P4-Module/Resources-And-Documents",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://docs.waveshare.com/ESP32-P4-Module/Resources-And-Documents",
+              "fetchedAt": "2026-12-04T22:08:23.250686Z",
+              "sha256": "a7abde10b19b0ad7fba093aab657db28933f7bfef137d164a1dcd9331b2ce7a3",
+              "bytes": 31208,
+              "mediaType": "text/html; charset=utf-8",
+              "archiveName": "current-resources.html",
+              "httpStatus": 200,
+              "notes": "Original17e ownerbody/clock reused, no newHTTPacquisition or copy."
+            },
+            "rawBodyOwner": {
+              "commit": "17e0366b0eabb461f2b9312d81cbf2617ebd6e2c",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module28101-20261205/payload/web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku28101-current-resources.html",
+              "sha256": "a7abde10b19b0ad7fba093aab657db28933f7bfef137d164a1dcd9331b2ce7a3",
+              "bytes": 31208
+            },
+            "actualNewHttp": false,
+            "requestedAt": "2026-12-04T22:08:23.069072Z"
+          },
+          {
+            "source": {
+              "id": "surface32604-retained-current-land-pattern",
+              "title": "current-land-pattern",
+              "url": "https://files.waveshare.com/wiki/ESP32-P4-Module/ESP32-P4-Module-PCB-Land-Pattern.zip",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://files.waveshare.com/wiki/ESP32-P4-Module/ESP32-P4-Module-PCB-Land-Pattern.zip",
+              "fetchedAt": "2026-12-04T22:13:32.295718Z",
+              "sha256": "dd071245e4c0392285ad7ee869b2c3ca06624704d5033f4b1fce07db98c4fcde",
+              "bytes": 110152,
+              "mediaType": "application/zip",
+              "archiveName": "current-land-pattern.zip",
+              "httpStatus": 200,
+              "notes": "Original17e ownerbody/clock reused, no newHTTPacquisition or copy."
+            },
+            "rawBodyOwner": {
+              "commit": "17e0366b0eabb461f2b9312d81cbf2617ebd6e2c",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module28101-20261205/payload/web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku28101-current-land-pattern.zip",
+              "sha256": "dd071245e4c0392285ad7ee869b2c3ca06624704d5033f4b1fce07db98c4fcde",
+              "bytes": 110152
+            },
+            "actualNewHttp": false,
+            "requestedAt": "2026-12-04T22:13:31.522075Z"
+          },
+          {
+            "source": {
+              "id": "surface32604-retained-current-dimensions",
+              "title": "current-dimensions",
+              "url": "https://docs.waveshare.com/assets/images/ESP32-P4-Module-size-932093ff630dc3cadb2794abb4186aad.webp",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-P4-Module-size-932093ff630dc3cadb2794abb4186aad.webp",
+              "fetchedAt": "2026-12-04T22:13:32.732618Z",
+              "sha256": "18912ffbaa52ed80ac67313498e9afb7a9b84b6fd8d99cc678eb5740555e2245",
+              "bytes": 34144,
+              "mediaType": "image/webp",
+              "archiveName": "current-dimensions.webp",
+              "httpStatus": 200,
+              "notes": "Original17e ownerbody/clock reused, no newHTTPacquisition or copy."
+            },
+            "rawBodyOwner": {
+              "commit": "17e0366b0eabb461f2b9312d81cbf2617ebd6e2c",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module28101-20261205/payload/web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku28101-current-dimensions.webp",
+              "sha256": "18912ffbaa52ed80ac67313498e9afb7a9b84b6fd8d99cc678eb5740555e2245",
+              "bytes": 34144
+            },
+            "actualNewHttp": false,
+            "requestedAt": "2026-12-04T22:13:32.553629Z"
+          },
+          {
+            "source": {
+              "id": "surface32604-retained-current-pinout",
+              "title": "current-pinout",
+              "url": "https://docs.waveshare.com/assets/images/ESP32-P4-Module-details-5-a771b781adb96a37414327c68ff9df8b.webp",
+              "kind": "manufacturer-source",
+              "status": "fetched",
+              "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-P4-Module-details-5-a771b781adb96a37414327c68ff9df8b.webp",
+              "fetchedAt": "2026-12-04T22:13:33.332003Z",
+              "sha256": "36e025d4994c5cfd7f93023d3e6b7444fdef74a7bfe2c4ed4439f51b0d3c03c3",
+              "bytes": 125448,
+              "mediaType": "image/webp",
+              "archiveName": "current-pinout.webp",
+              "httpStatus": 200,
+              "notes": "Original17e ownerbody/clock reused, no newHTTPacquisition or copy."
+            },
+            "rawBodyOwner": {
+              "commit": "17e0366b0eabb461f2b9312d81cbf2617ebd6e2c",
+              "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module28101-20261205/payload/web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku28101-current-pinout.webp",
+              "sha256": "36e025d4994c5cfd7f93023d3e6b7444fdef74a7bfe2c4ed4439f51b0d3c03c3",
+              "bytes": 125448
+            },
+            "actualNewHttp": false,
+            "requestedAt": "2026-12-04T22:13:32.992961Z"
+          }
+        ],
+        "newHttpBodies": 5,
+        "newHttpBytes": 486609,
+        "reused17eBodyReferences": 5,
+        "oldKbSources": 21,
+        "oldLocatedSourceRows": 20,
+        "oldSourceDebtIds": [
+          "storefront"
+        ],
+        "oldMatchingOwnerNotNewCaptureIdentity": true,
+        "actualBrowser": {
+          "modelSha256": "92a33487699aa8efec698fb1b693f554bae3fb61b40bb61d8b88df76433c48e6",
+          "geometrySha256": "18576a65e0917347995f1bdd5745b750a6b7109ffcec030b3dd7cfa06b520fef",
+          "planSha256": "f42b935d12da249612b1a412067e3f9342a2eee61b7c400146482aa4d9d31765",
+          "sourceCpuCommit": "990e3df655da04219631a418faf4b6af21c92eb1",
+          "producerCore": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+          "nativeBuffers": 33,
+          "poses": 8,
+          "outwardSamples": 267,
+          "outwardBlockers": 0,
+          "finiteCases": 30,
+          "finiteSamples": 1602,
+          "profiles": 1,
+          "readonlyRows": 5,
+          "assemblyChoices": 0,
+          "inspectionPercent": [
+            50,
+            100,
+            0
+          ],
+          "all161ProductionModulesBoundTo3afGitBytes": true,
+          "captureNames": [
+            "front",
+            "back",
+            "edge",
+            "oblique",
+            "expanded"
+          ],
+          "all5By8BoxCornersPreflightInFrame": true,
+          "fixedFitMultiplier": 1.1,
+          "noFailureRetuneOrHiddenGeometry": true,
+          "decal": {
+            "meshName": "pcb-main-photo-surface",
+            "alphaTest": 0.5,
+            "sourceRgbCpuExact": true,
+            "hoodPixelAlpha": [
+              {
+                "pixel": [
+                  800,
+                  500
+                ],
+                "alpha": 0
+              },
+              {
+                "pixel": [
+                  800,
+                  900
+                ],
+                "alpha": 0
+              },
+              {
+                "pixel": [
+                  650,
+                  270
+                ],
+                "alpha": 0
+              }
+            ],
+            "rfPixelAlpha": [
+              {
+                "pixel": [
+                  445,
+                  316
+                ],
+                "alpha": 255
+              },
+              {
+                "pixel": [
+                  499,
+                  363
+                ],
+                "alpha": 255
+              },
+              {
+                "pixel": [
+                  544,
+                  316
+                ],
+                "alpha": 255
+              }
+            ]
+          },
+          "rfRenderedRgbObservation": [
+            {
+              "sourcePixel": [
+                445,
+                316
+              ],
+              "sourceRgb": [
+                202,
+                201,
+                199
+              ],
+              "gpuPixel": [
+                268,
+                133
+              ],
+              "gpuRgb": [
+                200,
+                199,
+                197
+              ],
+              "observedMaxChannelDifference": 2,
+              "newPosthocPassThreshold": false
+            },
+            {
+              "sourcePixel": [
+                499,
+                363
+              ],
+              "sourceRgb": [
+                216,
+                215,
+                213
+              ],
+              "gpuPixel": [
+                312,
+                172
+              ],
+              "gpuRgb": [
+                207,
+                207,
+                205
+              ],
+              "observedMaxChannelDifference": 9,
+              "newPosthocPassThreshold": false
+            },
+            {
+              "sourcePixel": [
+                544,
+                316
+              ],
+              "sourceRgb": [
+                155,
+                157,
+                156
+              ],
+              "gpuPixel": [
+                349,
+                133
+              ],
+              "gpuRgb": [
+                146,
+                147,
+                146
+              ],
+              "observedMaxChannelDifference": 10,
+              "newPosthocPassThreshold": false
+            }
+          ],
+          "rfPhotoDatumZ0NotMetalHeight": true,
+          "sameBinaryAs28101DidNotTransferProof": true,
+          "noScreenOrElectricalRegistry": true,
+          "newFirmwareExecution": false,
+          "wholeProductAccepted": false
+        },
+        "uiSemanticNegative": "Actual3af globaldefaultUSB-Csizereference remains unrelatedtoRF; zerochoices/registry. Rootsource19HUDpatch is separatefutureproof.",
+        "old28101CropAndGpuNotResigned": true,
+        "actual32604AllFiveViewBoxCornersInFrame": true,
+        "runtimeOriginalToolAnd37PidRecordsRetainedInSeparatePrivateGpuArchive": true,
+        "evidence": {
+          "asset-change-plan.json": {
+            "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/asset-change-plan.json",
+            "sha256": "71925f3ebe8660637a75d0137ea17c5ee63af516045b584860cb2fa9a237eec2",
+            "bytes": 8866
+          },
+          "catalog-change-plan-after-browser.json": {
+            "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/catalog-change-plan-after-browser.json",
+            "sha256": "b8d0a77467bcba6d76c02311b02140500008d01a4c2de40be08d81a13c981565",
+            "bytes": 14831
+          },
+          "source-and-cpu-checks.json": {
+            "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/source-and-cpu-checks.json",
+            "sha256": "14ff36e8c3a096c24d2a785a8f7fc6f845e4a5fdd46ced54684916bb08e2f6e0",
+            "bytes": 5805
+          },
+          "source-intake.json": {
+            "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/source-intake.json",
+            "sha256": "9ab77747e086c80c84ac073fce02b0b2062ae958beb2e1596f4f3a03f0388de4",
+            "bytes": 3037
+          },
+          "calibration-records.json": {
+            "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/calibration-records.json",
+            "sha256": "f091bde7189f14470c8df317fa27e079ab7773ffff8591fc3e24182c323749a7",
+            "bytes": 117718
+          },
+          "cpu-outward-rays.json": {
+            "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/cpu-outward-rays.json",
+            "sha256": "9b983b34737c5bdf145fb221cfddf650114cc5fe3070acd60f718b022d0f49f4",
+            "bytes": 42347
+          },
+          "browser-checks.json": {
+            "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/browser-checks.json",
+            "sha256": "e8ec02c96ac548ec8c89db82b910f52ccf21e3a3d99d6aab76998f57eba4ab50",
+            "bytes": 912143
+          },
+          "browser-stage2-summary.json": {
+            "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/browser-stage2-summary.json",
+            "sha256": "d39c8a1fc8c76bbc4ae54fe04f469545cee5aec2ad4e57abf0a6f459a95d286f",
+            "bytes": 2884
+          },
+          "browser-production-module-bindings.json": {
+            "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/browser-production-module-bindings.json",
+            "sha256": "6b14774da5fe43370e948053cfef461d5078f2de55f3f3a6ac1970b186c79f7e",
+            "bytes": 26798
+          },
+          "browser-lifecycle.json": {
+            "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/browser-lifecycle.json",
+            "sha256": "01fc25c069a90b5941a331c591091c45b07f772a92b154169428c16602594a60",
+            "bytes": 1045
+          },
+          "browser-screenshot-ledger.json": {
+            "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/browser-screenshot-ledger.json",
+            "sha256": "1fe137d24c14e7f2317d0e33aad7dbdf8425658bf2d4c94dae7ddb368a9e73df",
+            "bytes": 18154
+          },
+          "browser-manual-review.json": {
+            "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/browser-manual-review.json",
+            "sha256": "ce849c7a2d860a8a4d352f8157c767b01720a7b62fb1b11ac710b8dec8c6a7ff",
+            "bytes": 1006
+          },
+          "public-evidence-manifest.json": {
+            "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/public-evidence-manifest.json",
+            "sha256": "782bc74ee937b9b46df40226da64c11a292e81ab2cfd9a4a93690a14109f45a4",
+            "bytes": 3370
+          },
+          "browser-public-evidence-manifest.json": {
+            "commit": "88e1d5adf675042248eb8d80fc705cf78eefc347",
+            "path": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module32604-20261205/browser-public-evidence-manifest.json",
+            "sha256": "8384ecc3a32231c6654b1760b37e3197fa4fb67e3ab294d4c1737daa0e9135dc",
+            "bytes": 3665
+          }
+        },
+        "screenCoverCase": null,
+        "runtimeControlsInterfacesFirmwarePermissionsUnchanged": true,
+        "newElectricalEndpoints": 0,
+        "newFirmwareExecution": false,
+        "p4Rev3point2GuestVerified": false,
+        "wholeProductAccepted": false
+      },
+      "method": "自身32MB当前页/正背侧与版本图证实Without IPEX，282源索引只省可选281，其余原生几何不变。3316原PCB三角分1740黑板+1576半孔壁，33材质组非BOM；自身RGB只对罩alpha遮罩，264原壁+3照片点只读，独立3af机械GPU一次。",
+      "uncertainty": "共同CAD无容量或当前出货修订认证；不猜Flash芯片/罩印字，RF照片Z0非金属高度、XY±.7mm，pad信号/插合、背线方向、镀层和载板焊接fit未知；无屏幕。",
+      "notes": "旧5facts/21sources完整保留；新HTTP5个486609B，另5条17e共同正文只复用原clock/owner，不算新采集。旧20匹配字节/1storefront摘录债保留。GPU仅真实3af10.229秒，不移签旧28101或source19证明；默认Reference USB-C负例保留，whole/hardware/guest未通过。"
     }
   ],
   "revisions": [],
@@ -376,6 +957,156 @@
       "sha256": "bf381a605462812820bbef103a8e6fa2454838316035d83f0c24a306e8c93a30",
       "archiveName": "official-5_4.jpg",
       "notes": "Original source retained in assets/waveshare-p4-module-no-ipex-mechanical/official-5_4.jpg. Waveshare original source rights retained; no additional licence inferred from public download."
+    },
+    {
+      "id": "surface32604-capture-current-cn-sku32604",
+      "title": "current-cn-sku32604",
+      "url": "https://www.waveshare.net/shop/ESP32-P4-Module-32MB.htm",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/shop/ESP32-P4-Module-32MB.htm",
+      "fetchedAt": "2026-12-04T23:39:23.054291Z",
+      "sha256": "0d41c58b256e01977486f6cd81d2f8648d71b7628a8758f2cf0e3f040805533a",
+      "bytes": 39602,
+      "mediaType": "text/html",
+      "archiveName": "sku32604-current-cn-sku32604.html",
+      "httpStatus": 200,
+      "notes": "Own32604 actualHTTPoriginal; rights retained."
+    },
+    {
+      "id": "surface32604-capture-own32-no-ipex-front",
+      "title": "own32-no-ipex-front",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-details-2-2.jpg?v=26052803",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-details-2-2.jpg?v=26052803",
+      "fetchedAt": "2026-12-04T23:39:23.187260Z",
+      "sha256": "e97724da242d67e29122fd48657ffcee7dfd6af4b2b9186c7e89624a63474e60",
+      "bytes": 31266,
+      "mediaType": "image/jpeg",
+      "archiveName": "sku32604-own32-no-ipex-front.jpg",
+      "httpStatus": 200,
+      "notes": "Own32604 actualHTTPoriginal; rights retained."
+    },
+    {
+      "id": "surface32604-capture-own32-front",
+      "title": "own32-front",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-32MB-1.jpg?v=26091501",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-32MB-1.jpg?v=26091501",
+      "fetchedAt": "2026-12-04T23:39:53.532179Z",
+      "sha256": "188e78bd596358070072674ac0283ae8fbf1a84734e7ac624ceccc1ff9d4ac6c",
+      "bytes": 200318,
+      "mediaType": "image/jpeg",
+      "archiveName": "sku32604-own32-front.jpg",
+      "httpStatus": 200,
+      "notes": "Own32604 actualHTTPoriginal; rights retained."
+    },
+    {
+      "id": "surface32604-capture-own32-back",
+      "title": "own32-back",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-32MB-2.jpg?v=26091501",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-32MB-2.jpg?v=26091501",
+      "fetchedAt": "2026-12-04T23:39:53.684712Z",
+      "sha256": "a71f4e62f13096b2f075a9cd95e487564feada83cdab929882b6331b371d030e",
+      "bytes": 152469,
+      "mediaType": "image/jpeg",
+      "archiveName": "sku32604-own32-back.jpg",
+      "httpStatus": 200,
+      "notes": "Own32604 actualHTTPoriginal; rights retained."
+    },
+    {
+      "id": "surface32604-capture-own32-side",
+      "title": "own32-side",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-32MB-5.jpg?v=26091501",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-32MB-5.jpg?v=26091501",
+      "fetchedAt": "2026-12-04T23:39:53.808678Z",
+      "sha256": "ddc46e713e5e457bb3efcc287d928046df4f84e9d5d7d7750e276aa38d0ea19e",
+      "bytes": 62954,
+      "mediaType": "image/jpeg",
+      "archiveName": "sku32604-own32-side.jpg",
+      "httpStatus": 200,
+      "notes": "Own32604 actualHTTPoriginal; rights retained."
+    },
+    {
+      "id": "surface32604-retained-current-overview",
+      "title": "current-overview",
+      "url": "https://docs.waveshare.com/ESP32-P4-Module",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.waveshare.com/ESP32-P4-Module",
+      "fetchedAt": "2026-12-04T22:08:22.817475Z",
+      "sha256": "bbfb9ca02cb03378ca293e78e8f712a87804895b8a18ebe6a132981679b9953a",
+      "bytes": 40333,
+      "mediaType": "text/html; charset=utf-8",
+      "archiveName": "current-overview.html",
+      "httpStatus": 200,
+      "notes": "Original17e ownerbody/clock reused, no newHTTPacquisition or copy."
+    },
+    {
+      "id": "surface32604-retained-current-resources",
+      "title": "current-resources",
+      "url": "https://docs.waveshare.com/ESP32-P4-Module/Resources-And-Documents",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.waveshare.com/ESP32-P4-Module/Resources-And-Documents",
+      "fetchedAt": "2026-12-04T22:08:23.250686Z",
+      "sha256": "a7abde10b19b0ad7fba093aab657db28933f7bfef137d164a1dcd9331b2ce7a3",
+      "bytes": 31208,
+      "mediaType": "text/html; charset=utf-8",
+      "archiveName": "current-resources.html",
+      "httpStatus": 200,
+      "notes": "Original17e ownerbody/clock reused, no newHTTPacquisition or copy."
+    },
+    {
+      "id": "surface32604-retained-current-land-pattern",
+      "title": "current-land-pattern",
+      "url": "https://files.waveshare.com/wiki/ESP32-P4-Module/ESP32-P4-Module-PCB-Land-Pattern.zip",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://files.waveshare.com/wiki/ESP32-P4-Module/ESP32-P4-Module-PCB-Land-Pattern.zip",
+      "fetchedAt": "2026-12-04T22:13:32.295718Z",
+      "sha256": "dd071245e4c0392285ad7ee869b2c3ca06624704d5033f4b1fce07db98c4fcde",
+      "bytes": 110152,
+      "mediaType": "application/zip",
+      "archiveName": "current-land-pattern.zip",
+      "httpStatus": 200,
+      "notes": "Original17e ownerbody/clock reused, no newHTTPacquisition or copy."
+    },
+    {
+      "id": "surface32604-retained-current-dimensions",
+      "title": "current-dimensions",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-P4-Module-size-932093ff630dc3cadb2794abb4186aad.webp",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-P4-Module-size-932093ff630dc3cadb2794abb4186aad.webp",
+      "fetchedAt": "2026-12-04T22:13:32.732618Z",
+      "sha256": "18912ffbaa52ed80ac67313498e9afb7a9b84b6fd8d99cc678eb5740555e2245",
+      "bytes": 34144,
+      "mediaType": "image/webp",
+      "archiveName": "current-dimensions.webp",
+      "httpStatus": 200,
+      "notes": "Original17e ownerbody/clock reused, no newHTTPacquisition or copy."
+    },
+    {
+      "id": "surface32604-retained-current-pinout",
+      "title": "current-pinout",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-P4-Module-details-5-a771b781adb96a37414327c68ff9df8b.webp",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-P4-Module-details-5-a771b781adb96a37414327c68ff9df8b.webp",
+      "fetchedAt": "2026-12-04T22:13:33.332003Z",
+      "sha256": "36e025d4994c5cfd7f93023d3e6b7444fdef74a7bfe2c4ed4439f51b0d3c03c3",
+      "bytes": 125448,
+      "mediaType": "image/webp",
+      "archiveName": "current-pinout.webp",
+      "httpStatus": 200,
+      "notes": "Original17e ownerbody/clock reused, no newHTTPacquisition or copy."
     }
   ],
   "assets": [
