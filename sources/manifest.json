@@ -15503,8 +15503,98 @@
         "module": "waveshare-sources",
         "path": "objects/5d/5d78ae47a2ccd819a4c34a164d36ee6efdb39f987a8f2cc7a43a828cf902aa13.pdf"
       }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku32604-current-cn-sku32604.html",
+      "addedAfterImport": true,
+      "sha256": "0d41c58b256e01977486f6cd81d2f8648d71b7628a8758f2cf0e3f040805533a",
+      "bytes": 39602,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round20-selected-three-source-composition",
+          "receipt": "docs/platform/round20-three-candidates/source-composition.json",
+          "proofScope": "Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"
+        }
+      ],
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/0d/0d41c58b256e01977486f6cd81d2f8648d71b7628a8758f2cf0e3f040805533a.html"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku32604-own32-back.jpg",
+      "addedAfterImport": true,
+      "sha256": "a71f4e62f13096b2f075a9cd95e487564feada83cdab929882b6331b371d030e",
+      "bytes": 152469,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round20-selected-three-source-composition",
+          "receipt": "docs/platform/round20-three-candidates/source-composition.json",
+          "proofScope": "Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"
+        }
+      ],
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/a7/a71f4e62f13096b2f075a9cd95e487564feada83cdab929882b6331b371d030e.jpg"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku32604-own32-front.jpg",
+      "addedAfterImport": true,
+      "sha256": "188e78bd596358070072674ac0283ae8fbf1a84734e7ac624ceccc1ff9d4ac6c",
+      "bytes": 200318,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round20-selected-three-source-composition",
+          "receipt": "docs/platform/round20-three-candidates/source-composition.json",
+          "proofScope": "Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"
+        }
+      ],
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/18/188e78bd596358070072674ac0283ae8fbf1a84734e7ac624ceccc1ff9d4ac6c.jpg"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku32604-own32-no-ipex-front.jpg",
+      "addedAfterImport": true,
+      "sha256": "e97724da242d67e29122fd48657ffcee7dfd6af4b2b9186c7e89624a63474e60",
+      "bytes": 31266,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round20-selected-three-source-composition",
+          "receipt": "docs/platform/round20-three-candidates/source-composition.json",
+          "proofScope": "Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"
+        }
+      ],
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/e9/e97724da242d67e29122fd48657ffcee7dfd6af4b2b9186c7e89624a63474e60.jpg"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku32604-own32-side.jpg",
+      "addedAfterImport": true,
+      "sha256": "ddc46e713e5e457bb3efcc287d928046df4f84e9d5d7d7750e276aa38d0ea19e",
+      "bytes": 62954,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round20-selected-three-source-composition",
+          "receipt": "docs/platform/round20-three-candidates/source-composition.json",
+          "proofScope": "Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"
+        }
+      ],
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/dd/ddc46e713e5e457bb3efcc287d928046df4f84e9d5d7d7750e276aa38d0ea19e.jpg"
+      }
     }
-  ,{"path":"web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku32604-current-cn-sku32604.html","addedAfterImport":true,"sha256":"0d41c58b256e01977486f6cd81d2f8648d71b7628a8758f2cf0e3f040805533a","bytes":39602,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"waveshare-sources","path":"objects/0d/0d41c58b256e01977486f6cd81d2f8648d71b7628a8758f2cf0e3f040805533a.html"}},{"path":"web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku32604-own32-back.jpg","addedAfterImport":true,"sha256":"a71f4e62f13096b2f075a9cd95e487564feada83cdab929882b6331b371d030e","bytes":152469,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"waveshare-sources","path":"objects/a7/a71f4e62f13096b2f075a9cd95e487564feada83cdab929882b6331b371d030e.jpg"}},{"path":"web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku32604-own32-front.jpg","addedAfterImport":true,"sha256":"188e78bd596358070072674ac0283ae8fbf1a84734e7ac624ceccc1ff9d4ac6c","bytes":200318,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"waveshare-sources","path":"objects/18/188e78bd596358070072674ac0283ae8fbf1a84734e7ac624ceccc1ff9d4ac6c.jpg"}},{"path":"web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku32604-own32-no-ipex-front.jpg","addedAfterImport":true,"sha256":"e97724da242d67e29122fd48657ffcee7dfd6af4b2b9186c7e89624a63474e60","bytes":31266,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"waveshare-sources","path":"objects/e9/e97724da242d67e29122fd48657ffcee7dfd6af4b2b9186c7e89624a63474e60.jpg"}},{"path":"web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku32604-own32-side.jpg","addedAfterImport":true,"sha256":"ddc46e713e5e457bb3efcc287d928046df4f84e9d5d7d7750e276aa38d0ea19e","bytes":62954,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"waveshare-sources","path":"objects/dd/ddc46e713e5e457bb3efcc287d928046df4f84e9d5d7d7750e276aa38d0ea19e.jpg"}}],
+  ],
   "dependencies": [
     "waveshare-runtime"
   ],
@@ -15646,23 +15736,23 @@
     },
     {
       "path": "controllers/waveshare-esp32-c5-touch-lcd-3-5-c-en/index.json",
-      "sha256": "d8b2e39d04de4f8f8597e4ab0643bdd44173672ec57d35b74e030085ab059251",
-      "bytes": 2882
+      "sha256": "31a071cce0296c30f031f9fe666bd34afcaf66d6ec4668b5c97caf65052d433d",
+      "bytes": 3995
     },
     {
       "path": "controllers/waveshare-esp32-c5-touch-lcd-3-5-c/index.json",
-      "sha256": "67dc0980fbb5c25b4557c2b58ab7c2971e29b036235da0e20056fabb9763d4cc",
-      "bytes": 2873
+      "sha256": "5a2844be72c6b0041cf5bcbcee54721d9012050809228625280d3d1d7adcafc8",
+      "bytes": 3986
     },
     {
       "path": "controllers/waveshare-esp32-c5-touch-lcd-3-5-en/index.json",
-      "sha256": "8c7f30440c854cdc179bf71e8c52ceead60f340413d46f01fc40f48a6c1b9fcb",
-      "bytes": 2876
+      "sha256": "2a43c8927558558542d1167d201f1dc9c3b2ae6accf1b901a0602b0b05cdfb4f",
+      "bytes": 3985
     },
     {
       "path": "controllers/waveshare-esp32-c5-touch-lcd-3-5/index.json",
-      "sha256": "c053fb3e051f3c4dc7d28694cab9deb27c55d5d9b1e7464d40864ba992d04c5e",
-      "bytes": 2810
+      "sha256": "1fa33ce0390db4934a8267dda0870c5c6d05f24a5eb47d59029ffcee099b5e3c",
+      "bytes": 3919
     },
     {
       "path": "controllers/waveshare-esp32-c5-wifi6-kit-n16r8-m/index.json",
@@ -16126,8 +16216,8 @@
     },
     {
       "path": "controllers/waveshare-esp32-p4-module-32mb/index.json",
-      "sha256": "f237408b4abd19fb5b19646e5e80a26406f27b017e175219d3fe3510320c9d47",
-      "bytes": 5617
+      "sha256": "36b87fe82e7fc0a6f742be8b2f9404748e603166fea4461d7cc852e248ae9739",
+      "bytes": 6277
     },
     {
       "path": "controllers/waveshare-esp32-p4-module-dev-kit-a/index.json",
@@ -16801,8 +16891,8 @@
     },
     {
       "path": "controllers/waveshare-esp32-s3-lcd-2-8b/index.json",
-      "sha256": "9c3489f081fc0f7585dd179cc82c977383a22a47a5de6ae6e7e7b5ef965762a5",
-      "bytes": 33292
+      "sha256": "a96e74b7bd652907f9e891c49c33cf8bbc3f25adf4e4f4365b37b144d05316ed",
+      "bytes": 33829
     },
     {
       "path": "controllers/waveshare-esp32-s3-lcd-2-8c/index.json",
@@ -17326,8 +17416,8 @@
     },
     {
       "path": "controllers/waveshare-esp32-s3-touch-lcd-2-8b/index.json",
-      "sha256": "d9e71428855555d2ad58937a6b0cf7a922dfe99e9288097313da3da6f044a6d1",
-      "bytes": 33399
+      "sha256": "8002167a3095c27d5a9c114178ea4a2101af0f3ad31b3bbb3e07fbbae62cacea",
+      "bytes": 33955
     },
     {
       "path": "controllers/waveshare-esp32-s3-touch-lcd-2-8c/index.json",
@@ -17561,8 +17651,8 @@
     },
     {
       "path": "shared/model-owners.json",
-      "sha256": "8be7acfb35dd703ef34641ebb2ef5725bc7f67ffd7915c2fbbfa2bb709088beb",
-      "bytes": 60074
+      "sha256": "f410e11f72e5def61cf8a470b954129acd833706f563d8a6ba1e7a8df295b8bb",
+      "bytes": 60120
     },
     {
       "path": "shared/source-archives-next10-seven-role.json",
@@ -17603,6 +17693,11 @@
       "path": "shared/source-archives-round17-ready20-role.json",
       "sha256": "f034ff1d96415865652448561779c0f852d1ae2adaf57736417b1b081719581b",
       "bytes": 911369
+    },
+    {
+      "path": "shared/source-archives-round20-three-candidates.json",
+      "sha256": "e3016d064927b558e03f2dd3f12c5e7c52c8b2632542e923b18f7f131b409da3",
+      "bytes": 19440
     }
-  ,{"path":"shared/source-archives-round20-three-candidates.json","sha256":"e3016d064927b558e03f2dd3f12c5e7c52c8b2632542e923b18f7f131b409da3","bytes":19440}]
+  ]
 }

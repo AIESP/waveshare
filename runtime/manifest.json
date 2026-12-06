@@ -23008,8 +23008,20 @@
       "storage": {
         "module": "waveshare-runtime",
         "path": "knowledge/waveshare-esp32-p4-module-32mb.json"
-      }
-    ,"migrationSource":{"sha256":"7984d56ca274f4de455ab837a069dadc93c1b01710bb686adb3ecdda447a539c","bytes":32034,"mode":420},"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}]},
+      },
+      "migrationSource": {
+        "sha256": "7984d56ca274f4de455ab837a069dadc93c1b01710bb686adb3ecdda447a539c",
+        "bytes": 32034,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round20-selected-three-source-composition",
+          "receipt": "docs/platform/round20-three-candidates/source-composition.json",
+          "proofScope": "Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"
+        }
+      ]
+    },
     {
       "path": "web/platform/knowledge/waveshare-esp32-p4-module-dev-kit-a.json",
       "sha256": "7070a448a5dc5abe5473e707d4aef32d89f53c9087b77d1234393b6fc666b144",
@@ -24217,33 +24229,75 @@
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-s3-lcd-1-3-sku-29962.json",
-      "sha256": "1a82379c09436e8e8a77d6f15df7ca286a9391f306a4c871b2d62bb03f3e7e2b",
-      "bytes": 45178,
+      "sha256": "d0539d0039f8963db9ed80d5b498041770f350cbf0a8540fcd5c7f0d37729ebc",
+      "bytes": 46491,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "knowledge/waveshare-esp32-s3-lcd-1-3-sku-29962.json"
-      }
+        "path": "objects/d0/d0539d0039f8963db9ed80d5b498041770f350cbf0a8540fcd5c7f0d37729ebc.json"
+      },
+      "migrationSource": {
+        "sha256": "1a82379c09436e8e8a77d6f15df7ca286a9391f306a4c871b2d62bb03f3e7e2b",
+        "bytes": 45178,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "waveshare-s3-lcd13-backlight-correction",
+          "date": "2026-12-06",
+          "board": "waveshare-s3-lcd13",
+          "schematicSha256": "37e55cd676ff4ce70460c4c0895ae3c1ca6ecd16c76ac0322de4c001bf251a10",
+          "scope": "GP20 BL_PWM active-high; GPIO4 expansion; native MMIO/LEDC regression only, factory trial not promoted"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-s3-lcd-1-3-sku-30559.json",
-      "sha256": "85f10ec4f85e1e9caaea81fbae04bdd6ebec6f6dc083f2459ee673ff8f35465e",
-      "bytes": 45307,
+      "sha256": "f4520b19eb75d3e84c7c0210a2a550c69e46c575694a77593aa0fcb755e13a91",
+      "bytes": 46620,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "knowledge/waveshare-esp32-s3-lcd-1-3-sku-30559.json"
-      }
+        "path": "objects/f4/f4520b19eb75d3e84c7c0210a2a550c69e46c575694a77593aa0fcb755e13a91.json"
+      },
+      "migrationSource": {
+        "sha256": "85f10ec4f85e1e9caaea81fbae04bdd6ebec6f6dc083f2459ee673ff8f35465e",
+        "bytes": 45307,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "waveshare-s3-lcd13-backlight-correction",
+          "date": "2026-12-06",
+          "board": "waveshare-s3-lcd13",
+          "schematicSha256": "37e55cd676ff4ce70460c4c0895ae3c1ca6ecd16c76ac0322de4c001bf251a10",
+          "scope": "GP20 BL_PWM active-high; GPIO4 expansion; native MMIO/LEDC regression only, factory trial not promoted"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-s3-lcd-1-3.json",
-      "sha256": "f34b2da674b8b98925ad3d9f43a2a2d6222245c7b9e0a2fc0785a44c02df5d4d",
-      "bytes": 42577,
+      "sha256": "d0d7f3da82dc272a9930bbff56dc856d98f5cf3bfd08b6ed9830d70e6c665a07",
+      "bytes": 43890,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "knowledge/waveshare-esp32-s3-lcd-1-3.json"
-      }
+        "path": "objects/d0/d0d7f3da82dc272a9930bbff56dc856d98f5cf3bfd08b6ed9830d70e6c665a07.json"
+      },
+      "migrationSource": {
+        "sha256": "f34b2da674b8b98925ad3d9f43a2a2d6222245c7b9e0a2fc0785a44c02df5d4d",
+        "bytes": 42577,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "waveshare-s3-lcd13-backlight-correction",
+          "date": "2026-12-06",
+          "board": "waveshare-s3-lcd13",
+          "schematicSha256": "37e55cd676ff4ce70460c4c0895ae3c1ca6ecd16c76ac0322de4c001bf251a10",
+          "scope": "GP20 BL_PWM active-high; GPIO4 expansion; native MMIO/LEDC regression only, factory trial not promoted"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-s3-lcd-1-47.json",
@@ -27343,8 +27397,80 @@
         "module": "waveshare-runtime",
         "path": "objects/11/11d515714506103cb7bf47172bba238a9419b287ac0ea65550a3fba6139ba2af.json"
       }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-no-ipex-mechanical/geometry-32604.bin.gz",
+      "addedAfterImport": true,
+      "sha256": "18576a65e0917347995f1bdd5745b750a6b7109ffcec030b3dd7cfa06b520fef",
+      "bytes": 1262931,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round20-selected-three-source-composition",
+          "receipt": "docs/platform/round20-three-candidates/source-composition.json",
+          "proofScope": "Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"
+        }
+      ],
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/18/18576a65e0917347995f1bdd5745b750a6b7109ffcec030b3dd7cfa06b520fef.bin.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-no-ipex-mechanical/model-32604.json",
+      "addedAfterImport": true,
+      "sha256": "92a33487699aa8efec698fb1b693f554bae3fb61b40bb61d8b88df76433c48e6",
+      "bytes": 201272,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round20-selected-three-source-composition",
+          "receipt": "docs/platform/round20-three-candidates/source-composition.json",
+          "proofScope": "Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"
+        }
+      ],
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "models/waveshare-p4-module-no-ipex-mechanical/model-32604.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-no-ipex-mechanical/model-plan-32604.json",
+      "addedAfterImport": true,
+      "sha256": "f42b935d12da249612b1a412067e3f9342a2eee61b7c400146482aa4d9d31765",
+      "bytes": 134528,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round20-selected-three-source-composition",
+          "receipt": "docs/platform/round20-three-candidates/source-composition.json",
+          "proofScope": "Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"
+        }
+      ],
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "models/waveshare-p4-module-no-ipex-mechanical/model-plan-32604.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-no-ipex-mechanical/pcb-front-32604.png",
+      "addedAfterImport": true,
+      "sha256": "0053f6835b7b0078d98944a235a88049b0c14286e588f11f2a6d68a6ee295185",
+      "bytes": 875763,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round20-selected-three-source-composition",
+          "receipt": "docs/platform/round20-three-candidates/source-composition.json",
+          "proofScope": "Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"
+        }
+      ],
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/00/0053f6835b7b0078d98944a235a88049b0c14286e588f11f2a6d68a6ee295185.png"
+      }
     }
-  ,{"path":"web/platform/assets/waveshare-p4-module-no-ipex-mechanical/geometry-32604.bin.gz","addedAfterImport":true,"sha256":"18576a65e0917347995f1bdd5745b750a6b7109ffcec030b3dd7cfa06b520fef","bytes":1262931,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"waveshare-runtime","path":"objects/18/18576a65e0917347995f1bdd5745b750a6b7109ffcec030b3dd7cfa06b520fef.bin.gz"}},{"path":"web/platform/assets/waveshare-p4-module-no-ipex-mechanical/model-32604.json","addedAfterImport":true,"sha256":"92a33487699aa8efec698fb1b693f554bae3fb61b40bb61d8b88df76433c48e6","bytes":201272,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"waveshare-runtime","path":"models/waveshare-p4-module-no-ipex-mechanical/model-32604.json"}},{"path":"web/platform/assets/waveshare-p4-module-no-ipex-mechanical/model-plan-32604.json","addedAfterImport":true,"sha256":"f42b935d12da249612b1a412067e3f9342a2eee61b7c400146482aa4d9d31765","bytes":134528,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"waveshare-runtime","path":"models/waveshare-p4-module-no-ipex-mechanical/model-plan-32604.json"}},{"path":"web/platform/assets/waveshare-p4-module-no-ipex-mechanical/pcb-front-32604.png","addedAfterImport":true,"sha256":"0053f6835b7b0078d98944a235a88049b0c14286e588f11f2a6d68a6ee295185","bytes":875763,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"waveshare-runtime","path":"objects/00/0053f6835b7b0078d98944a235a88049b0c14286e588f11f2a6d68a6ee295185.png"}}],
+  ],
   "dependencies": [],
   "metadataFiles": [
     {
@@ -27484,23 +27610,23 @@
     },
     {
       "path": "controllers/waveshare-esp32-c5-touch-lcd-3-5-c-en/index.json",
-      "sha256": "d8b2e39d04de4f8f8597e4ab0643bdd44173672ec57d35b74e030085ab059251",
-      "bytes": 2882
+      "sha256": "31a071cce0296c30f031f9fe666bd34afcaf66d6ec4668b5c97caf65052d433d",
+      "bytes": 3995
     },
     {
       "path": "controllers/waveshare-esp32-c5-touch-lcd-3-5-c/index.json",
-      "sha256": "67dc0980fbb5c25b4557c2b58ab7c2971e29b036235da0e20056fabb9763d4cc",
-      "bytes": 2873
+      "sha256": "5a2844be72c6b0041cf5bcbcee54721d9012050809228625280d3d1d7adcafc8",
+      "bytes": 3986
     },
     {
       "path": "controllers/waveshare-esp32-c5-touch-lcd-3-5-en/index.json",
-      "sha256": "8c7f30440c854cdc179bf71e8c52ceead60f340413d46f01fc40f48a6c1b9fcb",
-      "bytes": 2876
+      "sha256": "2a43c8927558558542d1167d201f1dc9c3b2ae6accf1b901a0602b0b05cdfb4f",
+      "bytes": 3985
     },
     {
       "path": "controllers/waveshare-esp32-c5-touch-lcd-3-5/index.json",
-      "sha256": "c053fb3e051f3c4dc7d28694cab9deb27c55d5d9b1e7464d40864ba992d04c5e",
-      "bytes": 2810
+      "sha256": "1fa33ce0390db4934a8267dda0870c5c6d05f24a5eb47d59029ffcee099b5e3c",
+      "bytes": 3919
     },
     {
       "path": "controllers/waveshare-esp32-c5-wifi6-kit-n16r8-m/index.json",
@@ -27964,8 +28090,8 @@
     },
     {
       "path": "controllers/waveshare-esp32-p4-module-32mb/index.json",
-      "sha256": "f237408b4abd19fb5b19646e5e80a26406f27b017e175219d3fe3510320c9d47",
-      "bytes": 5617
+      "sha256": "36b87fe82e7fc0a6f742be8b2f9404748e603166fea4461d7cc852e248ae9739",
+      "bytes": 6277
     },
     {
       "path": "controllers/waveshare-esp32-p4-module-dev-kit-a/index.json",
@@ -28639,8 +28765,8 @@
     },
     {
       "path": "controllers/waveshare-esp32-s3-lcd-2-8b/index.json",
-      "sha256": "9c3489f081fc0f7585dd179cc82c977383a22a47a5de6ae6e7e7b5ef965762a5",
-      "bytes": 33292
+      "sha256": "a96e74b7bd652907f9e891c49c33cf8bbc3f25adf4e4f4365b37b144d05316ed",
+      "bytes": 33829
     },
     {
       "path": "controllers/waveshare-esp32-s3-lcd-2-8c/index.json",
@@ -29164,8 +29290,8 @@
     },
     {
       "path": "controllers/waveshare-esp32-s3-touch-lcd-2-8b/index.json",
-      "sha256": "d9e71428855555d2ad58937a6b0cf7a922dfe99e9288097313da3da6f044a6d1",
-      "bytes": 33399
+      "sha256": "8002167a3095c27d5a9c114178ea4a2101af0f3ad31b3bbb3e07fbbae62cacea",
+      "bytes": 33955
     },
     {
       "path": "controllers/waveshare-esp32-s3-touch-lcd-2-8c/index.json",
@@ -29399,8 +29525,8 @@
     },
     {
       "path": "shared/model-owners.json",
-      "sha256": "8be7acfb35dd703ef34641ebb2ef5725bc7f67ffd7915c2fbbfa2bb709088beb",
-      "bytes": 60074
+      "sha256": "f410e11f72e5def61cf8a470b954129acd833706f563d8a6ba1e7a8df295b8bb",
+      "bytes": 60120
     }
   ]
 }

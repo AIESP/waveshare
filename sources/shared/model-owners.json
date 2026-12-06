@@ -155,7 +155,9 @@
       "brand": "waveshare",
       "role": "controllers",
       "id": "waveshare-esp32-c5-touch-lcd-3-5-en"
-    },
+    }
+  ],
+  "waveshare-esp32-c5-touch-lcd-3-5-c": [
     {
       "brand": "waveshare",
       "role": "controllers",

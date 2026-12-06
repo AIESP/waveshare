@@ -4,7 +4,7 @@
   "sku": "35418",
   "catalog": "web/platform/catalog/products.json",
   "assetFolders": [
-    "waveshare-esp32-c5-touch-lcd-3-5"
+    "waveshare-esp32-c5-touch-lcd-3-5-c"
   ],
   "knowledgeUrl": "./knowledge/waveshare-esp32-c5-touch-lcd-3-5-c-en.json",
   "catalogRoles": null,
@@ -64,13 +64,37 @@
       "title": "Official exact SKU and product table",
       "url": "https://docs.waveshare.com/ESP32-C5-Touch-LCD-3.5",
       "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "ports-native-cad",
+      "title": "原厂保留CAD（端口参考）",
+      "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-C5-Touch-LCD-3.5/a39067a9b897f54c2b8dccb597542caa4e826349/hardware/mechanical/ESP32-C5-Touch-LCD-3.5-STP.stp",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "ports-component-photo",
+      "title": "原厂内部板照片（版次差异待核）",
+      "url": "https://www.waveshare.com/img/devkit/ESP32-C5-Touch-LCD-3.5/ESP32-C5-Touch-LCD-3.5-details-intro.jpg",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "ports-c5-module-cad",
+      "title": "ESP32-C5-WROOM-1U 官方模块CAD（参考安装架）",
+      "url": "https://www.espressif.com/sites/default/files/3dmodel/ESP32-C5-WROOM-1U_V1_1_20250619_0.STEP",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "ports-c5-module-datasheet",
+      "title": "ESP32-C5-WROOM-1U 官方机械与Gen1座尺寸",
+      "url": "https://documentation.espressif.com/esp32-c5-wroom-1_wroom-1u_datasheet_en.pdf",
+      "checkedAt": "2026-12-02"
     }
   ],
   "model": {
     "type": "manufacturer-cad",
-    "url": "./assets/waveshare-esp32-c5-touch-lcd-3-5/model.json",
+    "url": "./assets/waveshare-esp32-c5-touch-lcd-3-5-c/model.json",
     "status": "partial",
-    "provenance": "official-cad"
+    "provenance": "official-cad-internal+photo-estimated-case"
   },
   "defaultFirmwareId": "waveshare-c5-touch35-factory"
 }

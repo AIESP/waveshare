@@ -45,8 +45,98 @@
       "title": "Waveshare esp32_p4_platform 2.0.1 BSP",
       "url": "https://components-file.espressif.com/components/waveshare/esp32_p4_platform/2.0.1/download/4d1f0663-bf7a-4c19-acb4-ec8af0687c8f.zip",
       "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "physical32604-current-cn-sku32604",
+      "title": "current-cn-sku32604.html",
+      "url": "https://www.waveshare.net/shop/ESP32-P4-Module-32MB.htm",
+      "checkedAt": "2026-12-04",
+      "fetchedAt": "2026-12-04T23:39:23.054291Z",
+      "sha256": "0d41c58b256e01977486f6cd81d2f8648d71b7628a8758f2cf0e3f040805533a",
+      "notes": "Own32604 actualHTTPbody/clock; no hardware or guest execution claim."
+    },
+    {
+      "id": "physical32604-own32-no-ipex-front",
+      "title": "own32-no-ipex-front.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-details-2-2.jpg?v=26052803",
+      "checkedAt": "2026-12-04",
+      "fetchedAt": "2026-12-04T23:39:23.187260Z",
+      "sha256": "e97724da242d67e29122fd48657ffcee7dfd6af4b2b9186c7e89624a63474e60",
+      "notes": "Own32604 actualHTTPbody/clock; no hardware or guest execution claim."
+    },
+    {
+      "id": "physical32604-own32-front",
+      "title": "own32-front.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-32MB-1.jpg?v=26091501",
+      "checkedAt": "2026-12-04",
+      "fetchedAt": "2026-12-04T23:39:53.532179Z",
+      "sha256": "188e78bd596358070072674ac0283ae8fbf1a84734e7ac624ceccc1ff9d4ac6c",
+      "notes": "Own32604 actualHTTPbody/clock; no hardware or guest execution claim."
+    },
+    {
+      "id": "physical32604-own32-back",
+      "title": "own32-back.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-32MB-2.jpg?v=26091501",
+      "checkedAt": "2026-12-04",
+      "fetchedAt": "2026-12-04T23:39:53.684712Z",
+      "sha256": "a71f4e62f13096b2f075a9cd95e487564feada83cdab929882b6331b371d030e",
+      "notes": "Own32604 actualHTTPbody/clock; no hardware or guest execution claim."
+    },
+    {
+      "id": "physical32604-own32-side",
+      "title": "own32-side.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-32MB-5.jpg?v=26091501",
+      "checkedAt": "2026-12-04",
+      "fetchedAt": "2026-12-04T23:39:53.808678Z",
+      "sha256": "ddc46e713e5e457bb3efcc287d928046df4f84e9d5d7d7750e276aa38d0ea19e",
+      "notes": "Own32604 actualHTTPbody/clock; no hardware or guest execution claim."
+    },
+    {
+      "id": "physical32604-shared-current-overview",
+      "title": "current-overview.html",
+      "url": "https://docs.waveshare.com/ESP32-P4-Module",
+      "checkedAt": "2026-12-04",
+      "fetchedAt": "2026-12-04T22:08:22.817475Z",
+      "sha256": "bbfb9ca02cb03378ca293e78e8f712a87804895b8a18ebe6a132981679b9953a",
+      "notes": "Originalclock/bodyowner17e reused withoutnewHTTP/copy."
+    },
+    {
+      "id": "physical32604-shared-current-resources",
+      "title": "current-resources.html",
+      "url": "https://docs.waveshare.com/ESP32-P4-Module/Resources-And-Documents",
+      "checkedAt": "2026-12-04",
+      "fetchedAt": "2026-12-04T22:08:23.250686Z",
+      "sha256": "a7abde10b19b0ad7fba093aab657db28933f7bfef137d164a1dcd9331b2ce7a3",
+      "notes": "Originalclock/bodyowner17e reused withoutnewHTTP/copy."
+    },
+    {
+      "id": "physical32604-shared-current-land-pattern",
+      "title": "current-land-pattern.zip",
+      "url": "https://files.waveshare.com/wiki/ESP32-P4-Module/ESP32-P4-Module-PCB-Land-Pattern.zip",
+      "checkedAt": "2026-12-04",
+      "fetchedAt": "2026-12-04T22:13:32.295718Z",
+      "sha256": "dd071245e4c0392285ad7ee869b2c3ca06624704d5033f4b1fce07db98c4fcde",
+      "notes": "Originalclock/bodyowner17e reused withoutnewHTTP/copy."
+    },
+    {
+      "id": "physical32604-shared-current-dimensions",
+      "title": "current-dimensions.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-P4-Module-size-932093ff630dc3cadb2794abb4186aad.webp",
+      "checkedAt": "2026-12-04",
+      "fetchedAt": "2026-12-04T22:13:32.732618Z",
+      "sha256": "18912ffbaa52ed80ac67313498e9afb7a9b84b6fd8d99cc678eb5740555e2245",
+      "notes": "Originalclock/bodyowner17e reused withoutnewHTTP/copy."
+    },
+    {
+      "id": "physical32604-shared-current-pinout",
+      "title": "current-pinout.webp",
+      "url": "https://docs.waveshare.com/assets/images/ESP32-P4-Module-details-5-a771b781adb96a37414327c68ff9df8b.webp",
+      "checkedAt": "2026-12-04",
+      "fetchedAt": "2026-12-04T22:13:33.332003Z",
+      "sha256": "36e025d4994c5cfd7f93023d3e6b7444fdef74a7bfe2c4ed4439f51b0d3c03c3",
+      "notes": "Originalclock/bodyowner17e reused withoutnewHTTP/copy."
     }
-  ,{"id":"physical32604-current-cn-sku32604","title":"current-cn-sku32604.html","url":"https://www.waveshare.net/shop/ESP32-P4-Module-32MB.htm","checkedAt":"2026-12-04","fetchedAt":"2026-12-04T23:39:23.054291Z","sha256":"0d41c58b256e01977486f6cd81d2f8648d71b7628a8758f2cf0e3f040805533a","notes":"Own32604 actualHTTPbody/clock; no hardware or guest execution claim."},{"id":"physical32604-own32-no-ipex-front","title":"own32-no-ipex-front.jpg","url":"https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-details-2-2.jpg?v=26052803","checkedAt":"2026-12-04","fetchedAt":"2026-12-04T23:39:23.187260Z","sha256":"e97724da242d67e29122fd48657ffcee7dfd6af4b2b9186c7e89624a63474e60","notes":"Own32604 actualHTTPbody/clock; no hardware or guest execution claim."},{"id":"physical32604-own32-front","title":"own32-front.jpg","url":"https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-32MB-1.jpg?v=26091501","checkedAt":"2026-12-04","fetchedAt":"2026-12-04T23:39:53.532179Z","sha256":"188e78bd596358070072674ac0283ae8fbf1a84734e7ac624ceccc1ff9d4ac6c","notes":"Own32604 actualHTTPbody/clock; no hardware or guest execution claim."},{"id":"physical32604-own32-back","title":"own32-back.jpg","url":"https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-32MB-2.jpg?v=26091501","checkedAt":"2026-12-04","fetchedAt":"2026-12-04T23:39:53.684712Z","sha256":"a71f4e62f13096b2f075a9cd95e487564feada83cdab929882b6331b371d030e","notes":"Own32604 actualHTTPbody/clock; no hardware or guest execution claim."},{"id":"physical32604-own32-side","title":"own32-side.jpg","url":"https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-32MB-5.jpg?v=26091501","checkedAt":"2026-12-04","fetchedAt":"2026-12-04T23:39:53.808678Z","sha256":"ddc46e713e5e457bb3efcc287d928046df4f84e9d5d7d7750e276aa38d0ea19e","notes":"Own32604 actualHTTPbody/clock; no hardware or guest execution claim."},{"id":"physical32604-shared-current-overview","title":"current-overview.html","url":"https://docs.waveshare.com/ESP32-P4-Module","checkedAt":"2026-12-04","fetchedAt":"2026-12-04T22:08:22.817475Z","sha256":"bbfb9ca02cb03378ca293e78e8f712a87804895b8a18ebe6a132981679b9953a","notes":"Originalclock/bodyowner17e reused withoutnewHTTP/copy."},{"id":"physical32604-shared-current-resources","title":"current-resources.html","url":"https://docs.waveshare.com/ESP32-P4-Module/Resources-And-Documents","checkedAt":"2026-12-04","fetchedAt":"2026-12-04T22:08:23.250686Z","sha256":"a7abde10b19b0ad7fba093aab657db28933f7bfef137d164a1dcd9331b2ce7a3","notes":"Originalclock/bodyowner17e reused withoutnewHTTP/copy."},{"id":"physical32604-shared-current-land-pattern","title":"current-land-pattern.zip","url":"https://files.waveshare.com/wiki/ESP32-P4-Module/ESP32-P4-Module-PCB-Land-Pattern.zip","checkedAt":"2026-12-04","fetchedAt":"2026-12-04T22:13:32.295718Z","sha256":"dd071245e4c0392285ad7ee869b2c3ca06624704d5033f4b1fce07db98c4fcde","notes":"Originalclock/bodyowner17e reused withoutnewHTTP/copy."},{"id":"physical32604-shared-current-dimensions","title":"current-dimensions.webp","url":"https://docs.waveshare.com/assets/images/ESP32-P4-Module-size-932093ff630dc3cadb2794abb4186aad.webp","checkedAt":"2026-12-04","fetchedAt":"2026-12-04T22:13:32.732618Z","sha256":"18912ffbaa52ed80ac67313498e9afb7a9b84b6fd8d99cc678eb5740555e2245","notes":"Originalclock/bodyowner17e reused withoutnewHTTP/copy."},{"id":"physical32604-shared-current-pinout","title":"current-pinout.webp","url":"https://docs.waveshare.com/assets/images/ESP32-P4-Module-details-5-a771b781adb96a37414327c68ff9df8b.webp","checkedAt":"2026-12-04","fetchedAt":"2026-12-04T22:13:33.332003Z","sha256":"36e025d4994c5cfd7f93023d3e6b7444fdef74a7bfe2c4ed4439f51b0d3c03c3","notes":"Originalclock/bodyowner17e reused withoutnewHTTP/copy."}],
+  ],
   "model": {
     "type": "manufacturer-cad",
     "url": "./assets/waveshare-p4-module-no-ipex-mechanical/model-32604.json",

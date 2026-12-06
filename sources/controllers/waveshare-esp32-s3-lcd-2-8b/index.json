@@ -735,6 +735,18 @@
       "title": "固定原始来源：official-resources/ESP32-S3-Touch-LCD-2.8B_schematic_diagram.pdf",
       "url": "https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-2.8B/ESP32-S3-Touch-LCD-2.8B_schematic_diagram.pdf",
       "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "ports-native-cad",
+      "title": "原厂保留三维CAD（端口定位来源）",
+      "url": "https://files.waveshare.com/wiki/ESP32-S3-LCD-2.8B/ESP32-S3-LCD-2.8B-Drawing.zip",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "id": "ports-back-photo",
+      "title": "原厂所选型号背面照片（端口定位来源）",
+      "url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s3-lcd-2.8b-3_1.jpg",
+      "checkedAt": "2026-11-23"
     }
   ],
   "model": {
