@@ -1,0 +1,46 @@
+{
+  "beforeCandidateModelSha256": "f3ebcde3f8a2c1ceca7cb22ba527ce4fa29344254128933f2e97246557528f62",
+  "afterModelSha256": "c94b1f02cb9030147fff2402ef5dffd674153dec3a81d969ee7ea4e4156dbadc",
+  "geometryBeforeAfterSha256": "1981275029e01fe31cf0d3eaf6377441ac068d7227075c0c2c2f5ff8fec2ae6d",
+  "rawBytes": 6103440,
+  "sourceGeometryCopied": false,
+  "geometryReencoded": false,
+  "originalSubstrateRanges": [
+    {
+      "kind": "edge",
+      "byteOffset": 0,
+      "vertexCount": 552
+    },
+    {
+      "kind": "front",
+      "byteOffset": 13248,
+      "vertexCount": 2490
+    },
+    {
+      "kind": "edge",
+      "byteOffset": 73008,
+      "vertexCount": 96
+    },
+    {
+      "kind": "back",
+      "byteOffset": 75312,
+      "vertexCount": 2490
+    },
+    {
+      "kind": "edge",
+      "byteOffset": 135072,
+      "vertexCount": 96
+    }
+  ],
+  "allNativeBytesRetainedByReference": true,
+  "partsBefore": 37,
+  "partsAfter": 41,
+  "newPhysicalTriangles": 0,
+  "texturePlaneVertexCounts": {
+    "front": 2490,
+    "back": 2490
+  },
+  "platedWallPartsUnchanged": true,
+  "ANTMetadataUnchanged": true,
+  "sourceTransformUnchanged": true
+}

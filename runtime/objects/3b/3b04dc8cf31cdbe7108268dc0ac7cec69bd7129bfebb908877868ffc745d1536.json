@@ -1,0 +1,62 @@
+{
+  "networkBodyBytes": 547251,
+  "capBytes": 1048576,
+  "records": [
+    {
+      "id": "own-sku35057-back",
+      "file": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module35057-native-source-round20b-20261205/sources/own-sku35057-back.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-U-2.jpg",
+      "finalUrl": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-U-2.jpg",
+      "requestedAtUTC": "2026-12-05T13:02:26.782124+00:00",
+      "fetchedAtUTC": "2026-12-05T13:02:26.909871+00:00",
+      "httpStatus": 200,
+      "mediaType": "image/jpeg",
+      "bytes": 180983,
+      "sha256": "dba9a7ceb8ca6aa6aa683d543ec27c609432047b4e2560fbd7112bf4b01f9bbf",
+      "status": "fetched",
+      "rights": "Waveshare original source rights retained; public access does not grant an additional license."
+    },
+    {
+      "id": "own-sku35057-oblique",
+      "file": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module35057-native-source-round20b-20261205/sources/own-sku35057-oblique.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-U-4.jpg",
+      "finalUrl": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-U-4.jpg",
+      "requestedAtUTC": "2026-12-05T13:02:26.948816+00:00",
+      "fetchedAtUTC": "2026-12-05T13:02:27.816607+00:00",
+      "httpStatus": 200,
+      "mediaType": "image/jpeg",
+      "bytes": 150845,
+      "sha256": "8d44be18e65831d7b37ba6791be4530e1e05ff4bfb5c0bd48ac5a910c5ef01fa",
+      "status": "fetched",
+      "rights": "Waveshare original source rights retained; public access does not grant an additional license."
+    },
+    {
+      "id": "own-sku35057-side",
+      "file": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module35057-native-source-round20b-20261205/sources/own-sku35057-side.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-U-5.jpg",
+      "finalUrl": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-U-5.jpg",
+      "requestedAtUTC": "2026-12-05T13:02:27.874957+00:00",
+      "fetchedAtUTC": "2026-12-05T13:02:28.022839+00:00",
+      "httpStatus": 200,
+      "mediaType": "image/jpeg",
+      "bytes": 62954,
+      "sha256": "ddc46e713e5e457bb3efcc287d928046df4f84e9d5d7d7750e276aa38d0ea19e",
+      "status": "fetched",
+      "rights": "Waveshare original source rights retained; public access does not grant an additional license."
+    },
+    {
+      "id": "own-sku35057-back-normal",
+      "file": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module35057-native-source-round20b-20261205/sources/own-sku35057-back-normal.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-U-3.jpg",
+      "finalUrl": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-U-3.jpg",
+      "requestedAtUTC": "2026-12-05T13:03:13.399672+00:00",
+      "fetchedAtUTC": "2026-12-05T13:03:15.034792+00:00",
+      "httpStatus": 200,
+      "mediaType": "image/jpeg",
+      "bytes": 152469,
+      "sha256": "a71f4e62f13096b2f075a9cd95e487564feada83cdab929882b6331b371d030e",
+      "status": "fetched",
+      "rights": "Waveshare original source rights retained; public access does not grant an additional license."
+    }
+  ]
+}

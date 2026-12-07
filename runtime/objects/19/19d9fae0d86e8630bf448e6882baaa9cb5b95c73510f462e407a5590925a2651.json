@@ -1,0 +1,76 @@
+{
+  "networkBodyBytes": 518163,
+  "capBytes": 524288,
+  "records": [
+    {
+      "id": "current-cn-module",
+      "file": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module35057-source-round20-20261205/sources/current-cn-module.html",
+      "url": "https://www.waveshare.net/shop/ESP32-P4-Module.htm",
+      "finalUrl": "https://www.waveshare.net/shop/ESP32-P4-Module.htm",
+      "requestedAtUTC": "2026-12-05T11:57:06.297473+00:00",
+      "fetchedAtUTC": "2026-12-05T11:57:06.439597+00:00",
+      "httpStatus": 200,
+      "mediaType": "text/html",
+      "bytes": 42158,
+      "sha256": "9e5b7a717c2536d6cd9a55179a605c63e614f84dc220cdfff79adb521378ef51",
+      "status": "fetched",
+      "rights": "Waveshare original source rights retained; public access does not grant an additional license."
+    },
+    {
+      "id": "current-cn-sku35057",
+      "file": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module35057-source-round20-20261205/sources/current-cn-sku35057.html",
+      "url": "https://www.waveshare.net/shop/ESP32-P4-Module-U.htm",
+      "finalUrl": "https://www.waveshare.net/shop/ESP32-P4-Module-U.htm",
+      "requestedAtUTC": "2026-12-05T11:57:29.461164+00:00",
+      "fetchedAtUTC": "2026-12-05T11:57:29.599282+00:00",
+      "httpStatus": 200,
+      "mediaType": "text/html",
+      "bytes": 34774,
+      "sha256": "9dd59f665e524045cbff60bb3c423d64c914c98ac43b6c96094288626effeda6",
+      "status": "fetched",
+      "rights": "Waveshare original source rights retained; public access does not grant an additional license."
+    },
+    {
+      "id": "own-sku35057-front",
+      "file": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module35057-source-round20-20261205/sources/own-sku35057-front.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-U-1.jpg",
+      "finalUrl": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-U-1.jpg",
+      "requestedAtUTC": "2026-12-05T11:58:00.830961+00:00",
+      "fetchedAtUTC": "2026-12-05T11:58:00.948146+00:00",
+      "httpStatus": 200,
+      "mediaType": "image/jpeg",
+      "bytes": 238272,
+      "sha256": "dbc21c4f9ed1ceacab09adebf6ea7c0a84db803dc0ef85e6dde3ef1da2c7f29b",
+      "status": "fetched",
+      "rights": "Waveshare original source rights retained; public access does not grant an additional license."
+    },
+    {
+      "id": "manufacturer-pin-definition",
+      "file": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module35057-source-round20-20261205/sources/manufacturer-pin-definition.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-details-3.jpg?v=26052803",
+      "finalUrl": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-details-3.jpg?v=26052803",
+      "requestedAtUTC": "2026-12-05T11:58:00.994320+00:00",
+      "fetchedAtUTC": "2026-12-05T11:58:01.087879+00:00",
+      "httpStatus": 200,
+      "mediaType": "image/jpeg",
+      "bytes": 86413,
+      "sha256": "9d9dc8a126e34e02d2295cb1261d46425d5449897ba9467e9600a6c4a8ac76bb",
+      "status": "fetched",
+      "rights": "Waveshare original source rights retained; public access does not grant an additional license."
+    },
+    {
+      "id": "manufacturer-dimensions",
+      "file": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module35057-source-round20-20261205/sources/manufacturer-dimensions.jpg",
+      "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-size.jpg?v=26052803",
+      "finalUrl": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-size.jpg?v=26052803",
+      "requestedAtUTC": "2026-12-05T11:58:01.132095+00:00",
+      "fetchedAtUTC": "2026-12-05T11:58:01.246532+00:00",
+      "httpStatus": 200,
+      "mediaType": "image/jpeg",
+      "bytes": 116546,
+      "sha256": "386be31d1b72bc1971f6d7cec9ddf08b4ff80d36346d1ca5c0c4055d8505615c",
+      "status": "fetched",
+      "rights": "Waveshare original source rights retained; public access does not grant an additional license."
+    }
+  ]
+}

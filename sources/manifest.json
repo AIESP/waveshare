@@ -15593,6 +15593,234 @@
         "module": "waveshare-sources",
         "path": "objects/dd/ddc46e713e5e457bb3efcc287d928046df4f84e9d5d7d7750e276aa38d0ea19e.jpg"
       }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/manufacturer-cad.zip",
+      "addedAfterImport": true,
+      "sha256": "ba5ebd773ee447c2ec075542579e1ecccb8b6da05ec5bcfa7bd4fb27feaf2604",
+      "bytes": 721079,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "ba5ebd773ee447c2ec075542579e1ecccb8b6da05ec5bcfa7bd4fb27feaf2604",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/ba/ba5ebd773ee447c2ec075542579e1ecccb8b6da05ec5bcfa7bd4fb27feaf2604.zip"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/manufacturer-cad.stp.gz",
+      "addedAfterImport": true,
+      "sha256": "250ea9a599cef54700e2034195c948a3ec272ae001758ab3b48823e1d355bef1",
+      "bytes": 693743,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "250ea9a599cef54700e2034195c948a3ec272ae001758ab3b48823e1d355bef1",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/25/250ea9a599cef54700e2034195c948a3ec272ae001758ab3b48823e1d355bef1.stp.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/manufacturer-schematic.pdf",
+      "addedAfterImport": true,
+      "sha256": "f636c5ed01376a41c1a73712a84f1b1e127770c73327f60509fc3a7be8126b56",
+      "bytes": 1148949,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "f636c5ed01376a41c1a73712a84f1b1e127770c73327f60509fc3a7be8126b56",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/f6/f636c5ed01376a41c1a73712a84f1b1e127770c73327f60509fc3a7be8126b56.pdf"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/current-cn-sku35057.html",
+      "addedAfterImport": true,
+      "sha256": "9dd59f665e524045cbff60bb3c423d64c914c98ac43b6c96094288626effeda6",
+      "bytes": 34774,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "9dd59f665e524045cbff60bb3c423d64c914c98ac43b6c96094288626effeda6",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/9d/9dd59f665e524045cbff60bb3c423d64c914c98ac43b6c96094288626effeda6.html"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/own-sku35057-front.jpg",
+      "addedAfterImport": true,
+      "sha256": "dbc21c4f9ed1ceacab09adebf6ea7c0a84db803dc0ef85e6dde3ef1da2c7f29b",
+      "bytes": 238272,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "dbc21c4f9ed1ceacab09adebf6ea7c0a84db803dc0ef85e6dde3ef1da2c7f29b",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/db/dbc21c4f9ed1ceacab09adebf6ea7c0a84db803dc0ef85e6dde3ef1da2c7f29b.jpg"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/own-sku35057-back-normal.jpg",
+      "addedAfterImport": true,
+      "sha256": "a71f4e62f13096b2f075a9cd95e487564feada83cdab929882b6331b371d030e",
+      "bytes": 152469,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "a71f4e62f13096b2f075a9cd95e487564feada83cdab929882b6331b371d030e",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/a7/a71f4e62f13096b2f075a9cd95e487564feada83cdab929882b6331b371d030e.jpg"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/common-land-pattern.zip",
+      "addedAfterImport": true,
+      "sha256": "dd071245e4c0392285ad7ee869b2c3ca06624704d5033f4b1fce07db98c4fcde",
+      "bytes": 110152,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "dd071245e4c0392285ad7ee869b2c3ca06624704d5033f4b1fce07db98c4fcde",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/dd/dd071245e4c0392285ad7ee869b2c3ca06624704d5033f4b1fce07db98c4fcde.zip"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/common-module-doc.html",
+      "addedAfterImport": true,
+      "sha256": "bbfb9ca02cb03378ca293e78e8f712a87804895b8a18ebe6a132981679b9953a",
+      "bytes": 40333,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "bbfb9ca02cb03378ca293e78e8f712a87804895b8a18ebe6a132981679b9953a",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/bb/bbfb9ca02cb03378ca293e78e8f712a87804895b8a18ebe6a132981679b9953a.html"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/original-exporter.py",
+      "addedAfterImport": true,
+      "sha256": "2966cc7b65cff4a819cd53b2fbb39099edee0228967004cecd290090453728d3",
+      "bytes": 16385,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "2966cc7b65cff4a819cd53b2fbb39099edee0228967004cecd290090453728d3",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/29/2966cc7b65cff4a819cd53b2fbb39099edee0228967004cecd290090453728d3.py"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/partition-generator.py",
+      "addedAfterImport": true,
+      "sha256": "f8bc018cc799584d6b184c3bebdc7fed9d5ba13a86e9882a8379a7178eeebc73",
+      "bytes": 21320,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "f8bc018cc799584d6b184c3bebdc7fed9d5ba13a86e9882a8379a7178eeebc73",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/f8/f8bc018cc799584d6b184c3bebdc7fed9d5ba13a86e9882a8379a7178eeebc73.py"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/surface-generator.py",
+      "addedAfterImport": true,
+      "sha256": "c0a6a2215dcf9c0694f083e646285ce418b3d4f1b0fb90b3c7a35ae52dfd178c",
+      "bytes": 14712,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "c0a6a2215dcf9c0694f083e646285ce418b3d4f1b0fb90b3c7a35ae52dfd178c",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/c0/c0a6a2215dcf9c0694f083e646285ce418b3d4f1b0fb90b3c7a35ae52dfd178c.py"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/model-plan.json",
+      "addedAfterImport": true,
+      "sha256": "26dce546fa4f6480b37b24ac662b61b2e240b013fd9cf6d7f5fab5fdfd9317d2",
+      "bytes": 80998,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "26dce546fa4f6480b37b24ac662b61b2e240b013fd9cf6d7f5fab5fdfd9317d2",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-sources",
+        "path": "objects/26/26dce546fa4f6480b37b24ac662b61b2e240b013fd9cf6d7f5fab5fdfd9317d2.json"
+      }
     }
   ],
   "dependencies": [
@@ -16201,8 +16429,8 @@
     },
     {
       "path": "controllers/waveshare-esp32-p4-module-16mb-ipex/index.json",
-      "sha256": "2af6da3c4d896a4799e5b0cda0bf60d84e0dff15c26fccbea56c9c4681f7946f",
-      "bytes": 1769
+      "sha256": "15dae25df029077562843efe07994c2078accbeb47bbc986bee538efe931ea84",
+      "bytes": 3252
     },
     {
       "path": "controllers/waveshare-esp32-p4-module-16mb/index.json",
@@ -17651,8 +17879,8 @@
     },
     {
       "path": "shared/model-owners.json",
-      "sha256": "f410e11f72e5def61cf8a470b954129acd833706f563d8a6ba1e7a8df295b8bb",
-      "bytes": 60120
+      "sha256": "baaeb89da01f7463ea278c011e5af358af8e2041f431e3bfb7e4cc6588ab9646",
+      "bytes": 60168
     },
     {
       "path": "shared/source-archives-next10-seven-role.json",

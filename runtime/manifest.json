@@ -22972,13 +22972,26 @@
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-p4-module-16mb-ipex.json",
-      "sha256": "a35b96c8fdb9f99f541c641fc08a24572b31c7866c184813c12eb1e751c1e48c",
-      "bytes": 31582,
+      "sha256": "f440608af0da9bfbb65ade114ff13da091c4caac8ee57f2ff9f8ceb6a6fa0ed6",
+      "bytes": 39880,
       "mode": 420,
       "storage": {
         "module": "waveshare-runtime",
-        "path": "knowledge/waveshare-esp32-p4-module-16mb-ipex.json"
-      }
+        "path": "objects/f4/f440608af0da9bfbb65ade114ff13da091c4caac8ee57f2ff9f8ceb6a6fa0ed6.json"
+      },
+      "migrationSource": {
+        "sha256": "a35b96c8fdb9f99f541c641fc08a24572b31c7866c184813c12eb1e751c1e48c",
+        "bytes": 31582,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "f440608af0da9bfbb65ade114ff13da091c4caac8ee57f2ff9f8ceb6a6fa0ed6",
+          "unknownsAndNegativesRetained": true
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/waveshare-esp32-p4-module-16mb.json",
@@ -27469,6 +27482,291 @@
         "module": "waveshare-runtime",
         "path": "objects/00/0053f6835b7b0078d98944a235a88049b0c14286e588f11f2a6d68a6ee295185.png"
       }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/geometry.bin.gz",
+      "addedAfterImport": true,
+      "sha256": "1981275029e01fe31cf0d3eaf6377441ac068d7227075c0c2c2f5ff8fec2ae6d",
+      "bytes": 1264362,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "1981275029e01fe31cf0d3eaf6377441ac068d7227075c0c2c2f5ff8fec2ae6d",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/19/1981275029e01fe31cf0d3eaf6377441ac068d7227075c0c2c2f5ff8fec2ae6d.bin.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/pcb-front-surface.png",
+      "addedAfterImport": true,
+      "sha256": "64ce389a702f4d94aa3be3e49752030efa4d9d9e63f81bed447da2d37cd2e1e6",
+      "bytes": 173091,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "64ce389a702f4d94aa3be3e49752030efa4d9d9e63f81bed447da2d37cd2e1e6",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/64/64ce389a702f4d94aa3be3e49752030efa4d9d9e63f81bed447da2d37cd2e1e6.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/pcb-back-surface.png",
+      "addedAfterImport": true,
+      "sha256": "b1a357a9931eefeea5e6e69132aa89fe5485519c60e00ca27426835c44bf8164",
+      "bytes": 655662,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "b1a357a9931eefeea5e6e69132aa89fe5485519c60e00ca27426835c44bf8164",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/b1/b1a357a9931eefeea5e6e69132aa89fe5485519c60e00ca27426835c44bf8164.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/original-nativecomponent-model.json",
+      "addedAfterImport": true,
+      "sha256": "722d82939401614eda958e833d90142c6ed488b4458be57fc6a6e28458142b12",
+      "bytes": 43412,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "722d82939401614eda958e833d90142c6ed488b4458be57fc6a6e28458142b12",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/72/722d82939401614eda958e833d90142c6ed488b4458be57fc6a6e28458142b12.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/source-recheck.json",
+      "addedAfterImport": true,
+      "sha256": "6b12bd900858099152dac080e68226e2eda77699b6e0e13cbc3398cd6ef54684",
+      "bytes": 363541,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "6b12bd900858099152dac080e68226e2eda77699b6e0e13cbc3398cd6ef54684",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/6b/6b12bd900858099152dac080e68226e2eda77699b6e0e13cbc3398cd6ef54684.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/native281-source-inspection.json",
+      "addedAfterImport": true,
+      "sha256": "11d003924a9142df9fdb1b9fde800a5f94442ebbef7d0ef475797280c507be69",
+      "bytes": 13471,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "11d003924a9142df9fdb1b9fde800a5f94442ebbef7d0ef475797280c507be69",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/11/11d003924a9142df9fdb1b9fde800a5f94442ebbef7d0ef475797280c507be69.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/surface-registration.json",
+      "addedAfterImport": true,
+      "sha256": "0313b63f41aa1baafbff1217f752b77183bf66ca6f60e37166ed82489d55ac7d",
+      "bytes": 28973,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "0313b63f41aa1baafbff1217f752b77183bf66ca6f60e37166ed82489d55ac7d",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/03/0313b63f41aa1baafbff1217f752b77183bf66ca6f60e37166ed82489d55ac7d.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/triangle-range-audit.json",
+      "addedAfterImport": true,
+      "sha256": "5f1c5ded85537885bea54aed71716986751a2b4b2fec6e7e17cce8a900613e3f",
+      "bytes": 1138,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "5f1c5ded85537885bea54aed71716986751a2b4b2fec6e7e17cce8a900613e3f",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/5f/5f1c5ded85537885bea54aed71716986751a2b4b2fec6e7e17cce8a900613e3f.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/source-receipts-round20.json",
+      "addedAfterImport": true,
+      "sha256": "19d9fae0d86e8630bf448e6882baaa9cb5b95c73510f462e407a5590925a2651",
+      "bytes": 4160,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "19d9fae0d86e8630bf448e6882baaa9cb5b95c73510f462e407a5590925a2651",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/19/19d9fae0d86e8630bf448e6882baaa9cb5b95c73510f462e407a5590925a2651.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/source-receipts-round20b.json",
+      "addedAfterImport": true,
+      "sha256": "3b04dc8cf31cdbe7108268dc0ac7cec69bd7129bfebb908877868ffc745d1536",
+      "bytes": 3442,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "3b04dc8cf31cdbe7108268dc0ac7cec69bd7129bfebb908877868ffc745d1536",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/3b/3b04dc8cf31cdbe7108268dc0ac7cec69bd7129bfebb908877868ffc745d1536.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/retained-source-bindings-round20.json",
+      "addedAfterImport": true,
+      "sha256": "50d5d7262314c06fdf9ec436d5ce423b663676c36058b46a74c021b5f606662b",
+      "bytes": 7963,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "50d5d7262314c06fdf9ec436d5ce423b663676c36058b46a74c021b5f606662b",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/50/50d5d7262314c06fdf9ec436d5ce423b663676c36058b46a74c021b5f606662b.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/model.json",
+      "addedAfterImport": true,
+      "sha256": "50dc2e4f6e2d74a7d89f1a1da41cc00c02c8aaaecee5c9500f15cc54c9ce9013",
+      "bytes": 83775,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "50dc2e4f6e2d74a7d89f1a1da41cc00c02c8aaaecee5c9500f15cc54c9ce9013",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/50/50dc2e4f6e2d74a7d89f1a1da41cc00c02c8aaaecee5c9500f15cc54c9ce9013.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/observation-frames.json",
+      "addedAfterImport": true,
+      "sha256": "8b4ffda7122439c1c9ba51e0c107db6aeddece4de6a078f7af68a5e7e36805f7",
+      "bytes": 67277,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "8b4ffda7122439c1c9ba51e0c107db6aeddece4de6a078f7af68a5e7e36805f7",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/8b/8b4ffda7122439c1c9ba51e0c107db6aeddece4de6a078f7af68a5e7e36805f7.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/source-manifest.json",
+      "addedAfterImport": true,
+      "sha256": "3e89ec7fdf971decf7a7c576cc2653a6b8a034bb9d27e3f04bf4005ffe4e5fa0",
+      "bytes": 32126,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "3e89ec7fdf971decf7a7c576cc2653a6b8a034bb9d27e3f04bf4005ffe4e5fa0",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/3e/3e89ec7fdf971decf7a7c576cc2653a6b8a034bb9d27e3f04bf4005ffe4e5fa0.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/waveshare-p4-module-16mb-ipex-mechanical/SOURCE-RIGHTS.txt",
+      "addedAfterImport": true,
+      "sha256": "509805255e1e154f323e60289408d88f450bfc48a947750656e07ccbf5a4c29d",
+      "bytes": 351,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "waveshare35057-d6a4ac21",
+          "sourceBodySha256": "509805255e1e154f323e60289408d88f450bfc48a947750656e07ccbf5a4c29d",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "waveshare-runtime",
+        "path": "objects/50/509805255e1e154f323e60289408d88f450bfc48a947750656e07ccbf5a4c29d.txt"
+      }
     }
   ],
   "dependencies": [],
@@ -28075,8 +28373,8 @@
     },
     {
       "path": "controllers/waveshare-esp32-p4-module-16mb-ipex/index.json",
-      "sha256": "2af6da3c4d896a4799e5b0cda0bf60d84e0dff15c26fccbea56c9c4681f7946f",
-      "bytes": 1769
+      "sha256": "15dae25df029077562843efe07994c2078accbeb47bbc986bee538efe931ea84",
+      "bytes": 3252
     },
     {
       "path": "controllers/waveshare-esp32-p4-module-16mb/index.json",
@@ -29525,8 +29823,8 @@
     },
     {
       "path": "shared/model-owners.json",
-      "sha256": "f410e11f72e5def61cf8a470b954129acd833706f563d8a6ba1e7a8df295b8bb",
-      "bytes": 60120
+      "sha256": "baaeb89da01f7463ea278c011e5af358af8e2041f431e3bfb7e4cc6588ab9646",
+      "bytes": 60168
     }
   ]
 }

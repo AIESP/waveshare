@@ -1,0 +1,604 @@
+{
+  "sourceOwners": [
+    {
+      "logicalPath": "web/platform/assets/waveshare-p4-module-mechanical/manufacturer-cad.stp.gz",
+      "ownerModule": "waveshare-sources",
+      "ownerPath": "materials/waveshare/sources/objects/25/250ea9a599cef54700e2034195c948a3ec272ae001758ab3b48823e1d355bef1.stp.gz",
+      "ownerManifestSha256": "95eafb1d9b7891a87d692ba24263612523213a11ae3a17e4d8038bc0c74ef585",
+      "bytes": 693743,
+      "sha256": "250ea9a599cef54700e2034195c948a3ec272ae001758ab3b48823e1d355bef1",
+      "copyCreated": false
+    },
+    {
+      "logicalPath": "web/platform/assets/waveshare-p4-module-mechanical/manufacturer-cad.zip",
+      "ownerModule": "waveshare-sources",
+      "ownerPath": "materials/waveshare/sources/objects/ba/ba5ebd773ee447c2ec075542579e1ecccb8b6da05ec5bcfa7bd4fb27feaf2604.zip",
+      "ownerManifestSha256": "95eafb1d9b7891a87d692ba24263612523213a11ae3a17e4d8038bc0c74ef585",
+      "bytes": 721079,
+      "sha256": "ba5ebd773ee447c2ec075542579e1ecccb8b6da05ec5bcfa7bd4fb27feaf2604",
+      "copyCreated": false
+    },
+    {
+      "logicalPath": "web/platform/assets/waveshare-p4-module-mechanical/geometry.bin.gz",
+      "ownerModule": "waveshare-runtime",
+      "ownerPath": "materials/waveshare/runtime/objects/14/14e169d8a726d309fcec4c099c456247c3125cb9cef664a38583f7ebfe9caf45.bin.gz",
+      "ownerManifestSha256": "626690cfb3fd0067a213dd6075bc7d56b1f82e24c8dc110dffdfec576f030f0e",
+      "bytes": 1264398,
+      "sha256": "14e169d8a726d309fcec4c099c456247c3125cb9cef664a38583f7ebfe9caf45",
+      "copyCreated": false
+    },
+    {
+      "logicalPath": "web/platform/assets/waveshare-p4-module-mechanical/model.json",
+      "ownerModule": "waveshare-runtime",
+      "ownerPath": "materials/waveshare/runtime/models/waveshare-p4-module-mechanical/model.json",
+      "ownerManifestSha256": "626690cfb3fd0067a213dd6075bc7d56b1f82e24c8dc110dffdfec576f030f0e",
+      "bytes": 43412,
+      "sha256": "722d82939401614eda958e833d90142c6ed488b4458be57fc6a6e28458142b12",
+      "copyCreated": false
+    }
+  ],
+  "sourceStep": {
+    "uncompressedBytes": 4073917,
+    "sha256": "3f8030a184d6774921506c5808316c7507fcd800f72493e838828a2f836520ac",
+    "parsedEntityCount": 74381,
+    "localUnitEntity74302": "SI MILLIMETRE",
+    "localClosureUncertaintyMm": 0.01,
+    "uncertaintyNotManufacturingTolerance": true,
+    "retainedEntities": [
+      {
+        "entity": 74295,
+        "value": "MANIFOLD_SOLID_BREP('',#74294)"
+      },
+      {
+        "entity": 74316,
+        "value": "PRODUCT('ANT','ANT','NOT SPECIFIED',(#74315))"
+      },
+      {
+        "entity": 74318,
+        "value": "PRODUCT_DEFINITION('design','',#74317,#73799)"
+      },
+      {
+        "entity": 74319,
+        "value": "PRODUCT_DEFINITION_SHAPE('','SHAPE FOR ANT.',#74318)"
+      },
+      {
+        "entity": 74320,
+        "value": "SHAPE_DEFINITION_REPRESENTATION(#74319,#74314)"
+      },
+      {
+        "entity": 74321,
+        "value": "NEXT_ASSEMBLY_USAGE_OCCURRENCE('205','Next assembly relationship','ANT', #74347,#74318,$)"
+      },
+      {
+        "entity": 74322,
+        "value": "PRODUCT_DEFINITION_SHAPE('Placement #205', 'Placement of ANT with respect to ESP32-P4-MODULE_ASM',#74321)"
+      },
+      {
+        "entity": 74327,
+        "value": "ITEM_DEFINED_TRANSFORMATION('','',#74313,#74326)"
+      },
+      {
+        "entity": 74328,
+        "value": "(REPRESENTATION_RELATIONSHIP('','',#74314,#71444)REPRESENTATION_RELATIONSHIP_WITH_TRANSFORMATION(#74327)SHAPE_REPRESENTATION_RELATIONSHIP())"
+      },
+      {
+        "entity": 74329,
+        "value": "CONTEXT_DEPENDENT_SHAPE_REPRESENTATION(#74328,#74322)"
+      },
+      {
+        "entity": 71442,
+        "value": "SHAPE_DEFINITION_REPRESENTATION(#71443,#71444)"
+      },
+      {
+        "entity": 71443,
+        "value": "PRODUCT_DEFINITION_SHAPE('','SHAPE FOR ESP32-P4-MODULE_ASM.',#74347)"
+      },
+      {
+        "entity": 71444,
+        "value": "SHAPE_REPRESENTATION('',(#71450,#73811,#74326,#74341),#74337)"
+      }
+    ]
+  },
+  "nativeANT": {
+    "productEntity": 74316,
+    "sourceProductName": "ANT",
+    "solidEntity": 74295,
+    "shellEntity": 74294,
+    "faceCount": 15,
+    "assemblyOccurrence": "205",
+    "placementEntity": 74327,
+    "placementAxes": [
+      {
+        "entity": 74313,
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "z": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "entity": 74326,
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "z": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "placementMatrixRows": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "sourceBoundsMm": [
+      [
+        1.5,
+        20.09992714,
+        0
+      ],
+      [
+        5.5,
+        22.89992714,
+        1.3
+      ]
+    ],
+    "basePlateTopZMm": 0.5,
+    "cadGeometricMouth": {
+      "rimTopFace": 74179,
+      "rimSurface": 74167,
+      "centerSourceAssemblyMm": [
+        3.5,
+        21.49992714,
+        1.3
+      ],
+      "outwardNormal": [
+        0,
+        0,
+        1
+      ],
+      "outerRadiusMm": 1.0,
+      "innerWallRadiusMm": 0.85,
+      "centerPostRadiusMm": 0.3007207231128,
+      "cavityFloorZMm": 0.5,
+      "cavityGeometricDepthMm": 0.8,
+      "meaning": "Analytic retained CAD annulus and central post, not a certified connector mating transform or real insertion depth."
+    },
+    "faces": [
+      {
+        "face": 74093,
+        "surface": 74082,
+        "type": "PLANE",
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "sameSense": false,
+        "orientedNormal": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "circleRadiiMm": []
+      },
+      {
+        "face": 74108,
+        "surface": 74098,
+        "type": "PLANE",
+        "origin": [
+          1.5,
+          22.89992714,
+          0.0
+        ],
+        "axis": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "sameSense": true,
+        "orientedNormal": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "circleRadiiMm": []
+      },
+      {
+        "face": 74126,
+        "surface": 74113,
+        "type": "PLANE",
+        "origin": [
+          0.0,
+          0.0,
+          0.5
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "sameSense": true,
+        "orientedNormal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "circleRadiiMm": [
+          0.3007207231128,
+          0.85
+        ]
+      },
+      {
+        "face": 74147,
+        "surface": 74131,
+        "type": "PLANE",
+        "origin": [
+          0.0,
+          0.0,
+          0.5
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "sameSense": true,
+        "orientedNormal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "circleRadiiMm": [
+          1.0
+        ]
+      },
+      {
+        "face": 74162,
+        "surface": 74152,
+        "type": "CYLINDRICAL_SURFACE",
+        "origin": [
+          3.5,
+          21.49992714,
+          1.3
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "sameSense": true,
+        "radiusMm": 1.0,
+        "circleRadiiMm": [
+          1.0
+        ]
+      },
+      {
+        "face": 74179,
+        "surface": 74167,
+        "type": "PLANE",
+        "origin": [
+          0.0,
+          0.0,
+          1.3
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "sameSense": true,
+        "orientedNormal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "circleRadiiMm": [
+          0.85,
+          1.0
+        ]
+      },
+      {
+        "face": 74191,
+        "surface": 74184,
+        "type": "PLANE",
+        "origin": [
+          0.0,
+          0.0,
+          1.3
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "sameSense": true,
+        "orientedNormal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "circleRadiiMm": [
+          0.3007207231128
+        ]
+      },
+      {
+        "face": 74203,
+        "surface": 74196,
+        "type": "CYLINDRICAL_SURFACE",
+        "origin": [
+          3.5,
+          21.49992714,
+          1.3
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "sameSense": true,
+        "radiusMm": 1.0,
+        "circleRadiiMm": [
+          1.0
+        ]
+      },
+      {
+        "face": 74217,
+        "surface": 74208,
+        "type": "CYLINDRICAL_SURFACE",
+        "origin": [
+          3.5,
+          21.49992714,
+          1.3
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "sameSense": false,
+        "radiusMm": 0.85,
+        "circleRadiiMm": [
+          0.85
+        ]
+      },
+      {
+        "face": 74229,
+        "surface": 74222,
+        "type": "CYLINDRICAL_SURFACE",
+        "origin": [
+          3.5,
+          21.49992714,
+          1.3
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "sameSense": false,
+        "radiusMm": 0.85,
+        "circleRadiiMm": [
+          0.85
+        ]
+      },
+      {
+        "face": 74243,
+        "surface": 74234,
+        "type": "CYLINDRICAL_SURFACE",
+        "origin": [
+          3.5,
+          21.49992714,
+          1.3
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "sameSense": true,
+        "radiusMm": 0.3007207231128,
+        "circleRadiiMm": [
+          0.3007207231128
+        ]
+      },
+      {
+        "face": 74255,
+        "surface": 74248,
+        "type": "CYLINDRICAL_SURFACE",
+        "origin": [
+          3.5,
+          21.49992714,
+          1.3
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "sameSense": true,
+        "radiusMm": 0.3007207231128,
+        "circleRadiiMm": [
+          0.3007207231128
+        ]
+      },
+      {
+        "face": 74268,
+        "surface": 74260,
+        "type": "PLANE",
+        "origin": [
+          5.5,
+          22.89992714,
+          0.0
+        ],
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "sameSense": true,
+        "orientedNormal": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "circleRadiiMm": []
+      },
+      {
+        "face": 74281,
+        "surface": 74273,
+        "type": "PLANE",
+        "origin": [
+          5.5,
+          20.09992714,
+          0.0
+        ],
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "sameSense": true,
+        "orientedNormal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "circleRadiiMm": []
+      },
+      {
+        "face": 74293,
+        "surface": 74286,
+        "type": "PLANE",
+        "origin": [
+          1.5,
+          20.09992714,
+          0.0
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "sameSense": true,
+        "orientedNormal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "circleRadiiMm": []
+      }
+    ]
+  },
+  "existingExportCrossCheck": {
+    "modelSha256": "722d82939401614eda958e833d90142c6ed488b4458be57fc6a6e28458142b12",
+    "geometrySha256": "14e169d8a726d309fcec4c099c456247c3125cb9cef664a38583f7ebfe9caf45",
+    "partName": "native-281",
+    "sourceComponent": 281,
+    "vertexCount": 540,
+    "triangles": 180,
+    "uniqueVertices": 92,
+    "selectedBufferBytes": 12960,
+    "selectedBufferSha256": "5f77e53e4798c0854b9b56b5f1e0e1d68383adf7183cbf064540a0b2e4744ab1",
+    "native281BoundsMm": [
+      [
+        -10.999963760375977,
+        7.599963665008545,
+        0.0
+      ],
+      [
+        -6.999963760375977,
+        10.39996337890625,
+        1.2999999523162842
+      ]
+    ],
+    "sourceToExistingDisplayMatrixRows": [
+      [
+        1,
+        0,
+        0,
+        -12.499963569999998
+      ],
+      [
+        0,
+        1,
+        0,
+        -12.499963569999998
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "cadRimCenterInExistingDisplayMm": [
+      -8.999963569999998,
+      8.999963570000002,
+      1.3
+    ],
+    "cadNormalInExistingDisplay": [
+      0,
+      0,
+      1
+    ],
+    "maxRadialVertexResidualMm": 5.64041766404344e-07,
+    "checkToleranceMm": 1e-06,
+    "sourceIndexClaimBasis": "Existing metadata plus independent ANT analytic surface/position match, not a rerun of OCP component ordering."
+  },
+  "roleAssessment": "Retained component is named ANT and has a coaxial receptacle rim, inward wall and central post at the target IPEX corner. Own16MB-U official photo and exactSKU IPEX1 option support retaining it as simplified IPEX antenna connector geometry; exact manufacturer part and fit remain unknown.",
+  "noCadOrGeometryCopyCreated": true,
+  "noCandidateOrRuntimeAnchorCreated": true,
+  "notMatingOrHardwareAcceptance": true
+}

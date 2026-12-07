@@ -1,0 +1,151 @@
+[
+  {
+    "id": "cached-common-current-overview",
+    "recordKind": "existing-body-reused-by-reference-only",
+    "file": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module28101-20261205/payload/web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku28101-current-overview.html",
+    "originalReceipt": {
+      "url": "https://docs.waveshare.com/ESP32-P4-Module",
+      "requestedAt": "2026-12-04T22:08:22.518519Z",
+      "resolvedUrl": "https://docs.waveshare.com/ESP32-P4-Module",
+      "fetchedAt": "2026-12-04T22:08:22.817475Z",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 40333,
+      "sha256": "bbfb9ca02cb03378ca293e78e8f712a87804895b8a18ebe6a132981679b9953a",
+      "file": "current-overview.html"
+    },
+    "rights": "Waveshare original source rights retained; no additional license inferred.",
+    "scope": "Common ESP32-P4-Module family document. Read directly this round; no 28101 calibration, model, anchor, GPU or fit verdict transfers to35057.",
+    "newFetch": false
+  },
+  {
+    "id": "cached-common-current-resources",
+    "recordKind": "existing-body-reused-by-reference-only",
+    "file": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module28101-20261205/payload/web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku28101-current-resources.html",
+    "originalReceipt": {
+      "url": "https://docs.waveshare.com/ESP32-P4-Module/Resources-And-Documents",
+      "requestedAt": "2026-12-04T22:08:23.069072Z",
+      "resolvedUrl": "https://docs.waveshare.com/ESP32-P4-Module/Resources-And-Documents",
+      "fetchedAt": "2026-12-04T22:08:23.250686Z",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 31208,
+      "sha256": "a7abde10b19b0ad7fba093aab657db28933f7bfef137d164a1dcd9331b2ce7a3",
+      "file": "current-resources.html"
+    },
+    "rights": "Waveshare original source rights retained; no additional license inferred.",
+    "scope": "Common ESP32-P4-Module family document. Read directly this round; no 28101 calibration, model, anchor, GPU or fit verdict transfers to35057.",
+    "newFetch": false
+  },
+  {
+    "id": "cached-common-current-pinout",
+    "recordKind": "existing-body-reused-by-reference-only",
+    "file": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module28101-20261205/payload/web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku28101-current-pinout.webp",
+    "originalReceipt": {
+      "url": "https://docs.waveshare.com/assets/images/ESP32-P4-Module-details-5-a771b781adb96a37414327c68ff9df8b.webp",
+      "requestedAt": "2026-12-04T22:13:32.992961Z",
+      "resolvedUrl": "https://docs.waveshare.com/assets/images/ESP32-P4-Module-details-5-a771b781adb96a37414327c68ff9df8b.webp",
+      "fetchedAt": "2026-12-04T22:13:33.332003Z",
+      "httpStatus": 200,
+      "contentType": "image/webp",
+      "bytes": 125448,
+      "sha256": "36e025d4994c5cfd7f93023d3e6b7444fdef74a7bfe2c4ed4439f51b0d3c03c3",
+      "file": "current-pinout.webp"
+    },
+    "rights": "Waveshare original source rights retained; no additional license inferred.",
+    "scope": "Common ESP32-P4-Module family document. Read directly this round; no 28101 calibration, model, anchor, GPU or fit verdict transfers to35057.",
+    "newFetch": false
+  },
+  {
+    "id": "cached-common-current-land-pattern",
+    "recordKind": "existing-body-reused-by-reference-only",
+    "file": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module28101-20261205/payload/web/platform/assets/waveshare-p4-module-no-ipex-mechanical/sku28101-current-land-pattern.zip",
+    "originalReceipt": {
+      "url": "https://files.waveshare.com/wiki/ESP32-P4-Module/ESP32-P4-Module-PCB-Land-Pattern.zip",
+      "requestedAt": "2026-12-04T22:13:31.522075Z",
+      "resolvedUrl": "https://files.waveshare.com/wiki/ESP32-P4-Module/ESP32-P4-Module-PCB-Land-Pattern.zip",
+      "fetchedAt": "2026-12-04T22:13:32.295718Z",
+      "httpStatus": 200,
+      "contentType": "application/zip",
+      "bytes": 110152,
+      "sha256": "dd071245e4c0392285ad7ee869b2c3ca06624704d5033f4b1fce07db98c4fcde",
+      "file": "current-land-pattern.zip"
+    },
+    "rights": "Waveshare original source rights retained; no additional license inferred.",
+    "scope": "Common ESP32-P4-Module family document. Read directly this round; no 28101 calibration, model, anchor, GPU or fit verdict transfers to35057.",
+    "newFetch": false
+  },
+  {
+    "id": "retained-manufacturer-cad-archive",
+    "recordKind": "existing-source-reused-by-reference-only",
+    "file": "REFERENCE/web/platform/assets/waveshare-p4-module-mechanical/manufacturer-cad.zip",
+    "originalReceipt": {
+      "url": "https://files.waveshare.com/wiki/ESP32-P4-Module/ESP32-P4-Module-3D.zip",
+      "finalUrl": "https://files.waveshare.com/wiki/ESP32-P4-Module/ESP32-P4-Module-3D.zip",
+      "requestedAt": "2026-11-23T18:03:15Z",
+      "fetchedAt": "2026-11-23T18:03:24Z",
+      "status": "fetched",
+      "httpStatus": 200,
+      "mediaType": "application/zip",
+      "bytes": 721079,
+      "sha256": "ba5ebd773ee447c2ec075542579e1ecccb8b6da05ec5bcfa7bd4fb27feaf2604",
+      "id": "manufacturer-cad-archive",
+      "file": "manufacturer-cad.zip",
+      "role": "cad-source",
+      "rights": "Waveshare original source rights retained; no additional licence inferred from public download."
+    },
+    "scope": "Common manufacturer assembly/source; no certified35057/current hardware revision identity.",
+    "newFetch": false
+  },
+  {
+    "id": "retained-manufacturer-cad",
+    "recordKind": "existing-source-reused-by-reference-only",
+    "file": "REFERENCE/web/platform/assets/waveshare-p4-module-mechanical/manufacturer-cad.stp.gz",
+    "originalReceipt": {
+      "id": "manufacturer-cad",
+      "file": "manufacturer-cad.stp.gz",
+      "url": "https://files.waveshare.com/wiki/ESP32-P4-Module/ESP32-P4-Module-3D.zip",
+      "finalUrl": "https://files.waveshare.com/wiki/ESP32-P4-Module/ESP32-P4-Module-3D.zip",
+      "fetchedAt": "2026-11-23T18:03:24Z",
+      "bytes": 4073917,
+      "sha256": "3f8030a184d6774921506c5808316c7507fcd800f72493e838828a2f836520ac",
+      "origin": "zip-member",
+      "containerSourceId": "manufacturer-cad-archive",
+      "archive": {
+        "entry": "esp32-p4-module_20250730.stp",
+        "containerSha256": "ba5ebd773ee447c2ec075542579e1ecccb8b6da05ec5bcfa7bd4fb27feaf2604"
+      },
+      "retained": {
+        "encoding": "gzip",
+        "bytes": 693743,
+        "sha256": "250ea9a599cef54700e2034195c948a3ec272ae001758ab3b48823e1d355bef1"
+      },
+      "role": "cad-source",
+      "rights": "Waveshare original source rights retained; no additional licence inferred from public download."
+    },
+    "scope": "Common manufacturer assembly/source; no certified35057/current hardware revision identity.",
+    "newFetch": false
+  },
+  {
+    "id": "retained-manufacturer-schematic",
+    "recordKind": "existing-source-reused-by-reference-only",
+    "file": "REFERENCE/web/platform/assets/waveshare-p4-module-mechanical/manufacturer-schematic.pdf",
+    "originalReceipt": {
+      "url": "https://files.waveshare.com/wiki/ESP32-P4-Module/ESP32-P4-Module-datasheet.pdf",
+      "finalUrl": "https://files.waveshare.com/wiki/ESP32-P4-Module/ESP32-P4-Module-datasheet.pdf",
+      "requestedAt": "2026-11-23T18:03:24Z",
+      "fetchedAt": "2026-11-23T18:03:30Z",
+      "status": "fetched",
+      "httpStatus": 200,
+      "mediaType": "application/pdf",
+      "bytes": 1148949,
+      "sha256": "f636c5ed01376a41c1a73712a84f1b1e127770c73327f60509fc3a7be8126b56",
+      "id": "manufacturer-schematic",
+      "file": "manufacturer-schematic.pdf",
+      "role": "reference-only",
+      "rights": "Waveshare original source rights retained; no additional licence inferred from public download."
+    },
+    "scope": "Common manufacturer assembly/source; no certified35057/current hardware revision identity.",
+    "newFetch": false
+  }
+]

@@ -1984,12 +1984,7 @@
     }
   ],
   "waveshare-p4-module-mechanical": [
-    {
-      "brand": "waveshare",
-      "role": "controllers",
-      "id": "waveshare-esp32-p4-module-16mb-ipex"
-    },
-    {
+{
       "brand": "waveshare",
       "role": "controllers",
       "id": "waveshare-esp32-p4-module-32mb-ipex"
@@ -2562,6 +2557,13 @@
       "brand": "waveshare",
       "role": "controllers",
       "id": "waveshare-thermal-90-camera-esp32-module"
+    }
+  ],
+  "waveshare-p4-module-16mb-ipex-mechanical": [
+    {
+      "brand": "waveshare",
+      "role": "controllers",
+      "id": "waveshare-esp32-p4-module-16mb-ipex"
     }
   ]
 }

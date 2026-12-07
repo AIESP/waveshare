@@ -1,0 +1,1 @@
+Waveshare original CAD, documents and photographs retain their original rights. Public download is not an additional licence. Source-derived photo textures retain those rights. No generated reference images or new physical geometry. Full source clocks, immutable owners and transformations are in source-manifest.json and the frozen R20/R21 evidence.

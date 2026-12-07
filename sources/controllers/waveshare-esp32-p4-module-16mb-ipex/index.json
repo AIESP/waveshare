@@ -4,7 +4,7 @@
   "sku": "35057",
   "catalog": "web/platform/catalog/products.json",
   "assetFolders": [
-    "waveshare-p4-module-mechanical"
+    "waveshare-p4-module-16mb-ipex-mechanical"
   ],
   "knowledgeUrl": "./knowledge/waveshare-esp32-p4-module-16mb-ipex.json",
   "catalogRoles": null,
@@ -22,34 +22,82 @@
     "touch": false
   },
   "sources": [
-    {
+{
       "id": "overview",
       "title": "官方规格、SKU 与选项",
       "url": "https://www.waveshare.com/esp32-p4-module.htm",
       "checkedAt": "2026-11-23"
     },
-    {
+{
       "id": "schematic",
       "title": "官方原理图／数据资料",
       "url": "https://files.waveshare.com/wiki/ESP32-P4-Module/ESP32-P4-Module-datasheet.pdf",
       "checkedAt": "2026-11-23"
     },
-    {
+{
       "id": "platform-factory",
       "title": "官方原厂镜像适用板表",
       "url": "https://raw.githubusercontent.com/waveshareteam/ESP32-P4-Platform/c943ea11a74024ca46ee57d413a7d271760d2a37/firmware/README.md",
       "checkedAt": "2026-11-23"
     },
-    {
+{
       "id": "platform-bsp",
       "title": "Waveshare esp32_p4_platform 2.0.1 BSP",
       "url": "https://components-file.espressif.com/components/waveshare/esp32_p4_platform/2.0.1/download/4d1f0663-bf7a-4c19-acb4-ec8af0687c8f.zip",
       "checkedAt": "2026-11-23"
-    }
+    },
+{
+  "id": "manufacturer-cad-archive",
+  "title": "manufacturer-cad-archive",
+  "url": "https://files.waveshare.com/wiki/ESP32-P4-Module/ESP32-P4-Module-3D.zip",
+  "checkedAt": "2026-11-23"
+},
+{
+  "id": "manufacturer-cad",
+  "title": "manufacturer-cad",
+  "url": "https://files.waveshare.com/wiki/ESP32-P4-Module/ESP32-P4-Module-3D.zip",
+  "checkedAt": "2026-11-23"
+},
+{
+  "id": "manufacturer-schematic",
+  "title": "manufacturer-schematic",
+  "url": "https://files.waveshare.com/wiki/ESP32-P4-Module/ESP32-P4-Module-datasheet.pdf",
+  "checkedAt": "2026-11-23"
+},
+{
+  "id": "current-cn-sku35057",
+  "title": "current-cn-sku35057",
+  "url": "https://www.waveshare.net/shop/ESP32-P4-Module-U.htm",
+  "checkedAt": "2026-12-05"
+},
+{
+  "id": "own-sku35057-front",
+  "title": "own-sku35057-front",
+  "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-U-1.jpg",
+  "checkedAt": "2026-12-05"
+},
+{
+  "id": "own-sku35057-back-normal",
+  "title": "own-sku35057-back-normal",
+  "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-U-3.jpg",
+  "checkedAt": "2026-12-05"
+},
+{
+  "id": "common-land-pattern",
+  "title": "common-land-pattern",
+  "url": "https://files.waveshare.com/wiki/ESP32-P4-Module/ESP32-P4-Module-PCB-Land-Pattern.zip",
+  "checkedAt": "2026-12-04"
+},
+{
+  "id": "common-module-doc",
+  "title": "common-module-doc",
+  "url": "https://docs.waveshare.com/ESP32-P4-Module",
+  "checkedAt": "2026-12-04"
+}
   ],
   "model": {
     "type": "manufacturer-cad",
-    "url": "./assets/waveshare-p4-module-mechanical/model.json",
+    "url": "./assets/waveshare-p4-module-16mb-ipex-mechanical/model.json",
     "status": "partial",
     "provenance": "official-cad"
   },

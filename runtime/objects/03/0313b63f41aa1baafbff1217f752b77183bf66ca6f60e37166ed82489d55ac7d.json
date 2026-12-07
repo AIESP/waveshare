@@ -1,0 +1,1039 @@
+{
+  "PillowVersion": "12.2.0",
+  "networkBytes": 0,
+  "sourcesAndMappings": [
+    {
+      "side": "front",
+      "originalReceipt": {
+        "id": "own-sku35057-front",
+        "file": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module35057-source-round20-20261205/sources/own-sku35057-front.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-U-1.jpg",
+        "finalUrl": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-U-1.jpg",
+        "requestedAtUTC": "2026-12-05T11:58:00.830961+00:00",
+        "fetchedAtUTC": "2026-12-05T11:58:00.948146+00:00",
+        "httpStatus": 200,
+        "mediaType": "image/jpeg",
+        "bytes": 238272,
+        "sha256": "dbc21c4f9ed1ceacab09adebf6ea7c0a84db803dc0ef85e6dde3ef1da2c7f29b",
+        "status": "fetched",
+        "rights": "Waveshare original source rights retained; public access does not grant an additional license."
+      },
+      "sourceImagePixels": [
+        1600,
+        1200
+      ],
+      "sourcePcbBoundaryBoxPixels": [
+        366,
+        197,
+        1214,
+        1029
+      ],
+      "boundaryPickUncertaintyPixels": 3,
+      "outputPixels": [
+        768,
+        768
+      ],
+      "outputToSourceHomography": [
+        1.105606258148631,
+        0,
+        366,
+        0,
+        1.0847457627118644,
+        197,
+        0,
+        0,
+        1
+      ],
+      "sourceBoundsMm": [
+        -12.5,
+        -12.5,
+        12.5,
+        12.5
+      ],
+      "backURendererMirror": false,
+      "resampling": "PillowBICUBIC",
+      "frontOuterBandOnlyMm": 0.85,
+      "excludedUnknownRearSourceBoxesPixels": [],
+      "whiteBackgroundAlphaCut": "allchannels>235",
+      "opaquePixels": 70490,
+      "raisedInteriorMaskedPixels": 509796,
+      "unknownRearMaskedPixels": 0,
+      "texture": "pcb-front-surface.png",
+      "textureBytes": 173091,
+      "textureSha256": "64ce389a702f4d94aa3be3e49752030efa4d9d9e63f81bed447da2d37cd2e1e6",
+      "contactAppearanceRows": [
+        {
+          "pin": 1,
+          "goldPixelCount": 240,
+          "tangentialPhotoResidualMm": -0.05613450831377621
+        },
+        {
+          "pin": 2,
+          "goldPixelCount": 236,
+          "tangentialPhotoResidualMm": -0.05848829295538355
+        },
+        {
+          "pin": 3,
+          "goldPixelCount": 263,
+          "tangentialPhotoResidualMm": -0.04640080799872156
+        },
+        {
+          "pin": 4,
+          "goldPixelCount": 251,
+          "tangentialPhotoResidualMm": -0.04708498770991593
+        },
+        {
+          "pin": 5,
+          "goldPixelCount": 260,
+          "tangentialPhotoResidualMm": -0.028716134779861714
+        },
+        {
+          "pin": 6,
+          "goldPixelCount": 261,
+          "tangentialPhotoResidualMm": -0.04005330613481478
+        },
+        {
+          "pin": 7,
+          "goldPixelCount": 259,
+          "tangentialPhotoResidualMm": -0.039445177307718085
+        },
+        {
+          "pin": 8,
+          "goldPixelCount": 255,
+          "tangentialPhotoResidualMm": -0.018558144164173607
+        },
+        {
+          "pin": 9,
+          "goldPixelCount": 256,
+          "tangentialPhotoResidualMm": -0.013940545110822482
+        },
+        {
+          "pin": 10,
+          "goldPixelCount": 262,
+          "tangentialPhotoResidualMm": -0.015992381319407317
+        },
+        {
+          "pin": 11,
+          "goldPixelCount": 256,
+          "tangentialPhotoResidualMm": 0.003455766610170678
+        },
+        {
+          "pin": 12,
+          "goldPixelCount": 249,
+          "tangentialPhotoResidualMm": 0.006392969188827876
+        },
+        {
+          "pin": 13,
+          "goldPixelCount": 256,
+          "tangentialPhotoResidualMm": 0.017923664054758568
+        },
+        {
+          "pin": 14,
+          "goldPixelCount": 267,
+          "tangentialPhotoResidualMm": 0.019822948958440136
+        },
+        {
+          "pin": 15,
+          "goldPixelCount": 253,
+          "tangentialPhotoResidualMm": 0.02139252001025524
+        },
+        {
+          "pin": 16,
+          "goldPixelCount": 243,
+          "tangentialPhotoResidualMm": 0.026092138894898503
+        },
+        {
+          "pin": 17,
+          "goldPixelCount": 247,
+          "tangentialPhotoResidualMm": 0.03605406903688998
+        },
+        {
+          "pin": 18,
+          "goldPixelCount": 248,
+          "tangentialPhotoResidualMm": 0.018036536793120256
+        },
+        {
+          "pin": 19,
+          "goldPixelCount": 264,
+          "tangentialPhotoResidualMm": 0.02097002657145407
+        },
+        {
+          "pin": 20,
+          "goldPixelCount": 257,
+          "tangentialPhotoResidualMm": 0.03185927248712465
+        },
+        {
+          "pin": 21,
+          "goldPixelCount": 238,
+          "tangentialPhotoResidualMm": 0.034600585776848644
+        },
+        {
+          "pin": 22,
+          "goldPixelCount": 240,
+          "tangentialPhotoResidualMm": 0.04487493538896303
+        },
+        {
+          "pin": 23,
+          "goldPixelCount": 247,
+          "tangentialPhotoResidualMm": -0.04642653061705221
+        },
+        {
+          "pin": 24,
+          "goldPixelCount": 259,
+          "tangentialPhotoResidualMm": -0.04647424101569111
+        },
+        {
+          "pin": 25,
+          "goldPixelCount": 275,
+          "tangentialPhotoResidualMm": -0.04740477244399564
+        },
+        {
+          "pin": 26,
+          "goldPixelCount": 253,
+          "tangentialPhotoResidualMm": -0.0344395022093679
+        },
+        {
+          "pin": 27,
+          "goldPixelCount": 258,
+          "tangentialPhotoResidualMm": -0.03712088188643938
+        },
+        {
+          "pin": 28,
+          "goldPixelCount": 251,
+          "tangentialPhotoResidualMm": -0.04974269006482553
+        },
+        {
+          "pin": 29,
+          "goldPixelCount": 261,
+          "tangentialPhotoResidualMm": -0.039486833916339614
+        },
+        {
+          "pin": 30,
+          "goldPixelCount": 273,
+          "tangentialPhotoResidualMm": -0.03345055048321075
+        },
+        {
+          "pin": 31,
+          "goldPixelCount": 263,
+          "tangentialPhotoResidualMm": -0.028370586779909175
+        },
+        {
+          "pin": 32,
+          "goldPixelCount": 255,
+          "tangentialPhotoResidualMm": -0.04576221409642933
+        },
+        {
+          "pin": 33,
+          "goldPixelCount": 266,
+          "tangentialPhotoResidualMm": -0.030909272901254937
+        },
+        {
+          "pin": 34,
+          "goldPixelCount": 263,
+          "tangentialPhotoResidualMm": -0.04842043406452619
+        },
+        {
+          "pin": 35,
+          "goldPixelCount": 264,
+          "tangentialPhotoResidualMm": -0.049156314342773955
+        },
+        {
+          "pin": 36,
+          "goldPixelCount": 263,
+          "tangentialPhotoResidualMm": -0.04133796287610147
+        },
+        {
+          "pin": 37,
+          "goldPixelCount": 268,
+          "tangentialPhotoResidualMm": -0.058119980020433094
+        },
+        {
+          "pin": 38,
+          "goldPixelCount": 253,
+          "tangentialPhotoResidualMm": -0.05678886473983751
+        },
+        {
+          "pin": 39,
+          "goldPixelCount": 257,
+          "tangentialPhotoResidualMm": -0.06377919725531238
+        },
+        {
+          "pin": 40,
+          "goldPixelCount": 261,
+          "tangentialPhotoResidualMm": -0.054250839620506655
+        },
+        {
+          "pin": 41,
+          "goldPixelCount": 255,
+          "tangentialPhotoResidualMm": -0.04976985699082276
+        },
+        {
+          "pin": 42,
+          "goldPixelCount": 252,
+          "tangentialPhotoResidualMm": -0.055748002639227766
+        },
+        {
+          "pin": 43,
+          "goldPixelCount": 261,
+          "tangentialPhotoResidualMm": -0.05084115768661412
+        },
+        {
+          "pin": 44,
+          "goldPixelCount": 254,
+          "tangentialPhotoResidualMm": -0.05507424833403447
+        },
+        {
+          "pin": 45,
+          "goldPixelCount": 244,
+          "tangentialPhotoResidualMm": 0.020417910289398346
+        },
+        {
+          "pin": 46,
+          "goldPixelCount": 220,
+          "tangentialPhotoResidualMm": -0.01496475416735471
+        },
+        {
+          "pin": 47,
+          "goldPixelCount": 216,
+          "tangentialPhotoResidualMm": 0.019136651276737162
+        },
+        {
+          "pin": 48,
+          "goldPixelCount": 224,
+          "tangentialPhotoResidualMm": 0.0002853792978237458
+        },
+        {
+          "pin": 49,
+          "goldPixelCount": 238,
+          "tangentialPhotoResidualMm": 0.002390900147580093
+        },
+        {
+          "pin": 50,
+          "goldPixelCount": 235,
+          "tangentialPhotoResidualMm": -0.014408060612778271
+        },
+        {
+          "pin": 51,
+          "goldPixelCount": 226,
+          "tangentialPhotoResidualMm": 0.007077182710134143
+        },
+        {
+          "pin": 52,
+          "goldPixelCount": 243,
+          "tangentialPhotoResidualMm": -0.004176677752506759
+        },
+        {
+          "pin": 53,
+          "goldPixelCount": 233,
+          "tangentialPhotoResidualMm": -0.007245108131284602
+        },
+        {
+          "pin": 54,
+          "goldPixelCount": 227,
+          "tangentialPhotoResidualMm": -0.008060193399479868
+        },
+        {
+          "pin": 55,
+          "goldPixelCount": 243,
+          "tangentialPhotoResidualMm": -0.03274502402535711
+        },
+        {
+          "pin": 56,
+          "goldPixelCount": 236,
+          "tangentialPhotoResidualMm": -0.015008133573242575
+        },
+        {
+          "pin": 57,
+          "goldPixelCount": 232,
+          "tangentialPhotoResidualMm": -0.025453716268939424
+        },
+        {
+          "pin": 58,
+          "goldPixelCount": 231,
+          "tangentialPhotoResidualMm": -0.03619550148918988
+        },
+        {
+          "pin": 59,
+          "goldPixelCount": 220,
+          "tangentialPhotoResidualMm": -0.04904651587886637
+        },
+        {
+          "pin": 60,
+          "goldPixelCount": 222,
+          "tangentialPhotoResidualMm": -0.06023100317828972
+        },
+        {
+          "pin": 61,
+          "goldPixelCount": 234,
+          "tangentialPhotoResidualMm": -0.048093865135226316
+        },
+        {
+          "pin": 62,
+          "goldPixelCount": 220,
+          "tangentialPhotoResidualMm": -0.041332267017897474
+        },
+        {
+          "pin": 63,
+          "goldPixelCount": 224,
+          "tangentialPhotoResidualMm": -0.049309976746134625
+        },
+        {
+          "pin": 64,
+          "goldPixelCount": 220,
+          "tangentialPhotoResidualMm": -0.05238792521868017
+        },
+        {
+          "pin": 65,
+          "goldPixelCount": 216,
+          "tangentialPhotoResidualMm": -0.05368505093582438
+        },
+        {
+          "pin": 66,
+          "goldPixelCount": 222,
+          "tangentialPhotoResidualMm": -0.07663088474235603
+        },
+        {
+          "pin": 67,
+          "goldPixelCount": 282,
+          "tangentialPhotoResidualMm": 0.0629114932404033
+        },
+        {
+          "pin": 68,
+          "goldPixelCount": 257,
+          "tangentialPhotoResidualMm": 0.0695188458151149
+        },
+        {
+          "pin": 69,
+          "goldPixelCount": 260,
+          "tangentialPhotoResidualMm": 0.09052788892087149
+        },
+        {
+          "pin": 70,
+          "goldPixelCount": 275,
+          "tangentialPhotoResidualMm": 0.07786977126111186
+        },
+        {
+          "pin": 71,
+          "goldPixelCount": 288,
+          "tangentialPhotoResidualMm": 0.05444855931478986
+        },
+        {
+          "pin": 72,
+          "goldPixelCount": 268,
+          "tangentialPhotoResidualMm": 0.07124600733795002
+        },
+        {
+          "pin": 73,
+          "goldPixelCount": 275,
+          "tangentialPhotoResidualMm": 0.07694604692307806
+        },
+        {
+          "pin": 74,
+          "goldPixelCount": 282,
+          "tangentialPhotoResidualMm": 0.0669354361758535
+        },
+        {
+          "pin": 75,
+          "goldPixelCount": 282,
+          "tangentialPhotoResidualMm": 0.07963003223048382
+        },
+        {
+          "pin": 76,
+          "goldPixelCount": 275,
+          "tangentialPhotoResidualMm": 0.0715183519793769
+        },
+        {
+          "pin": 77,
+          "goldPixelCount": 280,
+          "tangentialPhotoResidualMm": 0.06324242318681449
+        },
+        {
+          "pin": 78,
+          "goldPixelCount": 282,
+          "tangentialPhotoResidualMm": 0.08881796567810522
+        },
+        {
+          "pin": 79,
+          "goldPixelCount": 285,
+          "tangentialPhotoResidualMm": 0.0824388642848661
+        },
+        {
+          "pin": 80,
+          "goldPixelCount": 269,
+          "tangentialPhotoResidualMm": 0.07590779704187177
+        },
+        {
+          "pin": 81,
+          "goldPixelCount": 287,
+          "tangentialPhotoResidualMm": 0.07658430458617597
+        },
+        {
+          "pin": 82,
+          "goldPixelCount": 288,
+          "tangentialPhotoResidualMm": 0.06146918270751815
+        },
+        {
+          "pin": 83,
+          "goldPixelCount": 293,
+          "tangentialPhotoResidualMm": 0.05542849059840404
+        },
+        {
+          "pin": 84,
+          "goldPixelCount": 280,
+          "tangentialPhotoResidualMm": 0.054778403309740875
+        },
+        {
+          "pin": 85,
+          "goldPixelCount": 290,
+          "tangentialPhotoResidualMm": 0.06002737743424878
+        },
+        {
+          "pin": 86,
+          "goldPixelCount": 280,
+          "tangentialPhotoResidualMm": 0.05733243983050833
+        },
+        {
+          "pin": 87,
+          "goldPixelCount": 281,
+          "tangentialPhotoResidualMm": 0.03490779558788494
+        },
+        {
+          "pin": 88,
+          "goldPixelCount": 297,
+          "tangentialPhotoResidualMm": 0.021554594799055714
+        }
+      ],
+      "maximumTangentialPhotoResidualMm": 0.09052788892087149,
+      "appearanceThresholdMm": 0.35,
+      "appearanceThresholdMeaning": "Uncalibratedphoto correspondence only; chosen before texture generation, not manufacture/mating tolerance.",
+      "oldSourceUtcNotRefreshed": true,
+      "opaqueRGBExactlyWarpedSource": true,
+      "transparentRGBZeroedForSize": true,
+      "manufacturerBackBodyReusedAcrossOptions": false
+    },
+    {
+      "side": "back",
+      "originalReceipt": {
+        "id": "own-sku35057-back-normal",
+        "file": "docs/platform/evidence/ports-waveshare-20261201/followups/p4module35057-native-source-round20b-20261205/sources/own-sku35057-back-normal.jpg",
+        "url": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-U-3.jpg",
+        "finalUrl": "https://www.waveshare.net/photo/development-board/ESP32-P4-Module/ESP32-P4-Module-U-3.jpg",
+        "requestedAtUTC": "2026-12-05T13:03:13.399672+00:00",
+        "fetchedAtUTC": "2026-12-05T13:03:15.034792+00:00",
+        "httpStatus": 200,
+        "mediaType": "image/jpeg",
+        "bytes": 152469,
+        "sha256": "a71f4e62f13096b2f075a9cd95e487564feada83cdab929882b6331b371d030e",
+        "status": "fetched",
+        "rights": "Waveshare original source rights retained; public access does not grant an additional license."
+      },
+      "sourceImagePixels": [
+        1600,
+        1200
+      ],
+      "sourcePcbBoundaryBoxPixels": [
+        434,
+        252,
+        1153,
+        966
+      ],
+      "boundaryPickUncertaintyPixels": 3,
+      "outputPixels": [
+        720,
+        720
+      ],
+      "outputToSourceHomography": [
+        1.0,
+        0,
+        434,
+        0,
+        0.9930458970792768,
+        252,
+        0,
+        0,
+        1
+      ],
+      "sourceBoundsMm": [
+        -12.5,
+        -12.5,
+        12.5,
+        12.5
+      ],
+      "backURendererMirror": true,
+      "resampling": "PillowBICUBIC",
+      "frontOuterBandOnlyMm": null,
+      "excludedUnknownRearSourceBoxesPixels": [
+        [
+          460,
+          274,
+          552,
+          312
+        ],
+        [
+          1033,
+          907,
+          1128,
+          946
+        ]
+      ],
+      "whiteBackgroundAlphaCut": "allchannels>235",
+      "opaquePixels": 507132,
+      "raisedInteriorMaskedPixels": 0,
+      "unknownRearMaskedPixels": 7278,
+      "texture": "pcb-back-surface.png",
+      "textureBytes": 655662,
+      "textureSha256": "b1a357a9931eefeea5e6e69132aa89fe5485519c60e00ca27426835c44bf8164",
+      "contactAppearanceRows": [
+        {
+          "pin": 1,
+          "goldPixelCount": 86,
+          "tangentialPhotoResidualMm": 0.0030887344920275555
+        },
+        {
+          "pin": 2,
+          "goldPixelCount": 241,
+          "tangentialPhotoResidualMm": -0.03167784120251075
+        },
+        {
+          "pin": 3,
+          "goldPixelCount": 277,
+          "tangentialPhotoResidualMm": -0.022987811545970262
+        },
+        {
+          "pin": 4,
+          "goldPixelCount": 242,
+          "tangentialPhotoResidualMm": -0.0019920752612099814
+        },
+        {
+          "pin": 5,
+          "goldPixelCount": 246,
+          "tangentialPhotoResidualMm": 0.013129939540803763
+        },
+        {
+          "pin": 6,
+          "goldPixelCount": 251,
+          "tangentialPhotoResidualMm": 0.01859758590522424
+        },
+        {
+          "pin": 7,
+          "goldPixelCount": 259,
+          "tangentialPhotoResidualMm": 0.02037513250669835
+        },
+        {
+          "pin": 8,
+          "goldPixelCount": 260,
+          "tangentialPhotoResidualMm": 0.02246629864448596
+        },
+        {
+          "pin": 9,
+          "goldPixelCount": 256,
+          "tangentialPhotoResidualMm": 0.033913537273991566
+        },
+        {
+          "pin": 10,
+          "goldPixelCount": 255,
+          "tangentialPhotoResidualMm": 0.03959641916850618
+        },
+        {
+          "pin": 11,
+          "goldPixelCount": 248,
+          "tangentialPhotoResidualMm": 0.049117909656334204
+        },
+        {
+          "pin": 12,
+          "goldPixelCount": 236,
+          "tangentialPhotoResidualMm": 0.036732716021074766
+        },
+        {
+          "pin": 13,
+          "goldPixelCount": 249,
+          "tangentialPhotoResidualMm": 0.0564906708401888
+        },
+        {
+          "pin": 14,
+          "goldPixelCount": 249,
+          "tangentialPhotoResidualMm": 0.05867816702554297
+        },
+        {
+          "pin": 15,
+          "goldPixelCount": 267,
+          "tangentialPhotoResidualMm": 0.06172390388090906
+        },
+        {
+          "pin": 16,
+          "goldPixelCount": 225,
+          "tangentialPhotoResidualMm": 0.0680969786230891
+        },
+        {
+          "pin": 17,
+          "goldPixelCount": 205,
+          "tangentialPhotoResidualMm": 0.07110283696427996
+        },
+        {
+          "pin": 18,
+          "goldPixelCount": 208,
+          "tangentialPhotoResidualMm": 0.06669973795121341
+        },
+        {
+          "pin": 19,
+          "goldPixelCount": 214,
+          "tangentialPhotoResidualMm": 0.0694805750152749
+        },
+        {
+          "pin": 20,
+          "goldPixelCount": 210,
+          "tangentialPhotoResidualMm": 0.0781109104702305
+        },
+        {
+          "pin": 21,
+          "goldPixelCount": 206,
+          "tangentialPhotoResidualMm": 0.07308094268590755
+        },
+        {
+          "pin": 22,
+          "goldPixelCount": 204,
+          "tangentialPhotoResidualMm": 0.07623974266465086
+        },
+        {
+          "pin": 23,
+          "goldPixelCount": 280,
+          "tangentialPhotoResidualMm": -0.04489998951122544
+        },
+        {
+          "pin": 24,
+          "goldPixelCount": 295,
+          "tangentialPhotoResidualMm": -0.04709254463756107
+        },
+        {
+          "pin": 25,
+          "goldPixelCount": 284,
+          "tangentialPhotoResidualMm": -0.05101135271072836
+        },
+        {
+          "pin": 26,
+          "goldPixelCount": 281,
+          "tangentialPhotoResidualMm": -0.04641621151129178
+        },
+        {
+          "pin": 27,
+          "goldPixelCount": 289,
+          "tangentialPhotoResidualMm": -0.042111126674735044
+        },
+        {
+          "pin": 28,
+          "goldPixelCount": 291,
+          "tangentialPhotoResidualMm": -0.03377266950675987
+        },
+        {
+          "pin": 29,
+          "goldPixelCount": 306,
+          "tangentialPhotoResidualMm": -0.036728837875677954
+        },
+        {
+          "pin": 30,
+          "goldPixelCount": 292,
+          "tangentialPhotoResidualMm": -0.028377479354696603
+        },
+        {
+          "pin": 31,
+          "goldPixelCount": 291,
+          "tangentialPhotoResidualMm": -0.027589414552142626
+        },
+        {
+          "pin": 32,
+          "goldPixelCount": 291,
+          "tangentialPhotoResidualMm": -0.020748877388074377
+        },
+        {
+          "pin": 33,
+          "goldPixelCount": 358,
+          "tangentialPhotoResidualMm": -0.004315726042298729
+        },
+        {
+          "pin": 34,
+          "goldPixelCount": 304,
+          "tangentialPhotoResidualMm": -0.021127882283140886
+        },
+        {
+          "pin": 35,
+          "goldPixelCount": 311,
+          "tangentialPhotoResidualMm": -0.00906848402671731
+        },
+        {
+          "pin": 36,
+          "goldPixelCount": 306,
+          "tangentialPhotoResidualMm": -0.026550035396748474
+        },
+        {
+          "pin": 37,
+          "goldPixelCount": 309,
+          "tangentialPhotoResidualMm": -0.0135616969922707
+        },
+        {
+          "pin": 38,
+          "goldPixelCount": 303,
+          "tangentialPhotoResidualMm": -0.018832095473589418
+        },
+        {
+          "pin": 39,
+          "goldPixelCount": 300,
+          "tangentialPhotoResidualMm": -0.009014503796941072
+        },
+        {
+          "pin": 40,
+          "goldPixelCount": 359,
+          "tangentialPhotoResidualMm": -0.003550934793643142
+        },
+        {
+          "pin": 41,
+          "goldPixelCount": 301,
+          "tangentialPhotoResidualMm": -0.02661401508476495
+        },
+        {
+          "pin": 42,
+          "goldPixelCount": 318,
+          "tangentialPhotoResidualMm": -0.013907133286708517
+        },
+        {
+          "pin": 43,
+          "goldPixelCount": 304,
+          "tangentialPhotoResidualMm": -0.02453608414976668
+        },
+        {
+          "pin": 44,
+          "goldPixelCount": 293,
+          "tangentialPhotoResidualMm": -0.007439645444661272
+        },
+        {
+          "pin": 45,
+          "goldPixelCount": 234,
+          "tangentialPhotoResidualMm": 0.03622480655219369
+        },
+        {
+          "pin": 46,
+          "goldPixelCount": 228,
+          "tangentialPhotoResidualMm": 0.05628200474123762
+        },
+        {
+          "pin": 47,
+          "goldPixelCount": 297,
+          "tangentialPhotoResidualMm": 0.04811360648127144
+        },
+        {
+          "pin": 48,
+          "goldPixelCount": 226,
+          "tangentialPhotoResidualMm": 0.05464753272551789
+        },
+        {
+          "pin": 49,
+          "goldPixelCount": 224,
+          "tangentialPhotoResidualMm": 0.02606647517782545
+        },
+        {
+          "pin": 50,
+          "goldPixelCount": 226,
+          "tangentialPhotoResidualMm": 0.01736801988885773
+        },
+        {
+          "pin": 51,
+          "goldPixelCount": 242,
+          "tangentialPhotoResidualMm": 0.01393543653639845
+        },
+        {
+          "pin": 52,
+          "goldPixelCount": 314,
+          "tangentialPhotoResidualMm": 0.018758234710539716
+        },
+        {
+          "pin": 53,
+          "goldPixelCount": 232,
+          "tangentialPhotoResidualMm": -0.005841818821639348
+        },
+        {
+          "pin": 54,
+          "goldPixelCount": 231,
+          "tangentialPhotoResidualMm": -0.013235336851869464
+        },
+        {
+          "pin": 55,
+          "goldPixelCount": 228,
+          "tangentialPhotoResidualMm": -0.022515703228411482
+        },
+        {
+          "pin": 56,
+          "goldPixelCount": 238,
+          "tangentialPhotoResidualMm": -0.0009454105705855785
+        },
+        {
+          "pin": 57,
+          "goldPixelCount": 231,
+          "tangentialPhotoResidualMm": -0.01836152187869282
+        },
+        {
+          "pin": 58,
+          "goldPixelCount": 230,
+          "tangentialPhotoResidualMm": -0.032916950798210165
+        },
+        {
+          "pin": 59,
+          "goldPixelCount": 223,
+          "tangentialPhotoResidualMm": -0.050827643297990006
+        },
+        {
+          "pin": 60,
+          "goldPixelCount": 229,
+          "tangentialPhotoResidualMm": -0.07347143084202411
+        },
+        {
+          "pin": 61,
+          "goldPixelCount": 244,
+          "tangentialPhotoResidualMm": -0.04524790084064892
+        },
+        {
+          "pin": 62,
+          "goldPixelCount": 237,
+          "tangentialPhotoResidualMm": -0.06353909883493765
+        },
+        {
+          "pin": 63,
+          "goldPixelCount": 231,
+          "tangentialPhotoResidualMm": -0.0749745780704924
+        },
+        {
+          "pin": 64,
+          "goldPixelCount": 228,
+          "tangentialPhotoResidualMm": -0.09811086380035662
+        },
+        {
+          "pin": 65,
+          "goldPixelCount": 220,
+          "tangentialPhotoResidualMm": -0.07329687493109036
+        },
+        {
+          "pin": 66,
+          "goldPixelCount": 220,
+          "tangentialPhotoResidualMm": -0.06977497391199847
+        },
+        {
+          "pin": 67,
+          "goldPixelCount": 239,
+          "tangentialPhotoResidualMm": -0.057189691938535805
+        },
+        {
+          "pin": 68,
+          "goldPixelCount": 264,
+          "tangentialPhotoResidualMm": -0.038166516946515114
+        },
+        {
+          "pin": 69,
+          "goldPixelCount": 266,
+          "tangentialPhotoResidualMm": -0.04726254391448007
+        },
+        {
+          "pin": 70,
+          "goldPixelCount": 263,
+          "tangentialPhotoResidualMm": -0.04989351741978858
+        },
+        {
+          "pin": 71,
+          "goldPixelCount": 274,
+          "tangentialPhotoResidualMm": -0.03673649579149933
+        },
+        {
+          "pin": 72,
+          "goldPixelCount": 273,
+          "tangentialPhotoResidualMm": -0.023623097864198337
+        },
+        {
+          "pin": 73,
+          "goldPixelCount": 277,
+          "tangentialPhotoResidualMm": -0.01949947919096454
+        },
+        {
+          "pin": 74,
+          "goldPixelCount": 273,
+          "tangentialPhotoResidualMm": -0.01904920047843134
+        },
+        {
+          "pin": 75,
+          "goldPixelCount": 277,
+          "tangentialPhotoResidualMm": -0.012993503383009974
+        },
+        {
+          "pin": 76,
+          "goldPixelCount": 280,
+          "tangentialPhotoResidualMm": -0.0025062221041138337
+        },
+        {
+          "pin": 77,
+          "goldPixelCount": 279,
+          "tangentialPhotoResidualMm": -0.006845207260234846
+        },
+        {
+          "pin": 78,
+          "goldPixelCount": 260,
+          "tangentialPhotoResidualMm": -0.00017075619878109403
+        },
+        {
+          "pin": 79,
+          "goldPixelCount": 283,
+          "tangentialPhotoResidualMm": 0.012814047284900376
+        },
+        {
+          "pin": 80,
+          "goldPixelCount": 278,
+          "tangentialPhotoResidualMm": 0.00940050355019412
+        },
+        {
+          "pin": 81,
+          "goldPixelCount": 280,
+          "tangentialPhotoResidualMm": 0.013968972332605424
+        },
+        {
+          "pin": 82,
+          "goldPixelCount": 299,
+          "tangentialPhotoResidualMm": 0.01024403869081626
+        },
+        {
+          "pin": 83,
+          "goldPixelCount": 270,
+          "tangentialPhotoResidualMm": 0.016430741389274108
+        },
+        {
+          "pin": 84,
+          "goldPixelCount": 295,
+          "tangentialPhotoResidualMm": 0.014644112130077073
+        },
+        {
+          "pin": 85,
+          "goldPixelCount": 274,
+          "tangentialPhotoResidualMm": 0.024523029474534868
+        },
+        {
+          "pin": 86,
+          "goldPixelCount": 278,
+          "tangentialPhotoResidualMm": 0.03278036655577011
+        },
+        {
+          "pin": 87,
+          "goldPixelCount": 272,
+          "tangentialPhotoResidualMm": 0.013561350091629898
+        },
+        {
+          "pin": 88,
+          "goldPixelCount": 268,
+          "tangentialPhotoResidualMm": 0.030779629481037567
+        }
+      ],
+      "maximumTangentialPhotoResidualMm": 0.09811086380035662,
+      "appearanceThresholdMm": 0.35,
+      "appearanceThresholdMeaning": "Uncalibratedphoto correspondence only; chosen before texture generation, not manufacture/mating tolerance.",
+      "oldSourceUtcNotRefreshed": true,
+      "opaqueRGBExactlyWarpedSource": true,
+      "transparentRGBZeroedForSize": true,
+      "manufacturerBackBodyReusedAcrossOptions": true
+    }
+  ],
+  "noSourceBodyCopy": true,
+  "meaning": "Photo-backed visibleflat PCBsurface appearance only. Not identityproof of hiddenrevision,manufacturingcoppergeometry or materialfinish."
+}
